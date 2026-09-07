@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 817 >>
+stream
+BT /F1 12 Tf 72 760 Td (D1 Pitcher Zone-Percentage Report \(2026\)) Tj ET
+BT /F1 12 Tf 72 742 Td (Pitcher: Bryant, Luke) Tj ET
+BT /F1 12 Tf 72 724 Td (Total pitches thrown: 2314) Tj ET
+BT /F1 12 Tf 72 706 Td () Tj ET
+BT /F1 12 Tf 72 688 Td (Pitch type        Pitches   In zone   Zone %) Tj ET
+BT /F1 12 Tf 72 670 Td (Changeup              827      341   41.23%) Tj ET
+BT /F1 12 Tf 72 652 Td (Slider                557      220   39.50%) Tj ET
+BT /F1 12 Tf 72 634 Td (Curveball             362      158   43.65%) Tj ET
+BT /F1 12 Tf 72 616 Td (Four-Seam             300      123   41.00%) Tj ET
+BT /F1 12 Tf 72 598 Td (Sinker                154       90   58.44%) Tj ET
+BT /F1 12 Tf 72 580 Td (Cutter                 58       34   58.62%) Tj ET
+BT /F1 12 Tf 72 562 Td (Splitter                4        0    0.00%) Tj ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1179
+%%EOF
