@@ -504,23 +504,37 @@ def write_pdf(
     )
 
     add_text(
-        55,
-        methodology_y - 15,
-        "AutoPitchType was used to classify individual pitch types.",
-        9,
-    )
+            55,
+            methodology_y - 15,
+            "I made the following two choices after talking with Prof. Maloof and Trevor, which I believe are reasonable and defensible:",
+            9,
+        )
 
     add_text(
         55,
         methodology_y - 29,
-        "A fixed strike zone from 1.5 to 3.5 feet vertically and",
+        "1. AutoPitchType was used to classify individual pitch types on a more granular level, while TT_Class was used to classify",
         9,
     )
 
     add_text(
         55,
         methodology_y - 43,
-        "-0.708 to 0.708 feet horizontally was used to calculate zone percentage.",
+        "pitches into broader categories. This approach allows for a more comprehensive understanding of the pitcher's performance.",
+        9,
+    )
+
+    add_text(
+        55,
+        methodology_y - 71,
+        "2. A fixed strike zone from 1.5 to 3.5 feet vertically and -0.708 to 0.708 feet horizontally (horizontal plate dimension) was used to",
+        9,
+    )
+
+    add_text(
+        55,
+        methodology_y - 85,
+        "calculate zone percentage, and while not completely accurate for every batter, it provides a reasonable approximation.",
         9,
     )
 
