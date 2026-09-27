@@ -1,6 +1,7 @@
 """Workbook-backed regressions: python3 -m unittest discover -s Research/tests -v."""
 import contextlib
 import io
+import math
 from pathlib import Path
 import sys
 import tempfile
@@ -16,6 +17,31 @@ import team_stats
 import summarize_team_stats
 import rank_all_players
 import analyze_all_teams
+
+
+class PlayerValueTests(unittest.TestCase):
+    def test_unavailable_value_scores(self):
+        for cost in (0, '$0.00', -100, None, 'N/A', 'invalid', float('nan'), float('inf')):
+            with self.subTest(cost=cost):
+                self.assertTrue(math.isnan(rank_all_players.safe_value_score(0.8, cost)))
+        self.assertEqual(rank_all_players.safe_value_score(0.8, '$100,000'), 8)
+
+    def test_free_players_do_not_displace_paid_players(self):
+        players = pd.DataFrame([
+            {'Player Name': name, 'Team': 'Test', 'Position': 'H',
+             'OPS': ops, 'BA': 0.2, 'ERA': era, 'WHIP': 1.2, 'NIL Cost': cost}
+            for name, ops, era, cost in [
+                ('Free weak', 0.1, 12, 0), ('Free strong', 1.2, 1, 0),
+                ('Missing', 0.9, 3, None), ('Paid', 0.8, 4, 100000),
+                ('Paid weak', 0.2, 11, 100000)]
+        ])
+        for rank in (rank_all_players.rank_hitters_by_value,
+                     rank_all_players.rank_pitchers_by_value):
+            result = rank(players)
+            self.assertEqual(result['Player Name'].tolist(), ['Paid', 'Paid weak'])
+            self.assertEqual(result['Rank'].tolist(), [1, 2])
+            self.assertTrue(all(math.isfinite(v) for v in result['Value Score']))
+            self.assertTrue(rank(players.iloc[:3]).empty)
 
 
 class PlayerIntegrationTests(unittest.TestCase):

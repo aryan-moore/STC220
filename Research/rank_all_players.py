@@ -9,6 +9,7 @@ Data source: FictionalSEC2026.xlsx via previous modules
 """
 
 import pandas as pd
+import math
 from pathlib import Path
 from typing import Optional, List, Dict
 import team_stats
@@ -63,23 +64,25 @@ def get_all_players() -> Dict[str, List[str]]:
 
 
 def safe_value_score(metric: float, nil_cost) -> float:
-    """Return a value score while avoiding division-by-zero for $0 players."""
+    """Return performance per $1M, or NaN when a valid ratio is unavailable."""
     if nil_cost is None or pd.isna(nil_cost):
-        return 0.0
+        return float('nan')
 
     cost_text = str(nil_cost).strip()
     if cost_text.lower() in {'n/a', 'nan', 'na'}:
-        return 0.0
+        return float('nan')
 
     try:
         cost = float(cost_text.replace('$', '').replace(',', ''))
+        metric = float(metric)
     except (TypeError, ValueError):
-        return 0.0
+        return float('nan')
 
-    if cost <= 0:
-        return float('inf')
+    if cost <= 0 or not math.isfinite(cost) or not math.isfinite(metric):
+        return float('nan')
 
-    return metric / (cost / 1_000_000)
+    score = metric / cost * 1_000_000
+    return score if math.isfinite(score) else float('nan')
 
 
 # ============================================================
@@ -166,6 +169,7 @@ def rank_hitters_by_value(df_hitters: pd.DataFrame) -> pd.DataFrame:
     """Rank hitters by value (OPS per $1M)."""
     df = df_hitters[['Player Name', 'Team', 'Position', 'OPS', 'BA', 'NIL Cost']].copy()
     df['Value Score'] = df.apply(lambda row: safe_value_score(row['OPS'], row['NIL Cost']), axis=1)
+    df = df.dropna(subset=['Value Score'])
     df = df.sort_values('Value Score', ascending=False).reset_index(drop=True)
     df['Rank'] = range(1, len(df) + 1)
     return df[['Rank', 'Player Name', 'Team', 'Position', 'OPS', 'NIL Cost', 'Value Score']].head(50)
@@ -254,6 +258,7 @@ def rank_pitchers_by_value(df_pitchers: pd.DataFrame) -> pd.DataFrame:
     """Rank pitchers by value ((10-ERA) per $1M)."""
     df = df_pitchers[['Player Name', 'Team', 'ERA', 'WHIP', 'NIL Cost']].copy()
     df['Value Score'] = df.apply(lambda row: safe_value_score((10 - row['ERA']), row['NIL Cost']), axis=1)
+    df = df.dropna(subset=['Value Score'])
     df = df.sort_values('Value Score', ascending=False).reset_index(drop=True)
     df['Rank'] = range(1, len(df) + 1)
     return df[['Rank', 'Player Name', 'Team', 'ERA', 'WHIP', 'NIL Cost', 'Value Score']].head(50)
