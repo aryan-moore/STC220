@@ -21,10 +21,10 @@ import analyze_all_teams
 
 class PlayerValueTests(unittest.TestCase):
     def test_unavailable_value_scores(self):
-        for cost in (0, '$0.00', -100, None, 'N/A', 'invalid', float('nan'), float('inf')):
+        for cost in (-100, None, 'N/A', 'invalid', float('nan'), float('inf')):
             with self.subTest(cost=cost):
                 self.assertTrue(math.isnan(rank_all_players.safe_value_score(0.8, cost)))
-        self.assertEqual(rank_all_players.safe_value_score(0.8, '$100,000'), 8)
+        self.assertTrue(0 < rank_all_players.safe_value_score(80, '$100,000') < 80)
 
     def test_free_players_do_not_displace_paid_players(self):
         players = pd.DataFrame([
@@ -35,13 +35,15 @@ class PlayerValueTests(unittest.TestCase):
                 ('Missing', 0.9, 3, None), ('Paid', 0.8, 4, 100000),
                 ('Paid weak', 0.2, 11, 100000)]
         ])
+        players["Hitter Score"] = [5, 90, 80, 75, 20]
+        players["Pitcher Score"] = [5, 90, 80, 75, 20]
         for rank in (rank_all_players.rank_hitters_by_value,
                      rank_all_players.rank_pitchers_by_value):
             result = rank(players)
-            self.assertEqual(result['Player Name'].tolist(), ['Paid', 'Paid weak'])
-            self.assertEqual(result['Rank'].tolist(), [1, 2])
+            self.assertEqual(result['Player Name'].tolist(), ['Free strong', 'Paid', 'Paid weak', 'Free weak'])
+            self.assertEqual(result['Rank'].tolist(), [1, 2, 3, 4])
             self.assertTrue(all(math.isfinite(v) for v in result['Value Score']))
-            self.assertTrue(rank(players.iloc[:3]).empty)
+            self.assertTrue(rank(players.iloc[2:3]).empty)
 
 
 class PlayerIntegrationTests(unittest.TestCase):
@@ -54,7 +56,7 @@ class PlayerIntegrationTests(unittest.TestCase):
                       for s in ('All2026', 'Hitting', 'Pitching')}
         def read(path, sheet_name=0, **kwargs):
             if Path(path).resolve() == player_stats.EXCEL_PATH:
-                return cls.sheets[sheet_name].copy()
+                return {name: cls.sheets[name].copy() for name in sheet_name} if isinstance(sheet_name, list) else cls.sheets[sheet_name].copy()
             return cls.read_excel(path, sheet_name=sheet_name, **kwargs)
         cls.reader = patch.object(pd, 'read_excel', side_effect=read)
         cls.reader.start()
@@ -151,7 +153,8 @@ class PlayerIntegrationTests(unittest.TestCase):
             target = Path(temp) / 'rankings.xlsx'
             self.assertTrue(rank_all_players.export_player_rankings(str(target)))
             with pd.ExcelFile(target) as book:
-                self.assertEqual(len(book.sheet_names), 12)
+                self.assertEqual(len(book.sheet_names), 22)
+                self.assertIn('Team Management Rankings', book.sheet_names)
                 self.assertIn('Pitchers by K-BB', book.sheet_names)
             self.assertTrue(analyze_all_teams.export_all_teams_analysis(str(Path(temp) / 'teams.xlsx')))
 

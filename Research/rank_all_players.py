@@ -9,13 +9,13 @@ Data source: FictionalSEC2026.xlsx via previous modules
 """
 
 import pandas as pd
-import math
 from pathlib import Path
 from typing import Optional, List, Dict
 import team_stats
-import summarize_team_stats
 import player_stats
 import value_players
+import quality_analysis as quality
+import numpy as np
 
 
 # ============================================================
@@ -64,25 +64,12 @@ def get_all_players() -> Dict[str, List[str]]:
 
 
 def safe_value_score(metric: float, nil_cost) -> float:
-    """Return performance per $1M, or NaN when a valid ratio is unavailable."""
-    if nil_cost is None or pd.isna(nil_cost):
-        return float('nan')
-
-    cost_text = str(nil_cost).strip()
-    if cost_text.lower() in {'n/a', 'nan', 'na'}:
-        return float('nan')
-
+    """Compatibility wrapper: metric must now be a 0-100 quality score."""
     try:
-        cost = float(cost_text.replace('$', '').replace(',', ''))
-        metric = float(metric)
+        cost = float(str(nil_cost).strip().replace('$', '').replace(',', ''))
     except (TypeError, ValueError):
         return float('nan')
-
-    if cost <= 0 or not math.isfinite(cost) or not math.isfinite(metric):
-        return float('nan')
-
-    score = metric / cost * 1_000_000
-    return score if math.isfinite(score) else float('nan')
+    return float(quality.draft_value(pd.Series([metric]), pd.Series([cost])).iloc[0])
 
 
 # ============================================================
@@ -96,41 +83,7 @@ def create_hitter_rankings() -> pd.DataFrame:
     Returns:
         pd.DataFrame: All hitters ranked by various metrics
     """
-    all_players_dict = get_all_players()
-    hitters = []
-    
-    for team, players in all_players_dict.items():
-        for player_name in players:
-            if team_stats.get_player_type(player_name) == "Hitter":
-                stats = player_stats.get_all_batting_stats(player_name)
-                nil_cost = value_players.get_player_salary(player_name)
-                
-                if stats:
-                    hitters.append({
-                        'Player Name': player_name,
-                        'Team': team,
-                        'Position': stats.get('position', 'N/A'),
-                        'Games Played': stats.get('games_played', 0),
-                        'At Bats': stats.get('at_bats', 0),
-                        'Hits': stats.get('hits', 0),
-                        'Home Runs': stats.get('home_runs', 0),
-                        'RBIs': stats.get('rbis', 0),
-                        'Runs': stats.get('runs', 0),
-                        'Walks': stats.get('walks', 0),
-                        'Strikeouts': stats.get('strikeouts', 0),
-                        'Stolen Bases': stats.get('stolen_bases', 0),
-                        'BA': stats.get('batting_average', 0),
-                        'OBP': stats.get('on_base_percentage', 0),
-                        'SLG': stats.get('slugging_percentage', 0),
-                        'OPS': stats.get('ops', 0),
-                        'ISO': stats.get('isolated_power', 0),
-                        'K%': stats.get('strikeout_rate', 0),
-                        'BB%': stats.get('walk_rate', 0),
-                        'HR Rate': stats.get('home_run_rate', 0),
-                        'NIL Cost': nil_cost,
-                    })
-    
-    return pd.DataFrame(hitters)
+    return quality.load_analysis(EXCEL_PATH)[1]
 
 
 def rank_hitters_by_ops(df_hitters: pd.DataFrame) -> pd.DataFrame:
@@ -166,13 +119,13 @@ def rank_hitters_by_rbi(df_hitters: pd.DataFrame) -> pd.DataFrame:
 
 
 def rank_hitters_by_value(df_hitters: pd.DataFrame) -> pd.DataFrame:
-    """Rank hitters by value (OPS per $1M)."""
-    df = df_hitters[['Player Name', 'Team', 'Position', 'OPS', 'BA', 'NIL Cost']].copy()
-    df['Value Score'] = df.apply(lambda row: safe_value_score(row['OPS'], row['NIL Cost']), axis=1)
-    df = df.dropna(subset=['Value Score'])
-    df = df.sort_values('Value Score', ascending=False).reset_index(drop=True)
-    df['Rank'] = range(1, len(df) + 1)
-    return df[['Rank', 'Player Name', 'Team', 'Position', 'OPS', 'NIL Cost', 'Value Score']].head(50)
+    """Rank quality with a bounded affordability adjustment."""
+    df = df_hitters.copy()
+    df["Draft Value"] = quality.draft_value(df["Hitter Score"], df["NIL Cost"])
+    df["Value Score"] = df["Draft Value"]
+    df = df.dropna(subset=["Draft Value"]).sort_values("Draft Value", ascending=False).reset_index(drop=True)
+    df["Rank"] = df["Draft Value"].rank(ascending=False, method="min").astype(int)
+    return df.head(50)
 
 
 # ============================================================
@@ -186,40 +139,7 @@ def create_pitcher_rankings() -> pd.DataFrame:
     Returns:
         pd.DataFrame: All pitchers ranked by various metrics
     """
-    all_players_dict = get_all_players()
-    pitchers = []
-    
-    for team, players in all_players_dict.items():
-        for player_name in players:
-            if team_stats.get_player_type(player_name) == "Pitcher":
-                stats = player_stats.get_all_pitching_stats(player_name)
-                nil_cost = value_players.get_player_salary(player_name)
-                
-                if stats:
-                    pitchers.append({
-                        'Player Name': player_name,
-                        'Team': team,
-                        'Games Played': stats.get('appearances', 0),
-                        'Innings Pitched': stats.get('innings_pitched', 0),
-                        'Earned Runs': stats.get('earned_runs', 0),
-                        'Walks': stats.get('walks', 0),
-                        'Strikeouts': stats.get('strikeouts', 0),
-                        'Hits Allowed': stats.get('hits_allowed', 0),
-                        'Home Runs Allowed': stats.get('home_runs_allowed', 0),
-                        'Wins': stats.get('wins', 0),
-                        'Losses': stats.get('losses', 0),
-                        'Saves': stats.get('saves', 0),
-                        'ERA': stats.get('earned_run_average', 0),
-                        'WHIP': stats.get('whip', 0),
-                        'K/BB': stats.get('k_bb_ratio', 0),
-                        'K%': stats.get('strikeout_rate', 0),
-                        'BB%': stats.get('walk_rate', 0),
-                        'HR Rate': stats.get('home_run_rate', 0),
-                        'IP/App': stats.get('innings_per_appearance', 0),
-                        'NIL Cost': nil_cost,
-                    })
-    
-    return pd.DataFrame(pitchers)
+    return quality.load_analysis(EXCEL_PATH)[2]
 
 
 def rank_pitchers_by_era(df_pitchers: pd.DataFrame) -> pd.DataFrame:
@@ -255,13 +175,13 @@ def rank_pitchers_by_k(df_pitchers: pd.DataFrame) -> pd.DataFrame:
 
 
 def rank_pitchers_by_value(df_pitchers: pd.DataFrame) -> pd.DataFrame:
-    """Rank pitchers by value ((10-ERA) per $1M)."""
-    df = df_pitchers[['Player Name', 'Team', 'ERA', 'WHIP', 'NIL Cost']].copy()
-    df['Value Score'] = df.apply(lambda row: safe_value_score((10 - row['ERA']), row['NIL Cost']), axis=1)
-    df = df.dropna(subset=['Value Score'])
-    df = df.sort_values('Value Score', ascending=False).reset_index(drop=True)
-    df['Rank'] = range(1, len(df) + 1)
-    return df[['Rank', 'Player Name', 'Team', 'ERA', 'WHIP', 'NIL Cost', 'Value Score']].head(50)
+    """Rank quality with a bounded affordability adjustment."""
+    df = df_pitchers.copy()
+    df["Draft Value"] = quality.draft_value(df["Pitcher Score"], df["NIL Cost"])
+    df["Value Score"] = df["Draft Value"]
+    df = df.dropna(subset=["Draft Value"]).sort_values("Draft Value", ascending=False).reset_index(drop=True)
+    df["Rank"] = df["Draft Value"].rank(ascending=False, method="min").astype(int)
+    return df.head(50)
 
 
 # ============================================================
@@ -292,6 +212,44 @@ def display_top_pitchers(df_pitchers: pd.DataFrame, limit: int = 10) -> None:
 # MAIN EXPORT FUNCTION
 # ============================================================
 
+def validate_analysis(hitters, pitchers, sheets):
+    for frame, score in [(hitters, 'Hitter Score'), (pitchers, 'Pitcher Score')]:
+        if not np.isfinite(frame[score]).all():
+            raise ValueError(f'Nonfinite {score}')
+        for col in frame.select_dtypes(include='number'):
+            if np.isinf(frame[col]).any():
+                raise ValueError(f'Infinite values in {col}')
+    if (hitters.loc[hitters.Qualified, 'At Bats'] < quality.HITTER_MIN_AB).any():
+        raise ValueError('Unqualified hitter in main leaderboard')
+    if (pitchers.loc[pitchers.Qualified, 'IP Decimal'] < quality.PITCHER_MIN_IP).any():
+        raise ValueError('Unqualified pitcher in main leaderboard')
+    teams = sheets['Team Depth and Resilience']
+    if not teams['Roster Valid (36)'].all() or not teams['Remaining Players'].eq(18).all():
+        raise ValueError('Assignment requires 36 original players and 18 retained players')
+    if not np.isfinite(teams.select_dtypes(include='number')).all().all():
+        raise ValueError('Missing or infinite team metrics')
+
+
+def print_verification(hitters, pitchers, sheets):
+    for label, frame, columns in [
+        ('QUALIFIED HITTERS', hitters, ['Player Name','Team','At Bats','OPS','Adjusted OPS','Hitter Score']),
+        ('QUALIFIED PITCHERS', pitchers, ['Player Name','Team','IP Decimal','ERA','Adjusted ERA','Pitcher Score'])]:
+        print('\nTOP 20 ' + label)
+        print(frame[frame.Qualified].sort_values(columns[-1], ascending=False)[columns].head(20).to_string(index=False))
+    print('\nTEAM MANAGEMENT RANKINGS AND ELITE / TOP-QUARTILE COUNTS')
+    print(sheets['Team Management Rankings'].to_string(index=False))
+    teams = sheets['Team Depth and Resilience']
+    print('\nDATA COVERAGE: missing-stat players by team')
+    print(teams[['Team','Missing Stats','Elite Hitters','Elite Pitchers',
+                 'Top 25% Hitters','Top 25% Pitchers']].to_string(index=False))
+
+
+def with_playing_time(leaderboard, full):
+    columns = [c for c in ['At Bats','Innings Pitched','Qualified','Reliability']
+               if c in full and c not in leaderboard]
+    return leaderboard.merge(full[['Player Name', *columns]], on='Player Name', how='left', validate='one_to_one')
+
+
 def export_player_rankings(output_path: str = "player_rankings.xlsx") -> bool:
     """
     Generate comprehensive player rankings and export to Excel.
@@ -308,31 +266,35 @@ def export_player_rankings(output_path: str = "player_rankings.xlsx") -> bool:
         print(f"{'='*80}\n")
         
         print("Collecting hitter data...", end=" ", flush=True)
-        df_hitters = create_hitter_rankings()
+        roster, df_hitters, df_pitchers = quality.load_analysis(EXCEL_PATH)
         print(f"✓ ({len(df_hitters)} hitters found)")
         
         print("Collecting pitcher data...", end=" ", flush=True)
-        df_pitchers = create_pitcher_rankings()
+        # Pitchers were loaded in the same bulk read as hitters.
         print(f"✓ ({len(df_pitchers)} pitchers found)")
         
+        improved = quality.improved_sheets(roster, df_hitters, df_pitchers)
+        validate_analysis(df_hitters, df_pitchers, improved)
         with pd.ExcelWriter(output_path, engine='openpyxl') as writer:
+            for name, frame in improved.items():
+                frame.to_excel(writer, sheet_name=name, index=False)
             print("\nGenerating ranking sheets...")
             
             # Hitter rankings
             print("  Generating hitter rankings...", end=" ", flush=True)
-            rank_hitters_by_ops(df_hitters).to_excel(writer, sheet_name='Hitters by OPS', index=False)
-            rank_hitters_by_ba(df_hitters).to_excel(writer, sheet_name='Hitters by BA', index=False)
-            rank_hitters_by_hr(df_hitters).to_excel(writer, sheet_name='Hitters by HR', index=False)
-            rank_hitters_by_rbi(df_hitters).to_excel(writer, sheet_name='Hitters by RBI', index=False)
+            with_playing_time(rank_hitters_by_ops(df_hitters), df_hitters).to_excel(writer, sheet_name='Hitters by OPS', index=False)
+            with_playing_time(rank_hitters_by_ba(df_hitters), df_hitters).to_excel(writer, sheet_name='Hitters by BA', index=False)
+            with_playing_time(rank_hitters_by_hr(df_hitters), df_hitters).to_excel(writer, sheet_name='Hitters by HR', index=False)
+            with_playing_time(rank_hitters_by_rbi(df_hitters), df_hitters).to_excel(writer, sheet_name='Hitters by RBI', index=False)
             rank_hitters_by_value(df_hitters).to_excel(writer, sheet_name='Best Value Hitters', index=False)
             print("✓")
             
             # Pitcher rankings
             print("  Generating pitcher rankings...", end=" ", flush=True)
-            rank_pitchers_by_era(df_pitchers).to_excel(writer, sheet_name='Pitchers by ERA', index=False)
-            rank_pitchers_by_whip(df_pitchers).to_excel(writer, sheet_name='Pitchers by WHIP', index=False)
-            rank_pitchers_by_k_bb(df_pitchers).to_excel(writer, sheet_name='Pitchers by K-BB', index=False)
-            rank_pitchers_by_k(df_pitchers).to_excel(writer, sheet_name='Pitchers by K', index=False)
+            with_playing_time(rank_pitchers_by_era(df_pitchers), df_pitchers).to_excel(writer, sheet_name='Pitchers by ERA', index=False)
+            with_playing_time(rank_pitchers_by_whip(df_pitchers), df_pitchers).to_excel(writer, sheet_name='Pitchers by WHIP', index=False)
+            with_playing_time(rank_pitchers_by_k_bb(df_pitchers), df_pitchers).to_excel(writer, sheet_name='Pitchers by K-BB', index=False)
+            with_playing_time(rank_pitchers_by_k(df_pitchers), df_pitchers).to_excel(writer, sheet_name='Pitchers by K', index=False)
             rank_pitchers_by_value(df_pitchers).to_excel(writer, sheet_name='Best Value Pitchers', index=False)
             print("✓")
             
@@ -340,9 +302,28 @@ def export_player_rankings(output_path: str = "player_rankings.xlsx") -> bool:
             print("  Exporting full player data...", end=" ", flush=True)
             df_hitters.to_excel(writer, sheet_name='All Hitters', index=False)
             df_pitchers.to_excel(writer, sheet_name='All Pitchers', index=False)
+            # Keep the existing exporter; make every data sheet navigable.
+            for sheet in writer.book.worksheets:
+                sheet.freeze_panes = 'C2'
+                sheet.auto_filter.ref = sheet.dimensions
+                for column in sheet.columns:
+                    header = str(column[0].value or '')
+                    longest = max(len(str(cell.value or '')) for cell in column[:100])
+                    sheet.column_dimensions[column[0].column_letter].width = min(42, max(14, longest + 2))
+                    for cell in column[1:]:
+                        if isinstance(cell.value, float):
+                            cell.number_format = ('$#,##0' if header in ('NIL Cost', 'Final Budget')
+                                                  else '0.0%' if header in ('Reliability', 'K%', 'BB%', 'HR Rate',
+                                                                                 'Star Concentration', 'Top 5 Concentration')
+                                                  else '0.000' if header in ('OPS', 'Adjusted OPS', 'BA', 'OBP', 'SLG', 'ISO')
+                                                  else '0.00')
+                if sheet.title == 'Algorithm Notes':
+                    sheet.column_dimensions['A'].width = 105
+                    sheet.freeze_panes = 'A2'
             print("✓")
         
         print(f"\n{'='*80}")
+        print_verification(df_hitters, df_pitchers, improved)
         print(f"✓ Player rankings exported to: {output_path}")
         print(f"{'='*80}\n")
         return True
@@ -379,8 +360,5 @@ if __name__ == "__main__":
     # Allow custom output path via command line argument
     output_file = sys.argv[1] if len(sys.argv) > 1 else "player_rankings.xlsx"
     
-    # Display summary
-    display_player_rankings()
-    
-    # Export to Excel
-    export_player_rankings(output_file)
+    # Collect once; print and export the same analysis.
+    sys.exit(0 if export_player_rankings(output_file) else 1)
