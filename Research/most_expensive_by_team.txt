@@ -1,0 +1,620 @@
+TOP 18 MOST EXPENSIVE PLAYERS PER TEAM — 2026
+Source: FictionalSEC2026.xlsx
+Ranked by NIL cost; ties ordered by name. N/A = unavailable/undefined.
+IP uses baseball notation. Scores are existing project heuristics (0–100).
+Players excluded for invalid/missing cost: 0
+
+Auburn University
+1. Alex Petrovic (P) — $405,000
+   Pitching: IP 92.2 | ERA 3.21 | WHIP 1.01 | K 92 | K/BB 3.83 | Score 80.2
+2. Chase Fralick (UT) — $205,000
+   Hitting: AB 239 | BA 0.314 | OBP 0.420 | SLG 0.649 | OPS 1.069 | HR 20 | RBI 61 | Score 79.2
+3. LJ Cormier (P) — $120,000
+   Pitching: IP 50.1 | ERA 2.50 | WHIP 0.95 | K 63 | K/BB 5.25 | Score 75.1
+4. Jake Marciano (P) — $115,000
+   Pitching: IP 86.2 | ERA 3.32 | WHIP 1.07 | K 108 | K/BB 6.35 | Score 82.9
+5. Jackson Sanders (P) — $110,000
+   Pitching: IP 70.1 | ERA 2.94 | WHIP 1.12 | K 96 | K/BB 3.84 | Score 78.7
+6. Eric Guevara (INF) — $105,000
+   Hitting: AB 242 | BA 0.322 | OBP 0.399 | SLG 0.533 | OPS 0.932 | HR 13 | RBI 55 | Score 67.2
+7. Andreas Alvarez (P) — $85,000
+   Pitching: IP 85.0 | ERA 3.81 | WHIP 1.28 | K 113 | K/BB 3.65 | Score 75.2
+8. Bristol Carter (OF) — $70,000
+   Hitting: AB 151 | BA 0.298 | OBP 0.428 | SLG 0.384 | OPS 0.812 | HR 2 | RBI 25 | Score 34.8
+9. Brandon McCraine (INF) — $60,000
+   Hitting: AB 212 | BA 0.321 | OBP 0.410 | SLG 0.396 | OPS 0.806 | HR 1 | RBI 29 | Score 34.3
+10. Mason McCraine (UT) — $60,000
+   Hitting: AB 178 | BA 0.320 | OBP 0.426 | SLG 0.556 | OPS 0.982 | HR 8 | RBI 42 | Score 63.6
+11. Ryan Hetzler (P) — $55,000
+   Pitching: IP 37.0 | ERA 2.43 | WHIP 1.00 | K 38 | K/BB 7.60 | Score 67.5
+12. Ethin Bingaman (UT) — $45,000
+   Hitting: AB 215 | BA 0.330 | OBP 0.415 | SLG 0.581 | OPS 0.996 | HR 15 | RBI 50 | Score 71.3
+   Pitching: IP 1.0 | ERA 0.00 | WHIP 2.00 | K 0 | K/BB 0.00 | Score 8.1 [limited/unqualified]
+13. Bub Terrell (OF) — $40,000
+   Hitting: AB 238 | BA 0.290 | OBP 0.373 | SLG 0.546 | OPS 0.919 | HR 16 | RBI 46 | Score 59.7
+14. Jett Johnston (UT) — $20,000
+   Hitting: AB 0 | BA N/A | OBP N/A | SLG N/A | OPS N/A | HR 0 | RBI 0 | Score 0.0 [limited/unqualified]
+   Pitching: IP 24.0 | ERA 5.25 | WHIP 1.33 | K 31 | K/BB 5.17 | Score 41.6 [limited/unqualified]
+15. Abe Chancellor (P) — $0
+   Pitching: IP 12.2 | ERA 1.42 | WHIP 1.03 | K 13 | K/BB 2.60 | Score 40.1 [limited/unqualified]
+16. Cade Belyeu (OF) — $0
+   Hitting: AB 100 | BA 0.240 | OBP 0.355 | SLG 0.400 | OPS 0.755 | HR 4 | RBI 17 | Score 22.4
+17. Caiden Combs (INF) — $0
+   Hitting: AB 15 | BA 0.067 | OBP 0.125 | SLG 0.067 | OPS 0.192 | HR 0 | RBI 2 | Score 5.7 [limited/unqualified]
+18. Clayton Armah (UT) — $0
+   No current-season stats available.
+
+Louisiana State University
+1. Derek Curiel (OF) — $105,000
+   Hitting: AB 232 | BA 0.353 | OBP 0.431 | SLG 0.526 | OPS 0.957 | HR 6 | RBI 46 | Score 68.3
+2. Cade Arrambide (C) — $80,000
+   Hitting: AB 189 | BA 0.317 | OBP 0.417 | SLG 0.646 | OPS 1.063 | HR 18 | RBI 51 | Score 69.6
+3. Omar Serna Jr. (C) — $45,000
+   Hitting: AB 159 | BA 0.308 | OBP 0.395 | SLG 0.541 | OPS 0.936 | HR 9 | RBI 37 | Score 57.0
+4. Steven Milam (INF) — $40,000
+   Hitting: AB 223 | BA 0.296 | OBP 0.417 | SLG 0.520 | OPS 0.937 | HR 11 | RBI 49 | Score 67.2
+5. Jake Brown (OF) — $35,000
+   Hitting: AB 165 | BA 0.309 | OBP 0.404 | SLG 0.642 | OPS 1.046 | HR 16 | RBI 49 | Score 68.3
+6. Casan Evans (P) — $25,000
+   Pitching: IP 60.2 | ERA 5.93 | WHIP 1.40 | K 89 | K/BB 2.87 | Score 42.6
+7. Mason Braun (OF) — $25,000
+   Hitting: AB 140 | BA 0.314 | OBP 0.475 | SLG 0.429 | OPS 0.904 | HR 3 | RBI 21 | Score 48.9
+8. Cooper Moore (P) — $15,000
+   Pitching: IP 32.0 | ERA 3.38 | WHIP 1.16 | K 39 | K/BB 5.57 | Score 61.1
+9. John Pearson (INF) — $10,000
+   Hitting: AB 114 | BA 0.254 | OBP 0.351 | SLG 0.500 | OPS 0.851 | HR 8 | RBI 24 | Score 38.2
+10. Zach Yorke (UT) — $10,000
+   Hitting: AB 115 | BA 0.226 | OBP 0.411 | SLG 0.400 | OPS 0.811 | HR 6 | RBI 19 | Score 32.8
+11. Deven Sheerin (P) — $5,000
+   Pitching: IP 37.2 | ERA 4.78 | WHIP 1.27 | K 58 | K/BB 3.22 | Score 52.5
+12. Gavin Guidry (P) — $5,000
+   Pitching: IP 43.2 | ERA 6.39 | WHIP 1.33 | K 59 | K/BB 2.95 | Score 40.9
+13. Zac Cowan (P) — $5,000
+   Pitching: IP 44.0 | ERA 5.32 | WHIP 1.39 | K 54 | K/BB 4.50 | Score 46.8
+14. Brayden Simpson (INF) — $0
+   Hitting: AB 49 | BA 0.265 | OBP 0.379 | SLG 0.408 | OPS 0.787 | HR 1 | RBI 9 | Score 22.4 [limited/unqualified]
+15. Chris Stanfield (OF) — $0
+   Hitting: AB 114 | BA 0.228 | OBP 0.346 | SLG 0.333 | OPS 0.679 | HR 3 | RBI 12 | Score 14.8
+16. Cooper Williams (P) — $0
+   Pitching: IP 17.0 | ERA 7.94 | WHIP 1.76 | K 27 | K/BB 1.80 | Score 14.6 [limited/unqualified]
+17. DJ Primeaux (P) — $0
+   Pitching: IP 2.1 | ERA 7.71 | WHIP 1.71 | K 4 | K/BB 1.00 | Score 10.2 [limited/unqualified]
+18. Daniel Harden (OF) — $0
+   Hitting: AB 19 | BA 0.105 | OBP 0.393 | SLG 0.263 | OPS 0.656 | HR 1 | RBI 2 | Score 14.8 [limited/unqualified]
+
+Mississippi State University
+1. Tomas Valincius (P) — $275,000
+   Pitching: IP 97.2 | ERA 3.50 | WHIP 1.08 | K 134 | K/BB 6.70 | Score 84.6
+2. Ace Reese (INF) — $230,000
+   Hitting: AB 247 | BA 0.336 | OBP 0.432 | SLG 0.721 | OPS 1.153 | HR 24 | RBI 74 | Score 80.6
+3. Noah Sullivan (UT) — $225,000
+   Hitting: AB 219 | BA 0.342 | OBP 0.451 | SLG 0.584 | OPS 1.035 | HR 13 | RBI 46 | Score 72.2
+4. Reed Stallman (1B) — $140,000
+   Hitting: AB 173 | BA 0.318 | OBP 0.410 | SLG 0.624 | OPS 1.034 | HR 13 | RBI 55 | Score 66.0
+5. Jacob Parker (OF) — $115,000
+   Hitting: AB 168 | BA 0.339 | OBP 0.449 | SLG 0.732 | OPS 1.181 | HR 18 | RBI 62 | Score 73.1
+6. Bryce Chance (OF) — $110,000
+   Hitting: AB 209 | BA 0.349 | OBP 0.437 | SLG 0.469 | OPS 0.906 | HR 2 | RBI 35 | Score 57.2
+7. Gehrig Frei (INF) — $100,000
+   Hitting: AB 234 | BA 0.325 | OBP 0.388 | SLG 0.547 | OPS 0.935 | HR 12 | RBI 47 | Score 65.8
+8. Ryan McPherson (P) — $55,000
+   Pitching: IP 43.0 | ERA 3.56 | WHIP 1.16 | K 51 | K/BB 3.92 | Score 65.7
+9. Ben Davis (P) — $50,000
+   Pitching: IP 47.0 | ERA 3.64 | WHIP 1.19 | K 57 | K/BB 4.07 | Score 66.8
+10. Tyler Pitzer (P) — $30,000
+   Pitching: IP 30.0 | ERA 3.90 | WHIP 1.23 | K 38 | K/BB 2.38 | Score 50.1
+11. Duke Stone (P) — $25,000
+   Pitching: IP 79.2 | ERA 5.31 | WHIP 1.47 | K 107 | K/BB 3.69 | Score 49.0
+12. Kevin Milewski (C) — $25,000
+   Hitting: AB 126 | BA 0.238 | OBP 0.359 | SLG 0.587 | OPS 0.946 | HR 13 | RBI 31 | Score 51.5
+13. Vytas Valincius (OF) — $25,000
+   Hitting: AB 113 | BA 0.372 | OBP 0.450 | SLG 0.611 | OPS 1.061 | HR 7 | RBI 30 | Score 59.0
+14. Andrew Raymond (C) — $20,000
+   Hitting: AB 46 | BA 0.348 | OBP 0.444 | SLG 0.543 | OPS 0.987 | HR 2 | RBI 9 | Score 36.3 [limited/unqualified]
+15. Ryder Woodson (INF) — $20,000
+   Hitting: AB 202 | BA 0.272 | OBP 0.352 | SLG 0.480 | OPS 0.832 | HR 9 | RBI 41 | Score 39.2
+16. Aidan Teel (OF) — $15,000
+   Hitting: AB 136 | BA 0.294 | OBP 0.416 | SLG 0.449 | OPS 0.865 | HR 5 | RBI 22 | Score 42.1
+17. Blake Bevis (1B) — $15,000
+   Hitting: AB 78 | BA 0.346 | OBP 0.465 | SLG 0.603 | OPS 1.068 | HR 5 | RBI 23 | Score 51.7 [limited/unqualified]
+18. Drew Wyers (INF) — $15,000
+   Hitting: AB 60 | BA 0.333 | OBP 0.453 | SLG 0.567 | OPS 1.020 | HR 4 | RBI 16 | Score 44.6 [limited/unqualified]
+
+Texas A&M University
+1. Caden Sorrell (OF) — $190,000
+   Hitting: AB 226 | BA 0.341 | OBP 0.434 | SLG 0.743 | OPS 1.177 | HR 23 | RBI 76 | Score 78.7
+2. Bear Harrison (C) — $120,000
+   Hitting: AB 155 | BA 0.297 | OBP 0.495 | SLG 0.626 | OPS 1.121 | HR 12 | RBI 35 | Score 70.0
+3. Nico Partida (UT) — $85,000
+   Hitting: AB 180 | BA 0.306 | OBP 0.408 | SLG 0.550 | OPS 0.958 | HR 12 | RBI 43 | Score 63.4
+4. Gavin Grahovac (INF) — $80,000
+   Hitting: AB 230 | BA 0.339 | OBP 0.429 | SLG 0.722 | OPS 1.151 | HR 22 | RBI 74 | Score 80.1
+5. Clayton Freshcorn (P) — $75,000
+   Pitching: IP 54.1 | ERA 2.82 | WHIP 1.05 | K 56 | K/BB 9.33 | Score 73.7
+6. Aiden Sims (P) — $60,000
+   Pitching: IP 68.0 | ERA 3.84 | WHIP 1.07 | K 73 | K/BB 3.84 | Score 72.6
+7. Chris Hacopian (INF) — $40,000
+   Hitting: AB 166 | BA 0.319 | OBP 0.405 | SLG 0.578 | OPS 0.983 | HR 11 | RBI 41 | Score 64.2
+8. Jake Duer (OF) — $30,000
+   Hitting: AB 217 | BA 0.304 | OBP 0.406 | SLG 0.479 | OPS 0.885 | HR 7 | RBI 54 | Score 56.8
+9. Blake Binderup (INF) — $25,000
+   Hitting: AB 87 | BA 0.310 | OBP 0.440 | SLG 0.667 | OPS 1.107 | HR 9 | RBI 30 | Score 53.7 [limited/unqualified]
+10. Terrence Kiel II (OF) — $20,000
+   Hitting: AB 127 | BA 0.260 | OBP 0.399 | SLG 0.307 | OPS 0.706 | HR 0 | RBI 12 | Score 19.5
+11. Weston Moss (P) — $20,000
+   Pitching: IP 64.1 | ERA 5.46 | WHIP 1.34 | K 69 | K/BB 3.29 | Score 48.6
+12. Jorian Wilson (OF) — $10,000
+   Hitting: AB 138 | BA 0.283 | OBP 0.351 | SLG 0.616 | OPS 0.967 | HR 12 | RBI 32 | Score 53.0
+13. Ben Royo (INF) — $5,000
+   Hitting: AB 44 | BA 0.432 | OBP 0.471 | SLG 0.682 | OPS 1.153 | HR 3 | RBI 8 | Score 40.9 [limited/unqualified]
+14. Boston Kellner (INF) — $5,000
+   Hitting: AB 164 | BA 0.244 | OBP 0.423 | SLG 0.396 | OPS 0.819 | HR 5 | RBI 30 | Score 37.4
+15. Travis Chestnut (UT) — $5,000
+   Hitting: AB 39 | BA 0.256 | OBP 0.434 | SLG 0.436 | OPS 0.870 | HR 1 | RBI 6 | Score 27.0 [limited/unqualified]
+16. Wesley Jordan (UT) — $5,000
+   Hitting: AB 60 | BA 0.267 | OBP 0.421 | SLG 0.517 | OPS 0.938 | HR 4 | RBI 13 | Score 37.5 [limited/unqualified]
+17. Blake LaBuda (C) — $0
+   Hitting: AB 6 | BA 0.167 | OBP 0.444 | SLG 0.167 | OPS 0.611 | HR 0 | RBI 1 | Score 10.1 [limited/unqualified]
+18. Caden McCoy (P) — $0
+   No current-season stats available.
+
+University of Alabama
+1. Bryce Fowler (OF) — $105,000
+   Hitting: AB 244 | BA 0.320 | OBP 0.413 | SLG 0.488 | OPS 0.901 | HR 6 | RBI 40 | Score 59.1
+2. Tyler Fay (P) — $90,000
+   Pitching: IP 109.0 | ERA 4.54 | WHIP 1.07 | K 127 | K/BB 4.88 | Score 75.1
+3. Justin Lebron (INF) — $70,000
+   Hitting: AB 238 | BA 0.277 | OBP 0.386 | SLG 0.534 | OPS 0.920 | HR 16 | RBI 48 | Score 64.0
+4. Brady Neal (C) — $60,000
+   Hitting: AB 209 | BA 0.316 | OBP 0.429 | SLG 0.541 | OPS 0.970 | HR 10 | RBI 51 | Score 67.9
+5. Myles Upchurch (P) — $25,000
+   Pitching: IP 72.0 | ERA 3.75 | WHIP 1.29 | K 78 | K/BB 1.90 | Score 57.8
+6. Ashton Crowther (P) — $15,000
+   Pitching: IP 36.1 | ERA 3.96 | WHIP 1.21 | K 24 | K/BB 2.40 | Score 50.8
+7. Zane Adams (P) — $15,000
+   Pitching: IP 90.1 | ERA 4.58 | WHIP 1.41 | K 100 | K/BB 3.33 | Score 57.8
+8. Eric Hines (OF) — $5,000
+   Hitting: AB 135 | BA 0.289 | OBP 0.340 | SLG 0.533 | OPS 0.873 | HR 9 | RBI 24 | Score 42.1
+9. Evan Steckmesser (P) — $5,000
+   Pitching: IP 23.2 | ERA 5.32 | WHIP 1.39 | K 29 | K/BB 2.23 | Score 32.4 [limited/unqualified]
+10. Hagan Banks (P) — $5,000
+   Pitching: IP 23.1 | ERA 3.09 | WHIP 1.37 | K 31 | K/BB 3.88 | Score 49.8 [limited/unqualified]
+11. JT Blackwood (P) — $5,000
+   Pitching: IP 30.1 | ERA 3.86 | WHIP 1.32 | K 15 | K/BB 2.14 | Score 44.5
+12. Justin Osterhouse (INF) — $5,000
+   Hitting: AB 97 | BA 0.227 | OBP 0.382 | SLG 0.361 | OPS 0.743 | HR 3 | RBI 15 | Score 23.8 [limited/unqualified]
+13. Luke Vaughn (C) — $5,000
+   Hitting: AB 166 | BA 0.217 | OBP 0.365 | SLG 0.446 | OPS 0.811 | HR 9 | RBI 32 | Score 35.6
+14. Andrew Purdy (INF) — $0
+   Hitting: AB 52 | BA 0.173 | OBP 0.333 | SLG 0.288 | OPS 0.621 | HR 1 | RBI 12 | Score 11.9 [limited/unqualified]
+15. Anthony Pesci (P) — $0
+   Pitching: IP 5.2 | ERA 0.00 | WHIP 1.41 | K 6 | K/BB 1.50 | Score 23.3 [limited/unqualified]
+16. Austin Morris (P) — $0
+   Pitching: IP 17.1 | ERA 5.19 | WHIP 1.33 | K 19 | K/BB 1.73 | Score 28.2 [limited/unqualified]
+17. Bobby Alcock (P) — $0
+   Pitching: IP 16.1 | ERA 3.86 | WHIP 1.84 | K 14 | K/BB 2.00 | Score 25.2 [limited/unqualified]
+18. Brennan Holt (INF) — $0
+   Hitting: AB 202 | BA 0.243 | OBP 0.380 | SLG 0.322 | OPS 0.702 | HR 2 | RBI 23 | Score 19.3
+
+University of Arkansas
+1. Camden Kozeal (INF) — $210,000
+   Hitting: AB 245 | BA 0.318 | OBP 0.410 | SLG 0.653 | OPS 1.063 | HR 20 | RBI 71 | Score 78.5
+2. Hunter Dietz (P) — $200,000
+   Pitching: IP 85.2 | ERA 3.57 | WHIP 1.19 | K 131 | K/BB 4.23 | Score 80.3
+3. Ryder Helfrick (C) — $95,000
+   Hitting: AB 226 | BA 0.283 | OBP 0.417 | SLG 0.562 | OPS 0.979 | HR 18 | RBI 53 | Score 71.1
+4. Damian Ruiz (OF) — $90,000
+   Hitting: AB 194 | BA 0.309 | OBP 0.442 | SLG 0.454 | OPS 0.896 | HR 5 | RBI 30 | Score 55.1
+5. Zack Stewart (OF) — $65,000
+   Hitting: AB 170 | BA 0.265 | OBP 0.399 | SLG 0.571 | OPS 0.970 | HR 15 | RBI 39 | Score 61.1
+6. Colin Fisher (P) — $45,000
+   Pitching: IP 56.1 | ERA 5.59 | WHIP 1.33 | K 58 | K/BB 3.41 | Score 46.2
+7. Ethan McElvain (P) — $45,000
+   Pitching: IP 38.1 | ERA 1.88 | WHIP 1.02 | K 55 | K/BB 4.23 | Score 69.4
+8. Carter Rutenbar (C) — $35,000
+   Hitting: AB 147 | BA 0.286 | OBP 0.414 | SLG 0.395 | OPS 0.809 | HR 2 | RBI 18 | Score 31.2
+9. Cole Gibler (P) — $30,000
+   Pitching: IP 59.1 | ERA 5.46 | WHIP 1.37 | K 59 | K/BB 2.36 | Score 39.7
+10. Parker Coil (P) — $25,000
+   Pitching: IP 47.1 | ERA 3.99 | WHIP 1.23 | K 58 | K/BB 5.80 | Score 65.5
+11. Nolan Souza (INF) — $20,000
+   Hitting: AB 224 | BA 0.272 | OBP 0.360 | SLG 0.402 | OPS 0.762 | HR 4 | RBI 35 | Score 27.4
+12. Steele Eaves (P) — $20,000
+   Pitching: IP 43.2 | ERA 3.92 | WHIP 1.19 | K 39 | K/BB 3.90 | Score 60.7
+13. TJ Pompey (INF) — $20,000
+   Hitting: AB 196 | BA 0.260 | OBP 0.348 | SLG 0.520 | OPS 0.868 | HR 15 | RBI 39 | Score 46.8
+14. Tate McGuire (P) — $20,000
+   Pitching: IP 49.0 | ERA 4.78 | WHIP 1.31 | K 41 | K/BB 2.93 | Score 50.0
+15. Gabe Gaeckle (P) — $10,000
+   Pitching: IP 71.2 | ERA 4.14 | WHIP 1.60 | K 87 | K/BB 2.49 | Score 47.9
+16. Maika Niu (OF) — $10,000
+   Hitting: AB 215 | BA 0.274 | OBP 0.347 | SLG 0.479 | OPS 0.826 | HR 10 | RBI 51 | Score 38.7
+17. Reese Robinett (INF) — $5,000
+   Hitting: AB 172 | BA 0.256 | OBP 0.373 | SLG 0.401 | OPS 0.774 | HR 4 | RBI 28 | Score 27.3
+18. Alexander Peck (INF) — $0
+   Hitting: AB 25 | BA 0.120 | OBP 0.214 | SLG 0.280 | OPS 0.494 | HR 1 | RBI 2 | Score 9.8 [limited/unqualified]
+
+University of Florida
+1. Brendan Lawson (INF) — $415,000
+   Hitting: AB 186 | BA 0.312 | OBP 0.511 | SLG 0.699 | OPS 1.210 | HR 19 | RBI 48 | Score 76.4
+2. Aidan King (P) — $255,000
+   Pitching: IP 87.0 | ERA 3.21 | WHIP 1.03 | K 92 | K/BB 4.84 | Score 80.8
+3. Caden McDonald (UT) — $180,000
+   Hitting: AB 94 | BA 0.319 | OBP 0.379 | SLG 0.702 | OPS 1.081 | HR 9 | RBI 28 | Score 52.4 [limited/unqualified]
+   Pitching: IP 47.1 | ERA 3.42 | WHIP 0.95 | K 48 | K/BB 6.00 | Score 70.4
+4. Liam Peterson (P) — $70,000
+   Pitching: IP 84.1 | ERA 4.59 | WHIP 1.42 | K 111 | K/BB 3.08 | Score 58.2
+5. Jackson Barberi (P) — $65,000
+   Pitching: IP 37.1 | ERA 3.13 | WHIP 1.02 | K 55 | K/BB 3.24 | Score 65.7
+6. Russell Sandefer (P) — $65,000
+   Pitching: IP 57.0 | ERA 4.42 | WHIP 1.30 | K 60 | K/BB 2.73 | Score 56.0
+7. Blake Cyr (INF) — $45,000
+   Hitting: AB 215 | BA 0.316 | OBP 0.398 | SLG 0.591 | OPS 0.989 | HR 14 | RBI 58 | Score 69.4
+8. Ethan Surowiec (INF) — $45,000
+   Hitting: AB 246 | BA 0.317 | OBP 0.409 | SLG 0.528 | OPS 0.937 | HR 12 | RBI 63 | Score 66.9
+9. Kyle Jones (OF) — $40,000
+   Hitting: AB 224 | BA 0.317 | OBP 0.418 | SLG 0.478 | OPS 0.896 | HR 6 | RBI 46 | Score 59.0
+10. Cade Kurland (INF) — $35,000
+   Hitting: AB 179 | BA 0.279 | OBP 0.384 | SLG 0.469 | OPS 0.853 | HR 9 | RBI 33 | Score 45.5
+11. Ernesto Lugo-Canchola (P) — $25,000
+   Pitching: IP 34.1 | ERA 5.77 | WHIP 1.28 | K 48 | K/BB 4.00 | Score 44.9
+12. Hayden Yost (OF) — $20,000
+   Hitting: AB 107 | BA 0.262 | OBP 0.369 | SLG 0.589 | OPS 0.958 | HR 10 | RBI 23 | Score 51.8
+13. Cash Strayer (OF) — $10,000
+   Hitting: AB 103 | BA 0.272 | OBP 0.375 | SLG 0.447 | OPS 0.822 | HR 4 | RBI 26 | Score 32.6
+14. Joshua Whritenour (P) — $5,000
+   Pitching: IP 36.2 | ERA 5.40 | WHIP 1.23 | K 49 | K/BB 3.50 | Score 48.3
+15. Landon Stripling (INF) — $5,000
+   Hitting: AB 135 | BA 0.289 | OBP 0.357 | SLG 0.474 | OPS 0.831 | HR 6 | RBI 17 | Score 37.4
+16. AJ Malzone (C) — $0
+   Hitting: AB 1 | BA N/A | OBP 0.000 | SLG 0.000 | OPS 0.000 | HR 0 | RBI 0 | Score 4.4 [limited/unqualified]
+17. Billy Barlow (P) — $0
+   Pitching: IP 23.0 | ERA 5.48 | WHIP 1.61 | K 24 | K/BB 2.40 | Score 25.8 [limited/unqualified]
+18. Blake Brookins (OF) — $0
+   No current-season stats available.
+
+University of Georgia
+1. Daniel Jackson (C) — $585,000
+   Hitting: AB 264 | BA 0.379 | OBP 0.473 | SLG 0.803 | OPS 1.276 | HR 32 | RBI 87 | Score 83.8
+2. Tre Phelps (INF) — $320,000
+   Hitting: AB 250 | BA 0.348 | OBP 0.468 | SLG 0.628 | OPS 1.096 | HR 19 | RBI 59 | Score 81.6
+3. Rylan Lujo (INF) — $300,000
+   Hitting: AB 221 | BA 0.357 | OBP 0.427 | SLG 0.629 | OPS 1.056 | HR 14 | RBI 49 | Score 76.5
+4. Brennan Hudson (C) — $275,000
+   Hitting: AB 163 | BA 0.294 | OBP 0.466 | SLG 0.730 | OPS 1.196 | HR 22 | RBI 51 | Score 73.0
+5. Joey Volchko (P) — $230,000
+   Pitching: IP 95.1 | ERA 3.68 | WHIP 1.34 | K 119 | K/BB 2.59 | Score 69.3
+6. Ryan Black (INF) — $185,000
+   Hitting: AB 190 | BA 0.300 | OBP 0.418 | SLG 0.505 | OPS 0.923 | HR 9 | RBI 34 | Score 58.7
+7. Justin Byrd (P) — $165,000
+   Pitching: IP 62.2 | ERA 3.73 | WHIP 0.94 | K 77 | K/BB 5.50 | Score 76.1
+8. Kolby Branch (INF) — $160,000
+   Hitting: AB 234 | BA 0.291 | OBP 0.394 | SLG 0.628 | OPS 1.022 | HR 20 | RBI 60 | Score 71.7
+9. Caden Aoki (P) — $155,000
+   Pitching: IP 86.0 | ERA 4.08 | WHIP 1.31 | K 110 | K/BB 4.07 | Score 73.2
+10. Henry Allen (UT) — $80,000
+   Hitting: AB 156 | BA 0.321 | OBP 0.443 | SLG 0.635 | OPS 1.078 | HR 13 | RBI 41 | Score 68.7
+11. Michael O'Shaughnessy (INF) — $80,000
+   Hitting: AB 163 | BA 0.288 | OBP 0.396 | SLG 0.675 | OPS 1.071 | HR 20 | RBI 55 | Score 65.9
+12. Kenny Ishikawa (UT) — $75,000
+   Hitting: AB 125 | BA 0.336 | OBP 0.475 | SLG 0.472 | OPS 0.947 | HR 3 | RBI 21 | Score 53.3
+   Pitching: IP 14.1 | ERA 14.44 | WHIP 2.58 | K 20 | K/BB 1.25 | Score 5.2 [limited/unqualified]
+13. Dylan Vigue (P) — $70,000
+   Pitching: IP 63.0 | ERA 4.43 | WHIP 1.37 | K 77 | K/BB 2.14 | Score 50.6
+14. Zach Brown (P) — $65,000
+   Pitching: IP 36.0 | ERA 4.00 | WHIP 1.14 | K 38 | K/BB 4.22 | Score 58.5
+15. Jordy Oriach (OF) — $50,000
+   Hitting: AB 111 | BA 0.297 | OBP 0.428 | SLG 0.541 | OPS 0.969 | HR 7 | RBI 28 | Score 54.7
+16. Matt Scott (P) — $50,000
+   Pitching: IP 59.2 | ERA 4.22 | WHIP 1.32 | K 76 | K/BB 2.53 | Score 58.8
+17. Ryan Wynn (INF) — $40,000
+   Hitting: AB 130 | BA 0.323 | OBP 0.377 | SLG 0.638 | OPS 1.015 | HR 9 | RBI 37 | Score 57.6
+18. Bryce Calloway (UT) — $30,000
+   Hitting: AB 59 | BA 0.220 | OBP 0.418 | SLG 0.441 | OPS 0.859 | HR 4 | RBI 17 | Score 32.6 [limited/unqualified]
+   Pitching: IP 1.0 | ERA 0.00 | WHIP 2.00 | K 2 | K/BB 2.00 | Score 8.9 [limited/unqualified]
+
+University of Kentucky
+1. Ethan Hindle (INF) — $125,000
+   Hitting: AB 196 | BA 0.306 | OBP 0.433 | SLG 0.617 | OPS 1.050 | HR 12 | RBI 53 | Score 71.0
+2. Tyler Bell (INF) — $110,000
+   Hitting: AB 143 | BA 0.343 | OBP 0.510 | SLG 0.608 | OPS 1.118 | HR 9 | RBI 29 | Score 66.9
+3. Hudson Brown (INF) — $95,000
+   Hitting: AB 150 | BA 0.333 | OBP 0.475 | SLG 0.553 | OPS 1.028 | HR 7 | RBI 39 | Score 64.6
+4. Jaxon Jelkin (P) — $95,000
+   Pitching: IP 97.0 | ERA 4.08 | WHIP 1.14 | K 106 | K/BB 5.05 | Score 77.7
+5. Jayce Tharnish (OF) — $60,000
+   Hitting: AB 239 | BA 0.351 | OBP 0.412 | SLG 0.506 | OPS 0.918 | HR 6 | RBI 38 | Score 62.9
+6. Luke Lawrence (INF) — $30,000
+   Hitting: AB 215 | BA 0.344 | OBP 0.448 | SLG 0.451 | OPS 0.899 | HR 3 | RBI 44 | Score 56.6
+7. Ben Cleaver (P) — $15,000
+   Pitching: IP 45.0 | ERA 4.40 | WHIP 1.58 | K 44 | K/BB 1.57 | Score 32.0
+8. Nate Harris (P) — $15,000
+   Pitching: IP 46.0 | ERA 6.07 | WHIP 1.43 | K 43 | K/BB 1.79 | Score 25.9
+9. Jack Sams (P) — $10,000
+   Pitching: IP 16.2 | ERA 2.16 | WHIP 1.26 | K 20 | K/BB 2.50 | Score 42.9 [limited/unqualified]
+10. Nile Adcock (P) — $10,000
+   Pitching: IP 36.0 | ERA 4.75 | WHIP 1.47 | K 50 | K/BB 2.63 | Score 41.8
+11. Alex Duffey (C) — $0
+   Hitting: AB 13 | BA 0.308 | OBP 0.400 | SLG 0.615 | OPS 1.015 | HR 0 | RBI 4 | Score 18.5 [limited/unqualified]
+12. Braxton Van Cleave (OF) — $0
+   Hitting: AB 95 | BA 0.274 | OBP 0.337 | SLG 0.516 | OPS 0.853 | HR 6 | RBI 27 | Score 35.6 [limited/unqualified]
+13. Bryson Treichel (P) — $0
+   Pitching: IP 3.0 | ERA 6.00 | WHIP 1.67 | K 2 | K/BB 2.00 | Score 13.0 [limited/unqualified]
+14. Burkley Bounds (P) — $0
+   Pitching: IP 19.1 | ERA 8.84 | WHIP 1.76 | K 27 | K/BB 2.25 | Score 15.6 [limited/unqualified]
+15. Caeden Cloud (INF) — $0
+   Hitting: AB 106 | BA 0.208 | OBP 0.325 | SLG 0.396 | OPS 0.721 | HR 4 | RBI 17 | Score 18.4
+16. Carson Hansen (OF) — $0
+   Hitting: AB 105 | BA 0.219 | OBP 0.333 | SLG 0.362 | OPS 0.695 | HR 4 | RBI 23 | Score 16.0
+17. Connor Mattison (P) — $0
+   Pitching: IP 36.2 | ERA 8.10 | WHIP 1.53 | K 37 | K/BB 2.85 | Score 24.8
+18. Ira Austin (P) — $0
+   Pitching: IP 15.1 | ERA 7.63 | WHIP 1.50 | K 20 | K/BB 2.86 | Score 21.5 [limited/unqualified]
+
+University of Mississippi
+1. Taylor Rabe (P) — $220,000
+   Pitching: IP 76.0 | ERA 3.55 | WHIP 1.03 | K 105 | K/BB 7.00 | Score 80.6
+2. Tristan Bissetta (OF) — $140,000
+   Hitting: AB 243 | BA 0.272 | OBP 0.382 | SLG 0.601 | OPS 0.983 | HR 23 | RBI 61 | Score 68.4
+3. Will Furniss (INF) — $140,000
+   Hitting: AB 232 | BA 0.306 | OBP 0.420 | SLG 0.474 | OPS 0.894 | HR 9 | RBI 57 | Score 59.5
+4. Judd Utermark (INF) — $135,000
+   Hitting: AB 243 | BA 0.309 | OBP 0.419 | SLG 0.630 | OPS 1.049 | HR 22 | RBI 55 | Score 74.9
+5. Walker Hooks (P) — $125,000
+   Pitching: IP 58.1 | ERA 3.24 | WHIP 0.93 | K 63 | K/BB 5.25 | Score 75.6
+6. Hayden Federico (INF) — $75,000
+   Hitting: AB 202 | BA 0.302 | OBP 0.429 | SLG 0.406 | OPS 0.835 | HR 4 | RBI 29 | Score 43.6
+7. Cade Townsend (P) — $35,000
+   Pitching: IP 64.0 | ERA 3.94 | WHIP 1.20 | K 88 | K/BB 4.00 | Score 72.3
+8. Collin Reuter (C) — $35,000
+   Hitting: AB 178 | BA 0.264 | OBP 0.360 | SLG 0.483 | OPS 0.843 | HR 8 | RBI 40 | Score 39.7
+9. Austin Fawley (C) — $30,000
+   Hitting: AB 188 | BA 0.234 | OBP 0.356 | SLG 0.489 | OPS 0.845 | HR 13 | RBI 40 | Score 42.0
+10. Hudson Calhoun (P) — $20,000
+   Pitching: IP 46.2 | ERA 4.05 | WHIP 1.35 | K 67 | K/BB 2.58 | Score 56.2
+11. JP Robertson (P) — $15,000
+   Pitching: IP 37.1 | ERA 4.34 | WHIP 1.50 | K 49 | K/BB 2.33 | Score 41.9
+12. Brayden Randle (INF) — $5,000
+   Hitting: AB 162 | BA 0.259 | OBP 0.342 | SLG 0.383 | OPS 0.725 | HR 4 | RBI 23 | Score 21.4
+13. Dom Decker (INF) — $5,000
+   Hitting: AB 233 | BA 0.270 | OBP 0.409 | SLG 0.429 | OPS 0.838 | HR 10 | RBI 34 | Score 47.7
+14. Owen Kelly (P) — $5,000
+   Pitching: IP 29.2 | ERA 4.25 | WHIP 1.42 | K 31 | K/BB 3.10 | Score 43.4 [limited/unqualified]
+15. Wil Libbert (P) — $5,000
+   Pitching: IP 48.0 | ERA 6.19 | WHIP 1.65 | K 51 | K/BB 2.22 | Score 22.5
+16. Blake Ilitch (P) — $0
+   No current-season stats available.
+17. Brett Moseley (OF) — $0
+   Hitting: AB 33 | BA 0.212 | OBP 0.366 | SLG 0.485 | OPS 0.851 | HR 3 | RBI 8 | Score 24.8 [limited/unqualified]
+18. Bryden Bull (OF) — $0
+   No current-season stats available.
+
+University of Missouri
+1. Kam Durnin (INF) — $120,000
+   Hitting: AB 158 | BA 0.329 | OBP 0.438 | SLG 0.570 | OPS 1.008 | HR 9 | RBI 25 | Score 63.3
+2. Jase Woita (INF) — $85,000
+   Hitting: AB 195 | BA 0.287 | OBP 0.394 | SLG 0.533 | OPS 0.927 | HR 13 | RBI 51 | Score 62.3
+3. Josh McDevitt (P) — $55,000
+   Pitching: IP 79.1 | ERA 4.42 | WHIP 1.26 | K 102 | K/BB 2.62 | Score 63.5
+4. Brady Kehlenbrink (P) — $30,000
+   Pitching: IP 74.1 | ERA 6.42 | WHIP 1.36 | K 100 | K/BB 4.17 | Score 47.7
+5. Tyler Macon (INF) — $30,000
+   Hitting: AB 107 | BA 0.327 | OBP 0.440 | SLG 0.430 | OPS 0.870 | HR 0 | RBI 27 | Score 39.2
+6. Blaize Ward (INF) — $15,000
+   Hitting: AB 152 | BA 0.296 | OBP 0.404 | SLG 0.421 | OPS 0.825 | HR 4 | RBI 33 | Score 38.4
+7. Donovan Jordan (OF) — $10,000
+   Hitting: AB 98 | BA 0.255 | OBP 0.333 | SLG 0.378 | OPS 0.711 | HR 3 | RBI 18 | Score 17.6 [limited/unqualified]
+8. JD Dohrmann (P) — $10,000
+   Pitching: IP 23.2 | ERA 4.18 | WHIP 1.39 | K 20 | K/BB 1.33 | Score 31.9 [limited/unqualified]
+9. Jamal George (C) — $10,000
+   Hitting: AB 50 | BA 0.260 | OBP 0.400 | SLG 0.340 | OPS 0.740 | HR 0 | RBI 8 | Score 19.1 [limited/unqualified]
+10. Cameron Benson (OF) — $5,000
+   Hitting: AB 115 | BA 0.252 | OBP 0.351 | SLG 0.435 | OPS 0.786 | HR 5 | RBI 20 | Score 26.5
+11. Chris Patterson (INF) — $5,000
+   Hitting: AB 76 | BA 0.237 | OBP 0.362 | SLG 0.368 | OPS 0.730 | HR 2 | RBI 14 | Score 19.2 [limited/unqualified]
+12. Javyn Pimental (P) — $5,000
+   Pitching: IP 28.1 | ERA 4.45 | WHIP 1.31 | K 25 | K/BB 1.67 | Score 37.0 [limited/unqualified]
+13. Kaden Peer (OF) — $5,000
+   Hitting: AB 154 | BA 0.266 | OBP 0.354 | SLG 0.364 | OPS 0.718 | HR 2 | RBI 14 | Score 16.6
+14. Keyler Gonzalez (P) — $5,000
+   Pitching: IP 28.2 | ERA 5.02 | WHIP 1.50 | K 36 | K/BB 2.77 | Score 36.3 [limited/unqualified]
+15. Sam Parker (OF) — $5,000
+   Hitting: AB 29 | BA 0.207 | OBP 0.452 | SLG 0.414 | OPS 0.866 | HR 1 | RBI 9 | Score 24.4 [limited/unqualified]
+16. Sam Rosand (P) — $5,000
+   Pitching: IP 31.2 | ERA 5.40 | WHIP 1.39 | K 30 | K/BB 3.00 | Score 37.2
+17. Aeneas Clark (P) — $0
+   No current-season stats available.
+18. Dane Bjorn (P) — $0
+   Pitching: IP 16.1 | ERA 4.41 | WHIP 1.65 | K 18 | K/BB 1.64 | Score 24.1 [limited/unqualified]
+
+University of Oklahoma
+1. Camden Johnson (INF) — $170,000
+   Hitting: AB 245 | BA 0.298 | OBP 0.403 | SLG 0.478 | OPS 0.881 | HR 9 | RBI 48 | Score 55.8
+2. Brendan Brock (C) — $100,000
+   Hitting: AB 245 | BA 0.302 | OBP 0.399 | SLG 0.522 | OPS 0.921 | HR 13 | RBI 55 | Score 63.5
+3. Trey Gambill (OF) — $70,000
+   Hitting: AB 214 | BA 0.285 | OBP 0.426 | SLG 0.514 | OPS 0.940 | HR 11 | RBI 40 | Score 65.6
+4. LJ Mercurius (P) — $45,000
+   Pitching: IP 83.1 | ERA 4.43 | WHIP 1.22 | K 103 | K/BB 3.81 | Score 70.2
+5. Jaxon Willits (INF) — $40,000
+   Hitting: AB 233 | BA 0.313 | OBP 0.407 | SLG 0.515 | OPS 0.922 | HR 7 | RBI 55 | Score 63.6
+6. Cord Rager (P) — $30,000
+   Pitching: IP 76.0 | ERA 4.74 | WHIP 1.04 | K 94 | K/BB 4.48 | Score 68.2
+7. Dasan Harris (OF) — $25,000
+   Hitting: AB 155 | BA 0.361 | OBP 0.415 | SLG 0.581 | OPS 0.996 | HR 6 | RBI 31 | Score 62.0
+8. Deiten Lachance (C) — $25,000
+   Hitting: AB 248 | BA 0.327 | OBP 0.396 | SLG 0.609 | OPS 1.005 | HR 18 | RBI 69 | Score 74.8
+9. Drew Dickerson (OF) — $10,000
+   Hitting: AB 89 | BA 0.281 | OBP 0.387 | SLG 0.506 | OPS 0.893 | HR 4 | RBI 21 | Score 39.3 [limited/unqualified]
+10. Jackson Cleveland (P) — $10,000
+   Pitching: IP 40.2 | ERA 5.31 | WHIP 1.43 | K 42 | K/BB 2.62 | Score 37.6
+11. Kadyn Leon (P) — $10,000
+   Pitching: IP 26.1 | ERA 3.76 | WHIP 1.25 | K 28 | K/BB 1.56 | Score 41.3 [limited/unqualified]
+12. Nick Wesloski (P) — $10,000
+   Pitching: IP 37.0 | ERA 3.65 | WHIP 1.16 | K 36 | K/BB 2.57 | Score 55.9
+13. Dayton Tockey (INF) — $5,000
+   Hitting: AB 104 | BA 0.250 | OBP 0.375 | SLG 0.567 | OPS 0.942 | HR 9 | RBI 23 | Score 47.0
+14. Jason Walk (OF) — $5,000
+   Hitting: AB 218 | BA 0.280 | OBP 0.380 | SLG 0.404 | OPS 0.784 | HR 6 | RBI 26 | Score 30.7
+15. Nate Smithburg (P) — $5,000
+   Pitching: IP 19.0 | ERA 3.79 | WHIP 1.11 | K 18 | K/BB 3.60 | Score 44.1 [limited/unqualified]
+16. Nolan Stevens (OF) — $5,000
+   Hitting: AB 74 | BA 0.230 | OBP 0.345 | SLG 0.446 | OPS 0.791 | HR 5 | RBI 11 | Score 25.2 [limited/unqualified]
+   Pitching: IP 0.2 | ERA 0.00 | WHIP 0.00 | K 2 | K/BB N/A | Score 8.4 [limited/unqualified]
+17. Trent Collier (P) — $5,000
+   Pitching: IP 23.2 | ERA 3.80 | WHIP 1.44 | K 28 | K/BB 2.55 | Score 40.7 [limited/unqualified]
+18. Alec Blair (OF) — $0
+   Hitting: AB 93 | BA 0.247 | OBP 0.320 | SLG 0.376 | OPS 0.696 | HR 2 | RBI 18 | Score 14.8 [limited/unqualified]
+
+University of South Carolina
+1. Amp Phillips (P) — $65,000
+   Pitching: IP 67.2 | ERA 4.39 | WHIP 1.42 | K 71 | K/BB 1.97 | Score 45.5
+2. Cooper Parks (P) — $65,000
+   Pitching: IP 34.1 | ERA 2.36 | WHIP 1.11 | K 26 | K/BB 1.73 | Score 51.9
+3. Connor Chicoli (P) — $45,000
+   Pitching: IP 39.1 | ERA 3.20 | WHIP 1.35 | K 34 | K/BB 2.83 | Score 55.4
+4. Dawson Harman (INF) — $35,000
+   Hitting: AB 128 | BA 0.227 | OBP 0.357 | SLG 0.422 | OPS 0.779 | HR 5 | RBI 21 | Score 25.0
+5. Brandon Stone (P) — $30,000
+   Pitching: IP 68.2 | ERA 5.11 | WHIP 1.53 | K 59 | K/BB 3.11 | Score 41.3
+6. Alex Valentin (P) — $25,000
+   Pitching: IP 52.0 | ERA 5.19 | WHIP 1.46 | K 59 | K/BB 2.57 | Score 39.4
+7. Josh Gregoire (P) — $20,000
+   Pitching: IP 23.0 | ERA 4.30 | WHIP 1.30 | K 30 | K/BB 2.73 | Score 43.1 [limited/unqualified]
+8. KJ Scobey (INF) — $20,000
+   Hitting: AB 222 | BA 0.252 | OBP 0.307 | SLG 0.455 | OPS 0.762 | HR 9 | RBI 36 | Score 28.6
+9. Talmadge LeCroy (C) — $20,000
+   Hitting: AB 205 | BA 0.263 | OBP 0.372 | SLG 0.424 | OPS 0.796 | HR 8 | RBI 31 | Score 34.4
+10. Zach Russell (P) — $20,000
+   Pitching: IP 32.0 | ERA 2.53 | WHIP 1.38 | K 23 | K/BB 1.15 | Score 41.6
+11. Jake Randolph (C) — $15,000
+   Hitting: AB 109 | BA 0.229 | OBP 0.361 | SLG 0.376 | OPS 0.737 | HR 5 | RBI 16 | Score 23.0
+12. Logan Prisco (P) — $10,000
+   Pitching: IP 28.2 | ERA 3.45 | WHIP 1.53 | K 34 | K/BB 2.00 | Score 40.0 [limited/unqualified]
+13. Patrick Dudley (P) — $10,000
+   Pitching: IP 7.1 | ERA 2.45 | WHIP 0.95 | K 9 | K/BB 3.00 | Score 30.0 [limited/unqualified]
+14. Tyler Bak (OF) — $10,000
+   Hitting: AB 198 | BA 0.247 | OBP 0.355 | SLG 0.404 | OPS 0.759 | HR 6 | RBI 28 | Score 26.1
+15. Hudson Lee (P) — $5,000
+   Pitching: IP 9.2 | ERA 3.72 | WHIP 1.14 | K 10 | K/BB 1.25 | Score 26.1 [limited/unqualified]
+16. Reese Moore (C) — $5,000
+   Hitting: AB 22 | BA 0.318 | OBP 0.333 | SLG 0.545 | OPS 0.878 | HR 1 | RBI 3 | Score 22.1 [limited/unqualified]
+17. Aaron Jamison (OF) — $0
+   Hitting: AB 45 | BA 0.178 | OBP 0.255 | SLG 0.333 | OPS 0.588 | HR 2 | RBI 4 | Score 9.9 [limited/unqualified]
+18. Alex Philpott (P) — $0
+   Pitching: IP 27.2 | ERA 6.51 | WHIP 1.52 | K 19 | K/BB 1.27 | Score 17.1 [limited/unqualified]
+
+University of Tennessee
+1. Tegan Kuhns (P) — $110,000
+   Pitching: IP 81.0 | ERA 3.56 | WHIP 1.19 | K 106 | K/BB 6.62 | Score 79.8
+2. Reese Chapman (OF) — $90,000
+   Hitting: AB 205 | BA 0.317 | OBP 0.419 | SLG 0.585 | OPS 1.004 | HR 11 | RBI 46 | Score 69.4
+3. Garrett Wright (UT) — $80,000
+   Hitting: AB 187 | BA 0.348 | OBP 0.439 | SLG 0.594 | OPS 1.033 | HR 9 | RBI 30 | Score 69.3
+4. Blake Grimmer (UT) — $70,000
+   Hitting: AB 184 | BA 0.283 | OBP 0.385 | SLG 0.538 | OPS 0.923 | HR 13 | RBI 36 | Score 56.4
+5. Cam Appenzeller (P) — $55,000
+   Pitching: IP 56.2 | ERA 4.76 | WHIP 1.15 | K 64 | K/BB 4.27 | Score 61.7
+6. Evan Blanco (P) — $50,000
+   Pitching: IP 89.0 | ERA 4.65 | WHIP 1.22 | K 101 | K/BB 3.48 | Score 66.7
+7. Levi Clark (UT) — $50,000
+   Hitting: AB 194 | BA 0.242 | OBP 0.352 | SLG 0.510 | OPS 0.862 | HR 13 | RBI 44 | Score 48.2
+8. Bo Rhudy (P) — $25,000
+   Pitching: IP 32.0 | ERA 3.38 | WHIP 0.88 | K 41 | K/BB 6.83 | Score 64.0
+9. Nic Abraham (P) — $25,000
+   Pitching: IP 34.2 | ERA 4.15 | WHIP 1.12 | K 20 | K/BB 2.86 | Score 51.7
+10. Trent Grindlinger (C) — $20,000
+   Hitting: AB 145 | BA 0.345 | OBP 0.414 | SLG 0.572 | OPS 0.986 | HR 8 | RBI 29 | Score 59.9
+11. Blaine Brown (UT) — $15,000
+   Hitting: AB 225 | BA 0.240 | OBP 0.308 | SLG 0.467 | OPS 0.775 | HR 13 | RBI 42 | Score 33.1
+   Pitching: IP 3.0 | ERA 3.00 | WHIP 1.33 | K 5 | K/BB 1.67 | Score 15.6 [limited/unqualified]
+12. Henry Ford (UT) — $15,000
+   Hitting: AB 242 | BA 0.293 | OBP 0.360 | SLG 0.603 | OPS 0.963 | HR 20 | RBI 57 | Score 67.5
+13. Landon Mack (P) — $15,000
+   Pitching: IP 61.2 | ERA 4.67 | WHIP 1.49 | K 77 | K/BB 3.08 | Score 49.8
+14. Manny Marin (INF) — $15,000
+   Hitting: AB 196 | BA 0.291 | OBP 0.338 | SLG 0.485 | OPS 0.823 | HR 9 | RBI 43 | Score 39.2
+15. Brandon Arvidson (P) — $10,000
+   Pitching: IP 37.1 | ERA 4.34 | WHIP 1.37 | K 44 | K/BB 3.14 | Score 50.8
+16. Brady Frederick (P) — $5,000
+   Pitching: IP 31.2 | ERA 4.55 | WHIP 1.29 | K 35 | K/BB 2.92 | Score 46.9
+17. Ari Bethea (P) — $0
+   No current-season stats available.
+18. Ariel Antigua (INF) — $0
+   Hitting: AB 40 | BA 0.200 | OBP 0.327 | SLG 0.375 | OPS 0.702 | HR 1 | RBI 9 | Score 17.6 [limited/unqualified]
+
+University of Texas
+1. Carson Tinney (C) — $480,000
+   Hitting: AB 218 | BA 0.326 | OBP 0.483 | SLG 0.688 | OPS 1.171 | HR 22 | RBI 58 | Score 77.8
+2. Dylan Volantis (P) — $445,000
+   Pitching: IP 95.0 | ERA 2.08 | WHIP 1.00 | K 135 | K/BB 4.82 | Score 86.3
+3. Anthony Pack Jr. (OF) — $300,000
+   Hitting: AB 217 | BA 0.355 | OBP 0.480 | SLG 0.594 | OPS 1.074 | HR 12 | RBI 56 | Score 76.7
+4. Ruger Riojas (P) — $275,000
+   Pitching: IP 81.2 | ERA 3.97 | WHIP 1.15 | K 120 | K/BB 5.71 | Score 78.4
+5. Samuel Cozart (P) — $275,000
+   Pitching: IP 52.1 | ERA 1.72 | WHIP 0.73 | K 77 | K/BB 5.92 | Score 77.5
+6. Aiden Robbins (OF) — $155,000
+   Hitting: AB 237 | BA 0.333 | OBP 0.426 | SLG 0.696 | OPS 1.122 | HR 24 | RBI 64 | Score 78.3
+7. Casey Borba (INF) — $120,000
+   Hitting: AB 222 | BA 0.266 | OBP 0.365 | SLG 0.554 | OPS 0.919 | HR 18 | RBI 57 | Score 58.4
+8. Luke Harrison (P) — $110,000
+   Pitching: IP 83.1 | ERA 4.10 | WHIP 1.26 | K 100 | K/BB 2.86 | Score 69.3
+9. Adrian Rodriguez (INF) — $100,000
+   Hitting: AB 208 | BA 0.327 | OBP 0.417 | SLG 0.514 | OPS 0.931 | HR 5 | RBI 47 | Score 62.4
+10. Ethan Mendoza (INF) — $70,000
+   Hitting: AB 230 | BA 0.278 | OBP 0.389 | SLG 0.478 | OPS 0.867 | HR 10 | RBI 50 | Score 54.1
+11. Temo Becerra (INF) — $70,000
+   Hitting: AB 226 | BA 0.301 | OBP 0.419 | SLG 0.442 | OPS 0.861 | HR 6 | RBI 42 | Score 50.0
+12. Ashton Larson (OF) — $50,000
+   Hitting: AB 128 | BA 0.258 | OBP 0.433 | SLG 0.336 | OPS 0.769 | HR 1 | RBI 16 | Score 26.7
+13. Cody Howard (P) — $20,000
+   Pitching: IP 14.1 | ERA 8.79 | WHIP 1.12 | K 16 | K/BB 5.33 | Score 27.5 [limited/unqualified]
+14. Ethan Walker (P) — $20,000
+   Pitching: IP 17.1 | ERA 2.60 | WHIP 1.27 | K 14 | K/BB 4.67 | Score 44.3 [limited/unqualified]
+15. Haiden Leffew (P) — $20,000
+   Pitching: IP 20.0 | ERA 4.05 | WHIP 1.35 | K 31 | K/BB 2.07 | Score 38.3 [limited/unqualified]
+16. Max Grubbs (P) — $20,000
+   Pitching: IP 29.1 | ERA 5.52 | WHIP 1.50 | K 29 | K/BB 2.42 | Score 30.0 [limited/unqualified]
+17. Brett Crossland (P) — $15,000
+   Pitching: IP 23.1 | ERA 3.47 | WHIP 1.37 | K 34 | K/BB 2.83 | Score 46.5 [limited/unqualified]
+18. Jayden Duplantier (INF) — $15,000
+   Hitting: AB 94 | BA 0.255 | OBP 0.372 | SLG 0.362 | OPS 0.734 | HR 2 | RBI 19 | Score 20.9 [limited/unqualified]
+
+Vanderbilt University
+1. Ryker Waite (INF) — $110,000
+   Hitting: AB 197 | BA 0.305 | OBP 0.443 | SLG 0.508 | OPS 0.951 | HR 7 | RBI 44 | Score 63.5
+2. Brodie Johnston (INF) — $100,000
+   Hitting: AB 234 | BA 0.333 | OBP 0.428 | SLG 0.607 | OPS 1.035 | HR 15 | RBI 47 | Score 76.2
+3. Connor Fennell (P) — $95,000
+   Pitching: IP 85.1 | ERA 4.96 | WHIP 1.22 | K 102 | K/BB 5.10 | Score 65.3
+4. Logan Johnstone (OF) — $95,000
+   Hitting: AB 195 | BA 0.297 | OBP 0.417 | SLG 0.497 | OPS 0.914 | HR 10 | RBI 43 | Score 59.4
+5. Mike Mancini (INF) — $85,000
+   Hitting: AB 200 | BA 0.305 | OBP 0.433 | SLG 0.595 | OPS 1.028 | HR 15 | RBI 44 | Score 71.1
+6. Braden Holcomb (INF) — $60,000
+   Hitting: AB 227 | BA 0.352 | OBP 0.434 | SLG 0.621 | OPS 1.055 | HR 14 | RBI 54 | Score 74.9
+7. Alex Kranzler (P) — $10,000
+   Pitching: IP 43.2 | ERA 6.18 | WHIP 1.26 | K 54 | K/BB 3.18 | Score 43.5
+8. Colin Barczi (C) — $10,000
+   Hitting: AB 118 | BA 0.263 | OBP 0.341 | SLG 0.576 | OPS 0.917 | HR 11 | RBI 28 | Score 46.0
+9. Tyler Baird (P) — $10,000
+   Pitching: IP 45.0 | ERA 5.20 | WHIP 1.47 | K 51 | K/BB 2.12 | Score 35.1
+10. Austin Nye (P) — $5,000
+   Pitching: IP 10.0 | ERA 0.00 | WHIP 0.80 | K 13 | K/BB 6.50 | Score 40.9 [limited/unqualified]
+11. Brennan Seiber (P) — $5,000
+   Pitching: IP 42.0 | ERA 4.93 | WHIP 1.40 | K 28 | K/BB 1.40 | Score 32.4
+12. Connor Hamilton (P) — $5,000
+   Pitching: IP 36.1 | ERA 4.95 | WHIP 1.40 | K 40 | K/BB 3.08 | Score 42.9
+13. Jacob Faulkner (P) — $5,000
+   Pitching: IP 36.0 | ERA 4.25 | WHIP 1.19 | K 24 | K/BB 1.41 | Score 42.5
+14. Mack Whitcomb (C) — $5,000
+   Hitting: AB 62 | BA 0.323 | OBP 0.456 | SLG 0.548 | OPS 1.004 | HR 3 | RBI 18 | Score 42.0 [limited/unqualified]
+15. Nate Schlote (P) — $5,000
+   Pitching: IP 23.2 | ERA 1.52 | WHIP 1.27 | K 26 | K/BB 1.30 | Score 43.1 [limited/unqualified]
+16. Wyatt Nadeau (P) — $5,000
+   Pitching: IP 52.1 | ERA 5.85 | WHIP 1.49 | K 62 | K/BB 1.59 | Score 25.6
+17. Adria Casoliba (P) — $0
+   Pitching: IP 5.1 | ERA 0.00 | WHIP 0.75 | K 4 | K/BB 1.33 | Score 24.8 [limited/unqualified]
+18. Aiden Stillman (P) — $0
+   Pitching: IP 14.0 | ERA 7.71 | WHIP 2.14 | K 21 | K/BB 1.17 | Score 8.6 [limited/unqualified]
