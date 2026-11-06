@@ -1,83 +1,141 @@
-"""Convert the printed top-player report to an Excel sheet for each team."""
-from pathlib import Path
-import re
+"""Export full 2026 rosters using the project's existing statistics and scores.
 
-from openpyxl import Workbook, load_workbook
-from openpyxl.styles import Font, PatternFill, Alignment
-from openpyxl.worksheet.table import Table, TableStyleInfo
+python3 Research/export_team_spreadsheet.py
+python3 Research/export_team_spreadsheet.py --team Alabama --output alabama.xlsx
+python3 Research/export_team_spreadsheet.py --list-teams
+
+Requires pandas, numpy, openpyxl (reading), Node.js and @oai/artifact-tool.
+Detects the Codex runtime; elsewhere install the JS package locally or set
+ARTIFACT_NODE_MODULES to the directory containing @oai/artifact-tool.
+"""
+from pathlib import Path
+import argparse
+import json
+import os
+import re
+import shutil
+import subprocess
+import tempfile
+
+import quality_analysis as quality
 
 BASE = Path(__file__).resolve().parent
-OUTPUT = BASE.parent / 'outputs' / 'team_top18' / 'most_expensive_by_team.xlsx'
-HEADERS = ['Rank', 'Player', 'Position', 'NIL Cost', 'AB', 'BA', 'OBP', 'SLG',
-           'OPS', 'HR', 'RBI', 'Hitting Score', 'Hitting Status', 'IP', 'ERA',
-           'WHIP', 'K', 'K/BB', 'Pitching Score', 'Pitching Status', 'Notes']
+OUTPUT = BASE.parent / 'outputs' / 'team_rosters_2026' / 'all_team_rosters.xlsx'
+
+
+def build_rosters(source=quality.SOURCE):
+    """One row per roster player, retaining both disciplines and league scores."""
+    roster, hitters, pitchers = quality.load_analysis(source)
+    players = quality.team_players(roster, hitters, pitchers)
+    columns = ['Name Key', 'Team', 'Player Name', 'Position', 'Positions Played',
+               'NIL Cost', 'Player Quality Score', 'Team Rank', 'League Rank',
+               'Quality Tier', 'Stats Available', 'Cut Review']
+    result = players[columns].merge(
+        roster[['Name Key', 'Year', 'Bats', 'Throws']],
+        on='Name Key', how='left', validate='one_to_one')
+    first = ['Name Key', 'Team', 'Player Name', 'Position', 'Year', 'Bats', 'Throws',
+             'NIL Cost', 'Player Quality Score', 'Team Rank', 'League Rank',
+             'Quality Tier', 'Stats Available', 'Positions Played', 'Cut Review']
+    result = result[first]
+    excluded = {'Name Key', 'Player Name', 'Team', 'On Current Roster',
+                'NIL Cost', 'Positions Played'}
+    for prefix, frame in [('Hitting', hitters), ('Pitching', pitchers)]:
+        cols = [c for c in frame if c not in excluded]
+        stats = frame[['Name Key', *cols]].rename(columns={c: f'{prefix}: {c}' for c in cols})
+        result = result.merge(stats, on='Name Key', how='left', validate='one_to_one')
+    if len(result) != len(roster):
+        raise ValueError('Roster join changed the number of players')
+    return result.sort_values(['Team', 'NIL Cost', 'Player Name'],
+                              ascending=[True, False, True], na_position='last')
+
+
+def select_team(players, team):
+    """Accept a case-insensitive full name or an unambiguous short name."""
+    teams = sorted(players['Team'].dropna().unique())
+    query = team.strip().casefold()
+    exact = [t for t in teams if t.casefold() == query]
+    matches = exact or [t for t in teams if query and query in t.casefold()]
+    if len(matches) != 1:
+        reason = 'Ambiguous team' if matches else 'Unknown team'
+        raise ValueError(f'{reason} {team!r}. Choose from: {", ".join(matches or teams)}')
+    return players.loc[players['Team'].eq(matches[0])].copy()
+
+
+def sheet_names(teams):
+    used = {'summary'}
+    names = {}
+    for team in teams:
+        stem = re.sub(r'[\\/*?:\[\]]', '-', team.replace('University of ', '').replace(' University', '')).strip("'") or 'Team'
+        name, counter = stem[:31], 2
+        while name.casefold() in used:
+            suffix = f' ({counter})'
+            name = stem[:31-len(suffix)] + suffix
+            counter += 1
+        used.add(name.casefold())
+        names[team] = name
+    return names
+
+
+def export_workbook(players, output, source=quality.SOURCE, previews=False):
+    """Write a formatted workbook and return its absolute path."""
+    if players.empty:
+        raise ValueError('No roster players to export')
+    output = Path(output).resolve()
+    if output.suffix.lower() != '.xlsx':
+        raise ValueError('Output must have an .xlsx extension')
+    if output == Path(source).resolve():
+        raise ValueError('Output must not overwrite the source workbook')
+    runtime = Path.home() / '.cache/codex-runtimes/codex-primary-runtime/dependencies'
+    candidates = [Path(os.environ['ARTIFACT_NODE_MODULES'])] if os.environ.get('ARTIFACT_NODE_MODULES') else []
+    candidates += [BASE / 'node_modules', BASE.parent / 'node_modules', runtime / 'node/node_modules']
+    modules = next((p for p in candidates if (p / '@oai/artifact-tool').is_dir()), None)
+    if modules is None:
+        raise RuntimeError('Install @oai/artifact-tool locally or set ARTIFACT_NODE_MODULES; see the script docstring.')
+    node = runtime / 'node/bin/node'
+    node = str(node) if node.exists() else shutil.which('node')
+    if not node:
+        raise RuntimeError('Node.js is required to render the workbook')
+    names = sheet_names(sorted(players.Team.unique()))
+    headers = [c for c in players if c not in ('Name Key', 'Team')]
+    payload = {'source': str(Path(source).resolve()), 'headers': headers, 'teams': []}
+    for team, group in players.groupby('Team', sort=True):
+        payload['teams'].append({'team': team, 'sheet': names[team],
+                                'rows': json.loads(group[headers].to_json(orient='values', double_precision=15))})
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(prefix='team-roster-') as temp:
+        temp = Path(temp)
+        (temp / 'node_modules').symlink_to(modules.resolve(), target_is_directory=True)
+        builder = temp / 'render_team_workbook.mjs'
+        shutil.copy2(BASE / builder.name, builder)
+        data = temp / 'rosters.json'
+        data.write_text(json.dumps(payload), encoding='utf-8')
+        subprocess.run([node, str(builder), str(data), str(output), *(['--previews'] if previews else [])], check=True)
+    return output
 
 
 def main():
-    teams = {}
-    for line in (BASE / 'most_expensive_by_team.txt').read_text().splitlines():
-        if line and not line.startswith(' ') and 'University' in line:
-            team = line
-            teams[team] = []
-        match = re.match(r'(\d+)\. (.+) \((.+)\) — \$([\d,]+)$', line)
-        if match:
-            rank, name, position, cost = match.groups()
-            player = dict(zip(HEADERS[:4], [int(rank), name, position, int(cost.replace(',', ''))]))
-            teams[team].append(player)
-        if line.startswith(('   Hitting:', '   Pitching:')):
-            kind, values = line.strip().split(': ', 1)
-            player[f'{kind} Status'] = 'Limited/unqualified' if '[limited/unqualified]' in values else 'Qualified'
-            for entry in values.replace(' [limited/unqualified]', '').split(' | '):
-                key, value = entry.split(' ')
-                key = f'{kind} Score' if key == 'Score' else key
-                player[key] = 'N/A' if value == 'N/A' else float(value)
-        elif line.strip() == 'No current-season stats available.':
-            player['Notes'] = line.strip()
-    assert len(teams) == 16 and all(len(rows) == 18 for rows in teams.values())
-    book = Workbook()
-    book.remove(book.active)
-    for index, (team, rows) in enumerate(teams.items(), 1):
-        title = team.replace('University of ', '').replace(' University', '')
-        sheet = book.create_sheet(title[:31])
-        sheet.append([team + ' — Top 18 by NIL cost (2026)'])
-        sheet.merge_cells('A1:U1')
-        sheet.append(['Source: FictionalSEC2026.xlsx via most_expensive_by_team.txt; ties ordered by name.'])
-        sheet.merge_cells('A2:U2')
-        sheet.append(['Blank = no stat line; N/A = undefined/unavailable. IP uses baseball notation; scores are project heuristics (0–100).'])
-        sheet.merge_cells('A3:U3')
-        sheet.append(HEADERS)
-        for row in rows:
-            sheet.append([row.get(header) for header in HEADERS])
-        table = Table(displayName=f'Team{index}Players', ref='A4:U22')
-        table.tableStyleInfo = TableStyleInfo(name='TableStyleMedium2', showRowStripes=True)
-        sheet.add_table(table)
-        sheet.freeze_panes = 'E5'
-        sheet.sheet_view.showGridLines = False
-        for cell in sheet[1]:
-            cell.fill = PatternFill('solid', fgColor='16324F')
-            cell.font = Font(color='FFFFFF', bold=True, size=16)
-        sheet.row_dimensions[1].height = 30
-        sheet.row_dimensions[4].height = 32
-        for cell in sheet[4]:
-            cell.font = Font(bold=True, color='FFFFFF')
-            cell.fill = PatternFill('solid', fgColor='246582')
-            cell.alignment = Alignment(wrap_text=True)
-        for column in sheet.iter_cols(min_row=4, max_row=22):
-            header = column[0].value
-            width = 30 if header == 'Player' else 42 if header == 'Notes' else 24 if 'Status' in header else 16 if 'Score' in header else 14 if header == 'NIL Cost' else 10
-            sheet.column_dimensions[column[0].column_letter].width = width
-            fmt = '$#,##0' if header == 'NIL Cost' else '0.000' if header in ['BA', 'OBP', 'SLG', 'OPS'] else '0.00' if header in ['ERA', 'WHIP', 'K/BB'] else '0.0' if header == 'IP' or 'Score' in header else '0'
-            for cell in column[1:]:
-                if isinstance(cell.value, (float, int)):
-                    cell.number_format = fmt
-        assert all(rows[i]['NIL Cost'] >= rows[i+1]['NIL Cost'] for i in range(17))
-    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
-    book.save(OUTPUT)
-    check = load_workbook(OUTPUT, read_only=True)
-    assert len(check.sheetnames) == 16
-    assert all(sheet.max_row == 22 for sheet in check)
-    check.close()
-    print(f'Saved and verified 16 team sheets, 288 players: {OUTPUT}')
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument('--team', help='Full team name or unique fragment; omit for all teams')
+    parser.add_argument('--source', type=Path, default=quality.SOURCE)
+    parser.add_argument('--output', type=Path, help='Destination .xlsx file')
+    parser.add_argument('--list-teams', action='store_true')
+    parser.add_argument('--previews', action='store_true', help='Render a preview of every sheet')
+    args = parser.parse_args()
+    try:
+        players = build_rosters(args.source)
+        if args.list_teams:
+            print('\n'.join(sorted(players.Team.unique())))
+            return
+        if args.team:
+            players = select_team(players, args.team)
+        default = OUTPUT
+        if args.team:
+            short = next(iter(sheet_names(players.Team.unique()).values()))
+            default = OUTPUT.with_name(re.sub(r'[^\w-]+', '_', short).lower() + '_roster.xlsx')
+        output = export_workbook(players, args.output or default, args.source, args.previews)
+        print(f'Saved {players.Team.nunique()} team rosters, {len(players)} players: {output}')
+    except (ValueError, FileNotFoundError, RuntimeError) as exc:
+        parser.error(str(exc))
 
 
 if __name__ == '__main__':
