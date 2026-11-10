@@ -1,0 +1,7 @@
+{
+  "label": "Exploratory same-batter continuity diagnostic",
+  "window_k": 1,
+  "rule": "Keep existing nonoverlapping one-before/one-after windows only if both adjacent pitches face the anchor batter",
+  "matching": "Same exact anchor inning/count support rule; success/failure separate by challenging side",
+  "motivation": "Only a small fraction of three-pitch windows stay within one batter; check that source of composition sensitivity."
+}

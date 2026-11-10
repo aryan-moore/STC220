@@ -1,0 +1,5 @@
+role,identifier,encoded_ids,training_rows_encoded_fraction,evaluation_rows_encoded_fraction
+Batter,pitcher,20,0.11840041819132253,0.0768139919640747
+Batter,batter,13,0.07893361212754835,0.04951548097376507
+Defense,pitcher,19,0.13321223130487436,0.08013047794639058
+Defense,catcher,59,0.8625491976990615,0.7916607573393845

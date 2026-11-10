@@ -1,0 +1,4 @@
+batting_challenges_before,total_pitches,unique_games,unique_pitchers,unique_catchers,called_pitches,all_pitch_events,automatic_events_excluded,pitches_with_xy,pitches_with_zone_and_xy,missing_pitcher,missing_catcher
+2,466568,2425,820,111,243231,467486,918,466308,466308,0,0
+1,188855,2131,799,109,97927,189467,612,188805,188805,0,0
+0,49593,985,655,102,25714,49824,231,49588,49588,0,0

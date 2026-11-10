@@ -1,0 +1,22 @@
+{
+  "database": "/Users/aryanmoore/Documents/Classes/STC220/Data/MLB.sqlite",
+  "database_unchanged": true,
+  "source_size": 4124635136,
+  "source_mtime_ns": 1793888904332896548,
+  "queried_split": "exploration",
+  "exploration_games": 1339,
+  "reserved_pitch_records_accessed": false,
+  "reserved_outcomes_used": false,
+  "training_records_accessed": false,
+  "game_split_sha256": "7f746f81b561b01f72cc0376e262485612f592390aa0ce7a7d72ef8d82d378a9",
+  "frozen_location_model_sha256": "95dbe35122fa7d2e676cfaee1b286f11e6bbd7cdd812df90bad7e7cc85745424",
+  "script_sha256": {
+    "evaluate_defensive_inventory.py": "eacb3eec4d53113811c9ec93d73ca9cf2e5325884b7b981d90145b601448ba82",
+    "defensive_inventory_methods.py": "0560da87242be9bd7260b1a17c52e8a65990177595c4caf8ebb01914d1e66c71"
+  },
+  "generated_at_utc": "2026-11-10T03:09:50.397143+00:00",
+  "python": "3.14.2 (v3.14.2:df793163d58, Dec  5 2025, 12:18:06) [Clang 16.0.0 (clang-1600.0.26.6)]",
+  "command": [
+    "analysis/evaluate_defensive_inventory.py"
+  ]
+}

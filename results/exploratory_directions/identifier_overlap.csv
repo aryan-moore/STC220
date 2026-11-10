@@ -1,0 +1,13 @@
+direction,identifier,observed_in_all_states,at_least_20_in_each_state,total_identifiers
+Swing,game_pk,496,0,1339
+Swing,batter,510,34,646
+Swing,pitcher,456,13,820
+Swing,fielder_2,92,67,110
+Calls,game_pk,534,193,1339
+Calls,batter,555,289,651
+Calls,pitcher,476,264,830
+Calls,fielder_2,96,82,110
+Feedback_Batter,game_pk,245,0,886
+Feedback_Batter,pitcher,250,0,525
+Feedback_Defense,game_pk,307,0,1028
+Feedback_Defense,pitcher,300,0,570

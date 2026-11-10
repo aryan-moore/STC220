@@ -1,0 +1,8 @@
+{
+  "status": "deferred_at_requested_phase_1_2_checkpoint",
+  "effect_sizes": null,
+  "confidence_intervals": null,
+  "p_values": null,
+  "minimum_detectable_effect": null,
+  "reason": "Sample sizes and measurement/comparability checks precede hypothesis testing."
+}

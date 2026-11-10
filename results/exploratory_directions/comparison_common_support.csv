@@ -1,0 +1,11 @@
+direction,comparison,group,common_cells,available_cells,retained_observations,retained_games,retained_percent
+Swing,uncertainty_20_80,2,176,324,19579,1275,52.69121050648582
+Swing,uncertainty_20_80,1,176,324,12136,1128,82.65340870394334
+Swing,uncertainty_20_80,0,176,324,3719,513,95.75180226570546
+Calls,ordinary_takes,2,248,540,92899,1326,68.84671251556293
+Calls,ordinary_takes,1,248,540,48963,1171,91.25013977412502
+Calls,ordinary_takes,0,248,540,13967,537,97.37851216621348
+Feedback,3_before_3_after_Batter,0,78,106,594,492,90.0
+Feedback,3_before_3_after_Batter,1,78,106,679,540,88.87434554973822
+Feedback,3_before_3_after_Defense,0,85,108,724,595,89.82630272952854
+Feedback,3_before_3_after_Defense,1,85,108,886,648,93.36143308746048

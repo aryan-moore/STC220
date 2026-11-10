@@ -1,0 +1,19 @@
+{
+  "pitches": 15513,
+  "games": 1339,
+  "attempts": 1905,
+  "base_logloss": 0.32405707144300944,
+  "trajectory_logloss": 0.3235309162131741,
+  "logloss_gain": 0.0005261552298353731,
+  "base_brier": 0.09555956889812445,
+  "trajectory_brier": 0.09536549363192087,
+  "brier_gain": 0.00019407526620354203,
+  "logloss_gain_ci_low": 7.022481723820632e-05,
+  "logloss_gain_ci_high": 0.000982829354705202,
+  "logloss_gain_se": 0.0002338642378404609,
+  "primary_normal_p": 0.024459616224407822,
+  "brier_gain_ci_low": 4.641386166214009e-05,
+  "brier_gain_ci_high": 0.00033855635163487763,
+  "brier_gain_se": 7.230351553548565e-05,
+  "comparison": "Combined primary: type/speed baseline versus plus approach, held-out exploration games"
+}

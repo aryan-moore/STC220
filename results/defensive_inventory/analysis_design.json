@@ -1,0 +1,23 @@
+{
+  "question": "Does FIELDING-team pre-pitch inventory affect swings on borderline pitches?",
+  "population": "Frozen exploration split only; regular-season ABS games, regulation delivered swing opportunities. No reserved-game records queried or read.",
+  "primary_contrast": "0 minus 1 FIELDING challenge; negative means more takes with defense exhausted",
+  "primary_region": "Frozen training umpire-call probability 0.20\u20130.80 inclusive",
+  "primary_support": "Exact inning, balls, strikes, BATTING inventory, location-score quintile; >=5 pitches and >=3 games in both defensive states",
+  "main_adjustment": "Common-cell standardization, then weighted cell-FE linear probability model with continuous location, handedness, pitch family/speed, score, outs/runners, linear season day",
+  "player_checks": "Separate additive hitter OR pitcher effects; identity must have >=5 observations from >=3 games in EACH state, iterated with cell support; fit only with >=200 pitches/state and >=50 games",
+  "specificity": "ONE contrast: borderline 0-vs-1 difference minus equal-weight average of clear-inside and clear-outside differences, on common exact inning/count/batting-inventory contexts",
+  "clear_inside": "Frozen probability >=0.95 AND radius-adjusted boundary distance <=-2 inches",
+  "clear_outside": "Frozen probability <=0.05 AND radius-adjusted boundary distance >=+2 inches",
+  "specificity_support": "Same >=5 pitches and >=3 games in each of six region-by-defensive-state groups; context-by-region additive FE and region-specific linear location controls",
+  "sensitivities": [
+    "uncertainty 10\u201390%",
+    "uncertainty 30\u201370%",
+    "geometric \u00b11/2/3 inches",
+    "1-inch band at regulation-radius endpoints",
+    "minimum support 3 or 10 pitches (still 3 games)"
+  ],
+  "materiality": "2 percentage points = 2 decisions/100 borderline opportunities; planning yardstick, not a measured run/win value",
+  "precision": "95% game-clustered conditional intervals; approximate two-sided 80%-power detectable effect = (1.96+0.8416)*SE; no p-value selection",
+  "interpretation": "Observational conditional response to offered pitches; not a causal or total system effect; legal per-pitch challenge eligibility remains incompletely observed."
+}

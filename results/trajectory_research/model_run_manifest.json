@@ -1,0 +1,15 @@
+{
+  "source_unchanged": true,
+  "reserved_records_accessed": false,
+  "seed": 2202026,
+  "source_size": 4124635136,
+  "source_mtime_ns": 1793888904332896548,
+  "split_sha256": "7f746f81b561b01f72cc0376e262485612f592390aa0ce7a7d72ef8d82d378a9",
+  "primary_variant": "Primary_type_speed",
+  "code_hashes": {
+    "trajectory_features.py": "bd22e31485f68386bb6e441337432b7405b424958273d5992c646f2aa8b656d8",
+    "trajectory_models.py": "027e4674cbecee42fed1eb9d2943fd4efb817f996deddb8ef38d92933e845050",
+    "prepare_trajectory_data.py": "6d1321a2211b0960171bf6531250ad527cf0751da1ac5e945e3adb8ba1b4bd60",
+    "analyze_trajectory.py": "9f74074a09ace6593005656d6a4a28cf5007ef8c0d5df947b8a29a42fd7ced17"
+  }
+}

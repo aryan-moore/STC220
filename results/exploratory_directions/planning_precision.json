@@ -1,0 +1,8 @@
+{
+  "comparison": "Primary swing 0 versus 2",
+  "exploratory_se_percentage_points": 1.0113756698194198,
+  "reserved_game_count": 483,
+  "exploration_game_count": 1339,
+  "projected_95_percent_half_width_pp": 3.300542248474462,
+  "caveat": "Rough square-root-game-count extrapolation from exploration only, conditional on comparable support; no reserved outcomes used. Not a formal power analysis."
+}

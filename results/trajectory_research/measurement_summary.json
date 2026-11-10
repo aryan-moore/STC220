@@ -1,0 +1,13 @@
+{
+  "nonreserved_delivered": 564659,
+  "eligible_takes": 273270,
+  "complete_motion": 564361,
+  "eligible_complete": 273118,
+  "motion_valid": 564336,
+  "median_position_error_in": 0.04786682482113731,
+  "normal_ambiguous": 11684,
+  "corner_pitches": 95011,
+  "catcher_discrepancies": 2,
+  "possible_position_pitching": 1140,
+  "reserved_records_accessed": false
+}

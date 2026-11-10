@@ -1,0 +1,27 @@
+{
+  "database": "/Users/aryanmoore/Documents/Classes/STC220/Data/MLB.sqlite",
+  "source_unchanged": true,
+  "source_size": 4124635136,
+  "source_mtime_ns": 1793888904332896548,
+  "reserved_outcomes_queried_by_pipeline": false,
+  "reserved_outcomes_used_for_effects": false,
+  "prior_all_game_aggregate_sanity_checks": true,
+  "reserved_games": 483,
+  "exploration_games": 1339,
+  "training_games": 603,
+  "python": "3.14.2 (v3.14.2:df793163d58, Dec  5 2025, 12:18:06) [Clang 16.0.0 (clang-1600.0.26.6)]",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "statsmodels": "0.15.0",
+    "matplotlib": "3.11.2"
+  },
+  "generated_at_utc": "2026-11-10T02:03:10.083955+00:00",
+  "analysis_code_sha256": {
+    "compare_research_directions.py": "f8eef8f153bb3046a902116815665c070d7473a6e069eade6c63e289d805c43a",
+    "exploration_methods.py": "52ad0d51d54bc2c9348d4c44750611cf7ab6dbe12752d27227a953650a9d4057"
+  },
+  "command": [
+    "analysis/compare_research_directions.py"
+  ]
+}

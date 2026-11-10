@@ -1,0 +1,12 @@
+{
+  "recommendation": "Do not adopt this directional mechanism as the main STC 220 hypothesis with the current sample. The data support an exploratory association study, but the 2-point precision target, within-player interpretation, and specificity evidence are not strong enough to make it the clearest main project. This is a project-selection decision, not evidence that the effect is zero.",
+  "expanded_effect_pp": -0.52186823969186,
+  "expanded_ci_pp": [
+    -2.5655520057994834,
+    1.5218155264157631
+  ],
+  "approximate_mde_80pct_pp": 2.92121655057506,
+  "stable_negative_across_sensitivities": true,
+  "specificity_contrast_pp": 0.0020847957827952856,
+  "reserved_pitch_records_accessed": false
+}

@@ -1,0 +1,11 @@
+role,kind,identifier,values
+batter,one_id_multiple_names,640492,"Azocar, José | Azócar, José"
+batter,one_id_multiple_names,657675,"Martin Jr., Rudy | Martin, Rudy"
+batter,one_id_multiple_names,681230,"Murray Jr., BJ | Murray, BJ"
+batter,one_id_multiple_names,682818,"Pinango, Yohendrick | Piñango, Yohendrick"
+batter,one_id_multiple_names,695508,"Cauley, Cam | Cauley, Cameron"
+batter,one_id_multiple_names,699393,"Ramirez, Pedro | Ramírez, Pedro"
+batter,one_id_multiple_names,701678,"Lee, Hao-Yu | Lee, Hao-Yu "
+batter,one_name_multiple_ids,"Muncy, Max",571970 | 691777
+batter,one_name_multiple_ids,"Rodriguez, Gabriel",821657 | 829712
+pitcher,one_name_multiple_ids,Yunior Marte,628708 | 805074

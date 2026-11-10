@@ -1,0 +1,2 @@
+comparison,estimate,se,ci_low,ci_high,pitches,games,contexts
+Borderline minus equal-weight mean of inside/outside differences,2.0847957827952856e-05,0.010824930224470461,-0.02119601528213415,0.021237711197790058,95505,1197,154

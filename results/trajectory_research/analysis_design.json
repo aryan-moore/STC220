@@ -1,0 +1,29 @@
+{
+  "seed": 2202026,
+  "partitions": "Existing 603 training / 1339 exploration games only; reserved 483 never queried",
+  "hypothesis": "Boundary-normal approach direction improves challenge-attempt prediction beyond flexible final location, count, type, speed and context",
+  "primary_measure": "12*(nx*vx_plate+nz*vz_plate)/(-vy_plate), inches outward per foot of forward travel; positive outward",
+  "primary_population": "Ordinary delivered takes, innings 1\u20139, initially adverse call, relevant inventory>=1, frozen umpire uncertainty 20\u201380%, valid kinematics, noncorner unique normal",
+  "kinematic_validation": "Predict mid-plate x/z from rounded release coordinates and v/a at y=50; primary radial discrepancy <=0.25 inches, physical t in [0.1,1.2] s",
+  "geometry": "y=17/24 ft, width=17 in, measured sz bounds, modeled ball radius=1.45 in, rounded corners; ambiguous inside normals within 0.25 in excluded",
+  "common_support": "Per side: training cell sector x 1-inch signed-distance bin x tangential-position bin x handedness; >=15 opportunities/5 games in training, >=30/5 exploration; training approach IQR>=0.1 in/ft",
+  "models": "Separate batter/defense ridge logistic models, same flexible location/context baseline then one approach feature; primary includes pitch type and speed; lambda=10 for standardized base slopes, 50 for player intercepts",
+  "trajectory_residualization": "Training-only least-squares location surface centers approach; fixed training residual scale. Conditional local training IQR contrasts remain in observed physical units.",
+  "primary_test": "One combined, pitch-weighted held-out log-loss improvement for type/speed baseline versus plus approach; paired game-clustered CI and exploratory normal p-value",
+  "effects": "Held-out standardized local Q75-vs-Q25 approach risk difference; conditional training-model game influence plus independent evaluation-game target influence",
+  "sensitivities": [
+    "richer 2D/distance location basis",
+    "player intercept shrinkage",
+    "exclude |boundary distance|<0.5 in",
+    "radius endpoints",
+    "mid-plane \u00b10.2 ft approach sensitivity",
+    "include rounded corners",
+    "uncertainty 10\u201390%",
+    "one-at-a-time HAA/VAA/late direction change/pfx movement",
+    "ridge lambda=1",
+    "exclude potential position pitching heuristically"
+  ],
+  "secondary": "Official failure conditional on challenge attempted; batter-defense coefficient interaction with shared-game covariance; no perception/cause claims",
+  "materiality": "1 percentage point between observed local approach quartiles is a decision-scale yardstick, not a run/win valuation; predictive gains must also be meaningful",
+  "inference": "Game-clustered conditional inference; frozen features and shrinkage bias/specification-selection uncertainty not fully represented; no final confirmatory test"
+}

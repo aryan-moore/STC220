@@ -1,0 +1,52 @@
+batting_challenges_before,pitch_type,pitch_name,pitches
+0,CH,Changeup,4891
+0,CS,Slow Curve,1
+0,CU,Curveball,2578
+0,EP,Eephus,109
+0,FA,Other,175
+0,FC,Cutter,3765
+0,FF,4-Seam Fastball,15314
+0,FO,Forkball,25
+0,FS,Split-Finger,1649
+0,KC,Knuckle Curve,460
+0,KN,Knuckleball,15
+0,PO,Pitch Out,4
+0,SI,Sinker,8555
+0,SL,Slider,7436
+0,ST,Sweeper,4458
+0,SV,Slurve,153
+0,,,5
+1,CH,Changeup,20750
+1,CS,Slow Curve,47
+1,CU,Curveball,11695
+1,EP,Eephus,253
+1,FA,Other,208
+1,FC,Cutter,14730
+1,FF,4-Seam Fastball,56836
+1,FO,Forkball,89
+1,FS,Split-Finger,5889
+1,KC,Knuckle Curve,2516
+1,KN,Knuckleball,94
+1,PO,Pitch Out,11
+1,SI,Sinker,32452
+1,SL,Slider,26592
+1,ST,Sweeper,15960
+1,SV,Slurve,683
+1,,,50
+2,CH,Changeup,53578
+2,CS,Slow Curve,103
+2,CU,Curveball,31676
+2,EP,Eephus,261
+2,FA,Other,207
+2,FC,Cutter,37609
+2,FF,4-Seam Fastball,144673
+2,FO,Forkball,235
+2,FS,Split-Finger,15159
+2,KC,Knuckle Curve,7816
+2,KN,Knuckleball,187
+2,PO,Pitch Out,24
+2,SI,Sinker,76010
+2,SL,Slider,60000
+2,ST,Sweeper,36415
+2,SV,Slurve,2355
+2,,,260

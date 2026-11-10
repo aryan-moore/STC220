@@ -1,0 +1,167 @@
+table,column,scope,rows,nulls,null_percent
+abs_challenges,game_pk,all rows,11008,0,0.0
+abs_challenges,at_bat_number,all rows,11008,0,0.0
+abs_challenges,pitch_number,all rows,11008,0,0.0
+abs_challenges,game_date,all rows,11008,0,0.0
+abs_challenges,year,all rows,11008,0,0.0
+abs_challenges,game_type,all rows,11008,0,0.0
+abs_challenges,batter,all rows,11008,0,0.0
+abs_challenges,pitcher,all rows,11008,0,0.0
+abs_challenges,catcher,all rows,11008,0,0.0
+abs_challenges,challenging_player_id,all rows,11008,0,0.0
+abs_challenges,challenging_player_name,all rows,11008,2,0.018168604651162792
+abs_challenges,challenging_player_type,all rows,11008,0,0.0
+abs_challenges,challenge_team_id,all rows,11008,0,0.0
+abs_challenges,challenge_team,all rows,11008,0,0.0
+abs_challenges,original_call,all rows,11008,0,0.0
+abs_challenges,final_call,all rows,11008,0,0.0
+abs_challenges,is_overturned,all rows,11008,0,0.0
+abs_challenges,is_in_progress,all rows,11008,0,0.0
+abs_challenges,edge_distance_ft,all rows,11008,0,0.0
+abs_games,game_pk,all rows,2540,0,0.0
+abs_games,year,all rows,2540,0,0.0
+abs_games,game_date,all rows,2540,0,0.0
+abs_games,game_type,all rows,2540,0,0.0
+abs_games,has_abs,all rows,2540,0,0.0
+abs_games,n_challenges,all rows,2540,0,0.0
+abs_games,n_overturned,all rows,2540,0,0.0
+abs_games,fetched_at,all rows,2540,0,0.0
+games,game_pk,all rows,14901,0,0.0
+games,game_date,all rows,14901,0,0.0
+games,game_year,all rows,14901,0,0.0
+games,game_type,all rows,14901,0,0.0
+games,home_team,all rows,14901,0,0.0
+games,away_team,all rows,14901,0,0.0
+games,venue_id,all rows,14901,0,0.0
+games,venue_name,all rows,14901,0,0.0
+games,temperature,all rows,14901,0,0.0
+games,condition,all rows,14901,0,0.0
+games,wind,all rows,14901,0,0.0
+games,wind_speed,all rows,14901,1,0.006710958996040534
+games,wind_direction,all rows,14901,1,0.006710958996040534
+games,day_night,all rows,14901,0,0.0
+games,is_dome_closed,all rows,14901,0,0.0
+pitches,pitch_type,year=2026,749015,3015,0.4025286542993131
+pitches,game_date,year=2026,749015,0,0.0
+pitches,release_speed,year=2026,749015,3075,0.41053917478288154
+pitches,release_pos_x,year=2026,749015,3069,0.4097381227345247
+pitches,release_pos_z,year=2026,749015,3069,0.4097381227345247
+pitches,player_name,year=2026,749015,0,0.0
+pitches,batter,year=2026,749015,0,0.0
+pitches,pitcher,year=2026,749015,0,0.0
+pitches,events,year=2026,749015,556535,74.30225028871251
+pitches,description,year=2026,749015,0,0.0
+pitches,spin_dir,year=2026,749015,749015,100.0
+pitches,spin_rate_deprecated,year=2026,749015,749015,100.0
+pitches,break_angle_deprecated,year=2026,749015,749015,100.0
+pitches,break_length_deprecated,year=2026,749015,749015,100.0
+pitches,zone,year=2026,749015,3015,0.4025286542993131
+pitches,des,year=2026,749015,442833,59.122046955000904
+pitches,game_type,year=2026,749015,0,0.0
+pitches,stand,year=2026,749015,0,0.0
+pitches,p_throws,year=2026,749015,0,0.0
+pitches,home_team,year=2026,749015,0,0.0
+pitches,away_team,year=2026,749015,0,0.0
+pitches,type,year=2026,749015,0,0.0
+pitches,hit_location,year=2026,749015,582137,77.72033937905115
+pitches,bb_type,year=2026,749015,618883,82.62624914053791
+pitches,balls,year=2026,749015,0,0.0
+pitches,strikes,year=2026,749015,0,0.0
+pitches,game_year,year=2026,749015,0,0.0
+pitches,pfx_x,year=2026,749015,3069,0.4097381227345247
+pitches,pfx_z,year=2026,749015,3069,0.4097381227345247
+pitches,plate_x,year=2026,749015,3015,0.4025286542993131
+pitches,plate_z,year=2026,749015,3015,0.4025286542993131
+pitches,on_3b,year=2026,749015,676311,90.2933853127107
+pitches,on_2b,year=2026,749015,605104,80.78663311148642
+pitches,on_1b,year=2026,749015,515349,68.8035620114417
+pitches,outs_when_up,year=2026,749015,0,0.0
+pitches,inning,year=2026,749015,0,0.0
+pitches,inning_topbot,year=2026,749015,0,0.0
+pitches,hc_x,year=2026,749015,618948,82.63492720439511
+pitches,hc_y,year=2026,749015,618948,82.63492720439511
+pitches,tfs_deprecated,year=2026,749015,749015,100.0
+pitches,tfs_zulu_deprecated,year=2026,749015,749015,100.0
+pitches,umpire,year=2026,749015,749015,100.0
+pitches,sv_id,year=2026,749015,749015,100.0
+pitches,vx0,year=2026,749015,3069,0.4097381227345247
+pitches,vy0,year=2026,749015,3069,0.4097381227345247
+pitches,vz0,year=2026,749015,3069,0.4097381227345247
+pitches,ax,year=2026,749015,3069,0.4097381227345247
+pitches,ay,year=2026,749015,3069,0.4097381227345247
+pitches,az,year=2026,749015,3069,0.4097381227345247
+pitches,sz_top,year=2026,749015,3015,0.4025286542993131
+pitches,sz_bot,year=2026,749015,3015,0.4025286542993131
+pitches,hit_distance_sc,year=2026,749015,501965,67.01668190890703
+pitches,launch_speed,year=2026,749015,501918,67.0104070011949
+pitches,launch_angle,year=2026,749015,501545,66.96060826552205
+pitches,effective_speed,year=2026,749015,4482,0.598385880122561
+pitches,release_spin_rate,year=2026,749015,4359,0.5819643131312457
+pitches,release_extension,year=2026,749015,4078,0.5444483755332002
+pitches,game_pk,year=2026,749015,0,0.0
+pitches,fielder_2,year=2026,749015,0,0.0
+pitches,fielder_3,year=2026,749015,0,0.0
+pitches,fielder_4,year=2026,749015,0,0.0
+pitches,fielder_5,year=2026,749015,0,0.0
+pitches,fielder_6,year=2026,749015,0,0.0
+pitches,fielder_7,year=2026,749015,0,0.0
+pitches,fielder_8,year=2026,749015,0,0.0
+pitches,fielder_9,year=2026,749015,0,0.0
+pitches,release_pos_y,year=2026,749015,3069,0.4097381227345247
+pitches,estimated_ba_using_speedangle,year=2026,749015,621509,82.97684292036875
+pitches,estimated_woba_using_speedangle,year=2026,749015,564206,75.32639533253673
+pitches,woba_value,year=2026,749015,556535,74.30225028871251
+pitches,woba_denom,year=2026,749015,562634,75.11651969586724
+pitches,babip_value,year=2026,749015,556535,74.30225028871251
+pitches,iso_value,year=2026,749015,556535,74.30225028871251
+pitches,launch_speed_angle,year=2026,749015,619511,82.71009258826592
+pitches,at_bat_number,year=2026,749015,0,0.0
+pitches,pitch_number,year=2026,749015,0,0.0
+pitches,pitch_name,year=2026,749015,3015,0.4025286542993131
+pitches,home_score,year=2026,749015,0,0.0
+pitches,away_score,year=2026,749015,0,0.0
+pitches,bat_score,year=2026,749015,0,0.0
+pitches,fld_score,year=2026,749015,0,0.0
+pitches,post_away_score,year=2026,749015,0,0.0
+pitches,post_home_score,year=2026,749015,0,0.0
+pitches,post_bat_score,year=2026,749015,0,0.0
+pitches,post_fld_score,year=2026,749015,0,0.0
+pitches,if_fielding_alignment,year=2026,749015,5701,0.761132954613726
+pitches,of_fielding_alignment,year=2026,749015,5701,0.761132954613726
+pitches,spin_axis,year=2026,749015,4351,0.5808962437334366
+pitches,delta_home_win_exp,year=2026,749015,35,0.004672803615414911
+pitches,delta_run_exp,year=2026,749015,2398,0.3201538019932845
+pitches,bat_speed,year=2026,749015,412738,55.10410338911771
+pitches,swing_length,year=2026,749015,412738,55.10410338911771
+pitches,estimated_slg_using_speedangle,year=2026,749015,621509,82.97684292036875
+pitches,delta_pitcher_run_exp,year=2026,749015,2398,0.3201538019932845
+pitches,hyper_speed,year=2026,749015,500308,66.79545803488581
+pitches,home_score_diff,year=2026,749015,0,0.0
+pitches,bat_score_diff,year=2026,749015,0,0.0
+pitches,home_win_exp,year=2026,749015,35,0.004672803615414911
+pitches,bat_win_exp,year=2026,749015,35,0.004672803615414911
+pitches,age_pit_legacy,year=2026,749015,0,0.0
+pitches,age_bat_legacy,year=2026,749015,0,0.0
+pitches,age_pit,year=2026,749015,0,0.0
+pitches,age_bat,year=2026,749015,0,0.0
+pitches,n_thruorder_pitcher,year=2026,749015,0,0.0
+pitches,n_priorpa_thisgame_player_at_bat,year=2026,749015,0,0.0
+pitches,pitcher_days_since_prev_game,year=2026,749015,704329,94.03403136118769
+pitches,batter_days_since_prev_game,year=2026,749015,703417,93.91227144983745
+pitches,pitcher_days_until_next_game,year=2026,749015,748165,99.88651762648279
+pitches,batter_days_until_next_game,year=2026,749015,745257,99.49827440037916
+pitches,api_break_z_with_gravity,year=2026,749015,3069,0.4097381227345247
+pitches,api_break_x_arm,year=2026,749015,3069,0.4097381227345247
+pitches,api_break_x_batter_in,year=2026,749015,3069,0.4097381227345247
+pitches,arm_angle,year=2026,749015,708677,94.61452707889696
+pitches,game_id,year=2026,749015,0,0.0
+pitches,attack_angle,year=2026,749015,412738,55.10410338911771
+pitches,attack_direction,year=2026,749015,412738,55.10410338911771
+pitches,swing_path_tilt,year=2026,749015,412742,55.10463742381661
+pitches,intercept_ball_minus_batter_pos_x_inches,year=2026,749015,413194,55.16498334479283
+pitches,intercept_ball_minus_batter_pos_y_inches,year=2026,749015,413194,55.16498334479283
+pitches,year,year=2026,749015,0,0.0
+pitches,batter_name,year=2026,749015,0,0.0
+pitches,pitcher_name,year=2026,749015,0,0.0
+pitches,batter_fangraphs_id,year=2026,749015,35545,4.745565843140658
+pitches,pitcher_fangraphs_id,year=2026,749015,79396,10.600054738556638

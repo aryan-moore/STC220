@@ -1,0 +1,5 @@
+split,role,opportunities,attempts,games,cells,median_local_approach_iqr
+exploration,Batter,8462,856,1333,126,0.32893757045663297
+exploration,Defense,7051,1049,1326,118,0.3412097473015978
+training,Batter,3826,371,600,126,0.3259284438269902
+training,Defense,3303,527,599,118,0.3412097473015978

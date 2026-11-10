@@ -1,0 +1,10 @@
+{
+  "recommendation": "REVISE",
+  "primary_combined_relative_logloss_improvement_percent": 0.16236498944227046,
+  "role_effect_pp": {
+    "Batter": -0.30449930627301763,
+    "Defense": -0.5826897522995355
+  },
+  "reserved_records_accessed": false,
+  "reason": "Small conditional association and predictive gain; close prior work and near-boundary sensitivity preclude an illusion or strong practical claim."
+}

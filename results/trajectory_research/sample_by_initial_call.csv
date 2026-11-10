@@ -1,0 +1,5 @@
+split,role,human_call,opportunities,attempts,games
+exploration,Batter,S,58578,2604,1339
+exploration,Defense,B,130002,3103,1339
+training,Batter,S,26102,1101,603
+training,Defense,B,58424,1437,603

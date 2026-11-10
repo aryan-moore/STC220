@@ -1,0 +1,17 @@
+{
+  "salt": "STC220-ABS-directions-2026-v1",
+  "split": "Within month: 25% training (80/20 fit/calibration), 55% exploration, 20% reserved; floor counts then remainder exploration",
+  "primary_swing_region": "Training-location-model take-strike probability 0.20 to 0.80 inclusive",
+  "region_sensitivities": [
+    "0.1\u20130.9",
+    "0.3\u20130.7",
+    "geometric \u00b10.5/1/2/3 inches",
+    "regulation-radius endpoints"
+  ],
+  "main_support": "Each exact inning/count/location-score-quintile cell: >=5 pitches and >=3 games in every state",
+  "feedback": "3 before/3 after, sensitivities 1 and 5; anchor excluded; same continuous pitcher/half-inning; nonoverlapping windows; no other challenge",
+  "feedback_support": "Exact anchor inning/count; >=3 events and >=2 games in success AND failure, separately by challenging side",
+  "call_adjustment": "Initial and final indicator minus training-only location expectation; direct common-cell standardization; 5 versus 10 score bins",
+  "uncertainty": "95% normal game-clustered influence intervals conditional on fixed support, pooled target, location model and training baselines; no p-values",
+  "caveat": "Reserved games were included in earlier full-season aggregate profiling; not a claim of historically pristine holdout."
+}

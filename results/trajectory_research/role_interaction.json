@@ -1,0 +1,9 @@
+{
+  "contrast": "Defense minus batter log-odds slope per +0.1 inch/ft outward approach",
+  "estimate": -0.01048693147953356,
+  "se": 0.02211716201567485,
+  "ci_low": -0.05383656903025627,
+  "ci_high": 0.03286270607118914,
+  "games": 603,
+  "interpretation": "Explicit interaction with shared-game covariance; role is confounded with original call and viewpoint, not a causal role effect."
+}

@@ -1,0 +1,5 @@
+split,role,opportunities,estimated_wrong,unchallenged_estimated_error
+exploration,Batter,58578,6662,5367
+exploration,Defense,130002,5661,3861
+training,Batter,26105,2873,2358
+training,Defense,58433,2619,1766

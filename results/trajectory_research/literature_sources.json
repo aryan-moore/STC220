@@ -1,0 +1,47 @@
+[
+  {
+    "title": "Lessons from the First Half: Examining The ABS Challenge",
+    "authors": "Liam Wilson",
+    "year": 2026,
+    "url": "https://replacementlevelrighty.substack.com/p/lessons-from-the-first-half-examining",
+    "status": "Independent analysis; not peer reviewed",
+    "location_control": "Zone categories and signed-distance/severity analyses; not the present continuous normal-direction design",
+    "relevance": "Already asks whether movement and pitch types relate to challenges. Reports that coarse outcome patterns are largely explained by location. Our proposed contribution must be narrower than the broad movement question."
+  },
+  {
+    "title": "When the Strike Zone Becomes Algorithmic: Umpire Judgment and Player Challenge Decisions under AI Review",
+    "authors": "Kichang Lee, Gyeongmin Han, Sungmin Lee, JeongGil Ko",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2609.25525",
+    "status": "Preprint",
+    "location_control": "Explicit zone-relative geometry, opportunity denominators and out-of-sample information models",
+    "relevance": "Closest academic ABS decision study. The inspected methods do not report this boundary-normal trajectory increment; the observable-information feature specification is not detailed enough to exclude every overlap."
+  },
+  {
+    "title": "The psychophysics of home plate umpire calls",
+    "authors": "Kevin S. Flannagan, Brian M. Mills, Robert L. Goldstone",
+    "year": 2024,
+    "url": "https://doi.org/10.1038/s41598-024-52402-y",
+    "status": "Scientific Reports",
+    "location_control": "Flexible final-location strike-zone response and contextual covariates",
+    "relevance": "Models umpire judgment and distinguishes perceptual consistency from contextual bias. It does not study 2026 player challenge attempts or this incremental approach-direction measurement."
+  },
+  {
+    "title": "Transitions between Central and Peripheral Vision Create Spatial/Temporal Distortions: A Hypothesis Concerning the Perceived Break of the Curveball",
+    "authors": "Arthur Shapiro, Zhong-Lin Lu, Chang-Bing Huang, Emily Knight, Robert Ennis",
+    "year": 2010,
+    "url": "https://doi.org/10.1371/journal.pone.0013296",
+    "status": "PLOS ONE",
+    "location_control": "Controlled visual-motion stimuli, not location-matched MLB challenge data",
+    "relevance": "Supplies a plausible perceptual motivation, not evidence that an observed ABS association is a visual illusion."
+  },
+  {
+    "title": "The temporal structure of multiple visuomotor processes in baseball batting: insights from a virtual reality system",
+    "authors": "Naoki Saijo, Takehiro Fukuda, Makio Kashino",
+    "year": 2025,
+    "url": "https://doi.org/10.3389/fpsyg.2025.1514301",
+    "status": "Frontiers in Psychology",
+    "location_control": "Controlled trajectory visibility/occlusion in a professional-batter VR task",
+    "relevance": "Examines timing, swing decisions and adjustment using controlled flight information. It does not measure MLB ABS review requests."
+  }
+]

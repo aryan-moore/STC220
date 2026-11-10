@@ -1,0 +1,6 @@
+{
+  "purpose": "Local Q75-versus-Q25 risk contrasts must also have within-pitch-type trajectory support, not merely compare different pitch types",
+  "rule": "Within role/geometry/handedness/pitch_type cell: >=10 training opportunities and 3 games, >=15 exploration and 3 games, training IQR>=0.05 in/ft",
+  "timing": "Specified after opportunity feasibility checks and before trajectory outcome-model fits",
+  "prediction_target": "All retained geometry/handedness cells; marginal-effect target additionally requires within-type support"
+}

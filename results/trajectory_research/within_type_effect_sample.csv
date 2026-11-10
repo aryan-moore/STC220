@@ -1,0 +1,5 @@
+split,role,opportunities,attempts,games,median_type_iqr
+exploration,Batter,1956,213,1011,0.15425155222085085
+exploration,Defense,1772,276,970,0.14618873001483718
+training,Batter,989,98,472,0.15425155222085085
+training,Defense,899,140,452,0.14618873001483718

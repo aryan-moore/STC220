@@ -1,0 +1,62 @@
+{
+  "formula": "bs(d_clip, df=5, degree=3, lower_bound=-8, upper_bound=8) + C(sector) + C(stand) + d_left + d_right + d_top + d_corner",
+  "parameters": 15,
+  "converged": true,
+  "design_columns": [
+    "Intercept",
+    "C(sector)[T.corner]",
+    "C(sector)[T.left]",
+    "C(sector)[T.right]",
+    "C(sector)[T.top]",
+    "C(stand)[T.R]",
+    "bs(d_clip, df=5, degree=3, lower_bound=-8, upper_bound=8)[0]",
+    "bs(d_clip, df=5, degree=3, lower_bound=-8, upper_bound=8)[1]",
+    "bs(d_clip, df=5, degree=3, lower_bound=-8, upper_bound=8)[2]",
+    "bs(d_clip, df=5, degree=3, lower_bound=-8, upper_bound=8)[3]",
+    "bs(d_clip, df=5, degree=3, lower_bound=-8, upper_bound=8)[4]",
+    "d_left",
+    "d_right",
+    "d_top",
+    "d_corner"
+  ],
+  "spline_all_knots": [
+    -8.0,
+    -8.0,
+    -8.0,
+    -8.0,
+    0.501804008868164,
+    6.780868633666177,
+    8.0,
+    8.0,
+    8.0,
+    8.0
+  ],
+  "distance_clip_inches": [
+    -8,
+    8
+  ],
+  "spline_degree": 3,
+  "fit_games": 480,
+  "fit_takes": 72599,
+  "calibration_games": 123,
+  "calibration_takes": 18527,
+  "calibration_brier": 0.04628366989905795,
+  "coefficients": {
+    "Intercept": 10.460949682694483,
+    "C(sector)[T.corner]": -1.4023636931022196,
+    "C(sector)[T.left]": -0.2189602770835258,
+    "C(sector)[T.right]": 0.2438095526542891,
+    "C(sector)[T.top]": 0.18976614037073586,
+    "C(stand)[T.R]": 0.25210716696875746,
+    "bs(d_clip, df=5, degree=3, lower_bound=-8, upper_bound=8)[0]": -5.108160841726311,
+    "bs(d_clip, df=5, degree=3, lower_bound=-8, upper_bound=8)[1]": -10.101079633645274,
+    "bs(d_clip, df=5, degree=3, lower_bound=-8, upper_bound=8)[2]": -16.255546416500874,
+    "bs(d_clip, df=5, degree=3, lower_bound=-8, upper_bound=8)[3]": -19.83518038633597,
+    "bs(d_clip, df=5, degree=3, lower_bound=-8, upper_bound=8)[4]": -18.80184853481186,
+    "d_left": -0.20894872689567986,
+    "d_right": -0.04983109004090707,
+    "d_top": 0.21020839968741742,
+    "d_corner": 0.08101355791538958
+  },
+  "purpose": "Frozen descriptive location expectation / empirical uncertainty region; no challenge-state or player-ID predictors."
+}

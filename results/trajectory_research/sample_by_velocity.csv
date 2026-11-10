@@ -1,0 +1,21 @@
+split,role,velocity_bin,opportunities,attempts,games
+exploration,Batter,"[0.0, 80.0)",4347,155,1090
+exploration,Batter,"[80.0, 85.0)",8855,339,1319
+exploration,Batter,"[85.0, 90.0)",11728,544,1334
+exploration,Batter,"[90.0, 95.0)",20777,868,1339
+exploration,Batter,"[95.0, 120.0)",12871,698,1315
+exploration,Defense,"[0.0, 80.0)",9116,168,1196
+exploration,Defense,"[80.0, 85.0)",23628,434,1339
+exploration,Defense,"[85.0, 90.0)",33418,654,1339
+exploration,Defense,"[90.0, 95.0)",39374,1040,1339
+exploration,Defense,"[95.0, 120.0)",24465,807,1325
+training,Batter,"[0.0, 80.0)",1793,58,477
+training,Batter,"[80.0, 85.0)",3992,172,598
+training,Batter,"[85.0, 90.0)",5442,232,603
+training,Batter,"[90.0, 95.0)",9128,363,603
+training,Batter,"[95.0, 120.0)",5747,276,592
+training,Defense,"[0.0, 80.0)",4087,99,547
+training,Defense,"[80.0, 85.0)",10453,173,602
+training,Defense,"[85.0, 90.0)",15098,308,603
+training,Defense,"[90.0, 95.0)",17638,466,603
+training,Defense,"[95.0, 120.0)",11147,391,596

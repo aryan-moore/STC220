@@ -1,0 +1,2 @@
+game_pk,year,game_date,game_type,has_abs,n_challenges,n_overturned,fetched_at,recorded_challenges,recorded_overturned,totals_match
+831441,2026,2026-03-24,E,0,6,5,2026-10-29 22:15:14,6.0,5.0,True

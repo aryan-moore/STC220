@@ -1,0 +1,17 @@
+split,role,sample,opportunities,attempts,successes,failures,games,batters,pitchers,catchers
+training,Batter,all_eligible,26109,1101,514,587,603,620,721,107
+training,Batter,complete_motion,26105,1101,514,587,603,620,721,107
+training,Batter,valid_motion,26102,1101,514,587,603,620,721,107
+training,Batter,primary_region,5166,550,261,289,603,573,668,105
+training,Defense,all_eligible,58441,1437,854,583,603,627,728,106
+training,Defense,complete_motion,58433,1437,854,583,603,627,728,106
+training,Defense,valid_motion,58424,1437,854,583,603,627,728,106
+training,Defense,primary_region,4956,826,455,371,603,560,655,104
+exploration,Batter,all_eligible,58620,2605,1295,1310,1339,645,807,110
+exploration,Batter,complete_motion,58578,2604,1294,1310,1339,645,807,110
+exploration,Batter,valid_motion,58578,2604,1294,1310,1339,645,807,110
+exploration,Batter,primary_region,11664,1308,717,591,1338,614,749,109
+exploration,Defense,all_eligible,130100,3103,1799,1304,1339,649,816,110
+exploration,Defense,complete_motion,130002,3103,1799,1304,1339,649,816,110
+exploration,Defense,valid_motion,130002,3103,1799,1304,1339,649,816,110
+exploration,Defense,primary_region,10663,1730,913,817,1339,604,744,109

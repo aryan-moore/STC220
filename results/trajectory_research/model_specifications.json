@@ -1,0 +1,167 @@
+{
+  "variants": [
+    {
+      "name": "Location_context",
+      "types": false,
+      "players": false,
+      "rich": false,
+      "lam": 10,
+      "feature": "approach_out"
+    },
+    {
+      "name": "Primary_type_speed",
+      "types": true,
+      "players": false,
+      "rich": false,
+      "lam": 10,
+      "feature": "approach_out"
+    },
+    {
+      "name": "Player_shrinkage",
+      "types": true,
+      "players": true,
+      "rich": false,
+      "lam": 10,
+      "feature": "approach_out"
+    },
+    {
+      "name": "Richer_location",
+      "types": true,
+      "players": false,
+      "rich": true,
+      "lam": 10,
+      "feature": "approach_out"
+    },
+    {
+      "name": "Weaker_ridge",
+      "types": true,
+      "players": false,
+      "rich": false,
+      "lam": 1,
+      "feature": "approach_out"
+    },
+    {
+      "name": "Exclude_uncertain_half_inch",
+      "types": true,
+      "players": false,
+      "rich": false,
+      "lam": 10,
+      "feature": "approach_out"
+    },
+    {
+      "name": "Radius_min",
+      "types": true,
+      "players": false,
+      "rich": false,
+      "lam": 10,
+      "feature": "approach_out"
+    },
+    {
+      "name": "Radius_max",
+      "types": true,
+      "players": false,
+      "rich": false,
+      "lam": 10,
+      "feature": "approach_out"
+    },
+    {
+      "name": "Plane_minus_0p2ft",
+      "types": true,
+      "players": false,
+      "rich": false,
+      "lam": 10,
+      "feature": "approach_out"
+    },
+    {
+      "name": "Plane_plus_0p2ft",
+      "types": true,
+      "players": false,
+      "rich": false,
+      "lam": 10,
+      "feature": "approach_out"
+    },
+    {
+      "name": "Include_corners",
+      "types": true,
+      "players": false,
+      "rich": false,
+      "lam": 10,
+      "feature": "approach_out"
+    },
+    {
+      "name": "Uncertainty_10_90",
+      "types": true,
+      "players": false,
+      "rich": false,
+      "lam": 10,
+      "feature": "approach_out"
+    },
+    {
+      "name": "Exclude_possible_position",
+      "types": true,
+      "players": false,
+      "rich": false,
+      "lam": 10,
+      "feature": "approach_out"
+    },
+    {
+      "name": "Correct_initial_calls",
+      "types": true,
+      "players": false,
+      "rich": false,
+      "lam": 10,
+      "feature": "approach_out"
+    },
+    {
+      "name": "Catcher_attempts_only",
+      "types": true,
+      "players": false,
+      "rich": false,
+      "lam": 10,
+      "feature": "approach_out"
+    },
+    {
+      "name": "Horizontal_angle",
+      "types": true,
+      "players": false,
+      "rich": false,
+      "lam": 10,
+      "feature": "haa_deg"
+    },
+    {
+      "name": "Vertical_angle",
+      "types": true,
+      "players": false,
+      "rich": false,
+      "lam": 10,
+      "feature": "vaa_deg"
+    },
+    {
+      "name": "Late_direction_change",
+      "types": true,
+      "players": false,
+      "rich": false,
+      "lam": 10,
+      "feature": "direction_change_10ft"
+    },
+    {
+      "name": "Reported_pfx_x",
+      "types": true,
+      "players": false,
+      "rich": false,
+      "lam": 10,
+      "feature": "pfx_x"
+    },
+    {
+      "name": "Reported_pfx_z",
+      "types": true,
+      "players": false,
+      "rich": false,
+      "lam": 10,
+      "feature": "pfx_z"
+    }
+  ],
+  "primary": "Primary_type_speed",
+  "normalization": "Training only",
+  "failure_branch": "Conditional failure is nearly a deterministic function of official location/ruling; evaluate its geometry classification and raw rates, rather than attributing a residual perception effect to trajectory."
+}

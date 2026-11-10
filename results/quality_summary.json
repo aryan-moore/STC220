@@ -1,0 +1,37 @@
+{
+  "full_database_duplicate_pitch_keys": 0,
+  "full_database_null_pitch_keys": 0,
+  "regular_season_duplicate_pitch_keys": 0,
+  "regular_season_pitch_events": 716787,
+  "regular_season_challenges": 10556,
+  "regular_season_inventory_issues": 0,
+  "unmatched_regular_challenges": 0,
+  "catcher_id_discrepancies": 2,
+  "game_challenge_total_mismatches": 0,
+  "regular_game_metadata_mismatch_events": 0,
+  "abs_unavailable_flag_with_recorded_challenges": 1,
+  "player_identifier_variants": 10,
+  "primary_delivered_pitches": 705016,
+  "primary_games": 2425,
+  "primary_invalid_counts": 0,
+  "primary_invalid_zone_order": 0,
+  "primary_nonfinite_locations": 0,
+  "primary_missing_umpire": 705016,
+  "pitches_2026_games_missing_games_metadata": [],
+  "pitches_2026_games_missing_abs_metadata": [],
+  "games_2026_without_pitch_events": [],
+  "abs_games_2026_without_pitch_events": [],
+  "regular_games_without_abs": [
+    823669,
+    823745,
+    825093,
+    825094
+  ],
+  "called_definition": [
+    "ball",
+    "blocked_ball",
+    "called_strike"
+  ],
+  "challenge_eligibility": "Inventory only; position-player pitching and per-pitch challenge restrictions are not identified.",
+  "completeness": "Spans the season in local records; external schedule and raw-feed completeness are not certified."
+}

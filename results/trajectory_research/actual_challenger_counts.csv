@@ -1,0 +1,7 @@
+split,challenging_player_type,attempts,games,successes,failures
+exploration,batter,2605,1152,1295.0,1310.0
+exploration,catcher,3006,1221,1759.0,1247.0
+exploration,pitcher,97,95,40.0,57.0
+training,batter,1101,515,514.0,587.0
+training,catcher,1389,539,837.0,552.0
+training,pitcher,48,44,17.0,31.0
