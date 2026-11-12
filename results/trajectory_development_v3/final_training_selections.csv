@@ -1,0 +1,3 @@
+role,training_n,training_events,training_games,A_alpha,B_family,B_alpha,B_multiplier,B_inner_logloss,B_minimum_inner_logloss,support_cells,training_key_hash
+Batter,3949,389,600,0.01,spline,0.01,10.0,0.2809623803630237,0.2809623803630237,133,2b7e0734daa1b8629f45074d2ccdeb5cdab6db4aed09c9ce6c24ad242dc9c62b
+Defense,3623,570,599,0.01,linear,0.01,10.0,0.3696430478273342,0.3696430478273342,138,02578e922255b7a5b6bf0cfc67b08032e2bb9e898465e4a5ba44afb40cb018f1

@@ -1,0 +1,13 @@
+split,construction_status,rows,attempts,games
+exploration,automatic_event,888,0,344
+exploration,eligible_complete_motion,188580,5707,1339
+exploration,extra_innings,5386,123,121
+exploration,missing_or_invalid_motion,140,1,11
+exploration,no_own_inventory,14324,0,567
+exploration,not_ordinary_take,186525,0,1339
+training,automatic_event,455,0,154
+training,eligible_complete_motion,84538,2538,603
+training,extra_innings,1673,45,50
+training,missing_or_invalid_motion,12,0,4
+training,no_own_inventory,6588,0,256
+training,not_ordinary_take,83952,0,603

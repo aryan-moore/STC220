@@ -1,0 +1,5 @@
+role,model,contrast,estimate,se,ci_low,ci_high
+Batter,A_plus_original_direction,"far minus near, primary frozen fit and quartiles",0.0007748072812883136,0.0005536508315656693,-0.0003103483485803983,0.0018599629111570254
+Batter,C,"far minus near, primary frozen fit and quartiles",-0.0007167667353686941,0.0031889065433258258,-0.006967023560287312,0.005533490089549925
+Defense,A_plus_original_direction,"far minus near, primary frozen fit and quartiles",0.002267090351310113,0.0011204283083410134,7.105086696172682e-05,0.0044631298356585
+Defense,C,"far minus near, primary frozen fit and quartiles",0.005236866964455047,0.007113270645251968,-0.00870514350023881,0.019178877429148904

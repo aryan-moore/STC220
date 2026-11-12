@@ -1,0 +1,52 @@
+{
+  "status": "Frozen draft for review; final evaluation NOT executed",
+  "primary_hypothesis": "Boundary-relative physical approach improves challenge-attempt prediction beyond the locked, training-selected conventional baseline.",
+  "null": "Delta = E[logloss(B)-logloss(C)] = 0; two-sided alpha 0.05. A positive effect is required to describe improvement.",
+  "primary_metric": "Combined pitch-weighted mean paired natural-log loss gain across separate batter and defensive models.",
+  "practical_threshold_nats_per_opportunity": 0.001,
+  "practical_threshold_status": "Planning yardstick frozen before new v3 CV results; one nat per 1000 opportunities. Not a validated strategic/run/win utility threshold.",
+  "training": "Only the original 603 training games; no final refit on exploration or reserved games. Serialized parameters, preprocessing, surrogate and support are fixed.",
+  "model_selection": "Predeclared nested-development procedure; final family/alpha/block multiplier selected by 3-fold game CV on the 603 training games, never by outer or exploration results.",
+  "baseline": {
+    "Batter": {
+      "family": "spline",
+      "alpha": 0.01,
+      "movement_penalty_multiplier": 10.0,
+      "training_opportunities": 3949,
+      "training_events": 389,
+      "training_key_hash": "2b7e0734daa1b8629f45074d2ccdeb5cdab6db4aed09c9ce6c24ad242dc9c62b"
+    },
+    "Defense": {
+      "family": "linear",
+      "alpha": 0.01,
+      "movement_penalty_multiplier": 10.0,
+      "training_opportunities": 3623,
+      "training_events": 570,
+      "training_key_hash": "02578e922255b7a5b6bf0cfc67b08032e2bb9e898465e4a5ba44afb40cb018f1"
+    }
+  },
+  "augmented": "Exactly the same B columns, sample, transforms and penalties, plus training-full-B-residualized physical approach. Added-column penalty equals the selected conventional-block penalty; no new direction-specific tuning.",
+  "sample": "2026 regular-season delivered ordinary takes, regulation innings 1-9, initial adverse human call, own pre-pitch inventory >=1; original complete finite kinematics/release/location/zone inputs, radial reconstruction <=0.25 inch, plate time in [0.1,1.2] s, forward vy, release y in [45,61]; no known catcher mismatch, unique noncorner normal; frozen human-call score in [0.2,0.8]; complete original controls; support cells on the saved per-role list. No evaluation-count filters.",
+  "eligibility": "Inventory-supported opportunity proxy, not certified legal eligibility; no data-dependent position-player or outage flag invented. Unmatched/duplicate/inconsistent source records trigger a stopped audit and documented protocol amendment, not selective deletion after viewing effects.",
+  "geometry": "Original y=17/24 ft, 17-inch rectangle, saved ABS height bounds and modeled 1.45-inch ball radius; original boundary-normal in/ft approach. No new physical-quartile intervention endpoint.",
+  "missing": "Conventional measurements use serialized training-only medians/clipping/scales and training-defined indicators; no B-versus-C complete-case discrepancy.",
+  "uncertainty": "Primary conditional 95% percentile interval from 10000 paired game bootstrap draws, seed 2202026; both roles in a game resampled together, pitch-weighted ratio recomputed. Secondary fitting sensitivity: 1000 independent training-game resamples, rebuild preprocessing and refit at frozen architecture/penalties, plus independent paired final-game resampling. Full end-to-end refit interval is a sensitivity and does not replace the primary endpoint.",
+  "interpretation": {
+    "positive": "Primary interval entirely above zero supports held-out predictive improvement in this opportunity proxy; does not establish perception or causality.",
+    "material": "Interval lower bound >0.001 nats/opportunity supports improvement above the planning threshold; point estimate above threshold alone is insufficient.",
+    "below_materiality": "Interval upper bound <0.001 rules out that planning magnitude at this interval precision, not all possible value.",
+    "inconclusive": "Interval spanning zero or the planning threshold is inconclusive for the corresponding claim; a small point estimate is not a discovery.",
+    "negative": "Report degradation if estimates/interval favor B; never swap baseline or promote a secondary result."
+  },
+  "secondary": "Role-specific log loss/Brier/ROC AUC/average precision, frozen half-inch region diagnostics and nonlinear-surrogate comparisons. No confirmatory local causal or physical-quartile effect; no multiple-secondary discovery claims.",
+  "multiplicity": "One combined primary comparison. All secondary comparisons descriptive; no switching roles, metric, region, support or centering based on final outcomes.",
+  "access": "No final records are read by development/report/verification scripts. A future explicit request is required to execute the final evaluation; no execution occurs here.",
+  "historical_caveat": "Reserved games informed older full-season aggregate descriptions before their reservation. The future test is prospectively frozen for this pipeline, not a historically pristine holdout.",
+  "artifacts": {
+    "development_design.json": "a3ee647721099d63baa31af5176b3062401f8f5f664e1ffc566518d8406095d6",
+    "frozen_training_models.pkl": "e2075e9b128f01719c37eda624e4c6f95f6fd049eae159636d6052e0612edd04",
+    "frozen_model_parameters.json": "9f79832e42ebfbf7542ab32bb29baa920482b6e76533fa7f655907b8fe7192da",
+    "training_opportunities.pkl.gz": "08f34916dc8dfc8e9d95e70e36d37cd61b081e748794603700feea6d822480f8"
+  },
+  "split_sha256": "7f746f81b561b01f72cc0376e262485612f592390aa0ce7a7d72ef8d82d378a9"
+}

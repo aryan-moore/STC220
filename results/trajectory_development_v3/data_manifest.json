@@ -1,0 +1,14 @@
+{
+  "training_games": 603,
+  "raw_events": 177218,
+  "regulation_delivered": 175090,
+  "eligible": 84550,
+  "primary_opportunities": 10122,
+  "primary_events": 1376,
+  "training_file_sha256": "08f34916dc8dfc8e9d95e70e36d37cd61b081e748794603700feea6d822480f8",
+  "split_sha256": "7f746f81b561b01f72cc0376e262485612f592390aa0ce7a7d72ef8d82d378a9",
+  "source_size": 4124635136,
+  "source_mtime_ns": 1793888904332896548,
+  "exploration_records_accessed": false,
+  "reserved_records_accessed": false
+}

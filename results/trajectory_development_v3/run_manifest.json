@@ -1,0 +1,27 @@
+{
+  "stage": "final",
+  "training_games_only": true,
+  "exploration_records_accessed": false,
+  "reserved_records_accessed": false,
+  "source_unchanged": true,
+  "original_files_unchanged": true,
+  "design_sha256": "a3ee647721099d63baa31af5176b3062401f8f5f664e1ffc566518d8406095d6",
+  "training_file_sha256": "08f34916dc8dfc8e9d95e70e36d37cd61b081e748794603700feea6d822480f8",
+  "completed_stages": [
+    "prepare",
+    "nested",
+    "complexity",
+    "bootstrap",
+    "final"
+  ],
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "patsy": "1.0.3"
+  },
+  "code_hashes": {
+    "analysis/develop_trajectory_v3.py": "a50fcf49506263b4b0a7e01a478c979562a873a35a9335a94401ea530ec870e8",
+    "analysis/trajectory_development_models.py": "243291d61982e6c92d5645964ac06b1d8b34f6405e0adbd1bf00176a8daf91a7"
+  }
+}

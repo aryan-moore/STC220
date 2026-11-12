@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "reserved_records_accessed": false,
+  "database_opened_by_verifier": false,
+  "primary_predictions_checked": 15513,
+  "model_configurations_checked": 64,
+  "original_predictions_reproduced": true,
+  "original_half_inch_effects_reproduced": true,
+  "all_models_use_identical_paired_keys": true,
+  "original_files_unchanged": true,
+  "source_unchanged": true,
+  "primary_cluster_bootstrap_independently_reproduced": true,
+  "figures_checked": 4,
+  "code_hashes": {
+    "analysis/verify_trajectory_audit_v2.py": "c2906c1998560f6f30c81b80adab8f3acd4b1296e9bc26b99d83e159b6b93cd3",
+    "analysis/report_trajectory_audit_v2.py": "8e0ae82e84d4e68b34aedc58ade07f515a463cb5df17623b7022b0ad94a419bd",
+    "analysis/test_trajectory_audit_v2.py": "0983c7393d21c77b92e1ce7ba5937577d668345b7e7ad68068355f5e42c2d80a"
+  }
+}

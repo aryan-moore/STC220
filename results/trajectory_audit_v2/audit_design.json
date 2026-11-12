@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-12",
+  "seed": 2202026,
+  "version": 2,
+  "scope": "All new analyses exploratory. Preserve original 603 training / 1339 exploration / 483 reserved game split. No reserved records.",
+  "prior_primary_metric": "Combined pitch-weighted paired exploration log-loss gain; two-sided 0.05 only for future frozen confirmation, no new significance search.",
+  "models": {
+    "A": "Exact original type/speed/location/context baseline on the frozen original prediction keys",
+    "B": "A plus joint pfx_x, pfx_z, release_pos_x, release_pos_z, release_extension, release_spin_rate; linear spin, other conventional fields 3-df quadratic splines; raw field x boundary-sector slopes; train-only scaling/0.5%-99.5% clipping and median imputation with train-observed missing indicators",
+    "C": "Exact B block plus original physical boundary-normal approach residualized against FULL B training design (ridge 0.001, intercept unpenalized), scaled by training residual SD; adding direction at fixed B covariates",
+    "A_plus_original_direction": "Reproduce original augmented model for audit only",
+    "C_location_centered": "Sensitivity retaining original location-only approach residualization; identifies ridge parameterization dependence"
+  },
+  "arm_angle": "Include in primary only if >=95% finite among training pitches; observed 5.174%, excluded before new outcome fits. No arm-complete subset chosen.",
+  "extension": "Use extension rather than also adding release_pos_y; these encode almost the same release distance. Release x/z retained.",
+  "exclusions": "No extra complete-case deletions for B/C. All A/B/C keys identical; imputation learned only on training. Actual eligibility unverified where outage/position-player flags absent.",
+  "no_tautology": "Do not add vx0/vy0/vz0, accelerations, HAA, VAA or exact approach algebra to B. Conventional measurements can share tracking provenance.",
+  "fitting": "Original ridge logistic summed likelihood + lambda/2 * squared standardized slopes; lambda=10, intercept unpenalized, no new outcome-tuned hyperparameters.",
+  "inference": "Original conditional game-clustered sandwich for local contrasts; paired game bootstrap 2000 draws seed 2202026 for fixed-model predictive differences; combined roles share game clusters. No confirmatory p-values.",
+  "support": "Primary preserves frozen original transductive geometry/handedness support and within-type training quartiles. Additional training-only support uses same thresholds applied to training only; no new exploration-count thresholds.",
+  "first_sensitivities": "Reproduce all 20 previously frozen variants as saved evidence; refit A and new B/C for original primary, half-inch exclusion and 10-90% uncertainty.",
+  "additional_sensitivities": [
+    "30-70% call uncertainty (prior project-wide region, new trajectory analysis)",
+    "geometry distance bands 0.5,1,2 inches (prior project-wide cutoffs, new trajectory analysis)",
+    "0.25-inch exclusion (prior measurement buffer; new trajectory fit)",
+    "exact inning within existing phase span",
+    "training-only support diagnostic"
+  ],
+  "reversal_decomposition": "Use frozen primary fits and primary quartiles on near/far subset, common far target, then refit exclusion model on same target with primary quartiles, then training-only exclusion quartiles. Also show sector/support/event composition.",
+  "correlation": "Training-only Pearson and Spearman by role/boundary, and game-cross-validated prediction of physical approach from A/B features; no outcome use.",
+  "precision": "Report event counts, effective ridge df, cluster concentration diagnostics (not independent ESS), conditional MDE; rough reserve-size projections use ONLY 483/1339 game counts, never reserved records.",
+  "physical_audit": "Independent direct roots, finite-difference approach/normal derivative, straight-boundary closed form, all corner/tie logic, measured signed x/z residuals; internal consistency only."
+}

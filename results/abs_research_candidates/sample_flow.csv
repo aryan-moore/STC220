@@ -1,0 +1,13 @@
+stage,split,role,opportunities,challenges,overturns,games
+regulation_delivered,exploration,Batter,62944,2605,1295,1339
+regulation_delivered,exploration,Defense,326625,3103,1799,1339
+regulation_delivered,training,Batter,28098,1101,514,603
+regulation_delivered,training,Defense,146992,1437,854,603
+ordinary_takes,exploration,Batter,62944,2605,1295,1339
+ordinary_takes,exploration,Defense,140100,3103,1799,1339
+ordinary_takes,training,Batter,28098,1101,514,603
+ordinary_takes,training,Defense,63040,1437,854,603
+inventory_supported,exploration,Batter,58620,2605,1295,1339
+inventory_supported,exploration,Defense,130100,3103,1799,1339
+inventory_supported,training,Batter,26109,1101,514,603
+inventory_supported,training,Defense,58441,1437,854,603

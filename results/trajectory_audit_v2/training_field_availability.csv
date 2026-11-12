@@ -1,0 +1,17 @@
+scope,field,rows,finite,coverage
+all_training_events,pfx_x,177218,176649,0.9967892651987947
+eligible_training,pfx_x,84550,84538,0.9998580721466588
+all_training_events,pfx_z,177218,176649,0.9967892651987947
+eligible_training,pfx_z,84550,84538,0.9998580721466588
+all_training_events,release_pos_x,177218,176649,0.9967892651987947
+eligible_training,release_pos_x,84550,84538,0.9998580721466588
+all_training_events,release_pos_z,177218,176649,0.9967892651987947
+eligible_training,release_pos_z,84550,84538,0.9998580721466588
+all_training_events,release_extension,177218,176419,0.9954914286359173
+eligible_training,release_extension,84550,84403,0.99826138379657
+all_training_events,release_spin_rate,177218,176211,0.994317732961663
+eligible_training,release_spin_rate,84550,84377,0.9979538734476641
+all_training_events,arm_angle,177218,9170,0.05174417948515388
+eligible_training,arm_angle,84550,4308,0.05095209934949734
+all_training_events,release_pos_y,177218,176649,0.9967892651987947
+eligible_training,release_pos_y,84550,84538,0.9998580721466588

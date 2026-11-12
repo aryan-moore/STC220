@@ -1,0 +1,17 @@
+{
+  "pitches": 15513,
+  "games": 1339,
+  "attempts": 1905,
+  "base_logloss": 0.32405707144300944,
+  "trajectory_logloss": 0.32500732569116164,
+  "logloss_gain": -0.0009502542481521478,
+  "base_brier": 0.09555956889812445,
+  "trajectory_brier": 0.09588397334060733,
+  "brier_gain": -0.00032440444248290235,
+  "logloss_gain_ci_low": -0.0021781486742397374,
+  "logloss_gain_ci_high": 0.0003602041808034564,
+  "logloss_gain_se": 0.0006557937195555849,
+  "brier_gain_ci_low": -0.0006756620101040112,
+  "brier_gain_ci_high": 4.3789705684035855e-05,
+  "brier_gain_se": 0.00018456309878203344
+}

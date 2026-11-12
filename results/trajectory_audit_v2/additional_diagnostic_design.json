@@ -1,0 +1,7 @@
+{
+  "label": "Additional exploratory diagnostic after primary audit fits",
+  "motivation": "Very high training-only predictability of approach from conventional controls makes unconditional physical quartile overrides potentially unsupported.",
+  "rule": "Within already frozen local type-support cells, use training B-residual Q25/Q75. Hold each evaluation B feature vector fixed and add these residual quartiles to its B-predicted approach. No new rows filtered, no new support or outcome threshold.",
+  "reporting": "Retain original physical contrasts; report residual-scale alternative and fractions of original overrides outside cell training residual extrema. Add A-to-C predictive comparison and all-cause physical-invalid counts.",
+  "inferential_status": "Conditional exploratory game-clustered interval; shares the original feature/quartile/regularization caveats."
+}

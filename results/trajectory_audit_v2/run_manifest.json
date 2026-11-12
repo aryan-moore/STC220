@@ -1,0 +1,21 @@
+{
+  "status": "analyses_completed",
+  "source_unchanged": true,
+  "source_size": 4124635136,
+  "source_mtime_ns": 1793888904332896548,
+  "split_sha256": "7f746f81b561b01f72cc0376e262485612f592390aa0ce7a7d72ef8d82d378a9",
+  "reserved_records_accessed": false,
+  "whitelisted_games": 1942,
+  "seed": 2202026,
+  "code_hashes": {
+    "analysis/audit_trajectory_v2.py": "a78b6caac203e39b1924261dd3d39bcf71c8e4e8bd3a258b6eb73e53245a557e",
+    "analysis/trajectory_audit_models.py": "e450300f36c3898117147d7f69dca2be58b7be5bb3c11a7e3766dcf71150fb0c"
+  },
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "patsy": "1.0.3",
+    "matplotlib": "3.11.2"
+  }
+}

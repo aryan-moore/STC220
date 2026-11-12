@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "training_games_only": true,
+  "reserved_records_accessed": false,
+  "exploration_records_accessed": false,
+  "database_opened_by_verifier": false,
+  "source_and_previous_files_unchanged": true,
+  "outer_cv_fits": 20,
+  "inner_candidates_per_fit": 54,
+  "primary_oof_prediction_rows": 12587,
+  "bootstrap_refits": 100,
+  "independent_pilot_evaluation_bootstraps_checked": 100,
+  "final_model_penalties_and_keys_verified": true,
+  "matched_pairs": 6,
+  "matched_events": 0,
+  "frozen_protocol_verified": true,
+  "final_evaluation_executed": false,
+  "figures_checked": 4,
+  "report_sha256": "c5cacad652c6c8a02c4528fe1890a957c7b2116e294411e56cfb10d8ccbea408",
+  "verifier_sha256": "82637cae37309cdefa1e487f70fd08fd10434044cb6ef5ae09953db0ffc0a547"
+}

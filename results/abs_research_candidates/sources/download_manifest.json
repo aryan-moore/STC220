@@ -1,0 +1,72 @@
+{
+  "github_repository_directory.json": {
+    "url": "https://api.github.com/repos/yasumorishima/kaggle-datasets/contents/abs-challenges-dataset",
+    "kind": "metadata",
+    "requested_season": null,
+    "requested_level": null,
+    "status": 200,
+    "final_url": "https://api.github.com/repos/yasumorishima/kaggle-datasets/contents/abs-challenges-dataset",
+    "bytes": 5699,
+    "sha256": "3705cdea1174d0494a9a1efbeb1faa39e3542847d068479f679077cfb99de876"
+  },
+  "aaa2025_batter.html": {
+    "url": "https://baseballsavant.mlb.com/leaderboard/abs-challenges?level=aaa&year=2025&gameType=regular&challengeType=batter&minChal=0&minOppChal=0&page=0&pageSize=5000",
+    "kind": "data",
+    "requested_season": 2025,
+    "requested_level": "aaa",
+    "status": 200,
+    "final_url": "https://baseballsavant.mlb.com/leaderboard/abs-challenges?level=aaa&challengeType=batter&minChal=0&minOppChal=0&page=0&pageSize=5000&season%5B%5D=2025&gameType%5B%5D=R",
+    "bytes": 3219249,
+    "sha256": "f138494181dceaf49eb1737ca20fd0cad1a426bd0603ce8a1d0a4b4d5474c81b"
+  },
+  "aaa2025_catcher.html": {
+    "url": "https://baseballsavant.mlb.com/leaderboard/abs-challenges?level=aaa&year=2025&gameType=regular&challengeType=catcher&minChal=0&minOppChal=0&page=0&pageSize=5000",
+    "kind": "data",
+    "requested_season": 2025,
+    "requested_level": "aaa",
+    "status": 200,
+    "final_url": "https://baseballsavant.mlb.com/leaderboard/abs-challenges?level=aaa&challengeType=catcher&minChal=0&minOppChal=0&page=0&pageSize=5000&season%5B%5D=2025&gameType%5B%5D=R",
+    "bytes": 823027,
+    "sha256": "5dffc6082d09149c798afc0f9b58d71d5b01236d77afe18e6e64b67f30000982"
+  },
+  "aaa2025_pitcher.html": {
+    "url": "https://baseballsavant.mlb.com/leaderboard/abs-challenges?level=aaa&year=2025&gameType=regular&challengeType=pitcher&minChal=0&minOppChal=0&page=0&pageSize=5000",
+    "kind": "data",
+    "requested_season": 2025,
+    "requested_level": "aaa",
+    "status": 200,
+    "final_url": "https://baseballsavant.mlb.com/leaderboard/abs-challenges?level=aaa&challengeType=pitcher&minChal=0&minOppChal=0&page=0&pageSize=5000&season%5B%5D=2025&gameType%5B%5D=R",
+    "bytes": 201446,
+    "sha256": "cad565669492419a82a337fc75f7623a9cfa919652bcdf52fa147ec91ddf8824"
+  },
+  "third_party_build.py": {
+    "url": "https://raw.githubusercontent.com/yasumorishima/kaggle-datasets/main/abs-challenges-dataset/build.py",
+    "kind": "metadata",
+    "requested_season": null,
+    "requested_level": null,
+    "status": 200,
+    "final_url": "https://raw.githubusercontent.com/yasumorishima/kaggle-datasets/main/abs-challenges-dataset/build.py",
+    "bytes": 11237,
+    "sha256": "27530046adf107a39546aab12a0eacc1737332fa0a850faafcb7cd3b34bc4ea9"
+  },
+  "carryover_directory.json": {
+    "url": "https://api.github.com/repos/yasumorishima/kaggle-datasets/contents/abs-challenges-carryover",
+    "kind": "metadata",
+    "requested_season": null,
+    "requested_level": null,
+    "status": 200,
+    "final_url": "https://api.github.com/repos/yasumorishima/kaggle-datasets/contents/abs-challenges-carryover",
+    "bytes": 2970,
+    "sha256": "87ce115bfe5409e65ec189a71de0b4051ba9a814d479dbcc1905413984d72c2c"
+  },
+  "existing_carryover_methods.py": {
+    "url": "https://raw.githubusercontent.com/yasumorishima/kaggle-datasets/main/abs-challenges-carryover/abs-challenges-carryover.py",
+    "kind": "metadata",
+    "requested_season": null,
+    "requested_level": null,
+    "status": 200,
+    "final_url": "https://raw.githubusercontent.com/yasumorishima/kaggle-datasets/main/abs-challenges-carryover/abs-challenges-carryover.py",
+    "bytes": 35615,
+    "sha256": "8a04cba7350b7bae5573bb366915e13d9241d1c57db407b961c98ef726b39060"
+  }
+}

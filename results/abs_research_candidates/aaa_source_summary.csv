@@ -1,0 +1,4 @@
+role,players,opportunities,challenges,overturns,players_with_challenge,median_challenges,p90_challenges,max_challenges,attribution
+batter,881,93666,4487,2022,667,3.0,14.0,38,Batter initiator
+catcher,179,228789,4810,2585,170,20.0,66.0,111,Catcher-attributed fielding; not pure initiator
+pitcher,5,5,5,5,5,1.0,1.0,1,Five isolated reported initiators; incomplete opportunity denominator

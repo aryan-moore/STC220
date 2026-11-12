@@ -1,0 +1,29 @@
+{
+  "whitelisted_raw_events": 573061,
+  "whitelisted_challenges": 8414,
+  "raw_challenges_matched": 8414,
+  "initial_final_flips": 4535,
+  "inventory_checks": 566002,
+  "cache_rows_reconciled": 564361,
+  "prefix_invariance_passed": true,
+  "duplicate_keys": 0,
+  "inventory_issues": 0,
+  "legal_eligibility_verified": false,
+  "missing_eligible_motion": 152,
+  "unmatched_challenges": 0,
+  "catcher_mismatches": 2,
+  "reserved_records_accessed": false,
+  "source_size": 4124635136,
+  "source_mtime_ns": 1793888904332896548,
+  "physics": {
+    "all_cached_trajectories_checked": 564361,
+    "direct_quadratic_roots": true,
+    "forward_finite_difference": true,
+    "horizontal_vertical_closed_forms": true,
+    "corner_gradient_and_medial_ties": true,
+    "independent_physical_validation": false
+  },
+  "source_unchanged": true,
+  "original_files_unchanged": true,
+  "original_models_reproduced": true
+}
