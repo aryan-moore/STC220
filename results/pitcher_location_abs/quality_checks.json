@@ -1,0 +1,12 @@
+{
+  "exploration_missing_geometry": 199,
+  "geometry_review_n": 8245,
+  "geometry_review_disagreements": 4,
+  "geometry_disagreements_beyond_half_inch": 1,
+  "missing_pitch_type": 0,
+  "missing_stand": 0,
+  "missing_pitcher": 0,
+  "hbp_included": 1653,
+  "legal_position_player_flag_unavailable": true,
+  "tracking_target_not_observed": true
+}

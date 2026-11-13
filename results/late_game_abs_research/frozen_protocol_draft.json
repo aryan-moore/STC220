@@ -1,0 +1,25 @@
+{
+  "status": "DRAFT_READY_FOR_REVIEW_NOT_FROZEN_NOT_EXECUTED",
+  "date": "2026-11-12",
+  "owner": "H3 late-game batter challenge selection; sole proposed primary for original483 IDs. Historical trajectory protocols preserved; ownership decision documented separately.",
+  "primary_population": "2026 regular-season regulation initial called strikes, ordinary delivered take, own pre-pitch inventory>=1, inning1-3 or7-9, valid measured ABS geometry, oriented margin< -0.5in. Include zero-challenge and single-phase batters.",
+  "primary_hypothesis": "Positive within-batter late-minus-early challenge probability difference",
+  "model": "Unpenalized OLS with batter fixed intercepts, late indicator, exact existing Context nuisance basis. Fit estimating equation on protected sample only; training603 defines all transforms.",
+  "metric": "Late-indicator coefficient in probability points; report percentage points",
+  "uncertainty": "Two-way game/batter cluster CR1 with game+batter-game\u00d7batter subtraction and (N-1)/(N-A-q) correction; normal1.95996398454 critical value, two-sided alpha0.05.",
+  "practical_threshold_probability": 0.005,
+  "preprocessing_file": "frozen_training_preprocessing.json",
+  "preprocessing_sha256": "e5777761edcb8678b7be544bcf585ecb9256482e1a67d9562ada1a1459b08544",
+  "support_failure": {
+    "min_games": 50,
+    "min_batters": 50,
+    "min_both_period_batters": 50,
+    "min_both_period_opportunity_share": 0.95,
+    "min_opportunities_each_phase": 100,
+    "min_challenges_each_phase": 20,
+    "rule": "A prespecified adequacy gate, never a filter on individual players. Failure makes primary inference inconclusive; report counts and estimate if identifiable, no replacement primary."
+  },
+  "numerical_failure": "Late collinear, rank failure, N<=A+q, condition number>1e8 after nuisance pruning, nonpositive primary two-way variance, or nonfinite values: inconclusive, no alternate inference chosen.",
+  "secondaries": "Incorrect-call batter contrast; adjusted wrong-minus-correct change with joint covariance; fielding; inventory/month/starter diagnostics; fixed bounded training-only model; all ten existing geometry scenarios. Descriptive, no extra confirmatory claims.",
+  "execution": "No evaluator provided or run; all current scripts reject reserved game IDs."
+}

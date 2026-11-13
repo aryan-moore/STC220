@@ -1,0 +1,5 @@
+sample,role,n,disagreements,median_absolute_source_edge_difference_inches
+all_tracked,Batter,3705,2,0.00035433599999801224
+all_tracked,Defense,4540,2,0.00023621999999962062
+outside_half_inch,Batter,2841,1,0.0003779519999984604
+outside_half_inch,Defense,3299,0,0.00035827199999904913

@@ -1,0 +1,15 @@
+{
+  "reserved_records_accessed": false,
+  "training_games": 603,
+  "permitted_games": 1942,
+  "opportunities": 258709,
+  "training_value_pitches": 160513,
+  "training_value_halves": 9648,
+  "zero_count_cells": 0,
+  "negative_stake_states": 26,
+  "negative_stake_opportunities": 6289,
+  "missing_win_expectancy": 0,
+  "data_sha256": "5108f1f8b822b698ff537557f429e0ac29cc33d0e1c3d685a99813eeb04bae9c",
+  "raw_training_sha256": "56d1ddf4cf6dcbba89681dd6eaf0a5c99a2050a079b5311186acd1278724ee83",
+  "interpretation": "Correction run stakes are common descriptive rulers from training603, not causal run gains or optimal policy value. Leverage is a training-derived proxy; actual exploration WP changes are never inputs."
+}

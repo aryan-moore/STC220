@@ -1,0 +1,5 @@
+role,geometric_call,actors,actors_both_phases,opportunity_share_both_phases,opportunity_share_known_training,training_early,training_late,evaluation_early,evaluation_late
+Batter,estimated_wrong,527,368,0.8852798894263995,0.8680027643400138,612,602,1472,1422
+Batter,estimated_correct,640,603,0.9979801071155318,0.9946748278500382,8393,6127,18606,14069
+Defense,estimated_wrong,105,97,0.9945492662473795,0.9731656184486374,680,410,1483,902
+Defense,estimated_correct,110,108,0.9995198261265131,0.995691071293184,19981,15603,44529,34609

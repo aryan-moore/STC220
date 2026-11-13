@@ -1,0 +1,1 @@
+Only early/late batter opportunities, stratified by pre-pitch own inventory. Inventory is shared between offense and defense and depends on earlier failed challenges. These selected-state comparisons do not identify the causal value of preserving a challenge. Interactions and within-inventory adjusted results are in the diagnostic table.

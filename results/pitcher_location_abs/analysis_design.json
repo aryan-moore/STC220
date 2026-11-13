@@ -1,0 +1,34 @@
+{
+  "created": "2026-11-13; saved before new outcome contrasts",
+  "purpose": "Feasibility and exploratory association, no reserved evaluation or proposal commitment",
+  "sample": "603 training/1339 exploration only; regulation delivered non-pitchouts with valid midplate x,z, ABS bounds. Include HBP, swings and called pitches; never select on take/challenge outcome.",
+  "geometry": "Validated rounded 17in rectangle expanded by 1.45in radius; signed distance positive outside. Main band2in; all1/3in and radius endpoints reported, inherited from earlier geometric sensitivity grid, not selected by effects.",
+  "primary": "Exploration within-pitcher zero versus one batting-inventory association in P(0<signed distance<=2in)",
+  "secondary": [
+    "abs(distance)<=2in",
+    "horizontal/vertical/corner outside2 shares",
+    "absolute horizontal inches",
+    "normalized height",
+    "signed distance",
+    "far-outside>6in and deep-inside<-3in specificity diagnostics"
+  ],
+  "controls": "Exact count, inning, pitch type, stand, outs, base occupancy, score clipped -5..5 categories, month, batting team, fielding inventory, starter proxy, pitcher-game cumulative delivered count and square, ABS zone height",
+  "models": [
+    "Raw",
+    "pitcher FE+context",
+    "pitcher-game FE+context",
+    "pitcher-game FE on context-support sample"
+  ],
+  "support": "0vs1 exact inning*count*pitch-family*stand*score-bin(trailing>=3/within2/ahead>=3)*starter cells: >=10 pitches and >=5 games per state. Same pitcher-game>=5 pitches per state for strongest restriction. All thresholds fixed.",
+  "uncertainty": "Two-way game/pitcher CR1 covariance. Report game-only and pitcher-only SE alongside two-way; no p-value-driven model selection. Conditional linear associations, no intent or causal claim.",
+  "event": "Batting-team failed challenges1to0 vs failed2to1 controls; exclude anchor; same pitcher and half throughout balanced +/-10 or +/-5 delivered-pitch slots; no other challenge in window. Match with replacement exact phase, two-strike flag, >=2balls flag, score-bin, starter; nearest inning, abs inning gap<=1; deterministic ID tie-break. Report all counts and both windows.",
+  "event_checks": [
+    "Five-pitch binned pretrend for10-window",
+    "Successful batter challenge with one left as alternative control",
+    "Fielding-role inventory exhaustion onset separately tabulated; not pooled into immediate batting event"
+  ],
+  "event_uncertainty": "Event-weighted matched differences; aggregate all reuse contributions by game and pitcher before two-way sandwich. No independent treatment/control reuse assumption.",
+  "practical_yardstick": "1 percentage point outside2 = one extra pitch just outside per100 delivered pitches; planning convention, not externally proven run value",
+  "negative_controls": "Far-outside/deep-inside location shares are specificity diagnostics, not valid causal placebos. First-loss and successful-review event controls test generic review/late-game explanations, not randomization.",
+  "final": "No reserved-game evaluation, final protocol freeze or proposal written by this script."
+}

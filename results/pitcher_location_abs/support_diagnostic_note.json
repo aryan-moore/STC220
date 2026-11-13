@@ -1,0 +1,6 @@
+{
+  "reason": "Planned joint iterative context/pitcher-game support collapses to zero. Show context-only FE fit as a labeled extrapolation diagnostic, not a replacement winning specification.",
+  "strict_sample_pitches": 0,
+  "context_only_pitches": 90369,
+  "selection_based_on_outcomes": false
+}

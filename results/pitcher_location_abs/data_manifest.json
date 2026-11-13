@@ -1,0 +1,11 @@
+{
+  "source_size": 4124635136,
+  "split_sha256": "7f746f81b561b01f72cc0376e262485612f592390aa0ce7a7d72ef8d82d378a9",
+  "permitted_games": 1942,
+  "reserved_records_accessed": false,
+  "raw_rows": 573061,
+  "location_rows": 564412,
+  "validated_cache_keys_matched": 273270,
+  "location_sha256": "9bf00d2be03d14b5e433d628d7e3037e26237d660032a5e2cf87ce742600c0db",
+  "events_sha256": "bab4ba9aadff5157782fa68d8e91a31ee8b6337cd69ff35bb92321ba3ee81022"
+}

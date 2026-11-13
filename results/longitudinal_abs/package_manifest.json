@@ -1,0 +1,22 @@
+{
+  "reserved_records_accessed": false,
+  "final_evaluation_executed": false,
+  "code_hashes": {
+    "analysis/longitudinal/analyze.py": "77e83584d522be187fae2ca8056753c232e78ab772e502aae05ab3a13eb91df2",
+    "analysis/longitudinal/prepare.py": "204c7a0a068e32d42020896e8bf27b5857290b9ac4b67cd5a3c53a09ae14d1fb",
+    "analysis/longitudinal/report.py": "b67f0e1de89fc6817df6f3cea6b771cd8477eb3a0eb2646b387958e1a6f3a867",
+    "analysis/longitudinal/test_longitudinal.py": "f9b833c44368006ea6a7709544f5a7dfc7272c9e0078b55be7983f5f3c1feb65",
+    "analysis/longitudinal/verify.py": "f549f14ac01a8bc883424cfb9379cbcaebab29cf62271d38a2bb8b31efe02cf0"
+  },
+  "report_hashes": {
+    "literature_audit.md": "8eabd0ae46f5683910dc32d9591af1ca6e1d0183e32d5da6120fe06c8d08559d",
+    "README.md": "1adf8641e6e4728bf7efcc73a9acb1e8f2880b970da20541564e36f6c710d90c",
+    "metrics_and_methods.md": "c5a90a1b5ad9002e4f33027fa1f184d08099a5b50faf45c16526f927334e4bbd",
+    "feasibility_report.md": "7b4dfb2e9e19e34cb7f1da3f20e786fb07bba9e169c0f50ccb449a7e15ab5a9b"
+  },
+  "figures": [
+    "01_frequency_and_value_capture.png",
+    "02_value_targeting_and_composition.png",
+    "03_within_player_changes.png"
+  ]
+}

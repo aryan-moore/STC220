@@ -3,7 +3,7 @@ import numpy as np
 import pandas as pd
 from scipy import sparse
 from scipy.optimize import minimize, minimize_scalar
-from scipy.special import betaln,expit,logit
+from scipy.special import betaln,expit,logit,digamma
 from scipy.stats import beta as beta_distribution
 from trajectory_models import Spline,RidgeLogit
 
@@ -31,16 +31,38 @@ def beta_binomial(k,n):
     if not len(n):return dict(mu=.5,kappa=1e6,alpha=5e5,beta=5e5,identified=False,at_upper_bound=True,players=0,events=0,attempts=0)
     assert ((k>=0)&(k<=n)).all()
     mu=np.clip(k.sum()/n.sum(),.001,.999)
+    # Integer-count rising-factorial form avoids subtracting nearly identical
+    # log-beta values when concentration approaches the binomial limit.
+    assert np.allclose(k,np.round(k)) and np.allclose(n,np.round(n))
+    ki=np.round(k).astype(int);ni=np.round(n).astype(int);fi=ni-ki
+    jj=np.arange(int(ni.max()),dtype=float)
     def objective(v):
         m=expit(v[0]);c=np.exp(v[1]);a,b=m*c,(1-m)*c
-        return -float(np.sum(betaln(k+a,n-k+b)-betaln(a,b)))
-    fits=[minimize(objective,[logit(mu),np.log(c)],method='L-BFGS-B',bounds=[(-7,7),(np.log(.1),np.log(1e6))],options=dict(maxiter=500,ftol=1e-10)) for c in [2,20,200,1e5]]
-    fit=min(fits,key=lambda a:a.fun);m=float(expit(fit.x[0]));c=float(np.exp(fit.x[1]))
+        ha=np.r_[0,np.cumsum(np.log1p(jj/a))]
+        hb=np.r_[0,np.cumsum(np.log1p(jj/b))]
+        hc=np.r_[0,np.cumsum(np.log1p(jj/c))]
+        return -float(np.sum(k*np.log(m)+(n-k)*np.log1p(-m)+ha[ki]+hb[fi]-hc[ni]))
+    def gradient(v):
+        m=expit(v[0]);c=np.exp(v[1]);a,b=m*c,(1-m)*c
+        da=np.r_[0,np.cumsum(jj/(a+jj))]
+        db=np.r_[0,np.cumsum(jj/(b+jj))]
+        dc=np.r_[0,np.cumsum(jj/(c+jj))]
+        return -np.array([np.sum(k-n*m-(1-m)*da[ki]+m*db[fi]),np.sum(-da[ki]-db[fi]+dc[ni])])
+    bounds=[(-7,7),(np.log(.1),np.log(1e6))]
+    fits=[minimize(objective,[logit(mu),np.log(c)],jac=gradient,method='L-BFGS-B',bounds=bounds,options=dict(maxiter=1000,ftol=1e-11,gtol=1e-6)) for c in [2,20,200,1e5]]
+    fit=min(fits,key=lambda a:a.fun)
+    if not fit.success:
+        # Same likelihood and bounds; do not drop a role because near-binomial
+        # concentrations make finite-difference quasi-Newton optimization flat.
+        other=minimize(objective,fit.x,method='Powell',bounds=bounds,options=dict(maxiter=1000,ftol=1e-11,xtol=1e-7))
+        if other.success and other.fun<=fit.fun+1e-6:fit=other
+    m=float(expit(fit.x[0]));c=float(np.exp(fit.x[1]))
     identified=bool(np.max(n)>1 and len(n)>=5)
     return dict(mu=m,kappa=c,alpha=m*c,beta=(1-m)*c,identified=identified,
         at_upper_bound=bool(c>9e5),players=len(n),events=int(k.sum()),attempts=int(n.sum()),
         latent_sd=float(np.sqrt(m*(1-m)/(c+1))),intraclass_correlation=float(1/(c+1)),
-        objective=float(fit.fun),optimization_success=bool(fit.success))
+        objective=float(fit.fun),optimization_success=bool(fit.success),
+        near_binomial_limit=bool(c>=1e4),concentration_caveat='Large concentration estimates are weakly identified; posterior intervals condition on fitted hyperparameters.')
 
 
 def posterior(k,n,prior):
@@ -70,9 +92,16 @@ def paired_gain(f,y,p0,p1,seed=2202026,draws=2000):
     grouped=pd.DataFrame(dict(game=f.game_pk.to_numpy(),n=1,delta=d,brier=br)).groupby('game').sum()
     rng=np.random.default_rng(seed);boot=rng.multinomial(len(grouped),np.full(len(grouped),1/len(grouped)),size=draws)
     q=np.quantile((boot@grouped.delta.to_numpy())/(boot@grouped.n.to_numpy()),[.025,.975])
-    return dict(n=len(f),games=f.game_pk.nunique(),events=int(y.sum()),baseline_logloss=float(logloss(y,p0).mean()),
+    result=dict(n=len(f),games=f.game_pk.nunique(),events=int(y.sum()),baseline_logloss=float(logloss(y,p0).mean()),
         augmented_logloss=float(logloss(y,p1).mean()),gain=float(d.mean()),ci_low=float(q[0]),ci_high=float(q[1]),
         baseline_brier=float(np.mean(np.square(y-p0))),augmented_brier=float(np.mean(np.square(y-p1))),brier_gain=float(br.mean()))
+    person=next((field for field in ['player_id','challenging_player_id','person_id','actor_id'] if field in f),None)
+    if person is not None:
+        influence=(d-d.mean())/len(d)
+        covariance,clusters=two_way_meat(influence,f.game_pk,f[person])
+        se=float(np.sqrt(covariance[0,0])) if covariance[0,0]>=0 else np.nan
+        result.update(two_way_se=se,two_way_ci_low=float(d.mean()-1.96*se),two_way_ci_high=float(d.mean()+1.96*se),player_clusters=clusters['actor_clusters'])
+    return result
 
 
 class Context:

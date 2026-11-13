@@ -1,0 +1,7 @@
+split,bat_inventory,pitches,games,pitchers
+exploration,0.0,27702,544,532
+exploration,1.0,103048,1178,730
+exploration,2.0,258603,1339,769
+training,0.0,12720,242,382
+training,1.0,47105,521,628
+training,2.0,115234,603,673

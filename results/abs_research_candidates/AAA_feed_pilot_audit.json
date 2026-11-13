@@ -1,0 +1,34 @@
+{
+  "game_pk": 781501,
+  "official_date": "2025-06-01",
+  "away": "Memphis Redbirds",
+  "home": "Durham Bulls",
+  "plate_appearances": 84,
+  "pitches": 352,
+  "play_level_review_objects": 2,
+  "event_level_review_objects": 7,
+  "review_fields": [
+    "challengeTeamId",
+    "inProgress",
+    "isOverturned",
+    "reviewType"
+  ],
+  "pitch_coordinate_fields": [
+    "aX",
+    "aY",
+    "aZ",
+    "pX",
+    "pZ",
+    "pfxX",
+    "pfxZ",
+    "vX0",
+    "vY0",
+    "vZ0",
+    "x",
+    "x0",
+    "y",
+    "y0",
+    "z0"
+  ],
+  "coverage": "One 2025 AAA game pilot. Review objects are not yet a deduplicated season ABS event archive; no challenger individual ID in reviewDetails. Complete season opportunity coverage unverified."
+}

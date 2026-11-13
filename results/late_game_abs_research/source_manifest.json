@@ -1,0 +1,42 @@
+{
+  "inspected_on": "2026-11-12",
+  "local_database": "Data/MLB.sqlite: read-only explicit1942-game whitelist",
+  "original_split_sha256": "7f746f81b561b01f72cc0376e262485612f592390aa0ce7a7d72ef8d82d378a9",
+  "earlier_inputs": {
+    "mlb_opportunities.pkl.gz": "cd75fcd0aec5eaee659410c09a0db45428ced6a263cecb51066070cceb573cf4",
+    "selected_branch_opportunity_associations.csv": "d436c8aed483c07e85347af1f562c583af856e4c92644d7404579ca1a47896a2",
+    "selected_branch_bounded_associations.csv": "ab7db0f3c93f154c5d10fefbbcb3aa5fc1f9a539360f94ccf32d72f0c1764e0f"
+  },
+  "web_sources": [
+    {
+      "url": "https://baseballsavant.mlb.com/csv-docs",
+      "use": "2026 coordinates/bounds definitions"
+    },
+    {
+      "url": "https://baseballsavant.mlb.com/abs-metrics-documentation",
+      "use": "Legal eligibility versus reasonable pitches"
+    },
+    {
+      "url": "https://img.mlbstatic.com/opprops-images/image/upload/opprops/jgdgj1bak2bgiskwpdnm.pdf",
+      "use": "Official2026 ABS geometry and inventory announcement"
+    },
+    {
+      "url": "https://mktg.mlbstatic.com/mlb/official-information/2026-official-baseball-rules.pdf",
+      "use": "Rule3.01 circumference, PDFpage16"
+    },
+    {
+      "url": "https://www.mlb.com/news/ball-strike-challenge-system-2026",
+      "use": "Tracking-error context only; no calibration sample"
+    },
+    {
+      "url": "https://arxiv.org/html/2609.25525v1",
+      "use": "Opportunity/geometry/inventory methods"
+    },
+    {
+      "url": "https://arxiv.org/html/2610.39452v1",
+      "use": "Full methods Sections2,3.3-3.4,4.2,5.2,AppendixA.2; dynamic opportunity cost already studied"
+    }
+  ],
+  "web_access": "Read through browser research tools; no external2026 game/player records or numerical paper results imported. URLs are live citations, not archived snapshots.",
+  "unavailable": "Authoritative per-pitch position-player status, outages, private confidence, coaching and counterfactual strategic value."
+}

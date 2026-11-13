@@ -1,0 +1,6 @@
+{
+  "status": "Additional numerical/model check after fixed-effects diagnostics",
+  "motivation": "Working fixed-effects linear probability fits produce out-of-range individual fitted values, particularly when geometry nearly fixes overturn. Preserve those linear partial-association results and add a bounded probability check before interpreting standardized levels.",
+  "bounded_H3": "Original training games fit one ridge-logistic conditional overturn model per role, same geometry/context controls, exact inning indicators, all training receiver-actor intercepts penalized at50 and standard slopes at10. No penalty grid or result-based selection. Standardize on the same pooled exploration challenge covariates/actors; report all9 innings and early-late weighted contrast, with approximate two-way training-fit/target influence and fixed-fit caveats.",
+  "H4_precision": "100 whole-training-game resamples refit role beta-binomial hyperparameters. Report latent-SD variability and near-binomial fit fraction as a finite diagnostic, not a boundary-test p-value or definitive ability interval. AAA game-cluster uncertainty remains unavailable."
+}

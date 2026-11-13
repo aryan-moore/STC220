@@ -1,0 +1,5 @@
+role,geometric_call,training_n,evaluation_n,evaluation_attempts,LPM_outside_0_1,caveat
+Batter,estimated_wrong,1918,2894,652,546,"Working measured geometry, conditional support and selection; no causal perception claim"
+Batter,estimated_correct,21976,32675,730,12384,"Working measured geometry, conditional support and selection; no causal perception claim"
+Defense,estimated_wrong,1616,2385,931,115,"Working measured geometry, conditional support and selection; no causal perception claim"
+Defense,estimated_correct,54411,79138,651,33467,"Working measured geometry, conditional support and selection; no causal perception claim"

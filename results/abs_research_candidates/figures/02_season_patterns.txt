@@ -1,0 +1,1 @@
+Exploration games only (1339); 2605 batter and 3103 fielding challenges. March pooled with April. Raw bars cluster by game. Adjusted levels are LPM standardized working-model points; two-way game/person uncertainty applies to contrasts in time_adjusted_associations.csv, not to these unbanded levels. Geometry, context, and actor effects do not identify perceptual learning.

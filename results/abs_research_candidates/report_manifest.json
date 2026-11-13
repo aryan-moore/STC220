@@ -1,0 +1,40 @@
+{
+  "status": "completed",
+  "reserved_records_accessed": false,
+  "code_sha256": "aa8fabdf1be0bb552772559f8836643551433a840661f9eafaee19acd0bc04f2",
+  "reports": {
+    "feasibility_report.md": "c9c164f364a17144eb40c0578548b58bed57bf841ede0f1829d681582f465037",
+    "preliminary_results.md": "5bda4c10c7ba410b83e448910f34942583a98f6802701875d3ec07ce82a1818c",
+    "literature_review.md": "a1305a2c89d86d661343690a1a9a08e0d12155c3911f9faeb4857c3d8921fe5d",
+    "project_comparison.md": "f3161316c6185b81eefaa31aa1ab8344ed372e497af6a232c8c98282f9d8a285",
+    "recommended_project.md": "1605f6a351883cbfa405100ecf2c8a48a816e2e3e8bd958aaf772598a929d60c"
+  },
+  "source_code_hashes": {
+    "analysis/abs_candidates_methods.py": "6b67db0ef3e2cb1cedefd1f304a7e6e07a3a33228734ed0837fc224082183529",
+    "analysis/analyze_abs_candidates.py": "e6397586ba14528f2479306d303cc2ca050f3ad4599cd1acc6f32eda545bab01",
+    "analysis/bounded_abs_candidates.py": "25b289a468c5a7ea8a5efe1875379bff2aca3e493c992eb66182c1be8c742ad0",
+    "analysis/fetch_abs_candidates_sources.py": "a63d92a08586c368980c95abcf68eaf97685f5b973aed8214fdb9878963cf6b3",
+    "analysis/followup_abs_candidates.py": "d5c62c5e1fba694d81fb13155f5af5fcc64c3e0ab8142353c830f5e22e39a9d4",
+    "analysis/prepare_abs_candidates.py": "79d0e8bb22dd92ed8d76874d4bc23d84f8edbe01c56ef9dcb46dd1ef0f9df2eb",
+    "analysis/report_abs_candidates.py": "aa8fabdf1be0bb552772559f8836643551433a840661f9eafaee19acd0bc04f2",
+    "analysis/support_abs_candidates.py": "68460479867e1535bad2725e099bb1a6e451aadd9b4cb8febab78c83b1c77e72",
+    "analysis/test_abs_candidates.py": "ce4c0a59e8ca983183f193c6fe7c86bf052a9433fd8ebfabbce0d2e3ed827414",
+    "analysis/validate_heterogeneity_abs_candidates.py": "775c88dbacc7e3ffdb3cf8545fe9c5665795f17d62b32e7c154628ee1e23d290",
+    "analysis/verify_abs_candidates.py": "321b910bf3525cdb048e74d861e72bc12d781b671cf11dc70f68bca06607b1d2"
+  },
+  "design_hashes": {
+    "analysis_design.json": "1c488c9b26e33b832df61e25b90673c65ec318aa9f454acbaf501c3e8ca79c0a",
+    "followup_design.json": "14dfd2c558c3b28826f5bb881f10233ab1fb0d3c96fd7f4ca697185381af062b",
+    "heterogeneity_validation_design.json": "46ecc36f0f526dc71daec19c520fce478940770fa9753117f138f51e2370f547",
+    "opportunity_probability_check_design.json": "e6e1532bfc3a4d0f91a600bc2fabf32a1c313b0d4e4747fe4fe6b1af9c2ca03e",
+    "probability_check_design.json": "fbfdd390d92c1f0d6d8748889b939b0b85318d3dba89b61e15a92d55b61507a5"
+  },
+  "figures": [
+    "01_cross_league_transfer.png",
+    "02_season_patterns.png",
+    "03_inning_success.png",
+    "04_player_repeatability.png",
+    "05_player_sample_sizes.png",
+    "06_opportunity_selection.png"
+  ]
+}

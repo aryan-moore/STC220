@@ -1,0 +1,25 @@
+{
+  "code_hashes": {
+    "analysis/pitcher_location/test_methods.py": "76c55665928bfd36c88e91a2615fdb5ee4a42bc3d0ad110c2ba4061db4917213",
+    "analysis/pitcher_location/methods.py": "05fe9be15af2fadee4582c7f500205d99aec1c35a80c63ca62d1293b41b1804e",
+    "analysis/pitcher_location/verify.py": "03cf26d168314d5860d9bb8b82e5f019425e032e2fcd409052c5097545da812d",
+    "analysis/pitcher_location/report.py": "d8af9d3f2c0acb1e4759dae443f6945f1dbaec5e030fe651def03f9a5f74d04a",
+    "analysis/pitcher_location/prepare.py": "ea2399c05418a60e6f7c055e26082df792caed8df89541dc04e42a84c2049680",
+    "analysis/pitcher_location/analyze.py": "24b0eb7bfef347a19cb4e006ac71210b5182c5c4262f5cdb44cd052d3fb393a5"
+  },
+  "reports": {
+    "README.md": "382192b3eefc19e2134a8abd01ff4f3a0dbbd6757454f9d22c45cf4095d82cd8",
+    "feasibility_report.md": "955e2bfb45a43b3f0a7bd1e86f54893b343d7db66d038cf369234c097b8855d7",
+    "literature_originality_audit.md": "59c568d12f877d2d109c43cb2d3d24993c5dfea49385d3b91b6be01c6e7d9c96",
+    "methods_and_quality.md": "956e808793cc951ed6aeb03c51512eeda7368b879292761ebc014ef1dfe1db1c",
+    "preliminary_results.md": "9cbb0df6510890a55a69110a5aa8d3938df60ea8842fca5a4fd59f6ebeb7ea80"
+  },
+  "figures": [
+    "01_location_heatmaps.png",
+    "02_adjusted_associations.png",
+    "03_exhaustion_event_study.png",
+    "04_composition_and_support.png"
+  ],
+  "reserved_records_accessed": false,
+  "final_evaluation_executed": false
+}

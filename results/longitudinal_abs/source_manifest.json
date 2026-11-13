@@ -1,0 +1,30 @@
+{
+  "access_date": "2026-11-12",
+  "reserved_records_accessed": false,
+  "prior_results_modified": false,
+  "final_evaluation_executed": false,
+  "local_inputs": {
+    "database": "Data/MLB.sqlite, read-only explicit permitted IDs",
+    "opportunities": "results/late_game_abs_research/validated_opportunities.pkl.gz",
+    "history": "results/abs_research_candidates/mlb_opportunities.pkl.gz"
+  },
+  "papers": [
+    {
+      "url": "https://www.alphaxiv.org/abs/2610.baseball-abs-challenge.pdf",
+      "author": "Poshak Pathak",
+      "inspected": "Full PDF methods; Sections8-10, Table8 and Figure6. Section9 directly addresses within-season learning. Text accessible; PDF screenshots returned cache-miss.",
+      "access": "Viewer returned Loading PDF; direct.pdf link succeeded. Earlier AI overview is not treated as primary evidence."
+    },
+    {
+      "url": "https://arxiv.org/html/2610.39452v1",
+      "authors": "Pipping-Gamon, Sissman, Dodson, Wyner",
+      "inspected": "Full HTML methods, dynamic policy, temporal evaluation, limitations and AppendixA; no same monthly within-player endpoint."
+    }
+  ],
+  "other_sources": [
+    "https://arxiv.org/html/2609.25525v1",
+    "https://baseballsavant.mlb.com/abs-metrics-documentation",
+    "https://calledthird.com/metrics/"
+  ],
+  "restriction": "Literature claims may describe whole-season research, but none of its protected games or numerical estimates was imported into our models. The current dataset is solely original603/1339."
+}

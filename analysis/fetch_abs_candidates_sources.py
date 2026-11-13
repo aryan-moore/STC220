@@ -14,8 +14,23 @@ OUT=ROOT/'results/abs_research_candidates/sources'
 
 def validate(url,kind):
     host=urlparse(url).netloc
-    assert host in ['baseballsavant.mlb.com','api.github.com','raw.githubusercontent.com']
+    assert host in ['baseballsavant.mlb.com','api.github.com','raw.githubusercontent.com','statsapi.mlb.com']
     if kind=='data':
+        if host=='statsapi.mlb.com':
+            parsed=urlparse(url);query=parse_qs(parsed.query)
+            if parsed.path=='/api/v1/schedule':
+                assert query.get('sportId')==['11'] and query.get('date',[''])[0].startswith('2025-')
+                return
+            match=re.fullmatch(r'/api/v1\.1/game/(\d+)/feed/live',parsed.path)
+            assert match
+            schedule=json.loads((OUT/'aaa2025_schedule_pilot.json').read_text())
+            permitted={int(g['gamePk']) for day in schedule['dates'] if day['date'].startswith('2025-') for g in day['games']}
+            assert int(match.group(1)) in permitted
+            import csv
+            with (ROOT/'results/exploratory_directions/game_split.csv').open() as stream:
+                protected={int(r['game_pk']) for r in csv.DictReader(stream) if r['split']=='reserved_confirmation'}
+            assert int(match.group(1)) not in protected
+            return
         assert host=='baseballsavant.mlb.com'
         query=parse_qs(urlparse(url).query)
         years=query.get('year',[])+query.get('season[]',[])+query.get('season',[])

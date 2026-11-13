@@ -1,0 +1,14 @@
+{
+  "reserved_records_accessed": false,
+  "final_evaluation_executed": false,
+  "primary_outcome": "outside2",
+  "primary_contrast": "zero_vs_one",
+  "exploration_games": 1339,
+  "exploration_pitches": 389353,
+  "code_hashes": {
+    "analysis/pitcher_location/test_methods.py": "76c55665928bfd36c88e91a2615fdb5ee4a42bc3d0ad110c2ba4061db4917213",
+    "analysis/pitcher_location/methods.py": "05fe9be15af2fadee4582c7f500205d99aec1c35a80c63ca62d1293b41b1804e",
+    "analysis/pitcher_location/prepare.py": "ea2399c05418a60e6f7c055e26082df792caed8df89541dc04e42a84c2049680",
+    "analysis/pitcher_location/analyze.py": "24b0eb7bfef347a19cb4e006ac71210b5182c5c4262f5cdb44cd052d3fb393a5"
+  }
+}

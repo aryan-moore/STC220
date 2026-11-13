@@ -1,0 +1,3 @@
+role,players,players_both_endpoints,players_all6months,endpoint_opportunity_share,endpoint_challenges_both,median_monthly_opportunities,median_monthly_attempts,zero_attempt_player_months,player_months,observed_player_months,absent_player_months,zero_attempt_observed_months,median_opportunities_observed_months,median_attempts_observed_months
+Batter,645,335,258,0.8093279948057569,565,10.0,0.0,2690,3870,2742,1128,1562,18.0,0.0
+Defense,110,54,40,0.7746144721233689,597,157.0,2.0,241,660,465,195,46,250.0,4.0

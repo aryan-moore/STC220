@@ -1,0 +1,3 @@
+role,variance,sd,players,boundary_zero,caveat
+Batter,0.0,0.0,285,True,"One-step score normal approximation; small samples, selection and fitted-context shrinkage limit latent-skill interpretation"
+Catcher,0.0,0.0,80,True,"One-step score normal approximation; small samples, selection and fitted-context shrinkage limit latent-skill interpretation"

@@ -68,5 +68,55 @@
     "final_url": "https://raw.githubusercontent.com/yasumorishima/kaggle-datasets/main/abs-challenges-carryover/abs-challenges-carryover.py",
     "bytes": 35615,
     "sha256": "8a04cba7350b7bae5573bb366915e13d9241d1c57db407b961c98ef726b39060"
+  },
+  "existing_analysis_directory.json": {
+    "url": "https://api.github.com/repos/yasumorishima/kaggle-datasets/contents/abs-challenges-dataset/analysis",
+    "kind": "metadata",
+    "requested_season": null,
+    "requested_level": null,
+    "status": 200,
+    "final_url": "https://api.github.com/repos/yasumorishima/kaggle-datasets/contents/abs-challenges-dataset/analysis",
+    "bytes": 14416,
+    "sha256": "36acc3562b3d8f1960e6ce2c6844b3b4407a99bc1a8f131e143e69bbe4cee6b1"
+  },
+  "existing_analysis_readme.md": {
+    "url": "https://raw.githubusercontent.com/yasumorishima/kaggle-datasets/main/abs-challenges-dataset/analysis/README.md",
+    "kind": "metadata",
+    "requested_season": null,
+    "requested_level": null,
+    "status": 200,
+    "final_url": "https://raw.githubusercontent.com/yasumorishima/kaggle-datasets/main/abs-challenges-dataset/analysis/README.md",
+    "bytes": 3074,
+    "sha256": "85963419e8f4023d1dcce8210766da6f8bd92309bf9e8318ba8629084cb9081f"
+  },
+  "existing_role_composition_methods.py": {
+    "url": "https://raw.githubusercontent.com/yasumorishima/kaggle-datasets/main/abs-challenges-dataset/analysis/abs_fix.py",
+    "kind": "metadata",
+    "requested_season": null,
+    "requested_level": null,
+    "status": 200,
+    "final_url": "https://raw.githubusercontent.com/yasumorishima/kaggle-datasets/main/abs-challenges-dataset/analysis/abs_fix.py",
+    "bytes": 3957,
+    "sha256": "290e8dfa823a4d8192c4197f33076fe57d0fd91ec06fa919ea05ec5aed2b7bb1"
+  },
+  "aaa2025_schedule_pilot.json": {
+    "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=11&date=2025-06-01",
+    "kind": "data",
+    "requested_season": 2025,
+    "requested_level": "aaa",
+    "status": 200,
+    "final_url": "https://statsapi.mlb.com/api/v1/schedule?sportId=11&date=2025-06-01",
+    "bytes": 19930,
+    "sha256": "12631b335d56f29e91cc09809d26b14f2d94d07ab465ed878ada92551e139eb9"
+  },
+  "aaa2025_game781501_pilot.json": {
+    "url": "https://statsapi.mlb.com/api/v1.1/game/781501/feed/live",
+    "kind": "data",
+    "requested_season": 2025,
+    "requested_level": "aaa",
+    "status": 200,
+    "final_url": "https://statsapi.mlb.com/api/v1.1/game/781501/feed/live",
+    "bytes": 911380,
+    "sha256": "de422b38d057bd09b8962d373cc871f6bf07b9d67caec5fed65c7a4a10794174"
   }
 }

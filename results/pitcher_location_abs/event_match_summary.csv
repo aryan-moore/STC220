@@ -1,0 +1,5 @@
+k,control,eligible_exhaustion,eligible_control,pairs,unique_controls,max_control_reuse
+5,first_loss,109,300,104,44,7
+5,success_one,109,116,92,32,7
+10,first_loss,12,46,10,7,3
+10,success_one,12,20,7,6,2

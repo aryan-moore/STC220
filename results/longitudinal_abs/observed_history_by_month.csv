@@ -1,0 +1,13 @@
+role,month,median_prior_observed_opportunities,median_prior_observed_requests
+Batter,4,21.0,1.0
+Batter,5,64.0,2.0
+Batter,6,99.0,3.0
+Batter,7,137.0,5.0
+Batter,8,162.0,6.0
+Batter,9,196.0,6.0
+Defense,4,278.0,5.0
+Defense,5,801.0,16.0
+Defense,6,1252.0,26.0
+Defense,7,1582.0,33.0
+Defense,8,1991.0,44.0
+Defense,9,2486.0,57.0

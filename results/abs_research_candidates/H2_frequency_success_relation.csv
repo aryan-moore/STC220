@@ -1,0 +1,3 @@
+role,months,frequency_success_correlation,interpretation
+Batter,6,0.8819797017348732,"Descriptive six-month relationship; shared players/composition, not a perceptual learning test"
+Defense,6,0.49380942834913566,"Descriptive six-month relationship; shared players/composition, not a perceptual learning test"

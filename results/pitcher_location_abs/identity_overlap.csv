@@ -1,0 +1,7 @@
+identifier,comparison,identities,both_states,at_least5_each,at_least10_each,zero_pitches_in_shared,other_pitches_in_shared
+game_pk,0vs1,1339,541,512,464,27537,45493
+game_pk,0vs2,1339,544,524,497,27702,88444
+pitcher,0vs1,831,496,484,464,26644,82119
+pitcher,0vs2,831,501,489,467,26648,175388
+pitcher_game,0vs1,11195,474,326,188,8285,8087
+pitcher_game,0vs2,11195,191,161,141,4825,6163

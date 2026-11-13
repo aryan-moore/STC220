@@ -1,0 +1,30 @@
+{
+  "status": "generated",
+  "reserved_records_accessed": false,
+  "final_evaluation_executed": false,
+  "code_hashes": {
+    "analysis/late_game/late_game_analyze.py": "11de1a9345f70035c867c1b379b150a0d324ec3dad8e85dcb166c68a9f2da7a0",
+    "analysis/late_game/late_game_prepare.py": "0dab19cef5217b7ce3c477ad5940f923593b0abb98bef834a24cd53911b951ae",
+    "analysis/late_game/late_game_report.py": "4ebdf60ffca0f7b42fdd788b3eb5321a2aa9f7afdff05d9ceb0496beafd982b1",
+    "analysis/late_game/late_game_verify.py": "8ee64b88c489a170359917a82e894eb96a58c7a7d48cbb497a7096ddeb50d356",
+    "analysis/late_game/test_late_game.py": "7c6d03d1f4abbf9fbaeb014caa78c950a8252a198ea10b1385ead2913d89f283"
+  },
+  "reports": {
+    "README.md": "4a475b3dd63bffd1aa11b0d13bc351651e6e77849324ac5480cfa0f31e7b5066",
+    "frozen_protocol_draft.md": "c2c8c87b00da8642fa7e47512e44363f545488db2cf97a535303ca6fc7c69f2a",
+    "literature_and_framing.md": "b0e59181b62123094f16f4001af16c4fb8ada615ef951596eebed8456b398005",
+    "research_proposal.md": "b8e5c7672b5dcc7a2c2dfbccf22ec4ef23d1f27470bfb7b3ffdd5aa6f8d065ae",
+    "submission_assessment.md": "e17c451131139ff292b3058e64f1791f15b74fd38d45cd0a8493a5eb7ffa556e",
+    "test_set_ownership_decision.md": "1a8a11077f99c8d071cd06c92748bb6999957725c3699fdab132b956c0e45e16",
+    "validated_preliminary_analysis.md": "8ec8a1b04be85fbf7b81360b4c72cc68ff7d667c2973b87602b4c99f1dd9e331"
+  },
+  "numerical_transforms_sha256": "e5777761edcb8678b7be544bcf585ecb9256482e1a67d9562ada1a1459b08544",
+  "figures": [
+    "01_rates_by_inning.png",
+    "02_early_late_selection.png",
+    "03_raw_adjusted_contrasts.png",
+    "04_inventory_patterns.png",
+    "05_geometry_stress_checks.png",
+    "06_support_and_influence.png"
+  ]
+}

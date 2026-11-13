@@ -1,0 +1,9 @@
+hypothesis,role,outcome,n,omitted,LPM_fitted_outside_0_1,specification
+H2,Batter,attempt,58620,Intercept,21432,
+H2,Batter,success,2605,Intercept|speed_missing|geometry_missing,1089,
+H3,Batter,,2605,Intercept|speed_missing,110,context_player_FE
+H3,Batter,,2605,Intercept|speed_missing|geometry_missing,1089,geometry_context_player_FE
+H2,Defense,attempt,130100,Intercept|margin_spline_4,55668,
+H2,Defense,success,3103,Intercept|speed_missing|geometry_missing,1289,
+H3,Defense,,3103,Intercept|speed_missing,14,context_player_FE
+H3,Defense,,3103,Intercept|speed_missing|geometry_missing,1284,geometry_context_player_FE

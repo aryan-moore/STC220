@@ -1,0 +1,25 @@
+role,AAA_2025_observed,month,opportunities,challenges,attempt_rate,overturn_rate,actors,interpretation
+Batter,False,4,6578,284,0.04317421708726057,0.46830985915492956,204,No observed AAA2025 record does not mean no prior ABS experience
+Batter,False,5,5539,233,0.04206535475717638,0.48068669527896996,206,No observed AAA2025 record does not mean no prior ABS experience
+Batter,False,6,4789,219,0.0457297974524953,0.547945205479452,204,No observed AAA2025 record does not mean no prior ABS experience
+Batter,False,7,4678,213,0.04553227875160325,0.5305164319248826,193,No observed AAA2025 record does not mean no prior ABS experience
+Batter,False,8,5242,247,0.04711942006867608,0.5263157894736842,205,No observed AAA2025 record does not mean no prior ABS experience
+Batter,False,9,4631,182,0.039300367091340965,0.510989010989011,217,No observed AAA2025 record does not mean no prior ABS experience
+Batter,True,4,4981,212,0.0425617345914475,0.4528301886792453,242,No observed AAA2025 record does not mean no prior ABS experience
+Batter,True,5,4595,205,0.04461371055495103,0.47804878048780486,265,No observed AAA2025 record does not mean no prior ABS experience
+Batter,True,6,4753,215,0.04523458868083316,0.49767441860465117,268,No observed AAA2025 record does not mean no prior ABS experience
+Batter,True,7,3956,185,0.0467644084934277,0.4864864864864865,246,No observed AAA2025 record does not mean no prior ABS experience
+Batter,True,8,4908,218,0.044417277913610435,0.5045871559633027,256,No observed AAA2025 record does not mean no prior ABS experience
+Batter,True,9,3970,192,0.04836272040302267,0.484375,241,No observed AAA2025 record does not mean no prior ABS experience
+Defense,False,4,13401,288,0.021490933512424447,0.6111111111111112,31,No observed AAA2025 record does not mean no prior ABS experience
+Defense,False,5,10184,233,0.022879025923016497,0.5836909871244635,31,No observed AAA2025 record does not mean no prior ABS experience
+Defense,False,6,8219,214,0.026037230806667477,0.5934579439252337,27,No observed AAA2025 record does not mean no prior ABS experience
+Defense,False,7,7809,199,0.02548341657062364,0.592964824120603,27,No observed AAA2025 record does not mean no prior ABS experience
+Defense,False,8,8638,187,0.021648529752257468,0.5935828877005348,25,No observed AAA2025 record does not mean no prior ABS experience
+Defense,False,9,9242,249,0.02694222029863666,0.6024096385542169,29,No observed AAA2025 record does not mean no prior ABS experience
+Defense,True,4,12360,253,0.02046925566343042,0.5533596837944664,42,No observed AAA2025 record does not mean no prior ABS experience
+Defense,True,5,12285,259,0.021082621082621083,0.4980694980694981,51,No observed AAA2025 record does not mean no prior ABS experience
+Defense,True,6,12687,262,0.020651060140301096,0.5954198473282443,56,No observed AAA2025 record does not mean no prior ABS experience
+Defense,True,7,11923,300,0.025161452654533255,0.5666666666666667,52,No observed AAA2025 record does not mean no prior ABS experience
+Defense,True,8,13627,377,0.027665663755778967,0.5729442970822282,49,No observed AAA2025 record does not mean no prior ABS experience
+Defense,True,9,9725,282,0.028997429305912596,0.6028368794326241,45,No observed AAA2025 record does not mean no prior ABS experience

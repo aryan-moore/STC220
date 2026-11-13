@@ -1,0 +1,7 @@
+split,role,events,games,has_post,pre_ge5,post_ge5,same_last_pre_first_post,same_anchor_first_post
+exploration,batter,403,368,385,402,358,349,359
+exploration,catcher,290,272,228,288,228,117,0
+exploration,pitcher,21,21,18,21,18,7,0
+training,batter,176,160,168,175,149,155,159
+training,catcher,133,126,101,133,101,50,0
+training,pitcher,9,9,7,9,7,5,0

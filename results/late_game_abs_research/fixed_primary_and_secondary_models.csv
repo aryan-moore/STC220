@@ -1,0 +1,5 @@
+term,estimate,se,ci_low,ci_high,n,events,actors,parameters,game_clusters,actor_clusters,intersection_clusters,uncertainty,role,geometric_call
+late_minus_early,0.018162969922234852,0.0022078846827327837,0.013835515944078596,0.022490423900391108,32675,730,640,39,1339,640,18952,Two-way game/actor CR1; conditional fixed specification,Batter,estimated_correct
+late_minus_early,0.04552672370973166,0.022266638822733036,0.0018841116171749092,0.08916933580228842,2894,652,527,38,1128,527,2691,Two-way game/actor CR1; conditional fixed specification,Batter,estimated_wrong
+late_minus_early,0.010160917414024303,0.0009713311724842556,0.008257108315955162,0.012064726512093444,79138,651,110,38,1339,110,2992,Two-way game/actor CR1; conditional fixed specification,Defense,estimated_correct
+late_minus_early,0.1456361006102058,0.025872062869599158,0.09492685738579144,0.19634534383462016,2385,931,105,39,1067,105,1574,Two-way game/actor CR1; conditional fixed specification,Defense,estimated_wrong

@@ -1,0 +1,43 @@
+{
+  "status": "Exploratory validation; design saved before new numerical fits",
+  "seed": 2202026,
+  "primary": "Reproduce fixed original correct-call batter within-player LPM and two-way CR1; training transforms only, exploration fits. No changes to earlier sample/exclusions.",
+  "joint": "Report four raw batter rates, phase contrasts, wrong-minus-correct challenge-probability gap and logit-rate separation; pair game/player influence across strata. Statistical separation is not perception.",
+  "geometry": [
+    "nominal r1.45 buffer0.5",
+    "radius9/(2pi)",
+    "radius9.25/(2pi)",
+    "oriented margin offset -0.25 inch",
+    "oriented margin offset +0.25 inch",
+    "oriented margin offset -0.5 inch",
+    "oriented margin offset +0.5 inch",
+    "vertical location -0.25 inch",
+    "vertical location +0.25 inch",
+    "buffer1.0 inch robust core for bounded0.5-inch margin error"
+  ],
+  "geometry_justification": "Regulation circumference gives radius endpoints; symmetric quarter/half-inch offsets bracket rounding and buffer-scale systematic error, not measured calibration bounds. All scenarios reported, no best threshold selected. Robust core must remain beyond0.5 inch for any signed-margin error<=0.5 inch.",
+  "diagnostics": [
+    "identity-only",
+    "identity+count+own/other inventory",
+    "full-minus-geometry",
+    "unchanged full primary",
+    "full+first-recorded-pitcher-of-fielding-team starter indicator",
+    "full+late:last-inventory interaction",
+    "both-phase actors",
+    "actors>=5 opportunities per phase; no challenge-count filter",
+    "exclude within-game earlier nonpitcher-fielding pitcher flag",
+    "exclude <=70mph pitches as stress check only, not legal classifier"
+  ],
+  "strata": [
+    "inventory1/2",
+    "score trailing/tied/leading and within2runs",
+    "count",
+    "pitch family",
+    "training velocity terciles",
+    "boundary distance0.5-1,1-2,2-4,4+in",
+    "month",
+    "first-recorded pitcher versus replacement"
+  ],
+  "reliability": "Independent SVD FE and cluster algebra; exact leave-one-game and leave-one-player point refits with fixed transforms; FWL variation concentration; out-of-range prediction diagnostics; bounded model reproduced without tuning.",
+  "restrictions": "No reserved game records; original split and all earlier artifacts immutable; no final evaluation implementation/execution. Player-position and technical-outage legal eligibility not fully identifiable; retain inventory-supported proxy and report diagnostics separately."
+}

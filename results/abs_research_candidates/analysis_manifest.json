@@ -1,0 +1,19 @@
+{
+  "status": "analyses_completed",
+  "reserved_records_accessed": false,
+  "original_files_unchanged": true,
+  "seed": 2202026,
+  "design_sha256": "1c488c9b26e33b832df61e25b90673c65ec318aa9f454acbaf501c3e8ca79c0a",
+  "code_hashes": {
+    "analysis/analyze_abs_candidates.py": "e6397586ba14528f2479306d303cc2ca050f3ad4599cd1acc6f32eda545bab01",
+    "analysis/prepare_abs_candidates.py": "79d0e8bb22dd92ed8d76874d4bc23d84f8edbe01c56ef9dcb46dd1ef0f9df2eb",
+    "analysis/abs_candidates_methods.py": "6b67db0ef3e2cb1cedefd1f304a7e6e07a3a33228734ed0837fc224082183529"
+  },
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "patsy": "1.0.3",
+    "statsmodels": "0.15.0"
+  }
+}

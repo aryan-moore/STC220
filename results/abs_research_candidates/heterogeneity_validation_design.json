@@ -1,0 +1,6 @@
+{
+  "status": "Additional estimator validation after the game-resampling diagnostic exposed severe near-boundary instability",
+  "finding_to_investigate": "Game resamples duplicate entire challenge outcomes. With many players having few attempts, refitting a conditional-independent binomial mixture to copied trials can infer far more heterogeneity than the original fit. The resulting range cannot be read as an ability confidence interval.",
+  "checks": "Keep all game-resample outputs. Add 100 whole-player record resamples (duplicates remain separate records, never merged as extra independent attempts) and 100 parametric beta-binomial resamples at observed training player sample sizes. Refitted mean/concentration/latent-SD variability is reported under explicit assumptions. No resampling distribution is promoted by significance or used as a confirmatory test.",
+  "interpretation": "Player resampling does not retain cross-player shared-game dependence; parametric resampling assumes the working model and independent attempts. Disagreement is a limitation and a reason not to sell precise latent-skill estimates from one season. Primary raw repeatability/held-out predictive conclusions remain unchanged."
+}

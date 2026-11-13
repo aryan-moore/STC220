@@ -1,0 +1,8 @@
+{
+  "status": "exploratory robustness, fixed before these fits",
+  "population": "Same >0.5-inch geometric strata, innings 1-3 and 7-9",
+  "model": "Training603-only logistic, fixed Context controls, late indicator, receiver/batter ridge intercepts; lambda10 slopes, lambda50 actors",
+  "target": "Common exploration covariates with late indicator toggled; association, not intervention",
+  "uncertainty": "Approximate two-way game/actor training-fit plus exploration-target influence; penalization bias omitted",
+  "support": "Report actors observed in both phases and training-known share; no outcome-dependent filtering"
+}
