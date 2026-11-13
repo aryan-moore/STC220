@@ -1,0 +1,22 @@
+{
+  "reserved_records_accessed": false,
+  "training_games": 603,
+  "exploration_games": 1339,
+  "reserved_excluded": 483,
+  "queried_rows": 573061,
+  "called_geometry_rows": 294063,
+  "matched_prior_rows": 573061,
+  "reviewed": 8245,
+  "review_disagreements": 4,
+  "review_disagreements_beyond_half_inch": 1,
+  "max_height_identity_residual_inches": 3.239875567828676e-08,
+  "missing_independent_height": true,
+  "missing_position_player_flag": true,
+  "missing_outage_flag": true,
+  "bounds_nonpositive": 0,
+  "bounds_reversed": 0,
+  "source_size": 4124635136,
+  "split_sha256": "7f746f81b561b01f72cc0376e262485612f592390aa0ce7a7d72ef8d82d378a9",
+  "called_sample_sha256": "218d54a51edaf4fd1156d780001319865d383f9c9bebf0cfc5ac855550fc392e",
+  "run_ruler_sha256": "0e4f8027c2baab62a8c48590485cc46ce3ef1b9afc6c663573e8cfa33252d7eb"
+}

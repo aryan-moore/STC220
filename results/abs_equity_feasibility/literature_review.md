@@ -1,0 +1,32 @@
+# Literature and originality audit
+
+Reviewed November 13, 2026, before estimating new group contrasts. This is a targeted review, not a systematic review or proof that no overlapping study exists. Published results are prior art only; no external pitch records or published estimates enter our calculations.
+
+## What is already established?
+
+| Primary source | Relevant contribution | Implication for this project |
+| --- | --- | --- |
+| [MLB / Savant ABS rules](https://baseballsavant.mlb.com/abs) | A 17-inch zone at midplate, with vertical boundaries at 27% and 53.5% of measured standing height. Team inventory is shared, starts at two, and successful challenges retain it. Position-player pitching is excluded. | A common review rule need not produce identical realized correction shares. Inventory alone does not establish legal eligibility. |
+| [Savant metric definitions](https://baseballsavant.mlb.com/abs-metrics-documentation) | Separates opportunities, reasonable pitches, confidence thresholds, and correction value from original framing value. Technical outages and position-player pitching exclude otherwise available challenges. | Challenge success percentage is not the share of errors corrected. Our data lack both exclusion flags, so eligible-opportunity rates must be labeled inventory-supported proxies. |
+| [Savant CSV definitions](https://baseballsavant.mlb.com/csv-docs) | Documents the 2026 change to midplate coordinates and ABS-defined zone bounds. | Import validation remains necessary; pre-2026 interpretations of these fields cannot simply be carried forward. |
+| [Post, Tang and Zimmerman (2025)](https://journals.sagepub.com/doi/full/10.1177/22150218251389237) | Examines historical accuracy, within-game consistency and called-zone geometry, including batter-handedness comparisons. | Stage A, measuring unequal exposure to human-call disagreements, has substantial precedent. It is not our original contribution. |
+| [Lee, Han, Lee and Ko (2026), especially §6](https://arxiv.org/html/2609.25525v1) | Studies changing umpire boundaries, geometric error, challenge decisions, observable versus geometric information, and one versus two remaining challenges. Uses batter-relative horizontal boundaries and height-scaled geometry. | Stage B is already central to current research. Our narrower addition would be zone-height contrasts in realized corrections, including zero-inventory errors, rather than another challenge-probability model. |
+| [Pathak (October 2026)](https://www.alphaxiv.org/abs/2610.baseball-abs-challenge.pdf) | Models noisy perception, scarce challenge allocation and value; evaluates player heterogeneity and geometry-sensitive alternatives that include zone height. | Perception, inventory, player differences and value are already studied together. A raw height coefficient or run-weighted success measure is not enough to claim novelty. |
+| [Cho and Lee (2026)](https://arxiv.org/html/2610.27576v1) | Separates changed geometry from removed human discretion under KBO full ABS; studies redistribution by height and matchup and subsequent player outcomes. | “Who benefits from ABS?” and height-related incidence are established questions. Selective MLB review is a different institution, which permits an extension rather than a broad first-discovery claim. |
+| [Lee, Han and Ko, KBO study](https://arxiv.org/html/2407.15779v2) | Examines human/automated gray-zone judgments, adaptation and consistency under KBO automation. | Boundary-specific disparities and consistency are established topics; full automation differs from a limited-review system. |
+| [Wang et al. (2026)](https://arxiv.org/html/2605.16237v1) | Documents how ABS operational rules were shaped by technical and institutional choices. | Agreement with a reconstructed operational zone is a specific accuracy measure, not a complete welfare or fairness criterion. |
+| [Merry, Pascal Institute (September 11, 2026)](https://www.pascalinitiative.com/insights/one-in-five-inside-the-abs-recognition-gap/) | Directly follows estimated incorrect called strikes into available challenges; validates public geometry, tests boundary exclusions and models geometry, situation and batter information with temporal evaluation. It explicitly discusses exhaustion and future adjusted batter work. Public research article, not treated as peer-reviewed evidence. | Strong direct overlap with Stage B and the exposure-to-correction funnel. A general “most mistakes remain unchallenged” result would replicate this work. The inspected article does not report the proposed height-group realized-correction decomposition. |
+
+## A, B and C are different questions
+
+**A: Exposure.** Human-call differences across locations, heights and hands are established territory. We need this denominator, but cannot market it as new.
+
+**B: Review conditional on an estimated adverse error.** Lee et al., Pathak and Merry substantially cover this mechanism. Separating observable challenge behavior from private perception is essential.
+
+**C: Realized corrections across zone geometries.** The most plausible extension is to compare corrected / all estimated adverse errors with corrected / inventory-supported adverse errors, and determine how geometry/context composition changes the contrast. Retaining errors after exhaustion makes the denominator explicit. The distinction is useful but modest; existing public expected-opportunity and value metrics reduce the novelty claim further.
+
+## Search scope and gate decision
+
+Searches included `ABS challenge batter height unequal benefits Lee Pathak 2026`, `umpire strike zone height handedness ABS challenges hitter 2026 research`, `"ABS" "correction rate" "height" hitters`, `"ABS" "protection" "height" challenge`, and `"ABS" "recognition gap" height geometry`. We read relevant primary articles and official definitions, rather than treating search snippets as findings. MLB's spring-height discussion also demonstrates public interest, but is not used as quantitative evidence here. Search coverage is finite, and terminology varies.
+
+**Gate: proceed with a bounded feasibility analysis, not a large modeling program.** Treat this as a potential replication plus focused extension. Before committing to an originality-led final project, verify whether a height-specific correction-share analysis has appeared elsewhere and whether it adds anything beyond opportunity composition. Neither statistical significance nor the appealing fairness framing can establish originality.

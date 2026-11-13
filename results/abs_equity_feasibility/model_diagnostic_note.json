@@ -1,0 +1,6 @@
+{
+  "reason": "Original additive exposure LPM has many negative predictions; bounded-link sensitivity evaluates that functional-form weakness. Added after preliminary LPM results, explicitly exploratory.",
+  "diagnostic": "Weak-ridge logistic with fixed penalty1; no tuning. Standardize group predictions over pooled covariates. No hidden replacement of original models.",
+  "exposure": "Model P(initial strike | estimated outside, called pitch, >0.5in from boundary). This is a conditional miscall rate, not errors/all-called exposure.",
+  "uncertainty": "Same game/batter variance envelope; conditional covariate target and fixed penalty; ignores shrinkage bias and nuisance training uncertainty."
+}

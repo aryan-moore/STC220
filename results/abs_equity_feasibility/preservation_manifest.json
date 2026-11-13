@@ -1,0 +1,3152 @@
+{
+  "analysis/verify_trajectory_development_v3.py": {
+    "size": 12980,
+    "mtime_ns": 1794495993665023390,
+    "sha256": "82637cae37309cdefa1e487f70fd08fd10434044cb6ef5ae09953db0ffc0a547"
+  },
+  "analysis/test_abs_candidates.py": {
+    "size": 3351,
+    "mtime_ns": 1794512350677003199,
+    "sha256": "ce4c0a59e8ca983183f193c6fe7c86bf052a9433fd8ebfabbce0d2e3ed827414"
+  },
+  "analysis/abs_inventory.py": {
+    "size": 5542,
+    "mtime_ns": 1794273820288490007,
+    "sha256": "0a8936932006a7207df6883573a449208494e2cdfebe03a6791896ea0d5df171"
+  },
+  "analysis/verify_trajectory_audit_v2.py": {
+    "size": 10242,
+    "mtime_ns": 1794494211689097054,
+    "sha256": "c2906c1998560f6f30c81b80adab8f3acd4b1296e9bc26b99d83e159b6b93cd3"
+  },
+  "analysis/fetch_abs_candidates_sources.py": {
+    "size": 3734,
+    "mtime_ns": 1794512202114089028,
+    "sha256": "a63d92a08586c368980c95abcf68eaf97685f5b973aed8214fdb9878963cf6b3"
+  },
+  "analysis/render_defensive_proposal.py": {
+    "size": 8371,
+    "mtime_ns": 1794280160744818223,
+    "sha256": "d05b954c67bca71e87b29c352745462a3ab71b9a7240168271b48a80c1ec2e16"
+  },
+  "analysis/compare_research_directions.py": {
+    "size": 62657,
+    "mtime_ns": 1794276130155971730,
+    "sha256": "f8eef8f153bb3046a902116815665c070d7473a6e069eade6c63e289d805c43a"
+  },
+  "analysis/test_trajectory_audit_v2.py": {
+    "size": 4236,
+    "mtime_ns": 1794493573221565406,
+    "sha256": "0983c7393d21c77b92e1ce7ba5937577d668345b7e7ad68068355f5e42c2d80a"
+  },
+  "analysis/report_abs_candidates.py": {
+    "size": 63301,
+    "mtime_ns": 1794513479541156444,
+    "sha256": "aa8fabdf1be0bb552772559f8836643551433a840661f9eafaee19acd0bc04f2"
+  },
+  "analysis/trajectory_features.py": {
+    "size": 3310,
+    "mtime_ns": 1794281829200630030,
+    "sha256": "bd22e31485f68386bb6e441337432b7405b424958273d5992c646f2aa8b656d8"
+  },
+  "analysis/requirements.txt": {
+    "size": 93,
+    "mtime_ns": 1794275577401207418,
+    "sha256": "85ddff7619ab730b5463da1f191a9cbca045eb08829bf1b311e4d8c0cb58b22c"
+  },
+  "analysis/verify_trajectory_research.py": {
+    "size": 10374,
+    "mtime_ns": 1794283566303554007,
+    "sha256": "6c694e2c3c9c375d742286dcee8dce1afe8649af56c4eab2f5cc476bd9681798"
+  },
+  "analysis/test_abs_inventory.py": {
+    "size": 3315,
+    "mtime_ns": 1794273966982612219,
+    "sha256": "93ff8a62293e6673399a2ccc94811110e12db9c15307d796c6e72851bf5d674a"
+  },
+  "analysis/requirements-pdf.txt": {
+    "size": 63,
+    "mtime_ns": 1794280160804554792,
+    "sha256": "7e3a0d4bdcb250d585ce11b3760e9e392fe295e13b9ce9bd23ad11b2391587cd"
+  },
+  "analysis/report_trajectory_audit_v2.py": {
+    "size": 44384,
+    "mtime_ns": 1794494071949075920,
+    "sha256": "8e0ae82e84d4e68b34aedc58ade07f515a463cb5df17623b7022b0ad94a419bd"
+  },
+  "analysis/verify_exploratory_outputs.py": {
+    "size": 4089,
+    "mtime_ns": 1794275959204716044,
+    "sha256": "e6111d2da042698d4f0cc81f74b4a56f21eb6dcb36d30283a9e2f1fc92458d39"
+  },
+  "analysis/trajectory_models.py": {
+    "size": 11208,
+    "mtime_ns": 1794282082631514503,
+    "sha256": "027e4674cbecee42fed1eb9d2943fd4efb817f996deddb8ef38d92933e845050"
+  },
+  "analysis/report_trajectory_development_v3.py": {
+    "size": 36863,
+    "mtime_ns": 1794496553333202079,
+    "sha256": "c5cacad652c6c8a02c4528fe1890a957c7b2116e294411e56cfb10d8ccbea408"
+  },
+  "analysis/trajectory_audit_models.py": {
+    "size": 7168,
+    "mtime_ns": 1794493495478419419,
+    "sha256": "e450300f36c3898117147d7f69dca2be58b7be5bb3c11a7e3766dcf71150fb0c"
+  },
+  "analysis/support_abs_candidates.py": {
+    "size": 4736,
+    "mtime_ns": 1794512816250944032,
+    "sha256": "68460479867e1535bad2725e099bb1a6e451aadd9b4cb8febab78c83b1c77e72"
+  },
+  "analysis/verify_defensive_inventory.py": {
+    "size": 4315,
+    "mtime_ns": 1794280160773298036,
+    "sha256": "3dc30ac4fe2a7c2b3197bfe26e88a2e7aca89c9f28df0ab24dd10d9f31b6d54c"
+  },
+  "analysis/verify_abs_candidates.py": {
+    "size": 13817,
+    "mtime_ns": 1794513479580601278,
+    "sha256": "321b910bf3525cdb048e74d861e72bc12d781b671cf11dc70f68bca06607b1d2"
+  },
+  "analysis/followup_abs_candidates.py": {
+    "size": 2359,
+    "mtime_ns": 1794511747131307392,
+    "sha256": "d5c62c5e1fba694d81fb13155f5af5fcc64c3e0ab8142353c830f5e22e39a9d4"
+  },
+  "analysis/report_trajectory_research.py": {
+    "size": 42919,
+    "mtime_ns": 1794283709240340322,
+    "sha256": "3f68ac1050a88182a2567a0d95313cb9a35512a928887f6b05b7e4ccec5c2282"
+  },
+  "analysis/develop_trajectory_v3.py": {
+    "size": 29777,
+    "mtime_ns": 1794496280036252572,
+    "sha256": "a50fcf49506263b4b0a7e01a478c979562a873a35a9335a94401ea530ec870e8"
+  },
+  "analysis/analyze_abs_candidates.py": {
+    "size": 27136,
+    "mtime_ns": 1794511635444935935,
+    "sha256": "e6397586ba14528f2479306d303cc2ca050f3ad4599cd1acc6f32eda545bab01"
+  },
+  "analysis/analyze_trajectory.py": {
+    "size": 16719,
+    "mtime_ns": 1794282684708377117,
+    "sha256": "9f74074a09ace6593005656d6a4a28cf5007ef8c0d5df947b8a29a42fd7ced17"
+  },
+  "analysis/README.md": {
+    "size": 11060,
+    "mtime_ns": 1794283620112984108,
+    "sha256": "976025f119d6485d3b543280ccafcf0b48fdebcdfc98f1219344d5287a1c5d6e"
+  },
+  "analysis/test_feedback_windows.py": {
+    "size": 1948,
+    "mtime_ns": 1794275577373888982,
+    "sha256": "1bea3180be2582e57a0d98b1ed8600dcb3cef18df00b2c556c1d7d1c66d10006"
+  },
+  "analysis/prepare_trajectory_data.py": {
+    "size": 16351,
+    "mtime_ns": 1794282684676663712,
+    "sha256": "6d1321a2211b0960171bf6531250ad527cf0751da1ac5e945e3adb8ba1b4bd60"
+  },
+  "analysis/evaluate_defensive_inventory.py": {
+    "size": 35999,
+    "mtime_ns": 1794280160713491425,
+    "sha256": "eacb3eec4d53113811c9ec93d73ca9cf2e5325884b7b981d90145b601448ba82"
+  },
+  "analysis/.gitignore": {
+    "size": 51,
+    "mtime_ns": 1794281829269842292
+  },
+  "analysis/defensive_inventory_methods.py": {
+    "size": 7146,
+    "mtime_ns": 1794277983743871746,
+    "sha256": "0560da87242be9bd7260b1a17c52e8a65990177595c4caf8ebb01914d1e66c71"
+  },
+  "analysis/exploration_methods.py": {
+    "size": 4779,
+    "mtime_ns": 1794275186552492088,
+    "sha256": "52ad0d51d54bc2c9348d4c44750611cf7ab6dbe12752d27227a953650a9d4057"
+  },
+  "analysis/prepare_abs_candidates.py": {
+    "size": 11574,
+    "mtime_ns": 1794504211424262514,
+    "sha256": "79d0e8bb22dd92ed8d76874d4bc23d84f8edbe01c56ef9dcb46dd1ef0f9df2eb"
+  },
+  "analysis/test_trajectory.py": {
+    "size": 3300,
+    "mtime_ns": 1794282684735411493,
+    "sha256": "2214afc69fbc7ef61dee65588380902b627089e723c6d5aa3cd8eaa6cf3888ed"
+  },
+  "analysis/test_trajectory_development_v3.py": {
+    "size": 4582,
+    "mtime_ns": 1794495208311721968,
+    "sha256": "c84bbec4afdd57b9886f8b838418f22e7d12f3376df2c0d5b1b4e93e9577786b"
+  },
+  "analysis/audit_trajectory_v2.py": {
+    "size": 41580,
+    "mtime_ns": 1794493792193893418,
+    "sha256": "a78b6caac203e39b1924261dd3d39bcf71c8e4e8bd3a258b6eb73e53245a557e"
+  },
+  "analysis/trajectory_development_models.py": {
+    "size": 10185,
+    "mtime_ns": 1794495315362014244,
+    "sha256": "243291d61982e6c92d5645964ac06b1d8b34f6405e0adbd1bf00176a8daf91a7"
+  },
+  "analysis/validate_heterogeneity_abs_candidates.py": {
+    "size": 2060,
+    "mtime_ns": 1794512299257533719,
+    "sha256": "775c88dbacc7e3ffdb3cf8545fe9c5665795f17d62b32e7c154628ee1e23d290"
+  },
+  "analysis/inspect_abs.py": {
+    "size": 36529,
+    "mtime_ns": 1794274027460002154,
+    "sha256": "ddca13ad3ab10906c96fb0fba9c6f3733e6c21a4d73a10261a3f6f378d275efc"
+  },
+  "analysis/verify_outputs.py": {
+    "size": 2828,
+    "mtime_ns": 1794273884054377160,
+    "sha256": "7900567d2259aa4c213c5b7abd1d1f1665475971c2662c5950f95262202642af"
+  },
+  "analysis/test_defensive_inventory_methods.py": {
+    "size": 3690,
+    "mtime_ns": 1794279875906371849,
+    "sha256": "6eb652950fac461b5f8e9dcbae1e32a0b0a419b9d75abaafe1724f98813c834b"
+  },
+  "analysis/test_exploration_methods.py": {
+    "size": 2193,
+    "mtime_ns": 1794275959173305309,
+    "sha256": "862d35083e4993b648d9b85ff84af4e3ff47b7bb0bfc22e2e804286b1560fa3c"
+  },
+  "analysis/bounded_abs_candidates.py": {
+    "size": 6555,
+    "mtime_ns": 1794511994529028099,
+    "sha256": "25b289a468c5a7ea8a5efe1875379bff2aca3e493c992eb66182c1be8c742ad0"
+  },
+  "analysis/abs_candidates_methods.py": {
+    "size": 13180,
+    "mtime_ns": 1794512418775984788,
+    "sha256": "6b67db0ef3e2cb1cedefd1f304a7e6e07a3a33228734ed0837fc224082183529"
+  },
+  "analysis/pitcher_location/test_methods.py": {
+    "size": 3494,
+    "mtime_ns": 1794546788608237255,
+    "sha256": "76c55665928bfd36c88e91a2615fdb5ee4a42bc3d0ad110c2ba4061db4917213"
+  },
+  "analysis/pitcher_location/methods.py": {
+    "size": 10368,
+    "mtime_ns": 1794546818363124599,
+    "sha256": "05fe9be15af2fadee4582c7f500205d99aec1c35a80c63ca62d1293b41b1804e"
+  },
+  "analysis/pitcher_location/verify.py": {
+    "size": 8959,
+    "mtime_ns": 1794547311057651844,
+    "sha256": "03cf26d168314d5860d9bb8b82e5f019425e032e2fcd409052c5097545da812d"
+  },
+  "analysis/pitcher_location/report.py": {
+    "size": 38761,
+    "mtime_ns": 1794547284812694824,
+    "sha256": "d8af9d3f2c0acb1e4759dae443f6945f1dbaec5e030fe651def03f9a5f74d04a"
+  },
+  "analysis/pitcher_location/prepare.py": {
+    "size": 11585,
+    "mtime_ns": 1794546421776435490,
+    "sha256": "ea2399c05418a60e6f7c055e26082df792caed8df89541dc04e42a84c2049680"
+  },
+  "analysis/pitcher_location/analyze.py": {
+    "size": 10611,
+    "mtime_ns": 1794546818383957647,
+    "sha256": "24b0eb7bfef347a19cb4e006ac71210b5182c5c4262f5cdb44cd052d3fb393a5"
+  },
+  "analysis/late_game/test_late_game.py": {
+    "size": 3940,
+    "mtime_ns": 1794528018018182005,
+    "sha256": "7c6d03d1f4abbf9fbaeb014caa78c950a8252a198ea10b1385ead2913d89f283"
+  },
+  "analysis/late_game/late_game_prepare.py": {
+    "size": 13162,
+    "mtime_ns": 1794527971082566055,
+    "sha256": "0dab19cef5217b7ce3c477ad5940f923593b0abb98bef834a24cd53911b951ae"
+  },
+  "analysis/late_game/late_game_analyze.py": {
+    "size": 21373,
+    "mtime_ns": 1794527971122250720,
+    "sha256": "11de1a9345f70035c867c1b379b150a0d324ec3dad8e85dcb166c68a9f2da7a0"
+  },
+  "analysis/late_game/late_game_verify.py": {
+    "size": 9051,
+    "mtime_ns": 1794528017974200128,
+    "sha256": "8ee64b88c489a170359917a82e894eb96a58c7a7d48cbb497a7096ddeb50d356"
+  },
+  "analysis/late_game/late_game_report.py": {
+    "size": 59494,
+    "mtime_ns": 1794526883459084841,
+    "sha256": "4ebdf60ffca0f7b42fdd788b3eb5321a2aa9f7afdff05d9ceb0496beafd982b1"
+  },
+  "analysis/longitudinal/test_longitudinal.py": {
+    "size": 2593,
+    "mtime_ns": 1794530032418365232,
+    "sha256": "f9b833c44368006ea6a7709544f5a7dfc7272c9e0078b55be7983f5f3c1feb65"
+  },
+  "analysis/longitudinal/verify.py": {
+    "size": 9160,
+    "mtime_ns": 1794530382634906326,
+    "sha256": "f549f14ac01a8bc883424cfb9379cbcaebab29cf62271d38a2bb8b31efe02cf0"
+  },
+  "analysis/longitudinal/report.py": {
+    "size": 30791,
+    "mtime_ns": 1794530351310999956,
+    "sha256": "b67f0e1de89fc6817df6f3cea6b771cd8477eb3a0eb2646b387958e1a6f3a867"
+  },
+  "analysis/longitudinal/prepare.py": {
+    "size": 8303,
+    "mtime_ns": 1794529707725139153,
+    "sha256": "204c7a0a068e32d42020896e8bf27b5857290b9ac4b67cd5a3c53a09ae14d1fb"
+  },
+  "analysis/longitudinal/analyze.py": {
+    "size": 14501,
+    "mtime_ns": 1794530113768742436,
+    "sha256": "77e83584d522be187fae2ca8056753c232e78ab772e502aae05ab3a13eb91df2"
+  },
+  "analysis/.trajectory_cache/manifest.json": {
+    "size": 223,
+    "mtime_ns": 1794282718757011188,
+    "sha256": "545ada46e4eedf1e92f7cc2db5e84e7e1e75ea0c6da3b31ddf9dbbdc34805c9a"
+  },
+  "analysis/.trajectory_cache/prepared.pkl.gz": {
+    "size": 148006271,
+    "mtime_ns": 1794282718745050739
+  },
+  "results/column_missingness.csv": {
+    "size": 8718,
+    "mtime_ns": 1794273901249492457
+  },
+  "results/phase1_phase2_report.md": {
+    "size": 10856,
+    "mtime_ns": 1794274036252989904,
+    "sha256": "e1c03097a49542403fc974732b6e89456d7fbe758a001d2b2bd83014c79ce9d1"
+  },
+  "results/abs_game_coverage.csv": {
+    "size": 462,
+    "mtime_ns": 1794273912729939046
+  },
+  "results/catcher_id_discrepancies.csv": {
+    "size": 168,
+    "mtime_ns": 1794273948480999199
+  },
+  "results/.DS_Store": {
+    "size": 10244,
+    "mtime_ns": 1794280465046968435
+  },
+  "results/challenge_log_reconciliation.csv": {
+    "size": 162765,
+    "mtime_ns": 1794273948494384586
+  },
+  "results/outcome_counts.csv": {
+    "size": 799,
+    "mtime_ns": 1794273973077101456
+  },
+  "results/sample_by_inning_count.csv": {
+    "size": 12988,
+    "mtime_ns": 1794273951852719069
+  },
+  "results/abs_availability_flag_conflicts.csv": {
+    "size": 195,
+    "mtime_ns": 1794273948495551545
+  },
+  "results/pitch_game_metadata_discrepancies.csv": {
+    "size": 122,
+    "mtime_ns": 1794273949254939765
+  },
+  "results/schema.sql": {
+    "size": 4879,
+    "mtime_ns": 1794273901234301944
+  },
+  "results/sample_by_count.csv": {
+    "size": 1510,
+    "mtime_ns": 1794273951792198852
+  },
+  "results/player_identifier_variants.csv": {
+    "size": 701,
+    "mtime_ns": 1794273972849133473
+  },
+  "results/quality_summary.json": {
+    "size": 1295,
+    "mtime_ns": 1794273981581052088,
+    "sha256": "978413535287bdc1e36f3fbb182e65afede24e331f2b731de2a7d1a98d4dea47"
+  },
+  "results/sample_exclusions.csv": {
+    "size": 139,
+    "mtime_ns": 1794273949547197427
+  },
+  "results/schema.md": {
+    "size": 5946,
+    "mtime_ns": 1794273901245797371,
+    "sha256": "f5585719ce04a52697edcbac6570e5037920bae00480784ea4d2449a612e194e"
+  },
+  "results/within_game_overlap.csv": {
+    "size": 178,
+    "mtime_ns": 1794273951916470081
+  },
+  "results/relevant_field_quality.csv": {
+    "size": 2909,
+    "mtime_ns": 1794273972230882287
+  },
+  "results/pitch_inventory_audit.csv.gz": {
+    "size": 4314052,
+    "mtime_ns": 1794273981443459348
+  },
+  "results/challenge_state_sample_counts.csv": {
+    "size": 383,
+    "mtime_ns": 1794273951686143554
+  },
+  "results/within_game_state_counts.csv": {
+    "size": 40038,
+    "mtime_ns": 1794273951914674830
+  },
+  "results/inning_count_overlap.csv": {
+    "size": 2700,
+    "mtime_ns": 1794273951921621086
+  },
+  "results/schema.json": {
+    "size": 31611,
+    "mtime_ns": 1794273901234022819,
+    "sha256": "b543516bc4c62bd21db3a0f9c25d927b6fbadca2b07b568c263688084f662df0"
+  },
+  "results/inventory_issues.csv": {
+    "size": 42,
+    "mtime_ns": 1794273948479167656
+  },
+  "results/sample_by_inning.csv": {
+    "size": 1105,
+    "mtime_ns": 1794273951745155562
+  },
+  "results/pitch_type_counts.csv": {
+    "size": 1001,
+    "mtime_ns": 1794273973211528359
+  },
+  "results/statistical_analysis_status.json": {
+    "size": 267,
+    "mtime_ns": 1794273987140127209,
+    "sha256": "e6bab8e93f0445c1c7012d2726048b46c9a7a0aebd460a0fd7f8e4950e71ee94"
+  },
+  "results/pitch_coverage.csv": {
+    "size": 2343,
+    "mtime_ns": 1794273912561143404
+  },
+  "results/run_manifest.json": {
+    "size": 1004,
+    "mtime_ns": 1794273987140668876,
+    "sha256": "cc477a6f5563c7297631d17fa55156b064bd50868f26ac62bb2998ceb8adb6f9"
+  },
+  "results/duplicate_pitch_keys.csv": {
+    "size": 48,
+    "mtime_ns": 1794273927452580853
+  },
+  "results/defensive_inventory/by_batting_inventory.csv": {
+    "size": 161,
+    "mtime_ns": 1794280185444319251
+  },
+  "results/defensive_inventory/primary_common_cells.csv": {
+    "size": 22828,
+    "mtime_ns": 1794280185595895933
+  },
+  "results/defensive_inventory/proposal_summary.md": {
+    "size": 2293,
+    "mtime_ns": 1794280190393004953,
+    "sha256": "d97ca7f849c6d9324e04c3f8909d2c44946ea8d9bfeed0a5280ed6e62f78b4c6"
+  },
+  "results/defensive_inventory/specificity_sample_counts.csv": {
+    "size": 224,
+    "mtime_ns": 1794280188419914264
+  },
+  "results/defensive_inventory/model_sample_status.csv": {
+    "size": 225,
+    "mtime_ns": 1794280186467561803
+  },
+  "results/defensive_inventory/primary_effects.csv": {
+    "size": 979,
+    "mtime_ns": 1794280186466597891
+  },
+  "results/defensive_inventory/by_inning_count.csv": {
+    "size": 4647,
+    "mtime_ns": 1794280185436184876
+  },
+  "results/defensive_inventory/specificity_contrast.csv": {
+    "size": 227,
+    "mtime_ns": 1794280189112038970
+  },
+  "results/defensive_inventory/covariate_balance.csv": {
+    "size": 2211,
+    "mtime_ns": 1794280185692868728
+  },
+  "results/defensive_inventory/overlap_pitcher.csv": {
+    "size": 23607,
+    "mtime_ns": 1794280185551763450
+  },
+  "results/defensive_inventory/specificity_regional_effects.csv": {
+    "size": 600,
+    "mtime_ns": 1794280189111393224
+  },
+  "results/defensive_inventory/identity_overlap_summary.csv": {
+    "size": 198,
+    "mtime_ns": 1794280185553172485
+  },
+  "results/defensive_inventory/analysis_design.json": {
+    "size": 2271,
+    "mtime_ns": 1794279692982110836,
+    "sha256": "d146c37b5a1c595c9ec1bc483e6dd9a51950ab5d69dbcf6ab0f455afaa354af2"
+  },
+  "results/defensive_inventory/expanded_common_cells.csv": {
+    "size": 22828,
+    "mtime_ns": 1794280185801985836
+  },
+  "results/defensive_inventory/decision_summary.json": {
+    "size": 708,
+    "mtime_ns": 1794280190393336326,
+    "sha256": "81ad2ef14905a2a6ea5b558308940201391ee303d531163c3b4208da360f7e2b"
+  },
+  "results/defensive_inventory/sample_counts.csv": {
+    "size": 1532,
+    "mtime_ns": 1794280185406087030
+  },
+  "results/defensive_inventory/queried_game_whitelist.csv": {
+    "size": 9381,
+    "mtime_ns": 1794280164520513473
+  },
+  "results/defensive_inventory/feasibility_report.md": {
+    "size": 8412,
+    "mtime_ns": 1794280190392524205,
+    "sha256": "04883e8e453080404d96b988812bdf1dcc80dcb9c82121a79155694b75194423"
+  },
+  "results/defensive_inventory/within_pitcher_sample.csv": {
+    "size": 121246,
+    "mtime_ns": 1794280186464059904
+  },
+  "results/defensive_inventory/within_batter_sample.csv": {
+    "size": 334048,
+    "mtime_ns": 1794280186196511774
+  },
+  "results/defensive_inventory/inventory_issues.csv": {
+    "size": 42,
+    "mtime_ns": 1794280175555835926
+  },
+  "results/defensive_inventory/primary_overlap.csv": {
+    "size": 241,
+    "mtime_ns": 1794280185611148688
+  },
+  "results/defensive_inventory/primary_model_sample.csv": {
+    "size": 449287,
+    "mtime_ns": 1794280185870936024
+  },
+  "results/defensive_inventory/boundary_sensitivity.csv": {
+    "size": 1994,
+    "mtime_ns": 1794280187706364793
+  },
+  "results/defensive_inventory/specificity_common_contexts.csv": {
+    "size": 14597,
+    "mtime_ns": 1794280188402614978
+  },
+  "results/defensive_inventory/by_inning.csv": {
+    "size": 374,
+    "mtime_ns": 1794280185420331165
+  },
+  "results/defensive_inventory/standardized_rates.csv": {
+    "size": 308,
+    "mtime_ns": 1794280185752655172
+  },
+  "results/defensive_inventory/specificity_model_sample.csv": {
+    "size": 4756378,
+    "mtime_ns": 1794280189327464492
+  },
+  "results/defensive_inventory/by_count.csv": {
+    "size": 569,
+    "mtime_ns": 1794280185428670373
+  },
+  "results/defensive_inventory/overlap_game_pk.csv": {
+    "size": 36429,
+    "mtime_ns": 1794280185501632749
+  },
+  "results/defensive_inventory/run_manifest.json": {
+    "size": 1018,
+    "mtime_ns": 1794280190397298348,
+    "sha256": "35ea7e5a2359c7adf3cebc8f559dbf526bae7a77c97f705b9f81b582c71ce7a0"
+  },
+  "results/defensive_inventory/exploration_pitch_audit.csv.gz": {
+    "size": 10107495,
+    "mtime_ns": 1794280182974418023
+  },
+  "results/defensive_inventory/overlap_batter.csv": {
+    "size": 19334,
+    "mtime_ns": 1794280185531374763
+  },
+  "results/longitudinal_abs/standardized_monthly_metrics.csv": {
+    "size": 3197,
+    "mtime_ns": 1794530166630499126
+  },
+  "results/longitudinal_abs/player_month_support_defense.csv": {
+    "size": 6294,
+    "mtime_ns": 1794530165507196207
+  },
+  "results/longitudinal_abs/endpoint_summary.csv": {
+    "size": 347,
+    "mtime_ns": 1794530383545691464
+  },
+  "results/longitudinal_abs/training_ruler_refits.csv": {
+    "size": 14964,
+    "mtime_ns": 1794530172167602194
+  },
+  "results/longitudinal_abs/opportunities.pkl.gz": {
+    "size": 18037265,
+    "mtime_ns": 1794529732199652059
+  },
+  "results/longitudinal_abs/calendar_experience_confounding.csv": {
+    "size": 386,
+    "mtime_ns": 1794530167290260609
+  },
+  "results/longitudinal_abs/requirements.txt": {
+    "size": 90,
+    "mtime_ns": 1794530383559903108,
+    "sha256": "fe9077589235de536d209bdf1ca079f9fc96d79d2baf2fe9c70e4e7e1876dd80"
+  },
+  "results/longitudinal_abs/package_manifest.json": {
+    "size": 1193,
+    "mtime_ns": 1794530384573192754,
+    "sha256": "b646f8ed89b6a9237441a7d21b382bfdef8cf89c862ba756e3c7fb1d965956d4"
+  },
+  "results/longitudinal_abs/source_manifest.json": {
+    "size": 1496,
+    "mtime_ns": 1794530383560005858,
+    "sha256": "75583b2e4f88c038461518da35095693871caba9a8487ee1c5fe89220804c070"
+  },
+  "results/longitudinal_abs/monthly_metrics.csv": {
+    "size": 7227,
+    "mtime_ns": 1794530164740626002
+  },
+  "results/longitudinal_abs/training_ruler_inputs.pkl.gz": {
+    "size": 1477304,
+    "mtime_ns": 1794529716292807924
+  },
+  "results/longitudinal_abs/benchmark_predictions.csv.gz": {
+    "size": 3549974,
+    "mtime_ns": 1794530168567255143
+  },
+  "results/longitudinal_abs/sample_summary.csv": {
+    "size": 1029,
+    "mtime_ns": 1794529732246203731
+  },
+  "results/longitudinal_abs/run_value_table.csv": {
+    "size": 30224,
+    "mtime_ns": 1794529716938075658
+  },
+  "results/longitudinal_abs/observed_history_by_month.csv": {
+    "size": 318,
+    "mtime_ns": 1794530167289723025
+  },
+  "results/longitudinal_abs/literature_audit.md": {
+    "size": 3671,
+    "mtime_ns": 1794530383554801434,
+    "sha256": "8eabd0ae46f5683910dc32d9591af1ca6e1d0183e32d5da6120fe06c8d08559d"
+  },
+  "results/longitudinal_abs/analysis_manifest.json": {
+    "size": 275,
+    "mtime_ns": 1794530172414593264,
+    "sha256": "08971bccf52d36033478ffbffd2fc33e79136d4866c802797c16e8f7b026f4ce"
+  },
+  "results/longitudinal_abs/player_month_support_batter.csv": {
+    "size": 31600,
+    "mtime_ns": 1794530164843383511
+  },
+  "results/longitudinal_abs/README.md": {
+    "size": 2489,
+    "mtime_ns": 1794530383555655477,
+    "sha256": "1adf8641e6e4728bf7efcc73a9acb1e8f2880b970da20541564e36f6c710d90c"
+  },
+  "results/longitudinal_abs/within_player_contrasts.csv": {
+    "size": 1140,
+    "mtime_ns": 1794530166631185627
+  },
+  "results/longitudinal_abs/training_ruler_refit_summary.csv": {
+    "size": 207,
+    "mtime_ns": 1794530172172396283
+  },
+  "results/longitudinal_abs/analysis_design.json": {
+    "size": 3220,
+    "mtime_ns": 1794528830994617118,
+    "sha256": "dc162a2b1c402cc17ee071d04142f85a96a54b4960bc972345428171c41e5c56"
+  },
+  "results/longitudinal_abs/metrics_and_methods.md": {
+    "size": 7223,
+    "mtime_ns": 1794530383555484477,
+    "sha256": "c5a90a1b5ad9002e4f33027fa1f184d08099a5b50faf45c16526f927334e4bbd"
+  },
+  "results/longitudinal_abs/feasibility_report.md": {
+    "size": 9386,
+    "mtime_ns": 1794530383554571184,
+    "sha256": "7b4dfb2e9e19e34cb7f1da3f20e786fb07bba9e169c0f50ccb449a7e15ab5a9b"
+  },
+  "results/longitudinal_abs/fixed_training_policy.pkl": {
+    "size": 46073607,
+    "mtime_ns": 1794530164373943942
+  },
+  "results/longitudinal_abs/verification_results.json": {
+    "size": 1048,
+    "mtime_ns": 1794530399288947567,
+    "sha256": "58bd98917935507743a69104b6cf5d519c82b90b282723e7e9a25f731b4a72c8"
+  },
+  "results/longitudinal_abs/data_manifest.json": {
+    "size": 719,
+    "mtime_ns": 1794529732289128900,
+    "sha256": "be6a0fae6a6700940ba88dbe555fc59bdaf8d32b78e56c7ce8f2b194c8fa86b5"
+  },
+  "results/longitudinal_abs/longitudinal_support.csv": {
+    "size": 508,
+    "mtime_ns": 1794530166631677461
+  },
+  "results/longitudinal_abs/query_ledger.json": {
+    "size": 41282,
+    "mtime_ns": 1794529732202385854,
+    "sha256": "1f75ef6a72482814a2447af8f8cc1595a9eba09976e69869951afb2a47e440ff"
+  },
+  "results/longitudinal_abs/verification_report.md": {
+    "size": 1351,
+    "mtime_ns": 1794530399289085984,
+    "sha256": "2fb2a7e51e3b7574c8333e618ec55e59aa101d54fb1503d80dc0b7c28a501269"
+  },
+  "results/longitudinal_abs/earlier_file_hashes.json": {
+    "size": 72782,
+    "mtime_ns": 1794528830994338409,
+    "sha256": "207dce92c4dce68f992f56a5d7e1543f4f0cd79254e30a0db70b7333d5f539c5"
+  },
+  "results/longitudinal_abs/leverage_table.csv": {
+    "size": 226563,
+    "mtime_ns": 1794529716947878876
+  },
+  "results/longitudinal_abs/working_model_diagnostics.csv": {
+    "size": 208,
+    "mtime_ns": 1794530166631994253
+  },
+  "results/late_game_abs_research/submission_assessment.md": {
+    "size": 1526,
+    "mtime_ns": 1794528063371442981,
+    "sha256": "e17c451131139ff292b3058e64f1791f15b74fd38d45cd0a8493a5eb7ffa556e"
+  },
+  "results/late_game_abs_research/sample_flow.csv": {
+    "size": 205,
+    "mtime_ns": 1794525838142698987
+  },
+  "results/late_game_abs_research/geometry_review_disagreements.csv": {
+    "size": 458,
+    "mtime_ns": 1794525837680052064
+  },
+  "results/late_game_abs_research/test_set_ownership_decision.md": {
+    "size": 993,
+    "mtime_ns": 1794528063338243031,
+    "sha256": "1a8a11077f99c8d071cd06c92748bb6999957725c3699fdab132b956c0e45e16"
+  },
+  "results/late_game_abs_research/frozen_training_contexts.pkl": {
+    "size": 5497,
+    "mtime_ns": 1794527975967756444
+  },
+  "results/late_game_abs_research/classification_transitions.csv": {
+    "size": 3223,
+    "mtime_ns": 1794527982583378954
+  },
+  "results/late_game_abs_research/bounded_logistic_reproduction.csv": {
+    "size": 674,
+    "mtime_ns": 1794527983599777688
+  },
+  "results/late_game_abs_research/frozen_training_preprocessing.json": {
+    "size": 13098,
+    "mtime_ns": 1794527975968197611,
+    "sha256": "e5777761edcb8678b7be544bcf585ecb9256482e1a67d9562ada1a1459b08544"
+  },
+  "results/late_game_abs_research/requirements.txt": {
+    "size": 110,
+    "mtime_ns": 1794528063377628071,
+    "sha256": "3645b6fde86650eaad612e12afa81f75714d4d994aaa5343f5116d3731a21f35"
+  },
+  "results/late_game_abs_research/package_manifest.json": {
+    "size": 1741,
+    "mtime_ns": 1794528065470640433,
+    "sha256": "6a7f5f3759d5893a55ff69f4b94bc8aafbfa4dc734f80a372fe5d88b9fdef127"
+  },
+  "results/late_game_abs_research/source_manifest.json": {
+    "size": 1971,
+    "mtime_ns": 1794528063388026623,
+    "sha256": "8a0cb56488366d1ce9530099e3c3f0be627baf7ff10c5b3d9a37419d1a7545fc"
+  },
+  "results/late_game_abs_research/frozen_protocol_draft.json": {
+    "size": 2311,
+    "mtime_ns": 1794528063337696531,
+    "sha256": "d6bdda2e1cf2fc4fee7068ece70a704f6d69b79b0f4213d912fff53c9e2a27d3"
+  },
+  "results/late_game_abs_research/frozen_training_bounded_models.pkl": {
+    "size": 27108780,
+    "mtime_ns": 1794527983609134156
+  },
+  "results/late_game_abs_research/selection_changes.csv": {
+    "size": 1587,
+    "mtime_ns": 1794527973023107055
+  },
+  "results/late_game_abs_research/detailed_sample_flow.csv": {
+    "size": 878,
+    "mtime_ns": 1794525838099442908
+  },
+  "results/late_game_abs_research/literature_and_framing.md": {
+    "size": 3428,
+    "mtime_ns": 1794528063370126980,
+    "sha256": "b0e59181b62123094f16f4001af16c4fb8ada615ef951596eebed8456b398005"
+  },
+  "results/late_game_abs_research/validated_opportunities.pkl.gz": {
+    "size": 16066451,
+    "mtime_ns": 1794525858283751290
+  },
+  "results/late_game_abs_research/exploratory_adjustment_diagnostics.csv": {
+    "size": 2999,
+    "mtime_ns": 1794527977466360415
+  },
+  "results/late_game_abs_research/validated_preliminary_analysis.md": {
+    "size": 14514,
+    "mtime_ns": 1794528063369591479,
+    "sha256": "8ec8a1b04be85fbf7b81360b4c72cc68ff7d667c2973b87602b4c99f1dd9e331"
+  },
+  "results/late_game_abs_research/geometry_review_agreement.csv": {
+    "size": 283,
+    "mtime_ns": 1794525837679104905
+  },
+  "results/late_game_abs_research/analysis_manifest.json": {
+    "size": 276,
+    "mtime_ns": 1794527983816592448,
+    "sha256": "f24c80ee17c9e2f228efd6e96db792d88fb07355ba71faed0c093030b5a18a23"
+  },
+  "results/late_game_abs_research/validation_design.json": {
+    "size": 2517,
+    "mtime_ns": 1794514189086080379,
+    "sha256": "24f11301f42bc5c0c0152408bc8bcd1470bbaad52dd63fd18e59b86324115226"
+  },
+  "results/late_game_abs_research/model_audit.json": {
+    "size": 6687,
+    "mtime_ns": 1794527975967371235,
+    "sha256": "5c80be56312d42b7eb95c308081ef6f669f7b84b6ad1ec774f1a29ceb08bf953"
+  },
+  "results/late_game_abs_research/README.md": {
+    "size": 3138,
+    "mtime_ns": 1794528063371755940,
+    "sha256": "4a475b3dd63bffd1aa11b0d13bc351651e6e77849324ac5480cfa0f31e7b5066"
+  },
+  "results/late_game_abs_research/fixed_primary_and_secondary_models.csv": {
+    "size": 988,
+    "mtime_ns": 1794527975966714026
+  },
+  "results/late_game_abs_research/geometry_sensitivity.csv": {
+    "size": 6068,
+    "mtime_ns": 1794527982582789953
+  },
+  "results/late_game_abs_research/frozen_training_bounded_parameters.json": {
+    "size": 88077,
+    "mtime_ns": 1794527983611176866,
+    "sha256": "dc08edfaaddb37d9eeaac1dd6009dfe89bcf9ac86e8c81b1517d59ea8d832a6d"
+  },
+  "results/late_game_abs_research/frozen_protocol_draft.md": {
+    "size": 11362,
+    "mtime_ns": 1794528063339407115,
+    "sha256": "c2c8c87b00da8642fa7e47512e44363f545488db2cf97a535303ca6fc7c69f2a"
+  },
+  "results/late_game_abs_research/data_quality_audit.json": {
+    "size": 1148,
+    "mtime_ns": 1794525858286542865,
+    "sha256": "f432e05c3359ef3ffecf1b052e5ab754544fe8f86507edb4b0c5388ce59e73b1"
+  },
+  "results/late_game_abs_research/verification_results.json": {
+    "size": 1277,
+    "mtime_ns": 1794528111790233551,
+    "sha256": "6894d70d411e0dc3d32638f747a3e69d532685e2adb984217bb80494c3c74279"
+  },
+  "results/late_game_abs_research/data_manifest.json": {
+    "size": 772,
+    "mtime_ns": 1794525858298416876,
+    "sha256": "d78c1937018cf6c82d8254de197d43f88e5fb089025b6d13ab16f029746ef088"
+  },
+  "results/late_game_abs_research/query_ledger.json": {
+    "size": 94088,
+    "mtime_ns": 1794525858287002864,
+    "sha256": "7e219c49916fa179c669a4f8ad61f4b249828c6a111cb57536a80cb5c3e326a1"
+  },
+  "results/late_game_abs_research/four_selection_rates.csv": {
+    "size": 1031,
+    "mtime_ns": 1794527973022662680
+  },
+  "results/late_game_abs_research/primary_player_support.csv": {
+    "size": 33258,
+    "mtime_ns": 1794527975150362577
+  },
+  "results/late_game_abs_research/stratified_rates.csv": {
+    "size": 59814,
+    "mtime_ns": 1794527979393743360
+  },
+  "results/late_game_abs_research/adjusted_discrimination_contrast.csv": {
+    "size": 296,
+    "mtime_ns": 1794527975967151943
+  },
+  "results/late_game_abs_research/diagnostic_velocity_cutoffs.json": {
+    "size": 56,
+    "mtime_ns": 1794527977806445424,
+    "sha256": "a4ca7b14e3b68274485783b681d59770e8aa6f47cf52e27f820a0f216e723b89"
+  },
+  "results/late_game_abs_research/verification_report.md": {
+    "size": 1341,
+    "mtime_ns": 1794528111790353426,
+    "sha256": "d741c645ca3ee658ad2ac9f0c8bb8c38237c96ed6748f9b3598bd528298472d2"
+  },
+  "results/late_game_abs_research/earlier_file_hashes.json": {
+    "size": 64224,
+    "mtime_ns": 1794514189085935670,
+    "sha256": "f3bea5e567264d496bb6d58e10656927182edebd0e046f948b0d0d6beed705a1"
+  },
+  "results/late_game_abs_research/research_proposal.md": {
+    "size": 10392,
+    "mtime_ns": 1794528063371163731,
+    "sha256": "b8e5c7672b5dcc7a2c2dfbccf22ec4ef23d1f27470bfb7b3ffdd5aa6f8d065ae"
+  },
+  "results/late_game_abs_research/influence_summary.csv": {
+    "size": 256,
+    "mtime_ns": 1794527975126181094
+  },
+  "results/late_game_abs_research/leave_one_cluster_refits.csv": {
+    "size": 126755,
+    "mtime_ns": 1794527975123599967
+  },
+  "results/pitcher_location_abs/location_by_type_count.csv": {
+    "size": 52184,
+    "mtime_ns": 1794546822059177572
+  },
+  "results/pitcher_location_abs/primary_summary_pp.csv": {
+    "size": 624,
+    "mtime_ns": 1794547311616030615
+  },
+  "results/pitcher_location_abs/permitted_pitch_events.pkl.gz": {
+    "size": 16164998,
+    "mtime_ns": 1794546453676259870
+  },
+  "results/pitcher_location_abs/sample_flow.csv": {
+    "size": 134,
+    "mtime_ns": 1794546483134795956
+  },
+  "results/pitcher_location_abs/composition_by_inventory.csv": {
+    "size": 81022,
+    "mtime_ns": 1794546821988609592
+  },
+  "results/pitcher_location_abs/support_diagnostic_note.json": {
+    "size": 298,
+    "mtime_ns": 1794546831896547856,
+    "sha256": "e747147f6b91f027d865865ccf40837cdad93fe2468d67b7584bd5282fe6c160"
+  },
+  "results/pitcher_location_abs/event_matches_5_first_loss.csv": {
+    "size": 4214,
+    "mtime_ns": 1794546840525285893
+  },
+  "results/pitcher_location_abs/event_summary_pp.csv": {
+    "size": 375,
+    "mtime_ns": 1794547311617062366
+  },
+  "results/pitcher_location_abs/geometry_sensitivities.csv": {
+    "size": 5015,
+    "mtime_ns": 1794546834017487802
+  },
+  "results/pitcher_location_abs/support_samples.csv": {
+    "size": 218,
+    "mtime_ns": 1794546822669005593
+  },
+  "results/pitcher_location_abs/strict_support_iterations.csv": {
+    "size": 52,
+    "mtime_ns": 1794546822473113575
+  },
+  "results/pitcher_location_abs/requirements.txt": {
+    "size": 77,
+    "mtime_ns": 1794547312662598564,
+    "sha256": "31d42ece8ab9b83785d71773b879829de6fd4ff64f5504455f59a880188193f0"
+  },
+  "results/pitcher_location_abs/package_manifest.json": {
+    "size": 1443,
+    "mtime_ns": 1794547314842850201,
+    "sha256": "33a7d3ae20b8e9900d63e790b0d77db6b73888692f282dd05624b50c8cb77ac3"
+  },
+  "results/pitcher_location_abs/source_manifest.json": {
+    "size": 835,
+    "mtime_ns": 1794547312662701773,
+    "sha256": "be951d4a753754dc793e835f74a7a848e9577304fdc57e8ba78de90958a47dc7"
+  },
+  "results/pitcher_location_abs/event_matches_10_success_one.csv": {
+    "size": 333,
+    "mtime_ns": 1794546842618870497
+  },
+  "results/pitcher_location_abs/counts_raw_delivered.csv": {
+    "size": 219,
+    "mtime_ns": 1794546483450673178
+  },
+  "results/pitcher_location_abs/event_window_flow.csv": {
+    "size": 1160,
+    "mtime_ns": 1794546842694937853
+  },
+  "results/pitcher_location_abs/event_effects.csv": {
+    "size": 21732,
+    "mtime_ns": 1794546842696623771
+  },
+  "results/pitcher_location_abs/onset_summary.csv": {
+    "size": 347,
+    "mtime_ns": 1794546837477466369
+  },
+  "results/pitcher_location_abs/location_sample.pkl.gz": {
+    "size": 34419310,
+    "mtime_ns": 1794546483017898587
+  },
+  "results/pitcher_location_abs/descriptive_metrics.csv": {
+    "size": 1435,
+    "mtime_ns": 1794546821503143442
+  },
+  "results/pitcher_location_abs/event_raw_changes.csv": {
+    "size": 523,
+    "mtime_ns": 1794546842702913189
+  },
+  "results/pitcher_location_abs/event_windows_10.csv": {
+    "size": 48657,
+    "mtime_ns": 1794546842526530260
+  },
+  "results/pitcher_location_abs/preservation_manifest.json": {
+    "size": 101878,
+    "mtime_ns": 1794546423738424345,
+    "sha256": "96f8d04c68d7224f434f9768f58046efbba1d629e7db2e9443e235bf9a903396"
+  },
+  "results/pitcher_location_abs/event_context_changes.csv": {
+    "size": 1369,
+    "mtime_ns": 1794546842697308229
+  },
+  "results/pitcher_location_abs/analysis_manifest.json": {
+    "size": 687,
+    "mtime_ns": 1794546842997661738,
+    "sha256": "c389f70d046bf6568d8ea89f62b2db258b1110eb054ca918b2ca8e539094185b"
+  },
+  "results/pitcher_location_abs/event_matches_5_success_one.csv": {
+    "size": 3733,
+    "mtime_ns": 1794546840748501711
+  },
+  "results/pitcher_location_abs/README.md": {
+    "size": 2504,
+    "mtime_ns": 1794547312658601018,
+    "sha256": "382192b3eefc19e2134a8abd01ff4f3a0dbbd6757454f9d22c45cf4095d82cd8"
+  },
+  "results/pitcher_location_abs/counts_tracked_location.csv": {
+    "size": 219,
+    "mtime_ns": 1794546483494601859
+  },
+  "results/pitcher_location_abs/analysis_design.json": {
+    "size": 3126,
+    "mtime_ns": 1794546423751760140,
+    "sha256": "8e08ae9460883502462f639797657749a7ed281419d7b51aa0f3764d0f0a69a6"
+  },
+  "results/pitcher_location_abs/distance_distributions_by_type_count.csv": {
+    "size": 178812,
+    "mtime_ns": 1794547312643183914
+  },
+  "results/pitcher_location_abs/context_support_iterations.csv": {
+    "size": 67,
+    "mtime_ns": 1794546822472888241
+  },
+  "results/pitcher_location_abs/event_match_summary.csv": {
+    "size": 201,
+    "mtime_ns": 1794546842695274020
+  },
+  "results/pitcher_location_abs/event_windows_5.csv": {
+    "size": 141673,
+    "mtime_ns": 1794546840390549226
+  },
+  "results/pitcher_location_abs/feasibility_report.md": {
+    "size": 11906,
+    "mtime_ns": 1794547312653647219,
+    "sha256": "955e2bfb45a43b3f0a7bd1e86f54893b343d7db66d038cf369234c097b8855d7"
+  },
+  "results/pitcher_location_abs/exhaustion_onsets.csv": {
+    "size": 68268,
+    "mtime_ns": 1794546837472128201
+  },
+  "results/pitcher_location_abs/quality_checks.json": {
+    "size": 344,
+    "mtime_ns": 1794546842994809029,
+    "sha256": "106e9b7cb077073899b339b9fb7844f42c18271965268a7ca6208e2074d49ef3"
+  },
+  "results/pitcher_location_abs/family_effects.csv": {
+    "size": 818,
+    "mtime_ns": 1794546834468189733
+  },
+  "results/pitcher_location_abs/inventory_issues.csv": {
+    "size": 42,
+    "mtime_ns": 1794546483041976636
+  },
+  "results/pitcher_location_abs/literature_originality_audit.md": {
+    "size": 4326,
+    "mtime_ns": 1794547312653845720,
+    "sha256": "59c568d12f877d2d109c43cb2d3d24993c5dfea49385d3b91b6be01c6e7d9c96"
+  },
+  "results/pitcher_location_abs/verification_results.json": {
+    "size": 1235,
+    "mtime_ns": 1794547334211550315,
+    "sha256": "3c54b58bfb438a99a7fe3871b2808f56b4b8842af73a18374a44fd81acc96d19"
+  },
+  "results/pitcher_location_abs/data_manifest.json": {
+    "size": 450,
+    "mtime_ns": 1794546483626154441,
+    "sha256": "0f703751fd9cc50065fd31e1793a23e01d133788265a3fae61fa312bbd70e88f"
+  },
+  "results/pitcher_location_abs/query_ledger.json": {
+    "size": 93963,
+    "mtime_ns": 1794546483594631014,
+    "sha256": "88568c208d0eabc85eae7fc7d0276b6f10126b2bbc8b274e3e8009cbcee6133f"
+  },
+  "results/pitcher_location_abs/verification_report.md": {
+    "size": 1430,
+    "mtime_ns": 1794547334211632231,
+    "sha256": "56d1076fd2258564fa41df4489701cf31f17d5a60ab904fbf5cd422ac329d90a"
+  },
+  "results/pitcher_location_abs/methods_and_quality.md": {
+    "size": 7417,
+    "mtime_ns": 1794547312658484476,
+    "sha256": "956e808793cc951ed6aeb03c51512eeda7368b879292761ebc014ef1dfe1db1c"
+  },
+  "results/pitcher_location_abs/preliminary_results.md": {
+    "size": 10767,
+    "mtime_ns": 1794547312658303976,
+    "sha256": "9cbb0df6510890a55a69110a5aa8d3938df60ea8842fca5a4fd59f6ebeb7ea80"
+  },
+  "results/pitcher_location_abs/adjusted_effects.csv": {
+    "size": 19817,
+    "mtime_ns": 1794546832441616108
+  },
+  "results/pitcher_location_abs/identity_overlap.csv": {
+    "size": 382,
+    "mtime_ns": 1794546822015072600
+  },
+  "results/pitcher_location_abs/event_matches_10_first_loss.csv": {
+    "size": 453,
+    "mtime_ns": 1794546842535654638
+  },
+  "results/trajectory_development_v3/publication_tables.md": {
+    "size": 2874,
+    "mtime_ns": 1794496555952832611,
+    "sha256": "964dc0278281c6c0ab429976aff2a3c650e65e232244420469eb16eda751261a"
+  },
+  "results/trajectory_development_v3/frozen_prediction_boundary_diagnostics.csv": {
+    "size": 7057,
+    "mtime_ns": 1794495396841223879
+  },
+  "results/trajectory_development_v3/frozen_final_protocol.md": {
+    "size": 6007,
+    "mtime_ns": 1794496554335841461,
+    "sha256": "d3c385891f3307ce75ff4acbe7678be90853c1cc50f988685caf0414b7dbe16e"
+  },
+  "results/trajectory_development_v3/original_file_hashes.json": {
+    "size": 28920,
+    "mtime_ns": 1794495104589543991,
+    "sha256": "593cc2e9a07513fcda4ffd3821af8e9393be534569217947bb9cf6b0c8707185"
+  },
+  "results/trajectory_development_v3/bootstrap_fitting_games.csv": {
+    "size": 3501,
+    "mtime_ns": 1794495409268758374
+  },
+  "results/trajectory_development_v3/training_games.csv": {
+    "size": 69172,
+    "mtime_ns": 1794495104598128567
+  },
+  "results/trajectory_development_v3/development_summary.csv": {
+    "size": 1536,
+    "mtime_ns": 1794496554267803910
+  },
+  "results/trajectory_development_v3/final_training_candidate_scores.csv": {
+    "size": 15075,
+    "mtime_ns": 1794496332237082251
+  },
+  "results/trajectory_development_v3/inner_candidate_scores.csv": {
+    "size": 144328,
+    "mtime_ns": 1794495395974553250
+  },
+  "results/trajectory_development_v3/frozen_training_models.pkl": {
+    "size": 38306533,
+    "mtime_ns": 1794496332231722188
+  },
+  "results/trajectory_development_v3/frozen_final_protocol.json": {
+    "size": 5647,
+    "mtime_ns": 1794496434768705846,
+    "sha256": "b8200378e763c7e35af4a204b6f74ceef3f80d034cfebd6ca600f91f92185d29"
+  },
+  "results/trajectory_development_v3/outer_split_audit.json": {
+    "size": 227571,
+    "mtime_ns": 1794495396466115214,
+    "sha256": "93b41c403c573e9f1541c3dbb82549c31e4b6a8436bd8a952335cf73236ccb64"
+  },
+  "results/trajectory_development_v3/nested_performance.csv": {
+    "size": 30897,
+    "mtime_ns": 1794495396839090913
+  },
+  "results/trajectory_development_v3/pilot_bootstrap_draws.csv": {
+    "size": 266158,
+    "mtime_ns": 1794496203741240694
+  },
+  "results/trajectory_development_v3/pilot_bootstrap_selections.csv": {
+    "size": 24096,
+    "mtime_ns": 1794496203744601541
+  },
+  "results/trajectory_development_v3/observed_matched_pairs.csv": {
+    "size": 1500,
+    "mtime_ns": 1794495396465269544
+  },
+  "results/trajectory_development_v3/development_report.md": {
+    "size": 16595,
+    "mtime_ns": 1794496555952180857,
+    "sha256": "13d9d8060a49d23531e88c2435230ca986857158201f26ed75a967a7cb6afe2a"
+  },
+  "results/trajectory_development_v3/numerical_notes.md": {
+    "size": 891,
+    "mtime_ns": 1794495315403495827,
+    "sha256": "827065c84daa299f1f846a0c1a88f18549f5776a66d8a4af67aaf3dd539147ad"
+  },
+  "results/trajectory_development_v3/nested_oof_predictions.csv.gz": {
+    "size": 1774912,
+    "mtime_ns": 1794495396464092372
+  },
+  "results/trajectory_development_v3/observed_support_summary.csv": {
+    "size": 251,
+    "mtime_ns": 1794496554300930680
+  },
+  "results/trajectory_development_v3/bootstrap_validation_games.csv": {
+    "size": 736,
+    "mtime_ns": 1794495409269222417
+  },
+  "results/trajectory_development_v3/bootstrap_pilot.pkl": {
+    "size": 2713706,
+    "mtime_ns": 1794495396849926998
+  },
+  "results/trajectory_development_v3/nested_paired_gains.csv": {
+    "size": 18629,
+    "mtime_ns": 1794495396840531252
+  },
+  "results/trajectory_development_v3/complexity_oof_predictions.csv.gz": {
+    "size": 669765,
+    "mtime_ns": 1794496285462665881
+  },
+  "results/trajectory_development_v3/outer_fit_stability.csv": {
+    "size": 15855,
+    "mtime_ns": 1794495395977670470
+  },
+  "results/trajectory_development_v3/outer_selections.csv": {
+    "size": 4841,
+    "mtime_ns": 1794495395976057464
+  },
+  "results/trajectory_development_v3/complexity_outer_metrics.csv": {
+    "size": 7774,
+    "mtime_ns": 1794496285185562649
+  },
+  "results/trajectory_development_v3/pilot_bootstrap_summary.csv": {
+    "size": 5174,
+    "mtime_ns": 1794496203761515484
+  },
+  "results/trajectory_development_v3/final_training_inner_paths.csv": {
+    "size": 76084,
+    "mtime_ns": 1794496332236088081
+  },
+  "results/trajectory_development_v3/nonlinear_direction_redundancy.csv": {
+    "size": 1620,
+    "mtime_ns": 1794496554298828793
+  },
+  "results/trajectory_development_v3/verification.json": {
+    "size": 774,
+    "mtime_ns": 1794496590480701451,
+    "sha256": "c938f5700a17752b001a5f343ed35d99a1740950edfb568a69a254c2cf8e0d0e"
+  },
+  "results/trajectory_development_v3/inner_fold_paths.csv": {
+    "size": 742977,
+    "mtime_ns": 1794495395969400646
+  },
+  "results/trajectory_development_v3/data_manifest.json": {
+    "size": 497,
+    "mtime_ns": 1794495109038433185,
+    "sha256": "2875f9811b184ce8058f02debb4a343b3a19f7aec30862ab4471ffcfe9138e2d"
+  },
+  "results/trajectory_development_v3/final_training_fit_details.csv": {
+    "size": 1659,
+    "mtime_ns": 1794496332237518586
+  },
+  "results/trajectory_development_v3/frozen_model_parameters.json": {
+    "size": 41697,
+    "mtime_ns": 1794496332238071297,
+    "sha256": "9f79832e42ebfbf7542ab32bb29baa920482b6e76533fa7f655907b8fe7192da"
+  },
+  "results/trajectory_development_v3/final_training_selections.csv": {
+    "size": 456,
+    "mtime_ns": 1794496332233581196
+  },
+  "results/trajectory_development_v3/training_opportunities.pkl.gz": {
+    "size": 841762,
+    "mtime_ns": 1794495109036746304
+  },
+  "results/trajectory_development_v3/query_ledger.json": {
+    "size": 29924,
+    "mtime_ns": 1794495109037558890,
+    "sha256": "f1e577bcac42cbd1c9b8160c69db578a0c129f9950a028e71d1b2f394df9a0fc"
+  },
+  "results/trajectory_development_v3/development_design.json": {
+    "size": 5854,
+    "mtime_ns": 1794494805107104417,
+    "sha256": "a3ee647721099d63baa31af5176b3062401f8f5f664e1ffc566518d8406095d6"
+  },
+  "results/trajectory_development_v3/run_manifest.json": {
+    "size": 842,
+    "mtime_ns": 1794496332320195000,
+    "sha256": "a089772b8084d7bdd4cbb7c23dc944968a3e9d3d7f7a61b18dc9f7f7cb4b976c"
+  },
+  "results/trajectory_audit_v2/publication_tables.md": {
+    "size": 2258,
+    "mtime_ns": 1794494098319226823,
+    "sha256": "e4dc3912ee67edbb43d1183a9afa26bad11814139ebc5a1fbff602053549ae5b"
+  },
+  "results/trajectory_audit_v2/sample_flow.csv": {
+    "size": 2615,
+    "mtime_ns": 1794493823026767247
+  },
+  "results/trajectory_audit_v2/fit_diagnostics.csv": {
+    "size": 4008,
+    "mtime_ns": 1794493868153092627
+  },
+  "results/trajectory_audit_v2/original_file_hashes.json": {
+    "size": 10070,
+    "mtime_ns": 1794493502568293399,
+    "sha256": "82fb6e18d661324a20b2426791f24f8595a165d49310e1b311edaf6ebd2d4dc8"
+  },
+  "results/trajectory_audit_v2/paired_predictive_differences.csv": {
+    "size": 20447,
+    "mtime_ns": 1794493868150564045
+  },
+  "results/trajectory_audit_v2/missing_trajectory_opportunities.csv": {
+    "size": 9310,
+    "mtime_ns": 1794493805747738460
+  },
+  "results/trajectory_audit_v2/local_cell_event_counts.csv": {
+    "size": 189371,
+    "mtime_ns": 1794493871588553815
+  },
+  "results/trajectory_audit_v2/calibration.csv": {
+    "size": 3794,
+    "mtime_ns": 1794493872318892540
+  },
+  "results/trajectory_audit_v2/reversal_decomposition.csv": {
+    "size": 5756,
+    "mtime_ns": 1794493870531050097
+  },
+  "results/trajectory_audit_v2/training_correlations.csv": {
+    "size": 4243,
+    "mtime_ns": 1794493871584559318
+  },
+  "results/trajectory_audit_v2/preimplementation_findings.md": {
+    "size": 3425,
+    "mtime_ns": 1794493239938463744,
+    "sha256": "501d3da53b4fb7f2b05358c3dbf3f01d05c8e79ffd56fe511b075cb1845d5ce6"
+  },
+  "results/trajectory_audit_v2/model_batter_A_plus_original_direction.json": {
+    "size": 10416,
+    "mtime_ns": 1794493835770033365,
+    "sha256": "cb1dcbe820d647f09701c88f90db5a138291f98cd9f1d1c567a498b7ea86a579"
+  },
+  "results/trajectory_audit_v2/training_field_availability.csv": {
+    "size": 1045,
+    "mtime_ns": 1794493823559322895
+  },
+  "results/trajectory_audit_v2/training_direction_predictability.csv": {
+    "size": 325,
+    "mtime_ns": 1794493871585036234
+  },
+  "results/trajectory_audit_v2/model_batter_B.json": {
+    "size": 18469,
+    "mtime_ns": 1794493835200705825,
+    "sha256": "861024e14e1ff4db837b5b1aed05ac6f35f4d761e914055ca32ddba173e49237"
+  },
+  "results/trajectory_audit_v2/model_defense_A.json": {
+    "size": 10315,
+    "mtime_ns": 1794493839336517341,
+    "sha256": "3a8523faed62b127f23de8c9685774f3387b5e956dc2cc22cc901dd700783f3c"
+  },
+  "results/trajectory_audit_v2/training_redundancy.csv": {
+    "size": 334,
+    "mtime_ns": 1794493868473133624
+  },
+  "results/trajectory_audit_v2/near_far_contrast_differences.csv": {
+    "size": 682,
+    "mtime_ns": 1794493870532943638
+  },
+  "results/trajectory_audit_v2/model_batter_C_location_centered.json": {
+    "size": 15376,
+    "mtime_ns": 1794493836100090064,
+    "sha256": "d76c137fbc7d95f8e6f827e57afa1a17b754c37ca7db8e4b01b2f0e9556887f2"
+  },
+  "results/trajectory_audit_v2/model_batter_C.json": {
+    "size": 18525,
+    "mtime_ns": 1794493835490623884,
+    "sha256": "30d4c9d5c94998c5cb60550dc34ee07cffd8eb16e45b1335ef41caac0e3c7399"
+  },
+  "results/trajectory_audit_v2/model_defense_A_plus_original_direction.json": {
+    "size": 10385,
+    "mtime_ns": 1794493840095229506,
+    "sha256": "7a35ef283f8d1ce98fc10821223e1691eb65015035ff99db17fdd8f728625ff6"
+  },
+  "results/trajectory_audit_v2/conditional_residual_quartile_diagnostic.csv": {
+    "size": 851,
+    "mtime_ns": 1794493872198243953
+  },
+  "results/trajectory_audit_v2/secondary_A_to_C_comparison.json": {
+    "size": 587,
+    "mtime_ns": 1794493872318070749,
+    "sha256": "892c530bbbcae701348d7e4264fcba9211600d2cb83c3beef9793e8e2115322b"
+  },
+  "results/trajectory_audit_v2/reversal_composition.csv": {
+    "size": 8285,
+    "mtime_ns": 1794493870531805264
+  },
+  "results/trajectory_audit_v2/audit_design.json": {
+    "size": 3978,
+    "mtime_ns": 1794493502404501591,
+    "sha256": "19e03a46ab0cefd8149c98aba582811bfcd953d570af5723a1c93c180dfb7822"
+  },
+  "results/trajectory_audit_v2/precision_diagnostics.csv": {
+    "size": 2816,
+    "mtime_ns": 1794493870532315888
+  },
+  "results/trajectory_audit_v2/invalid_motion_records.csv": {
+    "size": 3227,
+    "mtime_ns": 1794493872323723703
+  },
+  "results/trajectory_audit_v2/description_inventory.csv": {
+    "size": 970,
+    "mtime_ns": 1794493823829204925
+  },
+  "results/trajectory_audit_v2/model_defense_C.json": {
+    "size": 18523,
+    "mtime_ns": 1794493839875077069,
+    "sha256": "750fed264269b8b119b56b30c9f86ea131c8ad70ba692fd5fbd1e1e90c13dd43"
+  },
+  "results/trajectory_audit_v2/raw_sample_flow.csv": {
+    "size": 545,
+    "mtime_ns": 1794493805743814046
+  },
+  "results/trajectory_audit_v2/physical_validation.csv": {
+    "size": 429,
+    "mtime_ns": 1794493831823798599
+  },
+  "results/trajectory_audit_v2/sensitivity_appendix.md": {
+    "size": 13299,
+    "mtime_ns": 1794494098297309546,
+    "sha256": "5471325620d691f20fb34c5f1b286a9c3dd0c572e79cc05989e49e6c127e7bd7"
+  },
+  "results/trajectory_audit_v2/model_defense_C_location_centered.json": {
+    "size": 15382,
+    "mtime_ns": 1794493840418479501,
+    "sha256": "2817e6cd8bb4f201819fc306710cb5b8dadf1e07966d7e7dfac3692e5a879a26"
+  },
+  "results/trajectory_audit_v2/additional_diagnostic_design.json": {
+    "size": 878,
+    "mtime_ns": 1794493737242832324,
+    "sha256": "7b4caac74c64413499e0ca2afc54dca02a77149f231e24e29f52fc879090eff9"
+  },
+  "results/trajectory_audit_v2/model_batter_A.json": {
+    "size": 10341,
+    "mtime_ns": 1794493835004962912,
+    "sha256": "a406609a70aa9e5073b8fdadcdbe4e5f6ae25c766fa186c6df909363d035a9b5"
+  },
+  "results/trajectory_audit_v2/implementation_checks.json": {
+    "size": 905,
+    "mtime_ns": 1794493872462586821,
+    "sha256": "24de83c8a312354926f75f35a303a8722bd23837a83dd1f746f5f7cb43b1602f"
+  },
+  "results/trajectory_audit_v2/model_defense_B.json": {
+    "size": 18480,
+    "mtime_ns": 1794493839617132656,
+    "sha256": "50c9d864632ccd55305dbc8ae080a51d9aa1bc705ca832b4599a0b5217fd6afd"
+  },
+  "results/trajectory_audit_v2/inventory_issues.csv": {
+    "size": 42,
+    "mtime_ns": 1794493803084388012
+  },
+  "results/trajectory_audit_v2/model_samples.csv": {
+    "size": 20537,
+    "mtime_ns": 1794493868152292169
+  },
+  "results/trajectory_audit_v2/model_performance.csv": {
+    "size": 12518,
+    "mtime_ns": 1794493868149031254
+  },
+  "results/trajectory_audit_v2/verification.json": {
+    "size": 834,
+    "mtime_ns": 1794494214708549683,
+    "sha256": "e3663738d0ebabcc19915b877021c21f1dfad91a8c072d8820ed9d63353e91a3"
+  },
+  "results/trajectory_audit_v2/research_audit_report.md": {
+    "size": 35025,
+    "mtime_ns": 1794494098318695865,
+    "sha256": "37d0855ea69cbedb67a01582914c982547d3e3d66cb05643d6dd414bef9f8f26"
+  },
+  "results/trajectory_audit_v2/queried_games.csv": {
+    "size": 239225,
+    "mtime_ns": 1794493801702652883
+  },
+  "results/trajectory_audit_v2/query_ledger.json": {
+    "size": 12979,
+    "mtime_ns": 1794493801698108595,
+    "sha256": "0deea4300fd67f2a543b6c2bc86d46ba5c316cd11bed6bfb6a6efa2aa9680c56"
+  },
+  "results/trajectory_audit_v2/all_original_sensitivity_effects.csv": {
+    "size": 10323,
+    "mtime_ns": 1794493832679646575
+  },
+  "results/trajectory_audit_v2/exploration_predictions.csv.gz": {
+    "size": 1170790,
+    "mtime_ns": 1794493868471805292
+  },
+  "results/trajectory_audit_v2/run_manifest.json": {
+    "size": 687,
+    "mtime_ns": 1794493872463640862,
+    "sha256": "70525b1f5d2fac904e7fdd55e1b27919ba654bfe64f829c64780428ec8db258a"
+  },
+  "results/trajectory_audit_v2/adjusted_effects.csv": {
+    "size": 5858,
+    "mtime_ns": 1794493868151262086
+  },
+  "results/trajectory_research/common_support_sample.csv": {
+    "size": 292,
+    "mtime_ns": 1794282709176043842
+  },
+  "results/trajectory_research/primary_effective_df.csv": {
+    "size": 148,
+    "mtime_ns": 1794283714985618333
+  },
+  "results/trajectory_research/fit_diagnostics.csv": {
+    "size": 4270,
+    "mtime_ns": 1794282879287351965
+  },
+  "results/trajectory_research/predictive_performance.csv": {
+    "size": 12383,
+    "mtime_ns": 1794282879286473127
+  },
+  "results/trajectory_research/marginal_effects_percentage_points.csv": {
+    "size": 3548,
+    "mtime_ns": 1794283718101042866
+  },
+  "results/trajectory_research/model_run_manifest.json": {
+    "size": 704,
+    "mtime_ns": 1794282879798699263,
+    "sha256": "c65fbeced98039764030a1e938f4c602c9ad06b19196866de6c948cbb2119e08"
+  },
+  "results/trajectory_research/trajectory_coefficients.csv": {
+    "size": 4801,
+    "mtime_ns": 1794282879288521598
+  },
+  "results/trajectory_research/actual_challenger_counts.csv": {
+    "size": 295,
+    "mtime_ns": 1794282705849152624
+  },
+  "results/trajectory_research/observed_adjusted_rates.csv": {
+    "size": 1331,
+    "mtime_ns": 1794282879290015065
+  },
+  "results/trajectory_research/calibration.csv": {
+    "size": 3516,
+    "mtime_ns": 1794282879289419645
+  },
+  "results/trajectory_research/trajectory_position_validation.csv": {
+    "size": 725,
+    "mtime_ns": 1794282703947645328
+  },
+  "results/trajectory_research/sample_by_inventory.csv": {
+    "size": 332,
+    "mtime_ns": 1794282707255295345
+  },
+  "results/trajectory_research/role_interaction.json": {
+    "size": 391,
+    "mtime_ns": 1794282879776075539,
+    "sha256": "9123b76a3918092c06d5b4406f0bebe414c27020897a62ccd480a330ccaa7288"
+  },
+  "results/trajectory_research/local_trajectory_overlap.csv": {
+    "size": 125064,
+    "mtime_ns": 1794282708565278888
+  },
+  "results/trajectory_research/sample_by_count.csv": {
+    "size": 1738,
+    "mtime_ns": 1794282707097114656
+  },
+  "results/trajectory_research/schema_inspected.json": {
+    "size": 14839,
+    "mtime_ns": 1794282686211223105,
+    "sha256": "ab397f4690f126fe76f08b72d8fca51c937f6955b4b88ff1a1ee26a51d5ef550"
+  },
+  "results/trajectory_research/literature_sources.json": {
+    "size": 3035,
+    "mtime_ns": 1794283714994558680,
+    "sha256": "b6c32f259ce14ff3d6055c5e6900aacd237ff2f703e66a224e0e7ada9113da97"
+  },
+  "results/trajectory_research/primary_predictive_test.json": {
+    "size": 730,
+    "mtime_ns": 1794282879773865442,
+    "sha256": "aae8cb93f6d94876ce2872fd6b22325d626acb6feaffd1fc460301eb84b84282"
+  },
+  "results/trajectory_research/player_adjustment_coverage.csv": {
+    "size": 322,
+    "mtime_ns": 1794283714984943162
+  },
+  "results/trajectory_research/sample_by_boundary_region.csv": {
+    "size": 799,
+    "mtime_ns": 1794282706360896006
+  },
+  "results/trajectory_research/conditional_failure_geometry.csv": {
+    "size": 138,
+    "mtime_ns": 1794282879780081355
+  },
+  "results/trajectory_research/estimand_support_detail.json": {
+    "size": 541,
+    "mtime_ns": 1794282709657337703,
+    "sha256": "48d8f81579d3ac776d6e07f14fa85cb8f3efb83069afff266fe3952c78f4f0fe"
+  },
+  "results/trajectory_research/abs_geometry_validation_training.csv": {
+    "size": 167,
+    "mtime_ns": 1794282703984843601
+  },
+  "results/trajectory_research/research_decision.json": {
+    "size": 410,
+    "mtime_ns": 1794283718115649706,
+    "sha256": "993065691f0ba695851c4be07430647ca63342857bffb865a91f16674e23164b"
+  },
+  "results/trajectory_research/research_recommendation.md": {
+    "size": 3490,
+    "mtime_ns": 1794283718115319163,
+    "sha256": "0d20d2e59a201cd1e8adb93b490ceedc3c88c68570ffbd4242c331bbf97f3aea"
+  },
+  "results/trajectory_research/field_missingness.csv": {
+    "size": 3106,
+    "mtime_ns": 1794282699357165480
+  },
+  "results/trajectory_research/measurement_summary.json": {
+    "size": 365,
+    "mtime_ns": 1794282710214189449,
+    "sha256": "920d1785d528063eb50c4e64c937873888fe4b40aec9c09dbac295d1d55cf076"
+  },
+  "results/trajectory_research/analysis_design.json": {
+    "size": 2879,
+    "mtime_ns": 1794281830684272984,
+    "sha256": "0854ba72f1a1eb851957ab5114cf32c187b14e82dc47b485080e647a465326ea"
+  },
+  "results/trajectory_research/within_pitch_type_overlap.csv": {
+    "size": 297480,
+    "mtime_ns": 1794282709853935506
+  },
+  "results/trajectory_research/primary_exploration_predictions.csv.gz": {
+    "size": 731938,
+    "mtime_ns": 1794282879566142820
+  },
+  "results/trajectory_research/sample_by_velocity.csv": {
+    "size": 993,
+    "mtime_ns": 1794282706762294871
+  },
+  "results/trajectory_research/statistical_results.md": {
+    "size": 12753,
+    "mtime_ns": 1794283718115039161,
+    "sha256": "7e793e34fd5d16205da0f0de09bc13652fae6c665047aace01422f5e8685b0d8"
+  },
+  "results/trajectory_research/sample_by_approach.csv": {
+    "size": 1323,
+    "mtime_ns": 1794282706936834578
+  },
+  "results/trajectory_research/sample_counts.csv": {
+    "size": 1187,
+    "mtime_ns": 1794282705809199584
+  },
+  "results/trajectory_research/primary_model_defense.json": {
+    "size": 9267,
+    "mtime_ns": 1794282821021012968,
+    "sha256": "036bdf11fc6ed8c8dc6ec88eb7d69dad3fc502e1edf9d9df937f3e240bd500a2"
+  },
+  "results/trajectory_research/calibration_summary.csv": {
+    "size": 404,
+    "mtime_ns": 1794283718106155647
+  },
+  "results/trajectory_research/feasibility_report.md": {
+    "size": 11009,
+    "mtime_ns": 1794283718111506139,
+    "sha256": "bc2ae6e4eed06607f553d48af28c7014ae85fd6608bb37ef854dab53a3ccd6d0"
+  },
+  "results/trajectory_research/inventory_issues.csv": {
+    "size": 42,
+    "mtime_ns": 1794282698183843285
+  },
+  "results/trajectory_research/estimated_unchallenged_errors.csv": {
+    "size": 207,
+    "mtime_ns": 1794282707581313159
+  },
+  "results/trajectory_research/verification.json": {
+    "size": 794,
+    "mtime_ns": 1794283738670737956,
+    "sha256": "b802aa490b04588c3e34737d1dbf4be50281fd4be7b84109c0cb6e7309c919c3"
+  },
+  "results/trajectory_research/literature_review.md": {
+    "size": 3695,
+    "mtime_ns": 1794283714995186392,
+    "sha256": "2425be71d238e8302bbe393476e7ab24e48409c1d3d06c0139393f198821d98c"
+  },
+  "results/trajectory_research/failure_by_approach_batter.csv": {
+    "size": 265,
+    "mtime_ns": 1794282879790139293
+  },
+  "results/trajectory_research/proposal_material.md": {
+    "size": 3312,
+    "mtime_ns": 1794283718115450497,
+    "sha256": "04650f409156287c6988143155860b49b4d1dda38a35039e9cf770315cd9ab6a"
+  },
+  "results/trajectory_research/primary_model_batter.json": {
+    "size": 9297,
+    "mtime_ns": 1794282818683100175,
+    "sha256": "51e820fe0dab98d8dcda2506d65fe90996ac70b319ee840564d371497b7c5bd4"
+  },
+  "results/trajectory_research/model_specifications.json": {
+    "size": 3559,
+    "mtime_ns": 1794282814300558699,
+    "sha256": "370d778d909d668363a816aef5a66d148bd816456c29ca3f0a6cbe0693c0265e"
+  },
+  "results/trajectory_research/queried_games.csv": {
+    "size": 239225,
+    "mtime_ns": 1794282686175672509
+  },
+  "results/trajectory_research/local_direction_sign_support.csv": {
+    "size": 9626,
+    "mtime_ns": 1794283714986714465
+  },
+  "results/trajectory_research/sample_by_initial_call.csv": {
+    "size": 194,
+    "mtime_ns": 1794282707423209220
+  },
+  "results/trajectory_research/training_pitcher_speed_flags.csv": {
+    "size": 15844,
+    "mtime_ns": 1794282703244732260
+  },
+  "results/trajectory_research/geometry_uncertainty.csv": {
+    "size": 221,
+    "mtime_ns": 1794282704518913872
+  },
+  "results/trajectory_research/marginal_effects.csv": {
+    "size": 7545,
+    "mtime_ns": 1794282879284958159
+  },
+  "results/trajectory_research/sample_by_pitch_type.csv": {
+    "size": 1972,
+    "mtime_ns": 1794282706577685226
+  },
+  "results/trajectory_research/failure_by_approach_defense.csv": {
+    "size": 264,
+    "mtime_ns": 1794282879795617952
+  },
+  "results/trajectory_research/within_type_effect_sample.csv": {
+    "size": 258,
+    "mtime_ns": 1794282710196902008
+  },
+  "results/abs_research_candidates/heterogeneity_validation_design.json": {
+    "size": 1220,
+    "mtime_ns": 1794512299237600059,
+    "sha256": "46ecc36f0f526dc71daec19c520fce478940770fa9753117f138f51e2370f547"
+  },
+  "results/abs_research_candidates/sample_flow.csv": {
+    "size": 742,
+    "mtime_ns": 1794504220569715414
+  },
+  "results/abs_research_candidates/H4_EB_priors.csv": {
+    "size": 1981,
+    "mtime_ns": 1794512427721046367
+  },
+  "results/abs_research_candidates/original_file_hashes.json": {
+    "size": 35943,
+    "mtime_ns": 1794504212228450309,
+    "sha256": "bc432107a0a096a7632c218253b1a7c9dd962ae5985a263bd54d82ba188f44f6"
+  },
+  "results/abs_research_candidates/aaa_source_summary.csv": {
+    "size": 384,
+    "mtime_ns": 1794504212333400405
+  },
+  "results/abs_research_candidates/immediate_overlap_counts.csv": {
+    "size": 243,
+    "mtime_ns": 1794504235953861030
+  },
+  "results/abs_research_candidates/H1_challenge_count_distributions.csv": {
+    "size": 263,
+    "mtime_ns": 1794512423965604093
+  },
+  "results/abs_research_candidates/followup_manifest.json": {
+    "size": 238,
+    "mtime_ns": 1794511749488646716,
+    "sha256": "e5fdb535af76b138d78d36d9610bbbfab6993365ea7b6677a27cf6696df0a2b2"
+  },
+  "results/abs_research_candidates/H2_geometric_selection_rates.csv": {
+    "size": 3083,
+    "mtime_ns": 1794512421875765966
+  },
+  "results/abs_research_candidates/H2_continuing_actor_rates.csv": {
+    "size": 797,
+    "mtime_ns": 1794512421658804966
+  },
+  "results/abs_research_candidates/H2_prior_AAA_group_rates.csv": {
+    "size": 3265,
+    "mtime_ns": 1794512421658366965
+  },
+  "results/abs_research_candidates/selected_branch_sample_flow.csv": {
+    "size": 629,
+    "mtime_ns": 1794511749379039115
+  },
+  "results/abs_research_candidates/H4_halves_batter.csv": {
+    "size": 118007,
+    "mtime_ns": 1794512426649110475
+  },
+  "results/abs_research_candidates/H4_predictive_comparisons.csv": {
+    "size": 1688,
+    "mtime_ns": 1794512427728250924
+  },
+  "results/abs_research_candidates/H4_sample_summary.csv": {
+    "size": 413,
+    "mtime_ns": 1794512427720552907
+  },
+  "results/abs_research_candidates/actual_challenger_summary.csv": {
+    "size": 257,
+    "mtime_ns": 1794504235741769544
+  },
+  "results/abs_research_candidates/H3_bounded_exploration_predictions.csv.gz": {
+    "size": 78413,
+    "mtime_ns": 1794512547179337404
+  },
+  "results/abs_research_candidates/H4_repeatability_correlations.csv": {
+    "size": 2947,
+    "mtime_ns": 1794512427727475005
+  },
+  "results/abs_research_candidates/selected_branch_phase_support.csv": {
+    "size": 532,
+    "mtime_ns": 1794512818923678350
+  },
+  "results/abs_research_candidates/H4_halves_pitcher.csv": {
+    "size": 137323,
+    "mtime_ns": 1794512427650851718
+  },
+  "results/abs_research_candidates/H4_heterogeneity_validation_draws.csv": {
+    "size": 50729,
+    "mtime_ns": 1794512757711259923
+  },
+  "results/abs_research_candidates/comparative_feasibility.csv": {
+    "size": 1110,
+    "mtime_ns": 1794513480656933376
+  },
+  "results/abs_research_candidates/mlb_opportunities.pkl.gz": {
+    "size": 17232958,
+    "mtime_ns": 1794504235483100284
+  },
+  "results/abs_research_candidates/H2_roster_experience_composition.csv": {
+    "size": 880,
+    "mtime_ns": 1794512421380535378
+  },
+  "results/abs_research_candidates/selected_branch_opportunity_associations.csv": {
+    "size": 987,
+    "mtime_ns": 1794511749378599864
+  },
+  "results/abs_research_candidates/immediate_inning_counts.csv": {
+    "size": 1234,
+    "mtime_ns": 1794504235981893086
+  },
+  "results/abs_research_candidates/opportunity_probability_check_manifest.json": {
+    "size": 151,
+    "mtime_ns": 1794512819009996741,
+    "sha256": "766eaa118028d69812a6b845df518b271e9ea0e1e52e606051afc5cab93b00c1"
+  },
+  "results/abs_research_candidates/H3_bounded_models.pkl": {
+    "size": 1514080,
+    "mtime_ns": 1794512547181749784
+  },
+  "results/abs_research_candidates/H1_overlap_counts.csv": {
+    "size": 471,
+    "mtime_ns": 1794512423964048507
+  },
+  "results/abs_research_candidates/recommended_project.md": {
+    "size": 8041,
+    "mtime_ns": 1794513480679237591,
+    "sha256": "1605f6a351883cbfa405100ecf2c8a48a816e2e3e8bd958aaf772598a929d60c"
+  },
+  "results/abs_research_candidates/analysis_manifest.json": {
+    "size": 709,
+    "mtime_ns": 1794512427859734493,
+    "sha256": "f87e36249a6b762e8fe1b645ae8dc46acd21295e9ee0054ed401633dceec0e39"
+  },
+  "results/abs_research_candidates/immediate_overlap_catcher.csv": {
+    "size": 11437,
+    "mtime_ns": 1794504235952096487
+  },
+  "results/abs_research_candidates/aaa2025_players.csv": {
+    "size": 137180,
+    "mtime_ns": 1794504212332880239
+  },
+  "results/abs_research_candidates/time_adjusted_associations.csv": {
+    "size": 11730,
+    "mtime_ns": 1794512426113792718
+  },
+  "results/abs_research_candidates/heterogeneity_validation_manifest.json": {
+    "size": 151,
+    "mtime_ns": 1794512757826183208,
+    "sha256": "28feedfb5da215399e2efd53177b1ff071cf9e8943ee94e4de7a2cd480aefa9f"
+  },
+  "results/abs_research_candidates/project_comparison.md": {
+    "size": 3414,
+    "mtime_ns": 1794513480678804923,
+    "sha256": "f3161316c6185b81eefaa31aa1ab8344ed372e497af6a232c8c98282f9d8a285"
+  },
+  "results/abs_research_candidates/README.md": {
+    "size": 3026,
+    "mtime_ns": 1794513480679593591,
+    "sha256": "16503bc338ea336a022c3be0fc8f24c98e193935a5848e98a9dfd34c4c79ad6f"
+  },
+  "results/abs_research_candidates/H1_AAA_shrinkage_priors.csv": {
+    "size": 1371,
+    "mtime_ns": 1794512423965235967
+  },
+  "results/abs_research_candidates/probability_check_design.json": {
+    "size": 1150,
+    "mtime_ns": 1794511994552109447,
+    "sha256": "fbfdd390d92c1f0d6d8748889b939b0b85318d3dba89b61e15a92d55b61507a5"
+  },
+  "results/abs_research_candidates/H4_context_offset_priors.csv": {
+    "size": 348,
+    "mtime_ns": 1794512427728637716
+  },
+  "results/abs_research_candidates/report_manifest.json": {
+    "size": 2683,
+    "mtime_ns": 1794513483476551417,
+    "sha256": "676bd8873ef504fa083acd32355cb538c1bb583e3d3abfbfd0b89faa65d21151"
+  },
+  "results/abs_research_candidates/standardized_time_rates.csv": {
+    "size": 10951,
+    "mtime_ns": 1794512426114555637
+  },
+  "results/abs_research_candidates/analysis_design.json": {
+    "size": 5330,
+    "mtime_ns": 1794504132927167863,
+    "sha256": "1c488c9b26e33b832df61e25b90673c65ec318aa9f454acbaf501c3e8ca79c0a"
+  },
+  "results/abs_research_candidates/H4_game_resampled_heterogeneity.csv": {
+    "size": 23777,
+    "mtime_ns": 1794512548420303653
+  },
+  "results/abs_research_candidates/mlb_challenges.csv.gz": {
+    "size": 984360,
+    "mtime_ns": 1794504235735786874
+  },
+  "results/abs_research_candidates/H4_heterogeneity_validation_summary.csv": {
+    "size": 730,
+    "mtime_ns": 1794512757719146815
+  },
+  "results/abs_research_candidates/H3_bounded_standardized_contrasts.csv": {
+    "size": 434,
+    "mtime_ns": 1794512547148242630
+  },
+  "results/abs_research_candidates/selected_branch_opportunity_rates.csv": {
+    "size": 1121,
+    "mtime_ns": 1794511749377738571
+  },
+  "results/abs_research_candidates/H1_correlations.csv": {
+    "size": 1517,
+    "mtime_ns": 1794512423964717633
+  },
+  "results/abs_research_candidates/time_model_diagnostics.csv": {
+    "size": 615,
+    "mtime_ns": 1794512426115890889
+  },
+  "results/abs_research_candidates/followup_design.json": {
+    "size": 1955,
+    "mtime_ns": 1794511747106354665,
+    "sha256": "14dfd2c558c3b28826f5bb881f10233ab1fb0d3c96fd7f4ca697185381af062b"
+  },
+  "results/abs_research_candidates/H3_early_late_decomposition.csv": {
+    "size": 1700,
+    "mtime_ns": 1794512426115230180
+  },
+  "results/abs_research_candidates/feasibility_report.md": {
+    "size": 12368,
+    "mtime_ns": 1794513480668283942,
+    "sha256": "c9c164f364a17144eb40c0578548b58bed57bf841ede0f1829d681582f465037"
+  },
+  "results/abs_research_candidates/raw_inning_inventory.csv": {
+    "size": 14488,
+    "mtime_ns": 1794512421073226436
+  },
+  "results/abs_research_candidates/H4_adjusted_halves_catcher.csv": {
+    "size": 5112,
+    "mtime_ns": 1794512427479018688
+  },
+  "results/abs_research_candidates/H4_adjusted_halves_batter.csv": {
+    "size": 20266,
+    "mtime_ns": 1794512426975949250
+  },
+  "results/abs_research_candidates/inventory_issues.csv": {
+    "size": 42,
+    "mtime_ns": 1794504219213427539
+  },
+  "results/abs_research_candidates/data_source_manifest.md": {
+    "size": 2935,
+    "mtime_ns": 1794513480647831773,
+    "sha256": "803e5c9c0a9265f6110d6db9bc8d54e68925335a3001a6eb9fe08f5e391a79e0"
+  },
+  "results/abs_research_candidates/literature_review.md": {
+    "size": 7098,
+    "mtime_ns": 1794513480678502089,
+    "sha256": "a1305a2c89d86d661343690a1a9a08e0d12155c3911f9faeb4857c3d8921fe5d"
+  },
+  "results/abs_research_candidates/raw_monthly.csv": {
+    "size": 4994,
+    "mtime_ns": 1794512421070902931
+  },
+  "results/abs_research_candidates/opportunity_probability_check_design.json": {
+    "size": 626,
+    "mtime_ns": 1794512817444788306,
+    "sha256": "e6e1532bfc3a4d0f91a600bc2fabf32a1c313b0d4e4747fe4fe6b1af9c2ca03e"
+  },
+  "results/abs_research_candidates/immediate_overlap_batter.csv": {
+    "size": 53987,
+    "mtime_ns": 1794504235824226628
+  },
+  "results/abs_research_candidates/selected_branch_bounded_associations.csv": {
+    "size": 847,
+    "mtime_ns": 1794512818920445343
+  },
+  "results/abs_research_candidates/verification_results.json": {
+    "size": 1656,
+    "mtime_ns": 1794513521316450784,
+    "sha256": "6116a925819cd24b51e0d7dd26179703650b1fdfeec47e3c0ba42185011198cd"
+  },
+  "results/abs_research_candidates/data_manifest.json": {
+    "size": 594,
+    "mtime_ns": 1794504235765589640,
+    "sha256": "4d81c77d280ef00e3180091fa6da505145a90d60153a76c1731ef953281203d7"
+  },
+  "results/abs_research_candidates/H2_frequency_success_relation.csv": {
+    "size": 309,
+    "mtime_ns": 1794512421713821624
+  },
+  "results/abs_research_candidates/requirements_abs_candidates.txt": {
+    "size": 110,
+    "mtime_ns": 1794513480684899395,
+    "sha256": "3645b6fde86650eaad612e12afa81f75714d4d994aaa5343f5116d3731a21f35"
+  },
+  "results/abs_research_candidates/H1_models.pkl": {
+    "size": 43454677,
+    "mtime_ns": 1794512424668727746
+  },
+  "results/abs_research_candidates/queried_games.csv": {
+    "size": 239225,
+    "mtime_ns": 1794504212341221326
+  },
+  "results/abs_research_candidates/H4_halves_catcher.csv": {
+    "size": 22569,
+    "mtime_ns": 1794512427145334400
+  },
+  "results/abs_research_candidates/H4_late_exploration_predictions.csv.gz": {
+    "size": 69786,
+    "mtime_ns": 1794512427757917403
+  },
+  "results/abs_research_candidates/query_ledger.json": {
+    "size": 94090,
+    "mtime_ns": 1794504235742405752,
+    "sha256": "7bf08b44d0869d041f0092944257d66fc34f4855bd7236051295056e38571268"
+  },
+  "results/abs_research_candidates/H1_exploration_predictions.csv.gz": {
+    "size": 2514170,
+    "mtime_ns": 1794512424641111730
+  },
+  "results/abs_research_candidates/data_source_manifest.csv": {
+    "size": 3484,
+    "mtime_ns": 1794513480637000750
+  },
+  "results/abs_research_candidates/H1_matched_players.csv": {
+    "size": 191325,
+    "mtime_ns": 1794512423963244297
+  },
+  "results/abs_research_candidates/bounded_manifest.json": {
+    "size": 151,
+    "mtime_ns": 1794512548547811631,
+    "sha256": "5b18a442b8cf48934e8912eae1ce5af7fef8b4c6ce26681898bda5df016ef35b"
+  },
+  "results/abs_research_candidates/H3_bounded_standardized_rates.csv": {
+    "size": 4455,
+    "mtime_ns": 1794512547147457545
+  },
+  "results/abs_research_candidates/AAA_feed_pilot_audit.json": {
+    "size": 726,
+    "mtime_ns": 1794513480647386481,
+    "sha256": "2c4d9f017e9545229d540c8e57cdec0d509880f37b77ee1e53aa2f2c363b5675"
+  },
+  "results/abs_research_candidates/H1_predictive_comparisons.csv": {
+    "size": 2037,
+    "mtime_ns": 1794512423966190678
+  },
+  "results/abs_research_candidates/H4_player_rankings.csv": {
+    "size": 165635,
+    "mtime_ns": 1794512427726775504
+  },
+  "results/abs_research_candidates/verification_report.md": {
+    "size": 1625,
+    "mtime_ns": 1794513521316555701,
+    "sha256": "3be0ec02529a403a68adfab030948864943349140671a7d827d8f470fcedb90e"
+  },
+  "results/abs_research_candidates/preliminary_results.md": {
+    "size": 15503,
+    "mtime_ns": 1794513480677953505,
+    "sha256": "5bda4c10c7ba410b83e448910f34942583a98f6802701875d3ec07ce82a1818c"
+  },
+  "results/abs_research_candidates/raw_inning.csv": {
+    "size": 7430,
+    "mtime_ns": 1794512421072084517
+  },
+  "results/abs_research_candidates/H3_challenged_pitch_composition.csv": {
+    "size": 941,
+    "mtime_ns": 1794512426201763571
+  },
+  "results/abs_research_candidates/H4_heterogeneity_resampling_summary.csv": {
+    "size": 330,
+    "mtime_ns": 1794512548431018800
+  },
+  "results/exploratory_directions/feedback_window_flow.csv": {
+    "size": 602,
+    "mtime_ns": 1794276183994788642
+  },
+  "results/exploratory_directions/swing_contrasts.csv": {
+    "size": 2958,
+    "mtime_ns": 1794276186833505256
+  },
+  "results/exploratory_directions/feedback_standardized_changes.csv": {
+    "size": 10364,
+    "mtime_ns": 1794276187024233800
+  },
+  "results/exploratory_directions/feedback_windows.csv.gz": {
+    "size": 1537257,
+    "mtime_ns": 1794276184793854356
+  },
+  "results/exploratory_directions/feedback_same_batter_batter_support.csv": {
+    "size": 1857,
+    "mtime_ns": 1794276187045970056
+  },
+  "results/exploratory_directions/feedback_same_batter_k1_contrasts.csv": {
+    "size": 839,
+    "mtime_ns": 1794276187067329186
+  },
+  "results/exploratory_directions/identifier_overlap.csv": {
+    "size": 431,
+    "mtime_ns": 1794276185828648047
+  },
+  "results/exploratory_directions/comparison_common_support.csv": {
+    "size": 737,
+    "mtime_ns": 1794276185667643318
+  },
+  "results/exploratory_directions/ambiguous_pitch_records.csv": {
+    "size": 78,
+    "mtime_ns": 1794276140433385150
+  },
+  "results/exploratory_directions/feedback_batter_common_cells.csv": {
+    "size": 2184,
+    "mtime_ns": 1794276185636902750
+  },
+  "results/exploratory_directions/joint_batting_fielding_inventory.csv": {
+    "size": 307,
+    "mtime_ns": 1794276184975375755
+  },
+  "results/exploratory_directions/feedback_success_failure_contrasts.csv": {
+    "size": 4666,
+    "mtime_ns": 1794276187025459678
+  },
+  "results/exploratory_directions/call_standardized_rates.csv": {
+    "size": 4175,
+    "mtime_ns": 1794276188548971151
+  },
+  "results/exploratory_directions/methods_and_full_results.md": {
+    "size": 14904,
+    "mtime_ns": 1794276190061402600,
+    "sha256": "7e6025ba4f9b1c8789b3607c2e7f5e01fdc37b88d55ab6d2cd5770207c5dd572"
+  },
+  "results/exploratory_directions/feedback_same_batter_k1_changes.csv": {
+    "size": 1810,
+    "mtime_ns": 1794276187066764018
+  },
+  "results/exploratory_directions/swing_standardized_rates.csv": {
+    "size": 4672,
+    "mtime_ns": 1794276186832539170
+  },
+  "results/exploratory_directions/analysis_design.json": {
+    "size": 1282,
+    "mtime_ns": 1794275488878510788,
+    "sha256": "f0c5b455c870e5320f55ba6563ee2c16593e909112a8480e0c2d1bd3b4a91d21"
+  },
+  "results/exploratory_directions/feedback_training_baselines.csv": {
+    "size": 10384,
+    "mtime_ns": 1794276144476452745
+  },
+  "results/exploratory_directions/additional_diagnostic_design.json": {
+    "size": 445,
+    "mtime_ns": 1794276187026120679,
+    "sha256": "3c2216663939b9f37f5fdb3013e7a028d21a389dbcfde7253ab6efbb1f343570"
+  },
+  "results/exploratory_directions/research_directions_report.md": {
+    "size": 8079,
+    "mtime_ns": 1794276190082997356,
+    "sha256": "9b547ff5e8d6382c89f76b5d706f7c390a233001ccccb7bfc4b460d7da41b63b"
+  },
+  "results/exploratory_directions/feedback_same_batter_defense_support.csv": {
+    "size": 1936,
+    "mtime_ns": 1794276187066058309
+  },
+  "results/exploratory_directions/catcher_counts_in_common_support.csv": {
+    "size": 4076,
+    "mtime_ns": 1794276187813272867
+  },
+  "results/exploratory_directions/swing_common_cells.csv": {
+    "size": 10074,
+    "mtime_ns": 1794276185470532093
+  },
+  "results/exploratory_directions/planning_precision.json": {
+    "size": 400,
+    "mtime_ns": 1794276190067690031,
+    "sha256": "f97b15b3e8170e15939f4fc3637cb21b41a097981bdf4600c73b94611bdbeb09"
+  },
+  "results/exploratory_directions/geometry_disagreements_training.csv": {
+    "size": 303,
+    "mtime_ns": 1794276144323245992
+  },
+  "results/exploratory_directions/call_raw_rates_and_review_changes.csv": {
+    "size": 322,
+    "mtime_ns": 1794276188572144660
+  },
+  "results/exploratory_directions/split_sizes.csv": {
+    "size": 141,
+    "mtime_ns": 1794276133485236755
+  },
+  "results/exploratory_directions/feedback_pitch_family_pre_post.csv": {
+    "size": 2792,
+    "mtime_ns": 1794276187074132951
+  },
+  "results/exploratory_directions/call_contrasts.csv": {
+    "size": 2541,
+    "mtime_ns": 1794276188550517362
+  },
+  "results/exploratory_directions/location_model.json": {
+    "size": 2112,
+    "mtime_ns": 1794276144267973329,
+    "sha256": "95dbe35122fa7d2e676cfaee1b286f11e6bbd7cdd812df90bad7e7cc85745424"
+  },
+  "results/exploratory_directions/game_split.csv": {
+    "size": 305396,
+    "mtime_ns": 1794275489463249639
+  },
+  "results/exploratory_directions/feedback_window_composition.csv": {
+    "size": 415,
+    "mtime_ns": 1794276184802752792
+  },
+  "results/exploratory_directions/location_model_calibration.csv": {
+    "size": 651,
+    "mtime_ns": 1794276144266054908
+  },
+  "results/exploratory_directions/feedback_defense_common_cells.csv": {
+    "size": 2255,
+    "mtime_ns": 1794276185663789976
+  },
+  "results/exploratory_directions/run_manifest.json": {
+    "size": 988,
+    "mtime_ns": 1794276190084904152,
+    "sha256": "79022bb499b84a2a5e73e85322a4ca02212ca4a7374dc233002018c745996b45"
+  },
+  "results/exploratory_directions/geometry_validation_training.csv": {
+    "size": 236,
+    "mtime_ns": 1794276144325629706
+  },
+  "results/exploratory_directions/calls_common_cells.csv": {
+    "size": 16812,
+    "mtime_ns": 1794276185518530865
+  },
+  "results/exploratory_directions/swing_raw_rates.csv": {
+    "size": 124,
+    "mtime_ns": 1794276186838851601
+  },
+  "results/exploratory_directions/comparison_sample_sizes.csv": {
+    "size": 2185,
+    "mtime_ns": 1794276185448333127
+  },
+  "results/abs_research_candidates/figures/05_player_sample_sizes.png": {
+    "size": 118988,
+    "mtime_ns": 1794513482860037639
+  },
+  "results/abs_research_candidates/figures/04_player_repeatability.txt": {
+    "size": 472,
+    "mtime_ns": 1794513482670866900,
+    "sha256": "df4a8e27e3e63fff47d4b923693278895603620d30c8f08694f6d385e7d5dc95"
+  },
+  "results/abs_research_candidates/figures/04_player_repeatability.svg": {
+    "size": 712536,
+    "mtime_ns": 1794513482670088065
+  },
+  "results/abs_research_candidates/figures/03_inning_success.png": {
+    "size": 217002,
+    "mtime_ns": 1794513481897166659
+  },
+  "results/abs_research_candidates/figures/03_inning_success.svg": {
+    "size": 102535,
+    "mtime_ns": 1794513482040900342
+  },
+  "results/abs_research_candidates/figures/04_player_repeatability.png": {
+    "size": 290712,
+    "mtime_ns": 1794513482417328190
+  },
+  "results/abs_research_candidates/figures/05_player_sample_sizes.txt": {
+    "size": 304,
+    "mtime_ns": 1794513482974242467,
+    "sha256": "fdce880661c001707b35e0045140dcbc5b46917eb7cf90d5a6150aa3919edc36"
+  },
+  "results/abs_research_candidates/figures/05_player_sample_sizes.svg": {
+    "size": 68930,
+    "mtime_ns": 1794513482973651090
+  },
+  "results/abs_research_candidates/figures/03_inning_success.txt": {
+    "size": 518,
+    "mtime_ns": 1794513482041456593,
+    "sha256": "901d513fac8a13bfc6908afb653d7f5ff3aaad19b6ab8806f5675f7c1e8c91b6"
+  },
+  "results/abs_research_candidates/figures/01_cross_league_transfer.txt": {
+    "size": 442,
+    "mtime_ns": 1794513481200914209,
+    "sha256": "a54dd29e68dbaa1a49c65e5ff998f99295b7299325470b2f413ca3b924f93efc"
+  },
+  "results/abs_research_candidates/figures/01_cross_league_transfer.svg": {
+    "size": 493790,
+    "mtime_ns": 1794513481200313749
+  },
+  "results/abs_research_candidates/figures/02_season_patterns.png": {
+    "size": 317935,
+    "mtime_ns": 1794513481510400163
+  },
+  "results/abs_research_candidates/figures/06_opportunity_selection.png": {
+    "size": 297366,
+    "mtime_ns": 1794513483277605574
+  },
+  "results/abs_research_candidates/figures/06_opportunity_selection.svg": {
+    "size": 125518,
+    "mtime_ns": 1794513483471490781
+  },
+  "results/abs_research_candidates/figures/02_season_patterns.svg": {
+    "size": 117004,
+    "mtime_ns": 1794513481686817500
+  },
+  "results/abs_research_candidates/figures/01_cross_league_transfer.png": {
+    "size": 380048,
+    "mtime_ns": 1794513481015343311
+  },
+  "results/abs_research_candidates/figures/06_opportunity_selection.txt": {
+    "size": 516,
+    "mtime_ns": 1794513483472064699,
+    "sha256": "fbd6b57fe77d3db8569379512d2ed68cbdd9ec1aad266e082d73d89d4e7c3708"
+  },
+  "results/abs_research_candidates/figures/02_season_patterns.txt": {
+    "size": 375,
+    "mtime_ns": 1794513481687292251,
+    "sha256": "ea5c83eaffa7a268bd9d95de412389dd4ec2dde54591bbf8a09ec209a0ec74bc"
+  },
+  "results/abs_research_candidates/sources/download_manifest.json": {
+    "size": 6000,
+    "mtime_ns": 1794512299136238210,
+    "sha256": "409629c4277ec1612fbb439fc692e2b99e60da10103d8b762c8ce76217130fc6"
+  },
+  "results/abs_research_candidates/sources/carryover_directory.json": {
+    "size": 2970,
+    "mtime_ns": 1794503955066165417,
+    "sha256": "87ce115bfe5409e65ec189a71de0b4051ba9a814d479dbcc1905413984d72c2c"
+  },
+  "results/abs_research_candidates/sources/aaa2025_pitcher.html": {
+    "size": 201446,
+    "mtime_ns": 1794503628095306346
+  },
+  "results/abs_research_candidates/sources/aaa2025_catcher.csv": {
+    "size": 259705,
+    "mtime_ns": 1794504212324826484
+  },
+  "results/abs_research_candidates/sources/aaa2025_game781501_pilot.json": {
+    "size": 911380,
+    "mtime_ns": 1794512299133833956,
+    "sha256": "de422b38d057bd09b8962d373cc871f6bf07b9d67caec5fed65c7a4a10794174"
+  },
+  "results/abs_research_candidates/sources/aaa2025_batter.csv": {
+    "size": 1184023,
+    "mtime_ns": 1794504212305091766
+  },
+  "results/abs_research_candidates/sources/existing_analysis_readme.md": {
+    "size": 3074,
+    "mtime_ns": 1794511635320450632,
+    "sha256": "85963419e8f4023d1dcce8210766da6f8bd92309bf9e8318ba8629084cb9081f"
+  },
+  "results/abs_research_candidates/sources/github_repository_directory.json": {
+    "size": 5699,
+    "mtime_ns": 1794503621471613651,
+    "sha256": "3705cdea1174d0494a9a1efbeb1faa39e3542847d068479f679077cfb99de876"
+  },
+  "results/abs_research_candidates/sources/aaa2025_schedule_pilot.json": {
+    "size": 19930,
+    "mtime_ns": 1794512202629831368,
+    "sha256": "12631b335d56f29e91cc09809d26b14f2d94d07ab465ed878ada92551e139eb9"
+  },
+  "results/abs_research_candidates/sources/aaa2025_catcher.html": {
+    "size": 823027,
+    "mtime_ns": 1794503625979671063
+  },
+  "results/abs_research_candidates/sources/third_party_build.py": {
+    "size": 11237,
+    "mtime_ns": 1794503760878090656,
+    "sha256": "27530046adf107a39546aab12a0eacc1737332fa0a850faafcb7cd3b34bc4ea9"
+  },
+  "results/abs_research_candidates/sources/aaa2025_batter.html": {
+    "size": 3219249,
+    "mtime_ns": 1794503623608271628
+  },
+  "results/abs_research_candidates/sources/existing_role_composition_methods.py": {
+    "size": 3957,
+    "mtime_ns": 1794511718099722325,
+    "sha256": "290e8dfa823a4d8192c4197f33076fe57d0fd91ec06fa919ea05ec5aed2b7bb1"
+  },
+  "results/abs_research_candidates/sources/existing_analysis_directory.json": {
+    "size": 14416,
+    "mtime_ns": 1794511471024485945,
+    "sha256": "36acc3562b3d8f1960e6ce2c6844b3b4407a99bc1a8f131e143e69bbe4cee6b1"
+  },
+  "results/abs_research_candidates/sources/aaa2025_pitcher.csv": {
+    "size": 7384,
+    "mtime_ns": 1794504212328188403
+  },
+  "results/abs_research_candidates/sources/existing_carryover_methods.py": {
+    "size": 35615,
+    "mtime_ns": 1794504132810746178,
+    "sha256": "8a04cba7350b7bae5573bb366915e13d9241d1c57db407b961c98ef726b39060"
+  },
+  "results/trajectory_audit_v2/model_configurations/geometric_2in_batter_C.json": {
+    "size": 18663,
+    "mtime_ns": 1794493854233301077,
+    "sha256": "220b3aab466f0c363b8baa498b7b7c4b7ced3bc970362f05dce7f393063b1ab8"
+  },
+  "results/trajectory_audit_v2/model_configurations/training_only_support_defense_C.json": {
+    "size": 18510,
+    "mtime_ns": 1794493867649061044,
+    "sha256": "192990ce9e80d3a7a1f60a24797d4f2fe99eadac3dfe5156aa05bf05168a7a8f"
+  },
+  "results/trajectory_audit_v2/model_configurations/uncertainty_30_70_defense_C.json": {
+    "size": 18515,
+    "mtime_ns": 1794493848632236280,
+    "sha256": "d4cc287bbeb16f2d76c671a224f74a791815651b49da48c02ba17501341f2db8"
+  },
+  "results/trajectory_audit_v2/model_configurations/exclude_quarter_inch_defense_C.json": {
+    "size": 18563,
+    "mtime_ns": 1794493860567820016,
+    "sha256": "88002a888bc48f317b20de049a8a47e901071ae436265b7665aa6392132464c7"
+  },
+  "results/trajectory_audit_v2/model_configurations/primary_defense_C_location_centered.json": {
+    "size": 15382,
+    "mtime_ns": 1794493840418052252,
+    "sha256": "2817e6cd8bb4f201819fc306710cb5b8dadf1e07966d7e7dfac3692e5a879a26"
+  },
+  "results/trajectory_audit_v2/model_configurations/training_only_support_batter_B.json": {
+    "size": 18496,
+    "mtime_ns": 1794493865838599407,
+    "sha256": "8cabfb707608f2feb85b206b4bb94617f4ea593b9fab7165800d5863f05ca0da"
+  },
+  "results/trajectory_audit_v2/model_configurations/primary_batter_A_plus_original_direction.json": {
+    "size": 10416,
+    "mtime_ns": 1794493835769781282,
+    "sha256": "cb1dcbe820d647f09701c88f90db5a138291f98cd9f1d1c567a498b7ea86a579"
+  },
+  "results/trajectory_audit_v2/model_configurations/uncertainty_10_90_batter_B.json": {
+    "size": 18466,
+    "mtime_ns": 1794493844460737038,
+    "sha256": "4a2986aa63d86877685f9a4fa7b66f18ea1bde65fb322f265eea877ea0dcee23"
+  },
+  "results/trajectory_audit_v2/model_configurations/exclude_half_inch_batter_A.json": {
+    "size": 10123,
+    "mtime_ns": 1794493842035891265,
+    "sha256": "45a9b5cb0d965f901a95ee588bc448a7a9c4eb47c15eee44688e0faaf7eeae41"
+  },
+  "results/trajectory_audit_v2/model_configurations/uncertainty_10_90_batter_C.json": {
+    "size": 18509,
+    "mtime_ns": 1794493844859172691,
+    "sha256": "8b97bc0f65500ff133d1d0309c71b1fc81d01efa4db579874c5f178aeb543e4b"
+  },
+  "results/trajectory_audit_v2/model_configurations/training_only_support_batter_C.json": {
+    "size": 18546,
+    "mtime_ns": 1794493866073543418,
+    "sha256": "d698db815de36d603d105d7a6ff4713329849803a7e5f89640b6472a35843573"
+  },
+  "results/trajectory_audit_v2/model_configurations/exclude_half_inch_defense_A.json": {
+    "size": 10041,
+    "mtime_ns": 1794493843021877488,
+    "sha256": "d231318c4862ccdd62e7b00846ca60fcc2fc4d2cbe65f16bc390453205989c61"
+  },
+  "results/trajectory_audit_v2/model_configurations/exclude_quarter_inch_defense_B.json": {
+    "size": 18501,
+    "mtime_ns": 1794493860427453609,
+    "sha256": "df31467af907dc1b8f7b56f78718c3354cbaf86c447d261ba9265fc27c0e2d25"
+  },
+  "results/trajectory_audit_v2/model_configurations/uncertainty_30_70_defense_B.json": {
+    "size": 18461,
+    "mtime_ns": 1794493848526486934,
+    "sha256": "9bd8be6f743bc76c5cd03c8fb9e670177abdb128af873c711693847f99b7f657"
+  },
+  "results/trajectory_audit_v2/model_configurations/training_only_support_defense_B.json": {
+    "size": 18458,
+    "mtime_ns": 1794493867437186184,
+    "sha256": "0ef636890a22f3fbb58d0cfa637db50a14061064d399cd4e1b7225901ee18579"
+  },
+  "results/trajectory_audit_v2/model_configurations/geometric_2in_batter_B.json": {
+    "size": 18622,
+    "mtime_ns": 1794493853753191020,
+    "sha256": "192475ed65022a33d1de7e3fd8c8b6db06cb8ac8dfab45bbd08f3fd0f023b24a"
+  },
+  "results/trajectory_audit_v2/model_configurations/primary_defense_A.json": {
+    "size": 10315,
+    "mtime_ns": 1794493839335516841,
+    "sha256": "3a8523faed62b127f23de8c9685774f3387b5e956dc2cc22cc901dd700783f3c"
+  },
+  "results/trajectory_audit_v2/model_configurations/exclude_quarter_inch_batter_A.json": {
+    "size": 10323,
+    "mtime_ns": 1794493857963136696,
+    "sha256": "9e4b85b693fcb0256636b402be11b548575cf6dc3f1e4e78a3357ac24404496a"
+  },
+  "results/trajectory_audit_v2/model_configurations/geometric_0.5in_batter_C.json": {
+    "size": 18231,
+    "mtime_ns": 1794493849443401494,
+    "sha256": "d01b4cb8f164767dbfe63f2a1bd4f14125a41d1ca92857600cd4cb4807a8d599"
+  },
+  "results/trajectory_audit_v2/model_configurations/uncertainty_30_70_batter_C.json": {
+    "size": 18594,
+    "mtime_ns": 1794493847613313662,
+    "sha256": "36492a2707d73bef696bfa4c65293c1f968963b2d42ecaa04b6afd7e171f06ca"
+  },
+  "results/trajectory_audit_v2/model_configurations/geometric_0.5in_defense_A.json": {
+    "size": 10196,
+    "mtime_ns": 1794493850079313698,
+    "sha256": "611f17fed6fc05d11f02829f7d5efed8afeae8c342de02dc8840301cd6d34fd0"
+  },
+  "results/trajectory_audit_v2/model_configurations/geometric_1in_defense_A.json": {
+    "size": 10318,
+    "mtime_ns": 1794493852061578805,
+    "sha256": "88c5a4be9ac64637bc2f25eba3dc42f8aadf91d7d824776cfdc08fd7ddce369c"
+  },
+  "results/trajectory_audit_v2/model_configurations/exact_inning_defense_A.json": {
+    "size": 10866,
+    "mtime_ns": 1794493863964982937,
+    "sha256": "b69fa3b6a8ad9d034efe6260fbb7508da40816d0979f04825b649ab2a895c094"
+  },
+  "results/trajectory_audit_v2/model_configurations/geometric_2in_defense_C.json": {
+    "size": 18496,
+    "mtime_ns": 1794493856585244440,
+    "sha256": "6ec3f7fd537d6ab7bf778ad3991d24d9d8aba11bf969082bcbd40f519ef7abb1"
+  },
+  "results/trajectory_audit_v2/model_configurations/geometric_2in_defense_B.json": {
+    "size": 18452,
+    "mtime_ns": 1794493856184933913,
+    "sha256": "91cc58d92774520689ed5d31f851a24f32018b6b852ee61913dfd802445ac516"
+  },
+  "results/trajectory_audit_v2/model_configurations/primary_batter_A.json": {
+    "size": 10341,
+    "mtime_ns": 1794493835004696079,
+    "sha256": "a406609a70aa9e5073b8fdadcdbe4e5f6ae25c766fa186c6df909363d035a9b5"
+  },
+  "results/trajectory_audit_v2/model_configurations/geometric_1in_batter_A.json": {
+    "size": 10342,
+    "mtime_ns": 1794493850871428383,
+    "sha256": "95962f2bdffec3006146b3bcba30f92a1a6a7c9df61f4fb9544b9ee0cd35a643"
+  },
+  "results/trajectory_audit_v2/model_configurations/exact_inning_batter_A.json": {
+    "size": 10890,
+    "mtime_ns": 1794493861835981719,
+    "sha256": "0548fa8849def435060fab30b30383f1a716298b6ee9f735d440591764403bc7"
+  },
+  "results/trajectory_audit_v2/model_configurations/uncertainty_10_90_defense_A.json": {
+    "size": 10327,
+    "mtime_ns": 1794493846150732337,
+    "sha256": "6bdebd380311c7c903f22c874cf5501894b4194a649a2ff4cb3a15b71b051954"
+  },
+  "results/trajectory_audit_v2/model_configurations/uncertainty_30_70_batter_B.json": {
+    "size": 18534,
+    "mtime_ns": 1794493847501386111,
+    "sha256": "55e9a559b03f004aab41eb235d51149353f0d8451c486a4a839ed19879d54fce"
+  },
+  "results/trajectory_audit_v2/model_configurations/geometric_0.5in_batter_B.json": {
+    "size": 18181,
+    "mtime_ns": 1794493849389119196,
+    "sha256": "48fe4ac0d9a6f3c937fdd8e733eae02308ab6cb23ddb46a6459d4b22e973f01f"
+  },
+  "results/trajectory_audit_v2/model_configurations/exact_inning_batter_B.json": {
+    "size": 19193,
+    "mtime_ns": 1794493861971867629,
+    "sha256": "163a681f1b3099bc743e2aa3ba97aef5706c93f577a0928d4366dd0e5c94b70e"
+  },
+  "results/trajectory_audit_v2/model_configurations/uncertainty_10_90_defense_B.json": {
+    "size": 18492,
+    "mtime_ns": 1794493846351759537,
+    "sha256": "adcfb3883e7fcea0f19b075310918cfc1e25834cde7bcb5d7da7aeeb5bf36df8"
+  },
+  "results/trajectory_audit_v2/model_configurations/geometric_1in_defense_C.json": {
+    "size": 18526,
+    "mtime_ns": 1794493852368034019,
+    "sha256": "2cf32fa61cac4e66235a1dcc1e007056df54917cd39dbdac270c06deee89642c"
+  },
+  "results/trajectory_audit_v2/model_configurations/geometric_0.5in_defense_C.json": {
+    "size": 18129,
+    "mtime_ns": 1794493850159246062,
+    "sha256": "b5b49372acba4ffc95c1b79884f64bd2643647cf83c7dde20c490fb6bca07109"
+  },
+  "results/trajectory_audit_v2/model_configurations/uncertainty_30_70_batter_A.json": {
+    "size": 10324,
+    "mtime_ns": 1794493847431174200,
+    "sha256": "389a6397764ba80ed9c28f7154e5b26b71987acac849dfe5391b3ff099e3d7d8"
+  },
+  "results/trajectory_audit_v2/model_configurations/geometric_0.5in_batter_A.json": {
+    "size": 10104,
+    "mtime_ns": 1794493849354043719,
+    "sha256": "f361940623f6414bdf1a94d0f995cccb0e1a35ee45294e55ffce3ae44c36963d"
+  },
+  "results/trajectory_audit_v2/model_configurations/primary_batter_B.json": {
+    "size": 18469,
+    "mtime_ns": 1794493835199100784,
+    "sha256": "861024e14e1ff4db837b5b1aed05ac6f35f4d761e914055ca32ddba173e49237"
+  },
+  "results/trajectory_audit_v2/model_configurations/geometric_2in_defense_A.json": {
+    "size": 10305,
+    "mtime_ns": 1794493855979521007,
+    "sha256": "d6d4d1703f87fd3a8859d82e1be6cf2f93ef0a2a33991e81d9757b9ae7dc1e47"
+  },
+  "results/trajectory_audit_v2/model_configurations/exact_inning_defense_C.json": {
+    "size": 19233,
+    "mtime_ns": 1794493864291782387,
+    "sha256": "bc2d9ac14e208a6322242702de52724bf63af71bfdca22523ded7ab53c6033b1"
+  },
+  "results/trajectory_audit_v2/model_configurations/geometric_1in_batter_B.json": {
+    "size": 18485,
+    "mtime_ns": 1794493850994194219,
+    "sha256": "c786a9c70d38aaec2e71426f21fad0ab9755f64c927bffcc66dab953a36e5768"
+  },
+  "results/trajectory_audit_v2/model_configurations/exact_inning_defense_B.json": {
+    "size": 19175,
+    "mtime_ns": 1794493864091356603,
+    "sha256": "8953ca650a915de6a0a6cd0fba6e72b5e4ecd947861dd1101d32b755c7370b40"
+  },
+  "results/trajectory_audit_v2/model_configurations/geometric_1in_batter_C.json": {
+    "size": 18538,
+    "mtime_ns": 1794493851204172205,
+    "sha256": "0659496c15e70322ee29b31955864ab2145008f3beb3e6515de550133703c2b8"
+  },
+  "results/trajectory_audit_v2/model_configurations/primary_batter_C.json": {
+    "size": 18525,
+    "mtime_ns": 1794493835490139176,
+    "sha256": "30d4c9d5c94998c5cb60550dc34ee07cffd8eb16e45b1335ef41caac0e3c7399"
+  },
+  "results/trajectory_audit_v2/model_configurations/geometric_0.5in_defense_B.json": {
+    "size": 18085,
+    "mtime_ns": 1794493850109915595,
+    "sha256": "ebf1d4e553d36b661dd2e24906bc6d30aa88262c8b91dc6ba82f42d8a28343a8"
+  },
+  "results/trajectory_audit_v2/model_configurations/geometric_1in_defense_B.json": {
+    "size": 18470,
+    "mtime_ns": 1794493852170912107,
+    "sha256": "cb29e1a0155e4487d2dff15b4a302081d6e7f3a00fc8b494cc1977f09ac00153"
+  },
+  "results/trajectory_audit_v2/model_configurations/uncertainty_10_90_defense_C.json": {
+    "size": 18543,
+    "mtime_ns": 1794493846671869409,
+    "sha256": "e1bb248323dd24bf3e6d6d94d0119d633bc619375f25f220f0b59d318e7a9b87"
+  },
+  "results/trajectory_audit_v2/model_configurations/exact_inning_batter_C.json": {
+    "size": 19240,
+    "mtime_ns": 1794493862209825722,
+    "sha256": "9bbce6d97bb870ce631d1053473d60cda729b464027417f29f9707beff034d92"
+  },
+  "results/trajectory_audit_v2/model_configurations/geometric_2in_batter_A.json": {
+    "size": 10447,
+    "mtime_ns": 1794493853505598934,
+    "sha256": "cedbc548036b02a03c5219026b29d3f87c70642679d4d9ece9543ecbca5cc5ee"
+  },
+  "results/trajectory_audit_v2/model_configurations/primary_defense_B.json": {
+    "size": 18480,
+    "mtime_ns": 1794493839616783031,
+    "sha256": "50c9d864632ccd55305dbc8ae080a51d9aa1bc705ca832b4599a0b5217fd6afd"
+  },
+  "results/trajectory_audit_v2/model_configurations/exclude_quarter_inch_batter_B.json": {
+    "size": 18469,
+    "mtime_ns": 1794493858068632584,
+    "sha256": "67f2f1308ad2c3c42077a3b68f9492488401c5e7f1957e73556e2e727793d5a3"
+  },
+  "results/trajectory_audit_v2/model_configurations/exclude_half_inch_batter_C.json": {
+    "size": 18303,
+    "mtime_ns": 1794493842162646098,
+    "sha256": "1c0870955d1a1217052b7c40feb62de055211ac204af51415418149bc478b6e1"
+  },
+  "results/trajectory_audit_v2/model_configurations/primary_batter_C_location_centered.json": {
+    "size": 15376,
+    "mtime_ns": 1794493836099751939,
+    "sha256": "d76c137fbc7d95f8e6f827e57afa1a17b754c37ca7db8e4b01b2f0e9556887f2"
+  },
+  "results/trajectory_audit_v2/model_configurations/exclude_half_inch_defense_B.json": {
+    "size": 18141,
+    "mtime_ns": 1794493843066122501,
+    "sha256": "c53b16d66722fd01c32ca684f2c17b0e06143374b41cd143df8a0abb33c968a0"
+  },
+  "results/trajectory_audit_v2/model_configurations/exclude_quarter_inch_defense_A.json": {
+    "size": 10334,
+    "mtime_ns": 1794493860343044539,
+    "sha256": "dbb417363b0c43ab30e6ee81ddefe3fb0c7a7ad64173f37030f78ff5d57ba6f9"
+  },
+  "results/trajectory_audit_v2/model_configurations/uncertainty_30_70_defense_A.json": {
+    "size": 10281,
+    "mtime_ns": 1794493848459483728,
+    "sha256": "149f75209552201ee0f7f8a90c7cfd7ed7bee2b938048610f0b5b8500d46398b"
+  },
+  "results/trajectory_audit_v2/model_configurations/training_only_support_defense_A.json": {
+    "size": 10312,
+    "mtime_ns": 1794493867306547978,
+    "sha256": "6428b886748f65e9305000960cd42e67eecf3739283690f9129d955f257da770"
+  },
+  "results/trajectory_audit_v2/model_configurations/primary_defense_A_plus_original_direction.json": {
+    "size": 10385,
+    "mtime_ns": 1794493840094903256,
+    "sha256": "7a35ef283f8d1ce98fc10821223e1691eb65015035ff99db17fdd8f728625ff6"
+  },
+  "results/trajectory_audit_v2/model_configurations/exclude_half_inch_defense_C.json": {
+    "size": 18192,
+    "mtime_ns": 1794493843140991076,
+    "sha256": "211c28500890451f67df8bc9f86f5e929b7ea94eeec6ef59f45aac8fe2cdaf93"
+  },
+  "results/trajectory_audit_v2/model_configurations/training_only_support_batter_A.json": {
+    "size": 10344,
+    "mtime_ns": 1794493865697037001,
+    "sha256": "113f742388a0ff4cc31a6c0b7ddcc6a7eacd037f26ba6abac7da8fceb081fe21"
+  },
+  "results/trajectory_audit_v2/model_configurations/uncertainty_10_90_batter_A.json": {
+    "size": 10329,
+    "mtime_ns": 1794493844214747491,
+    "sha256": "ba37db347176da2ffe75b6e1b364a8d7e457990abb6b9a93046a61fc39d95ee9"
+  },
+  "results/trajectory_audit_v2/model_configurations/exclude_half_inch_batter_B.json": {
+    "size": 18233,
+    "mtime_ns": 1794493842085968440,
+    "sha256": "c050b285e10a03d8f7a627fa3574a09b8d9518820e63f97879edfe3902da7136"
+  },
+  "results/trajectory_audit_v2/model_configurations/primary_defense_C.json": {
+    "size": 18523,
+    "mtime_ns": 1794493839874698527,
+    "sha256": "750fed264269b8b119b56b30c9f86ea131c8ad70ba692fd5fbd1e1e90c13dd43"
+  },
+  "results/trajectory_audit_v2/model_configurations/exclude_quarter_inch_batter_C.json": {
+    "size": 18515,
+    "mtime_ns": 1794493858226374438,
+    "sha256": "17417fc5de412607e544b5984a4d16151965b43a177e1f640284c967098df703"
+  },
+  "results/trajectory_audit_v2/figures/defensive_reversal.png": {
+    "size": 133008,
+    "mtime_ns": 1794494097849692675
+  },
+  "results/trajectory_audit_v2/figures/predictive_comparison.png": {
+    "size": 153138,
+    "mtime_ns": 1794494097373814614
+  },
+  "results/trajectory_audit_v2/figures/adjusted_contrasts.png": {
+    "size": 107305,
+    "mtime_ns": 1794494097639931106
+  },
+  "results/trajectory_audit_v2/figures/adjusted_contrasts.svg": {
+    "size": 14902,
+    "mtime_ns": 1794494097700917107
+  },
+  "results/trajectory_audit_v2/figures/predictive_comparison.svg": {
+    "size": 28470,
+    "mtime_ns": 1794494097477236255
+  },
+  "results/trajectory_audit_v2/figures/defensive_reversal.svg": {
+    "size": 14922,
+    "mtime_ns": 1794494097911102093
+  },
+  "results/trajectory_audit_v2/figures/movement_correlations.png": {
+    "size": 183781,
+    "mtime_ns": 1794494098176592876
+  },
+  "results/trajectory_audit_v2/figures/movement_correlations.svg": {
+    "size": 31571,
+    "mtime_ns": 1794494098290194217
+  },
+  "results/trajectory_development_v3/figures/nested_comparisons.png": {
+    "size": 148977,
+    "mtime_ns": 1794496554618861557
+  },
+  "results/trajectory_development_v3/figures/nested_comparisons.svg": {
+    "size": 29421,
+    "mtime_ns": 1794496554739649363
+  },
+  "results/trajectory_development_v3/figures/refitting_uncertainty.png": {
+    "size": 123363,
+    "mtime_ns": 1794496555513477558
+  },
+  "results/trajectory_development_v3/figures/complexity_comparison.svg": {
+    "size": 22225,
+    "mtime_ns": 1794496555933613003
+  },
+  "results/trajectory_development_v3/figures/regularization_paths.png": {
+    "size": 263666,
+    "mtime_ns": 1794496555146294614
+  },
+  "results/trajectory_development_v3/figures/regularization_paths.svg": {
+    "size": 51387,
+    "mtime_ns": 1794496555340298708
+  },
+  "results/trajectory_development_v3/figures/complexity_comparison.png": {
+    "size": 152217,
+    "mtime_ns": 1794496555821725749
+  },
+  "results/trajectory_development_v3/figures/refitting_uncertainty.svg": {
+    "size": 16339,
+    "mtime_ns": 1794496555585102960
+  },
+  "results/pitcher_location_abs/figures/04_composition_and_support.png": {
+    "size": 143359,
+    "mtime_ns": 1794547314610474689
+  },
+  "results/pitcher_location_abs/figures/02_adjusted_associations.svg": {
+    "size": 53378,
+    "mtime_ns": 1794547314185960261
+  },
+  "results/pitcher_location_abs/figures/02_adjusted_associations.txt": {
+    "size": 424,
+    "mtime_ns": 1794547314186318803,
+    "sha256": "0d44d6f34e4c2e5b1741b93fcea0379b453fb2065e2c2b3ea37f7407bff7f518"
+  },
+  "results/pitcher_location_abs/figures/04_composition_and_support.txt": {
+    "size": 452,
+    "mtime_ns": 1794547314695771842,
+    "sha256": "bcd913115ea67041635535a7effe1f538f92c2b298566755580c67886af41506"
+  },
+  "results/pitcher_location_abs/figures/02_adjusted_associations.png": {
+    "size": 91860,
+    "mtime_ns": 1794547314122914762
+  },
+  "results/pitcher_location_abs/figures/04_composition_and_support.svg": {
+    "size": 59944,
+    "mtime_ns": 1794547314695481467
+  },
+  "results/pitcher_location_abs/figures/03_exhaustion_event_study.png": {
+    "size": 171200,
+    "mtime_ns": 1794547314371915546
+  },
+  "results/pitcher_location_abs/figures/01_location_heatmaps.png": {
+    "size": 230154,
+    "mtime_ns": 1794547313807485559
+  },
+  "results/pitcher_location_abs/figures/03_exhaustion_event_study.txt": {
+    "size": 560,
+    "mtime_ns": 1794547314468848464,
+    "sha256": "35028e1809025f1df39639960c30367166ab680371eb99f7fcb6879f12a77d34"
+  },
+  "results/pitcher_location_abs/figures/01_location_heatmaps.svg": {
+    "size": 142914,
+    "mtime_ns": 1794547314004676941
+  },
+  "results/pitcher_location_abs/figures/01_location_heatmaps.txt": {
+    "size": 446,
+    "mtime_ns": 1794547314004967900,
+    "sha256": "c2c0ca379ed5a3f31e521ca4c4f7681eca118c10c24ee352631613749b32d752"
+  },
+  "results/pitcher_location_abs/figures/03_exhaustion_event_study.svg": {
+    "size": 75191,
+    "mtime_ns": 1794547314468577130
+  },
+  "results/late_game_abs_research/figures/04_inventory_patterns.png": {
+    "size": 191357,
+    "mtime_ns": 1794528064740198113
+  },
+  "results/late_game_abs_research/figures/02_early_late_selection.svg": {
+    "size": 65301,
+    "mtime_ns": 1794528064303653464
+  },
+  "results/late_game_abs_research/figures/05_geometry_stress_checks.txt": {
+    "size": 430,
+    "mtime_ns": 1794528065116471867,
+    "sha256": "cf1e11cf473f803d3526d83efcb2fd7f3e111953f883fec08ea45818a3638f3c"
+  },
+  "results/late_game_abs_research/figures/03_raw_adjusted_contrasts.txt": {
+    "size": 449,
+    "mtime_ns": 1794528064525274312,
+    "sha256": "9f5ebe3b8413dc5d16d8683d35f60cc51448a060ca2ab0fad2cdb10191344b7b"
+  },
+  "results/late_game_abs_research/figures/01_rates_by_inning.png": {
+    "size": 323266,
+    "mtime_ns": 1794528063831915821
+  },
+  "results/late_game_abs_research/figures/05_geometry_stress_checks.svg": {
+    "size": 87359,
+    "mtime_ns": 1794528065115947992
+  },
+  "results/late_game_abs_research/figures/02_early_late_selection.txt": {
+    "size": 335,
+    "mtime_ns": 1794528064304146672,
+    "sha256": "e95edecf4cca8d8c009452c254c5958f989ab123ec40d3eea340ba44fe44004e"
+  },
+  "results/late_game_abs_research/figures/03_raw_adjusted_contrasts.svg": {
+    "size": 61408,
+    "mtime_ns": 1794528064524814728
+  },
+  "results/late_game_abs_research/figures/06_support_and_influence.png": {
+    "size": 125026,
+    "mtime_ns": 1794528065332170918
+  },
+  "results/late_game_abs_research/figures/04_inventory_patterns.txt": {
+    "size": 340,
+    "mtime_ns": 1794528064857057064,
+    "sha256": "b263453bae5483c8e9e3783f0c2be1b181fd68dc5b29b83458569e93e2b2a591"
+  },
+  "results/late_game_abs_research/figures/03_raw_adjusted_contrasts.png": {
+    "size": 93949,
+    "mtime_ns": 1794528064440596352
+  },
+  "results/late_game_abs_research/figures/01_rates_by_inning.txt": {
+    "size": 308,
+    "mtime_ns": 1794528064053044544,
+    "sha256": "d0d3a548b92b5b7d86a80dec9b6de5f96e2774a5b027eb4229bed886d47d6dd3"
+  },
+  "results/late_game_abs_research/figures/06_support_and_influence.svg": {
+    "size": 89625,
+    "mtime_ns": 1794528065467315013
+  },
+  "results/late_game_abs_research/figures/05_geometry_stress_checks.png": {
+    "size": 141963,
+    "mtime_ns": 1794528065022240522
+  },
+  "results/late_game_abs_research/figures/06_support_and_influence.txt": {
+    "size": 405,
+    "mtime_ns": 1794528065468405472,
+    "sha256": "4932ee10b1cd9e7ab9af6240f83e71fb51fd68cb716bae8773836b19f23a96e4"
+  },
+  "results/late_game_abs_research/figures/01_rates_by_inning.svg": {
+    "size": 129247,
+    "mtime_ns": 1794528064052468710
+  },
+  "results/late_game_abs_research/figures/02_early_late_selection.png": {
+    "size": 155293,
+    "mtime_ns": 1794528064211368787
+  },
+  "results/late_game_abs_research/figures/04_inventory_patterns.svg": {
+    "size": 73409,
+    "mtime_ns": 1794528064856576313
+  },
+  "results/longitudinal_abs/figures/02_value_targeting_and_composition.png": {
+    "size": 194306,
+    "mtime_ns": 1794530384192061385
+  },
+  "results/longitudinal_abs/figures/02_value_targeting_and_composition.txt": {
+    "size": 546,
+    "mtime_ns": 1794530384306578492,
+    "sha256": "fe228f15fb2fb7e1c880afd17c66b47f774765e11c445a7568b76631472ba0db"
+  },
+  "results/longitudinal_abs/figures/02_value_targeting_and_composition.svg": {
+    "size": 91333,
+    "mtime_ns": 1794530384306175866
+  },
+  "results/longitudinal_abs/figures/03_within_player_changes.txt": {
+    "size": 422,
+    "mtime_ns": 1794530384571743502,
+    "sha256": "d7a75a5335ed96e1505f96d675d4e31c135554fb02a64b31d074efd71bcd8ca0"
+  },
+  "results/longitudinal_abs/figures/01_frequency_and_value_capture.svg": {
+    "size": 107639,
+    "mtime_ns": 1794530384024250501
+  },
+  "results/longitudinal_abs/figures/01_frequency_and_value_capture.txt": {
+    "size": 459,
+    "mtime_ns": 1794530384024669002,
+    "sha256": "a813bfaa98b595e7015ddf1a86c4fe7e08aadc728e9731be351f7ec5080e6e68"
+  },
+  "results/longitudinal_abs/figures/03_within_player_changes.svg": {
+    "size": 87986,
+    "mtime_ns": 1794530384571400126
+  },
+  "results/longitudinal_abs/figures/03_within_player_changes.png": {
+    "size": 152110,
+    "mtime_ns": 1794530384483271054
+  },
+  "results/longitudinal_abs/figures/01_frequency_and_value_capture.png": {
+    "size": 304923,
+    "mtime_ns": 1794530383864045752
+  },
+  "figures/.DS_Store": {
+    "size": 8196,
+    "mtime_ns": 1794280447635540339
+  },
+  "figures/location_distributions_preview.svg": {
+    "size": 72908,
+    "mtime_ns": 1794274035760709950
+  },
+  "figures/location_distributions_preview.png": {
+    "size": 94332,
+    "mtime_ns": 1794274035634861803
+  },
+  "figures/pitch_selection_preview.svg": {
+    "size": 51361,
+    "mtime_ns": 1794274036217346124
+  },
+  "figures/sample_availability.svg": {
+    "size": 45703,
+    "mtime_ns": 1794274033317465817
+  },
+  "figures/pitch_location_preview.svg": {
+    "size": 1233716,
+    "mtime_ns": 1794274035222069873
+  },
+  "figures/inning_count_composition.png": {
+    "size": 126109,
+    "mtime_ns": 1794274033807835395
+  },
+  "figures/inning_count_composition.svg": {
+    "size": 65218,
+    "mtime_ns": 1794274033983339459
+  },
+  "figures/pitch_location_preview.png": {
+    "size": 144151,
+    "mtime_ns": 1794274034741096053
+  },
+  "figures/sample_availability.png": {
+    "size": 50266,
+    "mtime_ns": 1794274033222896529
+  },
+  "figures/pitch_selection_preview.png": {
+    "size": 50450,
+    "mtime_ns": 1794274036104821363
+  },
+  "figures/defensive_inventory/boundary_sensitivity.png": {
+    "size": 86664,
+    "mtime_ns": 1794280190265277232
+  },
+  "figures/defensive_inventory/one_page_evidence.png": {
+    "size": 57369,
+    "mtime_ns": 1794280201424013844
+  },
+  "figures/defensive_inventory/one_page_evidence.svg": {
+    "size": 44332,
+    "mtime_ns": 1794280201532301373
+  },
+  "figures/defensive_inventory/boundary_sensitivity.svg": {
+    "size": 63362,
+    "mtime_ns": 1794280190382897421
+  },
+  "figures/defensive_inventory/proposal_figure.svg": {
+    "size": 91511,
+    "mtime_ns": 1794280190075442829
+  },
+  "figures/defensive_inventory/proposal_page_preview.png": {
+    "size": 192930,
+    "mtime_ns": 1794280267322421957
+  },
+  "figures/defensive_inventory/proposal_figure.png": {
+    "size": 132014,
+    "mtime_ns": 1794280189856466950
+  },
+  "figures/trajectory_research/figure_01_sample_availability.png": {
+    "size": 117399,
+    "mtime_ns": 1794283715614439026
+  },
+  "figures/trajectory_research/figure_06_reconstruction_check.png": {
+    "size": 63084,
+    "mtime_ns": 1794283717852230365
+  },
+  "figures/trajectory_research/figure_04_predictive_performance.png": {
+    "size": 100019,
+    "mtime_ns": 1794283716952023822
+  },
+  "figures/trajectory_research/figure_02_trajectory_schematic.png": {
+    "size": 149927,
+    "mtime_ns": 1794283716107505792
+  },
+  "figures/trajectory_research/figure_02_trajectory_schematic.svg": {
+    "size": 80307,
+    "mtime_ns": 1794283716303676467
+  },
+  "figures/trajectory_research/figure_01_sample_availability.svg": {
+    "size": 79613,
+    "mtime_ns": 1794283715845997129
+  },
+  "figures/trajectory_research/figure_04_predictive_performance.svg": {
+    "size": 78400,
+    "mtime_ns": 1794283717101032204
+  },
+  "figures/trajectory_research/figure_06_reconstruction_check.svg": {
+    "size": 42508,
+    "mtime_ns": 1794283717932787614
+  },
+  "figures/trajectory_research/figure_05_marginal_effects.svg": {
+    "size": 92576,
+    "mtime_ns": 1794283717710877321
+  },
+  "figures/trajectory_research/figure_03_observed_adjusted_rates.png": {
+    "size": 109653,
+    "mtime_ns": 1794283716553694143
+  },
+  "figures/trajectory_research/figure_03_observed_adjusted_rates.svg": {
+    "size": 72983,
+    "mtime_ns": 1794283716704845748
+  },
+  "figures/trajectory_research/figure_05_marginal_effects.png": {
+    "size": 138840,
+    "mtime_ns": 1794283717535270440
+  },
+  "figures/exploratory_directions/direction_2_pitcher_feedback.png": {
+    "size": 127376,
+    "mtime_ns": 1794276189382403566
+  },
+  "figures/exploratory_directions/direction_1_swing_behavior.png": {
+    "size": 103249,
+    "mtime_ns": 1794276188905877769
+  },
+  "figures/exploratory_directions/direction_1_swing_behavior.svg": {
+    "size": 82339,
+    "mtime_ns": 1794276189072133884
+  },
+  "figures/exploratory_directions/direction_2_pitcher_feedback.svg": {
+    "size": 87008,
+    "mtime_ns": 1794276189581501628
+  },
+  "figures/exploratory_directions/direction_3_catcher_calls.svg": {
+    "size": 88840,
+    "mtime_ns": 1794276190048764156
+  },
+  "figures/exploratory_directions/direction_3_catcher_calls.png": {
+    "size": 114302,
+    "mtime_ns": 1794276189858593613
+  },
+  "proposal_outputs/trajectory_effect_figure.png": {
+    "size": 210491,
+    "mtime_ns": 1794284451509707763
+  },
+  "proposal_outputs/trajectory_effect_figure.pdf": {
+    "size": 29063,
+    "mtime_ns": 1794284451718194939
+  },
+  "proposal_outputs/revised_proposal.md": {
+    "size": 3952,
+    "mtime_ns": 1794284451360996542,
+    "sha256": "d521b0320bd3bb628f833c5f9765e58c27ef1735d0bf15ff9644d30d0cfc00b8"
+  },
+  "output/.DS_Store": {
+    "size": 6148,
+    "mtime_ns": 1794285182189215520
+  },
+  "output/pdf/defensive_abs_hypothesis_feasibility.pdf": {
+    "size": 77300,
+    "mtime_ns": 1794280201596162796
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "exploration_classifiable": 192370,
+  "exploration_gray": 10567,
+  "exploration_adverse": 4818,
+  "attempts": 986,
+  "corrections": 986,
+  "zero_inventory": 357,
+  "new_exploration_batters": 25,
+  "player_batters": 571,
+  "players_under20_errors": 532,
+  "players_zero_corrections": 211,
+  "common_cells": 22,
+  "common_retained": 4188,
+  "conditional_training_uncertainty": true,
+  "reserved_records_accessed": false
+}

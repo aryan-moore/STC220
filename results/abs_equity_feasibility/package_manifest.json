@@ -1,0 +1,45 @@
+{
+  "code_hashes": {
+    "analysis/abs_equity/test_methods.py": "eb2d32e4cb9c6cd5839d71a933fd87eb97f3301f981aea58c58ed0dfdff0812e",
+    "analysis/abs_equity/methods.py": "69b0f7c53f1c4e1e043ce164da8ccd6171a4eb36cbecfd85b4b7d33a5d226ca4",
+    "analysis/abs_equity/common.py": "b1802d84f2330c3a69567316d2a1ae26085a39944aa80ac68fba8dea94c377aa",
+    "analysis/abs_equity/verify.py": "f75ac446c9a7f0eab92287e9f8ee39ac4e3f35cea1b5002da22e6cc82bb46c1f",
+    "analysis/abs_equity/model_diagnostics.py": "d27d22ccc12057eb2edbe3f52cb59c115230a59928567c4324fd3d2c7954696e",
+    "analysis/abs_equity/report.py": "d5850fa403efd4b10834e3a35b989a70f2e336474c82106918284a0bc2cb1b70",
+    "analysis/abs_equity/prepare.py": "75cbb5d36a113ac4186bcadf5e05216951a8f184a42207aac8f096f1e3a0051d",
+    "analysis/abs_equity/analyze.py": "ca0b387cda4a43744e605dfbfb1b530337beab07b1e124eb69fcb9de70fcd518"
+  },
+  "reports": {
+    "sample_construction.md": "678e88937f9acab72702fb5fac9950c5e9f39e766e0e3785e63e000045a970da",
+    "research_feasibility.md": "03b4ba3c51bc2ff4ed8084e670ad3da6009e043c2c3415d6adb0b247e43c678a",
+    "README.md": "35100ae7226d42293ecbd0b38c0476da1286683670a566f5cf2798e39864d582",
+    "data_audit.md": "a332d78dea977a4d9f272df8c8d884cd9b366f3c3ed8b6521b9677034c523452",
+    "executive_summary.md": "50f09edbd2a7a94e2e38a50e898734ff2cbf89bc055958e2ca7eb109b2bfb7ac",
+    "recommended_question.md": "ae1ddb1adaaabb663a5ac315b1db3ba918938dbe67dd177e9042a89ee61acbe8",
+    "literature_review.md": "2401efe8eb71f892e4f92ceb99efb6bbc2a97ad361916051fe89c43a055b243f",
+    "preliminary_results.md": "a67b783f37892ec36c9f39a97f37241d0998ce4f0904da8d08887efc199a1aaf"
+  },
+  "figures": {
+    "02_error_decomposition.png": "83c0832d9a974f73c1fd75b7128e22f6f612b47a8e1678cba18a65d117bbc6e6",
+    "05_adjusted_differences.png": "d2c83d9af18d3b284835781c10243da59f896f68817a63ee5654f09c26685c90",
+    "02_error_decomposition.txt": "38a2719f3b5c745fe265aeab7b7da13e2d78a2d38ef82d74ca5c4fc8eb60803b",
+    "05_adjusted_differences.txt": "efb722ecc0a7e7ffa7b5c2a0302d76b6e76bc30c2a3c12ad1afeb53e64b28cfb",
+    "05_adjusted_differences.svg": "11c1d99ab562836bf9eaf54fb1c681c75c0919868a26769717942ab65f080738",
+    "02_error_decomposition.svg": "d3f8752e7b9aab9b9472c9b2d4c12a38d5ef1b00c394ecca1ea773da6270a6e9",
+    "03_realized_protection.txt": "937122973a6ab645d5924275a0344113be6a18afa7e48a39a0c32243e5e984ff",
+    "01_error_exposure.svg": "68721f0f8d82ac5734b17b4e91196c9461f8225ab6efddbc95aaa35e502f2683",
+    "03_realized_protection.svg": "d5afa51f54ca8e3447e2a265b83f7271e325ee45c8dde127a52df7b1f000d59c",
+    "01_error_exposure.txt": "fb8e894a96dd6d805f93bfd57abfb1239671332e8277b10b85e78ca93a372259",
+    "04_boundary_patterns.png": "41466147e71fb1f13e67459de8da35f9aa9d5e56cdeadaadab691b42fb5d5d07",
+    "04_boundary_patterns.svg": "12d676368c76225458dcd060bcabf69593b8a413be1d7caeff553470d97497c3",
+    "03_realized_protection.png": "10f823bab93dd81f7996ec0582ad1de1294e3389d439a4a299734bd108b11320",
+    "01_error_exposure.png": "2ed5d3fc6aba0e85a479d98747f52572d6839074dcb8def543db9babcfb1355c",
+    "04_boundary_patterns.txt": "d2b7e994983554f7f4448fad8c45ff2f237d58d31772d4a8bb17709fb1dc89c9"
+  },
+  "cutoffs": {
+    "lower_inches": 18.798654856000002,
+    "upper_inches": 19.29422572,
+    "training_batters": 633,
+    "method": "equal-batter quantiles of median training zone height; cutoffs fixed for all pitches"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "created": "2026-11-13 before new group contrasts",
+  "status": "exploratory feasibility; no final protocol",
+  "novelty_gate": "Bounded extension only; Stage B already studied. See literature_review.md.",
+  "sample": "Regulation ordinary called pitches (ball/blocked_ball/called_strike); validated original human call; no pitchouts, automatic calls, swings or HBP; all geometry-classifiable calls enter even at zero inventory.",
+  "groups": "Unweighted batter-median zone-height tertile cutoffs from training603. Apply these cutoffs to observed exploration geometry, including previously unseen hitters. Group labels refer to zone geometry, not independent measured stature.",
+  "geometry": "Rounded 17in rectangle, radius1.45in, main boundary exclusion |d|<=0.5in. Full buffer grid0/0.25/0.5/1in and radii9/(2pi),1.45,9.25/(2pi), all reported.",
+  "outcomes": [
+    "adverse/all confidently classified called pitches",
+    "adverse/confidently classified initial called strikes",
+    "any incorrect/all confidently classified called pitches",
+    "attempts/estimated adverse errors with inventory",
+    "corrected/all estimated adverse errors",
+    "corrected/estimated adverse errors with inventory",
+    "zero inventory/all estimated adverse errors",
+    "run-stake weighted corrected/all estimated adverse errors"
+  ],
+  "contrasts": "Large-minus-small tertile plus continuous zone height per1in; handedness L-minus-R separately; no player rankings.",
+  "uncertainty": "Two-way game/batter clustered influence covariance with conservative max(two-way,game-only,batter-only) variance envelope and normal95% intervals. Conditional training cutoffs/ruler. No significance-based selection.",
+  "models": "Linear probability associations, no causal claims. Primary additive context controls; pitcher-FE sensitivity. Categorized and continuous height specifications reported regardless of results.",
+  "controls": "Fixed distance basis, zone-relative horizontal/vertical position, boundary sector, pitch family+velocity, pitching hand, count, inning phase, outs, bases, score group, home/away, month, starter proxy; inventory for conditional challenge and correction models. Additional pitcher fixed effects. No batter FE for between-hitter geometry.",
+  "support": "For correction comparisons: boundary*distance-bin(.5,1,2,3,6,infinity)*two-strike*inventory-available common cells; >=10 errors and >=3 games in every tertile. Fixed pooled-cell standardization; failure remains reported.",
+  "practical": "5 percentage points correction share = five extra corrections per100 estimated adverse errors. 1pp exposure = one extra estimated adverse error per100 classifiable called pitches. Planning conventions, not welfare thresholds.",
+  "run_value": "Existing training-only RE288 stakes; report clipped and untruncated weights and negative-state counts; descriptive correction-stake fraction, not causal runs saved.",
+  "restrictions": "No reserved observations; no final evaluation; no confirmatory protocol; preserve all prior work."
+}

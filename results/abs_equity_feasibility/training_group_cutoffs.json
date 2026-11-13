@@ -1,0 +1,6 @@
+{
+  "lower_inches": 18.798654856000002,
+  "upper_inches": 19.29422572,
+  "training_batters": 633,
+  "method": "equal-batter quantiles of median training zone height; cutoffs fixed for all pitches"
+}
