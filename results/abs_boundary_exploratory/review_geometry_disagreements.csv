@@ -1,0 +1,5 @@
+game_pk,at_bat_number,pitch_number,split,boundary,distance,human_call,final_call,predicted_final
+823451,8,2,exploration,Lower,0.0027137385953832083,S,S,B
+823653,55,5,exploration,Lower,-0.0021888431343828896,B,B,S
+823701,66,4,training,Lower,0.004532841996586601,B,S,B
+825000,31,3,training,Corner,0.7667005037527215,S,S,B
