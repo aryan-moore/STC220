@@ -4,7 +4,7 @@ Conclusion: abandon this precise question as the main STC 220 paper due soon.
 The six-page feasibility report explains the novelty, actual results and limits.
 
 Primary PDF:
-output/pdf/early_abs_coordination_feasibility_2026_11_28.pdf
+reports/pdf/early_abs_coordination_feasibility_2026_11_28.pdf
 
 Editable/readable report:
 results/early_abs_coordination_2026_11_28/feasibility_report.html

@@ -1,0 +1,327 @@
+{
+  "status": "passed",
+  "date": "2026-11-28",
+  "original_files_accounted_for": 1354,
+  "relocated_files": 320,
+  "unchanged_files_verified_by_metadata": 1307,
+  "edited_text_files_backed_up_and_hash_checked": 47,
+  "missing_original_files": [],
+  "unexpected_file_changes": [],
+  "python_files_parsed": 118,
+  "local_markdown_links": 521,
+  "broken_links": [],
+  "path_settings_checked": 57,
+  "path_settings": [
+    {
+      "file": "Research/player_value/quality_analysis.py",
+      "variable": "SOURCE",
+      "path": "Data/FictionalSEC2026.xlsx"
+    },
+    {
+      "file": "Research/player_value/team_stats.py",
+      "variable": "BASE_DIR",
+      "path": "Research/player_value"
+    },
+    {
+      "file": "Research/player_value/team_stats.py",
+      "variable": "EXCEL_PATH",
+      "path": "Data/FictionalSEC2026.xlsx"
+    },
+    {
+      "file": "Research/player_value/player_stats.py",
+      "variable": "BASE_DIR",
+      "path": "Research/player_value"
+    },
+    {
+      "file": "Research/player_value/player_stats.py",
+      "variable": "EXCEL_PATH",
+      "path": "Data/FictionalSEC2026.xlsx"
+    },
+    {
+      "file": "Research/player_value/summarize_team_stats.py",
+      "variable": "BASE_DIR",
+      "path": "Research/player_value"
+    },
+    {
+      "file": "Research/player_value/summarize_team_stats.py",
+      "variable": "EXCEL_PATH",
+      "path": "Data/FictionalSEC2026.xlsx"
+    },
+    {
+      "file": "Research/player_value/rank_all_players.py",
+      "variable": "BASE_DIR",
+      "path": "Research/player_value"
+    },
+    {
+      "file": "Research/player_value/rank_all_players.py",
+      "variable": "EXCEL_PATH",
+      "path": "Data/FictionalSEC2026.xlsx"
+    },
+    {
+      "file": "Research/player_value/analyze_all_teams.py",
+      "variable": "BASE_DIR",
+      "path": "Research/player_value"
+    },
+    {
+      "file": "Research/player_value/analyze_all_teams.py",
+      "variable": "EXCEL_PATH",
+      "path": "Data/FictionalSEC2026.xlsx"
+    },
+    {
+      "file": "Research/player_value/team_records.py",
+      "variable": "BASE",
+      "path": "Research/player_value"
+    },
+    {
+      "file": "Research/player_value/export_team_spreadsheet.py",
+      "variable": "BASE",
+      "path": "Research/player_value"
+    },
+    {
+      "file": "Research/player_value/export_team_spreadsheet.py",
+      "variable": "OUTPUT",
+      "path": "Research/player_value/outputs/team_rosters_2026/all_team_rosters.xlsx"
+    },
+    {
+      "file": "Research/player_value/value_players.py",
+      "variable": "EXCEL_PATH",
+      "path": "Data/FictionalSEC2026.xlsx"
+    },
+    {
+      "file": "Research/abs/exploration/scripts/explore.py",
+      "variable": "ROOT",
+      "path": "."
+    },
+    {
+      "file": "Research/abs/exploration/scripts/explore.py",
+      "variable": "OUT",
+      "path": "Research/abs/exploration"
+    },
+    {
+      "file": "Research/abs/exploration/scripts/explore.py",
+      "variable": "RES",
+      "path": "Research/abs/exploration/results"
+    },
+    {
+      "file": "Research/abs/exploration/scripts/explore.py",
+      "variable": "FIG",
+      "path": "Research/abs/exploration/figures"
+    },
+    {
+      "file": "Research/abs/exploration/scripts/verify.py",
+      "variable": "ROOT",
+      "path": "."
+    },
+    {
+      "file": "Research/abs/exploration/scripts/verify.py",
+      "variable": "OUT",
+      "path": "Research/abs/exploration"
+    },
+    {
+      "file": "Research/abs/exploration/scripts/report.py",
+      "variable": "ROOT",
+      "path": "."
+    },
+    {
+      "file": "Research/abs/exploration/scripts/report.py",
+      "variable": "OUT",
+      "path": "Research/abs/exploration"
+    },
+    {
+      "file": "Research/abs/exploration/scripts/verify_prior.py",
+      "variable": "NEW",
+      "path": "Research/abs/exploration/results"
+    },
+    {
+      "file": "analysis/render_defensive_proposal.py",
+      "variable": "ROOT",
+      "path": "."
+    },
+    {
+      "file": "analysis/render_defensive_proposal.py",
+      "variable": "FIG",
+      "path": "figures/defensive_inventory"
+    },
+    {
+      "file": "analysis/render_defensive_proposal.py",
+      "variable": "OUTPUT",
+      "path": "reports/pdf/defensive_abs_hypothesis_feasibility.pdf"
+    },
+    {
+      "file": "analysis/develop_trajectory_v3.py",
+      "variable": "ROOT",
+      "path": "."
+    },
+    {
+      "file": "analysis/develop_trajectory_v3.py",
+      "variable": "OUT",
+      "path": "results/trajectory_development_v3"
+    },
+    {
+      "file": "analysis/prepare_abs_candidates.py",
+      "variable": "ROOT",
+      "path": "."
+    },
+    {
+      "file": "analysis/prepare_abs_candidates.py",
+      "variable": "OUT",
+      "path": "results/abs_research_candidates"
+    },
+    {
+      "file": "analysis/audit_trajectory_v2.py",
+      "variable": "ROOT",
+      "path": "."
+    },
+    {
+      "file": "analysis/audit_trajectory_v2.py",
+      "variable": "OUT",
+      "path": "results/trajectory_audit_v2"
+    },
+    {
+      "file": "analysis/early_abs_coordination_2026_11_28/report.py",
+      "variable": "ROOT",
+      "path": "."
+    },
+    {
+      "file": "analysis/early_abs_coordination_2026_11_28/report.py",
+      "variable": "OUT",
+      "path": "results/early_abs_coordination_2026_11_28"
+    },
+    {
+      "file": "analysis/early_abs_coordination_2026_11_28/report.py",
+      "variable": "FIG",
+      "path": "results/early_abs_coordination_2026_11_28/figures"
+    },
+    {
+      "file": "analysis/abs_swing_insurance_2026_11_28/report.py",
+      "variable": "ROOT",
+      "path": "."
+    },
+    {
+      "file": "analysis/abs_swing_insurance_2026_11_28/report.py",
+      "variable": "OUT",
+      "path": "results/abs_swing_insurance_2026_11_28"
+    },
+    {
+      "file": "analysis/abs_swing_insurance_2026_11_28/report.py",
+      "variable": "FIG",
+      "path": "results/abs_swing_insurance_2026_11_28/figures"
+    },
+    {
+      "file": "analysis/pitcher_location/prepare.py",
+      "variable": "ROOT",
+      "path": "."
+    },
+    {
+      "file": "analysis/pitcher_location/prepare.py",
+      "variable": "OUT",
+      "path": "results/pitcher_location_abs"
+    },
+    {
+      "file": "analysis/abs_boundary/analyze.py",
+      "variable": "ROOT",
+      "path": "."
+    },
+    {
+      "file": "analysis/abs_boundary/analyze.py",
+      "variable": "OUT",
+      "path": "results/abs_boundary_exploratory"
+    },
+    {
+      "file": "analysis/abs_equity/common.py",
+      "variable": "ROOT",
+      "path": "."
+    },
+    {
+      "file": "analysis/abs_equity/common.py",
+      "variable": "OUT",
+      "path": "results/abs_equity_feasibility"
+    },
+    {
+      "file": "analysis/project_selection_2026_11_28/report.py",
+      "variable": "ROOT",
+      "path": "."
+    },
+    {
+      "file": "analysis/project_selection_2026_11_28/report.py",
+      "variable": "OUT",
+      "path": "results/project_selection_2026_11_28"
+    },
+    {
+      "file": "analysis/project_selection_2026_11_28/report.py",
+      "variable": "FIG",
+      "path": "results/project_selection_2026_11_28/figures"
+    },
+    {
+      "file": "Research/abs/score_role_phase2/scripts/historical.py",
+      "variable": "ROOT",
+      "path": "."
+    },
+    {
+      "file": "Research/abs/score_role_phase2/scripts/historical.py",
+      "variable": "OUT",
+      "path": "Research/abs/score_role_phase2"
+    },
+    {
+      "file": "Research/abs/score_role_phase2/scripts/historical.py",
+      "variable": "T",
+      "path": "Research/abs/score_role_phase2/tables"
+    },
+    {
+      "file": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/scripts/essential_audit.py",
+      "variable": "OUT",
+      "path": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17"
+    },
+    {
+      "file": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/scripts/essential_audit.py",
+      "variable": "ROOT",
+      "path": "."
+    },
+    {
+      "file": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/scripts/verify_final_package.py",
+      "variable": "BASE",
+      "path": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17"
+    },
+    {
+      "file": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/scripts/verify_final_package.py",
+      "variable": "ROOT",
+      "path": "."
+    },
+    {
+      "file": "Research/abs/decision_2026_11_17/scripts/verify_package.py",
+      "variable": "BASE",
+      "path": "Research/abs/decision_2026_11_17"
+    },
+    {
+      "file": "Research/abs/decision_2026_11_17/scripts/verify_package.py",
+      "variable": "ROOT",
+      "path": "."
+    }
+  ],
+  "protected_metadata_unchanged": [
+    "Data/MLB.sqlite",
+    "Data/TM.sqlite",
+    "STC221",
+    "analysis/.venv"
+  ],
+  "databases_opened": false,
+  "pitch_caches_opened": false,
+  "models_rerun": false,
+  "verification_scope": "Metadata preservation for unchanged files; hashes and archived original bytes for edited code/docs. Git internals, nested STC221 contents, venv contents, and bytecode excluded.",
+  "tests": {
+    "workbook_tests": {
+      "command": "PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -m unittest discover -s Research/player_value/tests -v",
+      "interpreter": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3",
+      "tests": 21,
+      "status": "passed",
+      "elapsed_seconds": 58.772,
+      "scope": "Existing unit and integration tests; only the SEC workbook is read, no ABS databases or pitch caches."
+    },
+    "initial_attempt": {
+      "interpreter": "analysis/.venv/bin/python",
+      "status": "blocked_by_missing_optional_dependency",
+      "dependency": "openpyxl",
+      "resolution": "Used existing system Python with workbook dependencies; no environment packages installed or changed."
+    }
+  }
+}

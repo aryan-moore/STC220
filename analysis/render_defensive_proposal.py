@@ -20,7 +20,7 @@ from pypdf import PdfReader
 
 DATA = ROOT / "results/defensive_inventory"
 FIG = ROOT / "figures/defensive_inventory"
-OUTPUT = ROOT / "output/pdf/defensive_abs_hypothesis_feasibility.pdf"
+OUTPUT = ROOT / "reports/pdf/defensive_abs_hypothesis_feasibility.pdf"
 
 
 def ascii_text(text):

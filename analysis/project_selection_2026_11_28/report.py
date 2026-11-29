@@ -378,7 +378,7 @@ def make_report():
       'The full Baseball Prospectus page returned an access error; its indexed primary-source text supported '
       'the limited comparison of model scope. No 2026 performance data from external articles were used.','SmallLocal')
 
-    target=ROOT/'output/pdf/project_selection_2026_11_28.pdf'
+    target=ROOT/'reports/pdf/project_selection_2026_11_28.pdf'
     target.parent.mkdir(parents=True,exist_ok=True)
     def footer(c,doc):
         c.setStrokeColor(colors.HexColor('#c7d6dd'))

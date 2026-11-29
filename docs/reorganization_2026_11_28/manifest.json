@@ -1,0 +1,2990 @@
+{
+  "date": "2026-11-28",
+  "moves": [
+    {
+      "old": "abs_research_exploration",
+      "new": "Research/abs/exploration"
+    },
+    {
+      "old": "phase2",
+      "new": "Research/abs/score_role_phase2"
+    },
+    {
+      "old": "final_project_decision",
+      "new": "Research/abs/decision_2026_11_17"
+    },
+    {
+      "old": "outputs",
+      "new": "Research/player_value/outputs"
+    },
+    {
+      "old": "proposal_outputs",
+      "new": "reports/proposals/trajectory_revision"
+    },
+    {
+      "old": "output/pdf",
+      "new": "reports/pdf"
+    },
+    {
+      "old": "output",
+      "new": ".local/legacy_output_metadata"
+    },
+    {
+      "old": "tmp",
+      "new": ".local/tmp"
+    },
+    {
+      "old": "am3125_IRProposal.pdf",
+      "new": "reports/proposals/am3125_IRProposal.pdf"
+    },
+    {
+      "old": "am3125_IRProposal_draft.pdf",
+      "new": "reports/proposals/am3125_IRProposal_draft.pdf"
+    },
+    {
+      "old": "am3125_ResearchProposal_Revision.pdf",
+      "new": "reports/proposals/am3125_ResearchProposal_Revision.pdf"
+    },
+    {
+      "old": "Assignments/cr7039_am3125_prompt03.pdf",
+      "new": "Assignments/Prompt03/cr7039_am3125_prompt03.pdf"
+    },
+    {
+      "old": "Assignments/cr7039_ar3125_TeamProposal - Google Docs.pdf",
+      "new": "Assignments/TeamProposal/cr7039_ar3125_TeamProposal - Google Docs.pdf"
+    },
+    {
+      "old": "Research/RANKING_ALGORITHMS.md",
+      "new": "Research/player_value/RANKING_ALGORITHMS.md"
+    },
+    {
+      "old": "Research/__pycache__",
+      "new": "Research/player_value/__pycache__"
+    },
+    {
+      "old": "Research/all_teams_analysis.xlsx",
+      "new": "Research/player_value/all_teams_analysis.xlsx"
+    },
+    {
+      "old": "Research/analyze_all_teams.py",
+      "new": "Research/player_value/analyze_all_teams.py"
+    },
+    {
+      "old": "Research/export_team_spreadsheet.py",
+      "new": "Research/player_value/export_team_spreadsheet.py"
+    },
+    {
+      "old": "Research/most_expensive_by_team.py",
+      "new": "Research/player_value/most_expensive_by_team.py"
+    },
+    {
+      "old": "Research/most_expensive_by_team.txt",
+      "new": "Research/player_value/most_expensive_by_team.txt"
+    },
+    {
+      "old": "Research/most_expensive_by_team.xlsx",
+      "new": "Research/player_value/most_expensive_by_team.xlsx"
+    },
+    {
+      "old": "Research/player_rankings.xlsx",
+      "new": "Research/player_value/player_rankings.xlsx"
+    },
+    {
+      "old": "Research/player_stats.py",
+      "new": "Research/player_value/player_stats.py"
+    },
+    {
+      "old": "Research/preview_mlb.py",
+      "new": "Research/player_value/preview_mlb.py"
+    },
+    {
+      "old": "Research/quality_analysis.py",
+      "new": "Research/player_value/quality_analysis.py"
+    },
+    {
+      "old": "Research/rank_all_players.py",
+      "new": "Research/player_value/rank_all_players.py"
+    },
+    {
+      "old": "Research/render_team_workbook.mjs",
+      "new": "Research/player_value/render_team_workbook.mjs"
+    },
+    {
+      "old": "Research/summarize_team_stats.py",
+      "new": "Research/player_value/summarize_team_stats.py"
+    },
+    {
+      "old": "Research/team_records.csv",
+      "new": "Research/player_value/team_records.csv"
+    },
+    {
+      "old": "Research/team_records.py",
+      "new": "Research/player_value/team_records.py"
+    },
+    {
+      "old": "Research/team_records.xlsx",
+      "new": "Research/player_value/team_records.xlsx"
+    },
+    {
+      "old": "Research/team_stats.py",
+      "new": "Research/player_value/team_stats.py"
+    },
+    {
+      "old": "Research/tests",
+      "new": "Research/player_value/tests"
+    },
+    {
+      "old": "Research/value_players.py",
+      "new": "Research/player_value/value_players.py"
+    }
+  ],
+  "relocated_files": [
+    {
+      "old": "am3125_IRProposal.pdf",
+      "new": "reports/proposals/am3125_IRProposal.pdf",
+      "size": 1069554,
+      "mtime_ns": 1793219605706940081,
+      "inode": 37687139,
+      "device": 16777232
+    },
+    {
+      "old": "am3125_ResearchProposal_Revision.pdf",
+      "new": "reports/proposals/am3125_ResearchProposal_Revision.pdf",
+      "size": 1159342,
+      "mtime_ns": 1794286561092332041,
+      "inode": 40875657,
+      "device": 16777232
+    },
+    {
+      "old": "am3125_IRProposal_draft.pdf",
+      "new": "reports/proposals/am3125_IRProposal_draft.pdf",
+      "size": 1102930,
+      "mtime_ns": 1792688936317168951,
+      "inode": 35858700,
+      "device": 16777232
+    },
+    {
+      "old": "Research/quality_analysis.py",
+      "new": "Research/player_value/quality_analysis.py",
+      "size": 19664,
+      "mtime_ns": 1790473619892887926,
+      "inode": 30784604,
+      "device": 16777232
+    },
+    {
+      "old": "Research/RANKING_ALGORITHMS.md",
+      "new": "Research/player_value/RANKING_ALGORITHMS.md",
+      "size": 7749,
+      "mtime_ns": 1790473389849615557,
+      "inode": 30784740,
+      "device": 16777232
+    },
+    {
+      "old": "Research/team_stats.py",
+      "new": "Research/player_value/team_stats.py",
+      "size": 7812,
+      "mtime_ns": 1790453614473621008,
+      "inode": 30284375,
+      "device": 16777232
+    },
+    {
+      "old": "Research/most_expensive_by_team.py",
+      "new": "Research/player_value/most_expensive_by_team.py",
+      "size": 3043,
+      "mtime_ns": 1790557259553372992,
+      "inode": 31034036,
+      "device": 16777232
+    },
+    {
+      "old": "Research/most_expensive_by_team.txt",
+      "new": "Research/player_value/most_expensive_by_team.txt",
+      "size": 36978,
+      "mtime_ns": 1790557369539684833,
+      "inode": 31034039,
+      "device": 16777232
+    },
+    {
+      "old": "Research/most_expensive_by_team.xlsx",
+      "new": "Research/player_value/most_expensive_by_team.xlsx",
+      "size": 62147,
+      "mtime_ns": 1790557872839844017,
+      "inode": 31035737,
+      "device": 16777232
+    },
+    {
+      "old": "Research/player_stats.py",
+      "new": "Research/player_value/player_stats.py",
+      "size": 23951,
+      "mtime_ns": 1790453614468764334,
+      "inode": 30281405,
+      "device": 16777232
+    },
+    {
+      "old": "Research/all_teams_analysis.xlsx",
+      "new": "Research/player_value/all_teams_analysis.xlsx",
+      "size": 27422,
+      "mtime_ns": 1790468479825465051,
+      "inode": 30687364,
+      "device": 16777232
+    },
+    {
+      "old": "Research/summarize_team_stats.py",
+      "new": "Research/player_value/summarize_team_stats.py",
+      "size": 14228,
+      "mtime_ns": 1790266579208686958,
+      "inode": 30284551,
+      "device": 16777232
+    },
+    {
+      "old": "Research/rank_all_players.py",
+      "new": "Research/player_value/rank_all_players.py",
+      "size": 16387,
+      "mtime_ns": 1790473592525175589,
+      "inode": 30285201,
+      "device": 16777232
+    },
+    {
+      "old": "Research/team_records.csv",
+      "new": "Research/player_value/team_records.csv",
+      "size": 854,
+      "mtime_ns": 1790558419478467999,
+      "inode": 31048460,
+      "device": 16777232
+    },
+    {
+      "old": "Research/analyze_all_teams.py",
+      "new": "Research/player_value/analyze_all_teams.py",
+      "size": 10933,
+      "mtime_ns": 1790266107529856723,
+      "inode": 30285008,
+      "device": 16777232
+    },
+    {
+      "old": "Research/team_records.py",
+      "new": "Research/player_value/team_records.py",
+      "size": 1650,
+      "mtime_ns": 1790558326121075022,
+      "inode": 31048455,
+      "device": 16777232
+    },
+    {
+      "old": "Research/team_records.xlsx",
+      "new": "Research/player_value/team_records.xlsx",
+      "size": 4408,
+      "mtime_ns": 1790560198163817197,
+      "inode": 31054398,
+      "device": 16777232
+    },
+    {
+      "old": "Research/preview_mlb.py",
+      "new": "Research/player_value/preview_mlb.py",
+      "size": 2528,
+      "mtime_ns": 1793940583770545434,
+      "inode": 39484742,
+      "device": 16777232
+    },
+    {
+      "old": "Research/export_team_spreadsheet.py",
+      "new": "Research/player_value/export_team_spreadsheet.py",
+      "size": 6988,
+      "mtime_ns": 1790633843555965068,
+      "inode": 31334640,
+      "device": 16777232
+    },
+    {
+      "old": "Research/render_team_workbook.mjs",
+      "new": "Research/player_value/render_team_workbook.mjs",
+      "size": 7911,
+      "mtime_ns": 1793940585126130621,
+      "inode": 31334739,
+      "device": 16777232
+    },
+    {
+      "old": "Research/player_rankings.xlsx",
+      "new": "Research/player_value/player_rankings.xlsx",
+      "size": 627708,
+      "mtime_ns": 1790473779210869774,
+      "inode": 30785692,
+      "device": 16777232
+    },
+    {
+      "old": "Research/value_players.py",
+      "new": "Research/player_value/value_players.py",
+      "size": 2109,
+      "mtime_ns": 1790453614470920963,
+      "inode": 30255040,
+      "device": 16777232
+    },
+    {
+      "old": "Research/tests/test_team_export.py",
+      "new": "Research/player_value/tests/test_team_export.py",
+      "size": 3160,
+      "mtime_ns": 1790633954331601211,
+      "inode": 31334791,
+      "device": 16777232
+    },
+    {
+      "old": "Research/tests/test_player_integration.py",
+      "new": "Research/player_value/tests/test_player_integration.py",
+      "size": 8710,
+      "mtime_ns": 1790473508196891760,
+      "inode": 30683902,
+      "device": 16777232
+    },
+    {
+      "old": "Research/tests/test_quality_analysis.py",
+      "new": "Research/player_value/tests/test_quality_analysis.py",
+      "size": 4833,
+      "mtime_ns": 1790473557134928915,
+      "inode": 30785302,
+      "device": 16777232
+    },
+    {
+      "old": "proposal_outputs/trajectory_effect_figure.png",
+      "new": "reports/proposals/trajectory_revision/trajectory_effect_figure.png",
+      "size": 210491,
+      "mtime_ns": 1794284451509707763,
+      "inode": 40866738,
+      "device": 16777232
+    },
+    {
+      "old": "proposal_outputs/trajectory_effect_figure.pdf",
+      "new": "reports/proposals/trajectory_revision/trajectory_effect_figure.pdf",
+      "size": 29063,
+      "mtime_ns": 1794284451718194939,
+      "inode": 40866739,
+      "device": 16777232
+    },
+    {
+      "old": "proposal_outputs/revised_proposal.md",
+      "new": "reports/proposals/trajectory_revision/revised_proposal.md",
+      "size": 3952,
+      "mtime_ns": 1794284451360996542,
+      "inode": 40866737,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/feasibility_ranking.md",
+      "new": "Research/abs/exploration/feasibility_ranking.md",
+      "size": 4861,
+      "mtime_ns": 1794927763940895669,
+      "inode": 42991658,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/research_findings.md",
+      "new": "Research/abs/exploration/research_findings.md",
+      "size": 25372,
+      "mtime_ns": 1794927763939005457,
+      "inode": 42991656,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/README.md",
+      "new": "Research/abs/exploration/README.md",
+      "size": 3186,
+      "mtime_ns": 1794927647618723696,
+      "inode": 42984107,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/data_audit.md",
+      "new": "Research/abs/exploration/data_audit.md",
+      "size": 9306,
+      "mtime_ns": 1794927763940115668,
+      "inode": 42991657,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/methods.md",
+      "new": "Research/abs/exploration/methods.md",
+      "size": 9577,
+      "mtime_ns": 1794927735339394334,
+      "inode": 42984105,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/literature_review.md",
+      "new": "Research/abs/exploration/literature_review.md",
+      "size": 4616,
+      "mtime_ns": 1794927129416193075,
+      "inode": 42984106,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/idea7_models.csv",
+      "new": "Research/abs/exploration/results/idea7_models.csv",
+      "size": 36843,
+      "mtime_ns": 1794927337723083704,
+      "inode": 42983763,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/verified_prior_aaa_source_summary.csv",
+      "new": "Research/abs/exploration/results/verified_prior_aaa_source_summary.csv",
+      "size": 384,
+      "mtime_ns": 1794927612858061876,
+      "inode": 42990021,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/prior_verification_report.md",
+      "new": "Research/abs/exploration/results/prior_verification_report.md",
+      "size": 1639,
+      "mtime_ns": 1794926862699897855,
+      "inode": 42979458,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/run_value_provenance.json",
+      "new": "Research/abs/exploration/results/run_value_provenance.json",
+      "size": 320,
+      "mtime_ns": 1794927607735767277,
+      "inode": 42987326,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/actual_initiators.csv",
+      "new": "Research/abs/exploration/results/actual_initiators.csv",
+      "size": 227,
+      "mtime_ns": 1794927608099369690,
+      "inode": 42982496,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/chronological_run_value_table.csv",
+      "new": "Research/abs/exploration/results/chronological_run_value_table.csv",
+      "size": 30170,
+      "mtime_ns": 1794927607734880192,
+      "inode": 42987325,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/idea100_observed_value.csv",
+      "new": "Research/abs/exploration/results/idea100_observed_value.csv",
+      "size": 854,
+      "mtime_ns": 1794927616132095475,
+      "inode": 42990652,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/verified_prior_H4_predictive_comparisons.csv",
+      "new": "Research/abs/exploration/results/verified_prior_H4_predictive_comparisons.csv",
+      "size": 1688,
+      "mtime_ns": 1794927612836329917,
+      "inode": 42990012,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/verified_prior_time_adjusted_associations.csv",
+      "new": "Research/abs/exploration/results/verified_prior_time_adjusted_associations.csv",
+      "size": 11730,
+      "mtime_ns": 1794927612853488659,
+      "inode": 42990017,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/verified_prior_H2_geometric_selection_rates.csv",
+      "new": "Research/abs/exploration/results/verified_prior_H2_geometric_selection_rates.csv",
+      "size": 3083,
+      "mtime_ns": 1794927612859366420,
+      "inode": 42990022,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/data_audit.json",
+      "new": "Research/abs/exploration/results/data_audit.json",
+      "size": 4602,
+      "mtime_ns": 1794927608280274500,
+      "inode": 42982497,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/idea56_observed_experience.csv",
+      "new": "Research/abs/exploration/results/idea56_observed_experience.csv",
+      "size": 3189,
+      "mtime_ns": 1794927610949551217,
+      "inode": 42983776,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/idea7_initiation_rates.csv",
+      "new": "Research/abs/exploration/results/idea7_initiation_rates.csv",
+      "size": 1231,
+      "mtime_ns": 1794927609799274195,
+      "inode": 42987333,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/all_called_status.csv",
+      "new": "Research/abs/exploration/results/all_called_status.csv",
+      "size": 1611,
+      "mtime_ns": 1794927607388058853,
+      "inode": 42982492,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/verified_prior_H3_early_late_decomposition.csv",
+      "new": "Research/abs/exploration/results/verified_prior_H3_early_late_decomposition.csv",
+      "size": 1700,
+      "mtime_ns": 1794927612855932039,
+      "inode": 42990019,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/inventory_tests.log",
+      "new": "Research/abs/exploration/results/inventory_tests.log",
+      "size": 1742,
+      "mtime_ns": 1794927597246806105,
+      "inode": 42991165,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/idea100_threshold_scenarios.csv",
+      "new": "Research/abs/exploration/results/idea100_threshold_scenarios.csv",
+      "size": 2004,
+      "mtime_ns": 1794927616245636320,
+      "inode": 42990654,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/idea56_monthly.csv",
+      "new": "Research/abs/exploration/results/idea56_monthly.csv",
+      "size": 3166,
+      "mtime_ns": 1794927610278373749,
+      "inode": 42983766,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/output_manifest.json",
+      "new": "Research/abs/exploration/results/output_manifest.json",
+      "size": 9769,
+      "mtime_ns": 1794927789224711780,
+      "inode": 42991661,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/preservation_manifest.json",
+      "new": "Research/abs/exploration/results/preservation_manifest.json",
+      "size": 107937,
+      "mtime_ns": 1794927597695758059,
+      "inode": 42979025,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/idea7_phase_inventory.csv",
+      "new": "Research/abs/exploration/results/idea7_phase_inventory.csv",
+      "size": 8646,
+      "mtime_ns": 1794927609196411443,
+      "inode": 42982502,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/idea7_odds_ratios.csv",
+      "new": "Research/abs/exploration/results/idea7_odds_ratios.csv",
+      "size": 4320,
+      "mtime_ns": 1794927337724487748,
+      "inode": 42983764,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/idea7_actor_overlap.csv",
+      "new": "Research/abs/exploration/results/idea7_actor_overlap.csv",
+      "size": 105,
+      "mtime_ns": 1794927609833564011,
+      "inode": 42982503,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/idea7_status.csv",
+      "new": "Research/abs/exploration/results/idea7_status.csv",
+      "size": 1744,
+      "mtime_ns": 1794927608789447153,
+      "inode": 42982498,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/score_transition_flags.csv",
+      "new": "Research/abs/exploration/results/score_transition_flags.csv",
+      "size": 3673,
+      "mtime_ns": 1794927606572430771,
+      "inode": 42982490,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/analysis_design.json",
+      "new": "Research/abs/exploration/results/analysis_design.json",
+      "size": 1132,
+      "mtime_ns": 1794927597695988642,
+      "inode": 42979026,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/idea62_phase_inventory.csv",
+      "new": "Research/abs/exploration/results/idea62_phase_inventory.csv",
+      "size": 3011,
+      "mtime_ns": 1794927610631944768,
+      "inode": 42983774,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/idea56_month_half.csv",
+      "new": "Research/abs/exploration/results/idea56_month_half.csv",
+      "size": 3237,
+      "mtime_ns": 1794927610761879478,
+      "inode": 42983775,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/execution.log",
+      "new": "Research/abs/exploration/results/execution.log",
+      "size": 3528,
+      "mtime_ns": 1794927619246889181,
+      "inode": 42978912,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/idea62_inning.csv",
+      "new": "Research/abs/exploration/results/idea62_inning.csv",
+      "size": 4667,
+      "mtime_ns": 1794927610492769581,
+      "inode": 42983773,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/idea71_regression.csv",
+      "new": "Research/abs/exploration/results/idea71_regression.csv",
+      "size": 584,
+      "mtime_ns": 1794927612361867706,
+      "inode": 42983783,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/sample_counts.csv",
+      "new": "Research/abs/exploration/results/sample_counts.csv",
+      "size": 226,
+      "mtime_ns": 1794927608059509071,
+      "inode": 42982495,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/idea71_chronological_prediction.csv",
+      "new": "Research/abs/exploration/results/idea71_chronological_prediction.csv",
+      "size": 2097,
+      "mtime_ns": 1794927615723647183,
+      "inode": 42990642,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/idea71_correlations.csv",
+      "new": "Research/abs/exploration/results/idea71_correlations.csv",
+      "size": 762,
+      "mtime_ns": 1794927612361146204,
+      "inode": 42983782,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/verified_prior_H3_bounded_standardized_contrasts.csv",
+      "new": "Research/abs/exploration/results/verified_prior_H3_bounded_standardized_contrasts.csv",
+      "size": 434,
+      "mtime_ns": 1794927612854563286,
+      "inode": 42990018,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/verified_prior_H4_EB_priors.csv",
+      "new": "Research/abs/exploration/results/verified_prior_H4_EB_priors.csv",
+      "size": 1981,
+      "mtime_ns": 1794927612837696337,
+      "inode": 42990013,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/idea7_joint_interactions.csv",
+      "new": "Research/abs/exploration/results/idea7_joint_interactions.csv",
+      "size": 2047,
+      "mtime_ns": 1794927597057471071,
+      "inode": 42991453,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/idea7_diagnostics.csv",
+      "new": "Research/abs/exploration/results/idea7_diagnostics.csv",
+      "size": 1399,
+      "mtime_ns": 1794927337725385125,
+      "inode": 42983765,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/visual_review.md",
+      "new": "Research/abs/exploration/results/visual_review.md",
+      "size": 838,
+      "mtime_ns": 1794927786750480690,
+      "inode": 42992501,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/idea100_count_values.csv",
+      "new": "Research/abs/exploration/results/idea100_count_values.csv",
+      "size": 799,
+      "mtime_ns": 1794927616259562764,
+      "inode": 42990655,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/schema.json",
+      "new": "Research/abs/exploration/results/schema.json",
+      "size": 23803,
+      "mtime_ns": 1794927604111911708,
+      "inode": 42979122,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/idea71_matched_players.csv",
+      "new": "Research/abs/exploration/results/idea71_matched_players.csv",
+      "size": 85814,
+      "mtime_ns": 1794927612359854702,
+      "inode": 42983781,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/prior_verification_results.json",
+      "new": "Research/abs/exploration/results/prior_verification_results.json",
+      "size": 1656,
+      "mtime_ns": 1794926862699721396,
+      "inode": 42979457,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/verified_prior_H4_sample_summary.csv",
+      "new": "Research/abs/exploration/results/verified_prior_H4_sample_summary.csv",
+      "size": 413,
+      "mtime_ns": 1794927612849940610,
+      "inode": 42990015,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/denominator_flow.csv",
+      "new": "Research/abs/exploration/results/denominator_flow.csv",
+      "size": 502,
+      "mtime_ns": 1794927607318404759,
+      "inode": 42982491,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/idea41_correlations.csv",
+      "new": "Research/abs/exploration/results/idea41_correlations.csv",
+      "size": 922,
+      "mtime_ns": 1794927612832964702,
+      "inode": 42990010,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/verification_results.json",
+      "new": "Research/abs/exploration/results/verification_results.json",
+      "size": 1343,
+      "mtime_ns": 1794927789204735949,
+      "inode": 42991659,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/verified_prior_H1_predictive_comparisons.csv",
+      "new": "Research/abs/exploration/results/verified_prior_H1_predictive_comparisons.csv",
+      "size": 2037,
+      "mtime_ns": 1794927612834739164,
+      "inode": 42990011,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/prior_verification.log",
+      "new": "Research/abs/exploration/results/prior_verification.log",
+      "size": 55,
+      "mtime_ns": 1794926862699958480,
+      "inode": 42979438,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/idea7_score_margin.csv",
+      "new": "Research/abs/exploration/results/idea7_score_margin.csv",
+      "size": 5560,
+      "mtime_ns": 1794927608985455784,
+      "inode": 42982499,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/feasibility_scores.csv",
+      "new": "Research/abs/exploration/results/feasibility_scores.csv",
+      "size": 454,
+      "mtime_ns": 1794927763935505784,
+      "inode": 42991655,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/query_ledger.json",
+      "new": "Research/abs/exploration/results/query_ledger.json",
+      "size": 31536,
+      "mtime_ns": 1794927604111538583,
+      "inode": 42979121,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/recomputed_out_of_sample_gains.csv",
+      "new": "Research/abs/exploration/results/recomputed_out_of_sample_gains.csv",
+      "size": 2983,
+      "mtime_ns": 1794927613978520924,
+      "inode": 42990024,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/verification_report.md",
+      "new": "Research/abs/exploration/results/verification_report.md",
+      "size": 1238,
+      "mtime_ns": 1794927789204954533,
+      "inode": 42991660,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/missingness.csv",
+      "new": "Research/abs/exploration/results/missingness.csv",
+      "size": 1821,
+      "mtime_ns": 1794927608003901380,
+      "inode": 42982494,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/input_hashes.json",
+      "new": "Research/abs/exploration/results/input_hashes.json",
+      "size": 7754,
+      "mtime_ns": 1794927619242456298,
+      "inode": 42991611,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/verified_prior_H1_overlap_counts.csv",
+      "new": "Research/abs/exploration/results/verified_prior_H1_overlap_counts.csv",
+      "size": 471,
+      "mtime_ns": 1794927612856979874,
+      "inode": 42990020,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/verified_prior_H4_player_rankings.csv",
+      "new": "Research/abs/exploration/results/verified_prior_H4_player_rankings.csv",
+      "size": 165635,
+      "mtime_ns": 1794927612848725858,
+      "inode": 42990014,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/run_manifest.json",
+      "new": "Research/abs/exploration/results/run_manifest.json",
+      "size": 758,
+      "mtime_ns": 1794927739798560814,
+      "inode": 42991612,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/prior_results_provenance.json",
+      "new": "Research/abs/exploration/results/prior_results_provenance.json",
+      "size": 2443,
+      "mtime_ns": 1794927615724313976,
+      "inode": 42990643,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/results/verified_prior_H4_adjusted_halves_catcher.csv",
+      "new": "Research/abs/exploration/results/verified_prior_H4_adjusted_halves_catcher.csv",
+      "size": 5112,
+      "mtime_ns": 1794927612851607155,
+      "inode": 42990016,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/figures/02_score_adjustment.txt",
+      "new": "Research/abs/exploration/figures/02_score_adjustment.txt",
+      "size": 271,
+      "mtime_ns": 1794927738649254877,
+      "inode": 42990697,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/figures/02_score_adjustment.svg",
+      "new": "Research/abs/exploration/figures/02_score_adjustment.svg",
+      "size": 67846,
+      "mtime_ns": 1794927738648887418,
+      "inode": 42990696,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/figures/02_score_adjustment.png",
+      "new": "Research/abs/exploration/figures/02_score_adjustment.png",
+      "size": 81943,
+      "mtime_ns": 1794927738551248437,
+      "inode": 42990692,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/figures/06_strategy_feasibility.svg",
+      "new": "Research/abs/exploration/figures/06_strategy_feasibility.svg",
+      "size": 65039,
+      "mtime_ns": 1794927616753828014,
+      "inode": 42990662,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/figures/04_inning_and_score.svg",
+      "new": "Research/abs/exploration/figures/04_inning_and_score.svg",
+      "size": 57444,
+      "mtime_ns": 1794927739238497270,
+      "inode": 42991597,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/figures/05_transfer_samples.svg",
+      "new": "Research/abs/exploration/figures/05_transfer_samples.svg",
+      "size": 234290,
+      "mtime_ns": 1794927739517402186,
+      "inode": 42991606,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/figures/03_season_selectivity.svg",
+      "new": "Research/abs/exploration/figures/03_season_selectivity.svg",
+      "size": 53215,
+      "mtime_ns": 1794927738929147795,
+      "inode": 42991594,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/figures/07_repeatability_and_support.svg",
+      "new": "Research/abs/exploration/figures/07_repeatability_and_support.svg",
+      "size": 46507,
+      "mtime_ns": 1794927739797518645,
+      "inode": 42991609,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/figures/01_score_descriptives.txt",
+      "new": "Research/abs/exploration/figures/01_score_descriptives.txt",
+      "size": 204,
+      "mtime_ns": 1794927738353180470,
+      "inode": 42990687,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/figures/03_season_selectivity.txt",
+      "new": "Research/abs/exploration/figures/03_season_selectivity.txt",
+      "size": 208,
+      "mtime_ns": 1794927738929525046,
+      "inode": 42991595,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/figures/07_repeatability_and_support.txt",
+      "new": "Research/abs/exploration/figures/07_repeatability_and_support.txt",
+      "size": 231,
+      "mtime_ns": 1794927739797882104,
+      "inode": 42991610,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/figures/05_transfer_samples.txt",
+      "new": "Research/abs/exploration/figures/05_transfer_samples.txt",
+      "size": 268,
+      "mtime_ns": 1794927739517793353,
+      "inode": 42991607,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/figures/04_inning_and_score.txt",
+      "new": "Research/abs/exploration/figures/04_inning_and_score.txt",
+      "size": 272,
+      "mtime_ns": 1794927739238873562,
+      "inode": 42991598,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/figures/01_score_descriptives.svg",
+      "new": "Research/abs/exploration/figures/01_score_descriptives.svg",
+      "size": 63813,
+      "mtime_ns": 1794927738352248801,
+      "inode": 42990682,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/figures/06_strategy_feasibility.txt",
+      "new": "Research/abs/exploration/figures/06_strategy_feasibility.txt",
+      "size": 267,
+      "mtime_ns": 1794927616754336223,
+      "inode": 42990663,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/figures/01_score_descriptives.png",
+      "new": "Research/abs/exploration/figures/01_score_descriptives.png",
+      "size": 101624,
+      "mtime_ns": 1794927738249740978,
+      "inode": 42990672,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/figures/03_season_selectivity.png",
+      "new": "Research/abs/exploration/figures/03_season_selectivity.png",
+      "size": 88738,
+      "mtime_ns": 1794927738833994485,
+      "inode": 42991593,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/figures/07_repeatability_and_support.png",
+      "new": "Research/abs/exploration/figures/07_repeatability_and_support.png",
+      "size": 70085,
+      "mtime_ns": 1794927739708450348,
+      "inode": 42991608,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/figures/05_transfer_samples.png",
+      "new": "Research/abs/exploration/figures/05_transfer_samples.png",
+      "size": 148870,
+      "mtime_ns": 1794927739416486907,
+      "inode": 42991605,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/figures/04_inning_and_score.png",
+      "new": "Research/abs/exploration/figures/04_inning_and_score.png",
+      "size": 95833,
+      "mtime_ns": 1794927739135145569,
+      "inode": 42991596,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/figures/06_strategy_feasibility.png",
+      "new": "Research/abs/exploration/figures/06_strategy_feasibility.png",
+      "size": 113881,
+      "mtime_ns": 1794927616623607178,
+      "inode": 42990661,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/scripts/inventory_tests.py",
+      "new": "Research/abs/exploration/scripts/inventory_tests.py",
+      "size": 3090,
+      "mtime_ns": 1794927564297860173,
+      "inode": 42991163,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/scripts/explore.py",
+      "new": "Research/abs/exploration/scripts/explore.py",
+      "size": 39772,
+      "mtime_ns": 1794927735275775794,
+      "inode": 42978909,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/scripts/verify.py",
+      "new": "Research/abs/exploration/scripts/verify.py",
+      "size": 8512,
+      "mtime_ns": 1794927763239117517,
+      "inode": 42991164,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/scripts/report.py",
+      "new": "Research/abs/exploration/scripts/report.py",
+      "size": 39672,
+      "mtime_ns": 1794927735307108022,
+      "inode": 42990326,
+      "device": 16777232
+    },
+    {
+      "old": "abs_research_exploration/scripts/verify_prior.py",
+      "new": "Research/abs/exploration/scripts/verify_prior.py",
+      "size": 14000,
+      "mtime_ns": 1794926856505137676,
+      "inode": 42979437,
+      "device": 16777232
+    },
+    {
+      "old": "Assignments/cr7039_am3125_prompt03.pdf",
+      "new": "Assignments/Prompt03/cr7039_am3125_prompt03.pdf",
+      "size": 748694,
+      "mtime_ns": 1790047755020446562,
+      "inode": 29780800,
+      "device": 16777232
+    },
+    {
+      "old": "Assignments/cr7039_ar3125_TeamProposal - Google Docs.pdf",
+      "new": "Assignments/TeamProposal/cr7039_ar3125_TeamProposal - Google Docs.pdf",
+      "size": 1450578,
+      "mtime_ns": 1790633381205289868,
+      "inode": 31332857,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/recommendation.md",
+      "new": "Research/abs/score_role_phase2/recommendation.md",
+      "size": 4587,
+      "mtime_ns": 1794935108559519172,
+      "inode": 43009936,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/README.md",
+      "new": "Research/abs/score_role_phase2/README.md",
+      "size": 3521,
+      "mtime_ns": 1794934855439142200,
+      "inode": 43010207,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/methods.md",
+      "new": "Research/abs/score_role_phase2/methods.md",
+      "size": 11382,
+      "mtime_ns": 1794934527322139762,
+      "inode": 43009057,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/results.md",
+      "new": "Research/abs/score_role_phase2/results.md",
+      "size": 18019,
+      "mtime_ns": 1794935108559036798,
+      "inode": 43009935,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/literature_gap.md",
+      "new": "Research/abs/score_role_phase2/literature_gap.md",
+      "size": 4843,
+      "mtime_ns": 1794934538210755308,
+      "inode": 43009059,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/research_question.md",
+      "new": "Research/abs/score_role_phase2/research_question.md",
+      "size": 4877,
+      "mtime_ns": 1794934527319553429,
+      "inode": 43009055,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/analysis.log",
+      "new": "Research/abs/score_role_phase2/tables/analysis.log",
+      "size": 3859,
+      "mtime_ns": 1794934168542332832,
+      "inode": 42997240,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/historical_wp_validation.csv",
+      "new": "Research/abs/score_role_phase2/tables/historical_wp_validation.csv",
+      "size": 558,
+      "mtime_ns": 1794928368777939281,
+      "inode": 42996778,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/historical_coverage.csv",
+      "new": "Research/abs/score_role_phase2/tables/historical_coverage.csv",
+      "size": 660,
+      "mtime_ns": 1794928368780432869,
+      "inode": 42996782,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/decomposition_manifest.json",
+      "new": "Research/abs/score_role_phase2/tables/decomposition_manifest.json",
+      "size": 770,
+      "mtime_ns": 1794933877929519151,
+      "inode": 43007522,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/historical_wp_fit.json",
+      "new": "Research/abs/score_role_phase2/tables/historical_wp_fit.json",
+      "size": 510,
+      "mtime_ns": 1794928368779501784,
+      "inode": 42996780,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/M1_context_Batter_coefficients.csv",
+      "new": "Research/abs/score_role_phase2/tables/M1_context_Batter_coefficients.csv",
+      "size": 55363,
+      "mtime_ns": 1794933989398556487,
+      "inode": 42999152,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/M2_value_Defense_coefficients.csv",
+      "new": "Research/abs/score_role_phase2/tables/M2_value_Defense_coefficients.csv",
+      "size": 36769,
+      "mtime_ns": 1794934022642685393,
+      "inode": 43008277,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/historical_wp_parameters.csv",
+      "new": "Research/abs/score_role_phase2/tables/historical_wp_parameters.csv",
+      "size": 1120,
+      "mtime_ns": 1794928368740744626,
+      "inode": 42996777,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/input_manifest.json",
+      "new": "Research/abs/score_role_phase2/tables/input_manifest.json",
+      "size": 315,
+      "mtime_ns": 1794933987003381469,
+      "inode": 42997551,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/selection_geometry_rates.csv",
+      "new": "Research/abs/score_role_phase2/tables/selection_geometry_rates.csv",
+      "size": 19205,
+      "mtime_ns": 1794933987913779699,
+      "inode": 42997604,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/selection_value_rates.csv",
+      "new": "Research/abs/score_role_phase2/tables/selection_value_rates.csv",
+      "size": 15471,
+      "mtime_ns": 1794933988297485530,
+      "inode": 42999131,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/M1_context_Defense_coefficients.csv",
+      "new": "Research/abs/score_role_phase2/tables/M1_context_Defense_coefficients.csv",
+      "size": 36438,
+      "mtime_ns": 1794933991185171699,
+      "inode": 42999177,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/historical_wp_aggregate.csv.gz",
+      "new": "Research/abs/score_role_phase2/tables/historical_wp_aggregate.csv.gz",
+      "size": 993186,
+      "mtime_ns": 1794928367848307687,
+      "inode": 42996774,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/formal_coefficient_interactions.csv",
+      "new": "Research/abs/score_role_phase2/tables/formal_coefficient_interactions.csv",
+      "size": 1148,
+      "mtime_ns": 1794934125206946372,
+      "inode": 43008388,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/observed_context_rates.csv",
+      "new": "Research/abs/score_role_phase2/tables/observed_context_rates.csv",
+      "size": 7852,
+      "mtime_ns": 1794933987451814668,
+      "inode": 42997562,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/decomposition_model_diagnostics.csv",
+      "new": "Research/abs/score_role_phase2/tables/decomposition_model_diagnostics.csv",
+      "size": 3283,
+      "mtime_ns": 1794933877928986234,
+      "inode": 43007520,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/selection_targets_manifest.json",
+      "new": "Research/abs/score_role_phase2/tables/selection_targets_manifest.json",
+      "size": 319,
+      "mtime_ns": 1794934356834119132,
+      "inode": 43008598,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/M3_close_fit_Defense_coefficients.csv",
+      "new": "Research/abs/score_role_phase2/tables/M3_close_fit_Defense_coefficients.csv",
+      "size": 33866,
+      "mtime_ns": 1794934053620831892,
+      "inode": 43008326,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/extras_manifest.json",
+      "new": "Research/abs/score_role_phase2/tables/extras_manifest.json",
+      "size": 339,
+      "mtime_ns": 1794934197811945859,
+      "inode": 43008450,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/M4_buffer_shrink_Batter_coefficients.csv",
+      "new": "Research/abs/score_role_phase2/tables/M4_buffer_shrink_Batter_coefficients.csv",
+      "size": 56355,
+      "mtime_ns": 1794934070725102144,
+      "inode": 43008329,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/success_decomposition.csv",
+      "new": "Research/abs/score_role_phase2/tables/success_decomposition.csv",
+      "size": 7321,
+      "mtime_ns": 1794933877926731609,
+      "inode": 43007518,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/historical_wp_calibration.csv",
+      "new": "Research/abs/score_role_phase2/tables/historical_wp_calibration.csv",
+      "size": 2613,
+      "mtime_ns": 1794928368778683366,
+      "inode": 42996779,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/value_explanation_manifest.json",
+      "new": "Research/abs/score_role_phase2/tables/value_explanation_manifest.json",
+      "size": 323,
+      "mtime_ns": 1794934234636469773,
+      "inode": 43008534,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/challenged_pitch_composition.csv",
+      "new": "Research/abs/score_role_phase2/tables/challenged_pitch_composition.csv",
+      "size": 4176,
+      "mtime_ns": 1794933988336798775,
+      "inode": 42999132,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/M4_buffer_shrink_Defense_coefficients.csv",
+      "new": "Research/abs/score_role_phase2/tables/M4_buffer_shrink_Defense_coefficients.csv",
+      "size": 37202,
+      "mtime_ns": 1794934077020543299,
+      "inode": 43008332,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/value_target_sensitivity.csv",
+      "new": "Research/abs/score_role_phase2/tables/value_target_sensitivity.csv",
+      "size": 15520,
+      "mtime_ns": 1794934168524065667,
+      "inode": 43008431,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/M1_context_fits.pkl",
+      "new": "Research/abs/score_role_phase2/tables/M1_context_fits.pkl",
+      "size": 162,
+      "mtime_ns": 1794934012021216275,
+      "inode": 42999960,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/decomposition_order_ranges_pp.csv",
+      "new": "Research/abs/score_role_phase2/tables/decomposition_order_ranges_pp.csv",
+      "size": 245,
+      "mtime_ns": 1794935107565063369,
+      "inode": 43009916,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/output_manifest.json",
+      "new": "Research/abs/score_role_phase2/tables/output_manifest.json",
+      "size": 9709,
+      "mtime_ns": 1794935245269930790,
+      "inode": 43010947,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/fixed_inventory_targets.csv",
+      "new": "Research/abs/score_role_phase2/tables/fixed_inventory_targets.csv",
+      "size": 10500,
+      "mtime_ns": 1794934197189831014,
+      "inode": 43008448,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/four_cell_actor_support.csv",
+      "new": "Research/abs/score_role_phase2/tables/four_cell_actor_support.csv",
+      "size": 135,
+      "mtime_ns": 1794933988383270562,
+      "inode": 42999133,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/preservation_manifest.json",
+      "new": "Research/abs/score_role_phase2/tables/preservation_manifest.json",
+      "size": 120130,
+      "mtime_ns": 1794928343233371415,
+      "inode": 42996762,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/analysis_manifest.json",
+      "new": "Research/abs/score_role_phase2/tables/analysis_manifest.json",
+      "size": 458,
+      "mtime_ns": 1794934168525212834,
+      "inode": 43008432,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/historical_manifest.json",
+      "new": "Research/abs/score_role_phase2/tables/historical_manifest.json",
+      "size": 2312,
+      "mtime_ns": 1794928368779852702,
+      "inode": 42996781,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/historical_re_sufficient_statistics.csv",
+      "new": "Research/abs/score_role_phase2/tables/historical_re_sufficient_statistics.csv",
+      "size": 3886,
+      "mtime_ns": 1794928367850978400,
+      "inode": 42996775,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/geometry_selection_targets.csv",
+      "new": "Research/abs/score_role_phase2/tables/geometry_selection_targets.csv",
+      "size": 15734,
+      "mtime_ns": 1794934356805210177,
+      "inode": 43008596,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/geometry_target_interaction.csv",
+      "new": "Research/abs/score_role_phase2/tables/geometry_target_interaction.csv",
+      "size": 386,
+      "mtime_ns": 1794934356833755965,
+      "inode": 43008597,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/M3_close_fit_Batter_coefficients.csv",
+      "new": "Research/abs/score_role_phase2/tables/M3_close_fit_Batter_coefficients.csv",
+      "size": 52773,
+      "mtime_ns": 1794934048687495456,
+      "inode": 43008324,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/historical.log",
+      "new": "Research/abs/score_role_phase2/tables/historical.log",
+      "size": 1443,
+      "mtime_ns": 1794928368820534072,
+      "inode": 42996760,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/cluster_influence_scan.csv",
+      "new": "Research/abs/score_role_phase2/tables/cluster_influence_scan.csv",
+      "size": 98350,
+      "mtime_ns": 1794934089018009302,
+      "inode": 43008354,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/decomposition_order_sensitivity.csv",
+      "new": "Research/abs/score_role_phase2/tables/decomposition_order_sensitivity.csv",
+      "size": 66359,
+      "mtime_ns": 1794933877928467776,
+      "inode": 43007519,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/M2_value_fits.pkl",
+      "new": "Research/abs/score_role_phase2/tables/M2_value_fits.pkl",
+      "size": 156,
+      "mtime_ns": 1794934045391691958,
+      "inode": 43008323,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/selection_targets.log",
+      "new": "Research/abs/score_role_phase2/tables/selection_targets.log",
+      "size": 1989,
+      "mtime_ns": 1794934356910943581,
+      "inode": 43008580,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/historical_run_values.csv",
+      "new": "Research/abs/score_role_phase2/tables/historical_run_values.csv",
+      "size": 31959,
+      "mtime_ns": 1794928367855578118,
+      "inode": 42996776,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/extras.log",
+      "new": "Research/abs/score_role_phase2/tables/extras.log",
+      "size": 1926,
+      "mtime_ns": 1794934197990900089,
+      "inode": 43008382,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/observed_strategic_states.csv",
+      "new": "Research/abs/score_role_phase2/tables/observed_strategic_states.csv",
+      "size": 14188,
+      "mtime_ns": 1794934197811256484,
+      "inode": 43008449,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/decomposition.log",
+      "new": "Research/abs/score_role_phase2/tables/decomposition.log",
+      "size": 2421,
+      "mtime_ns": 1794933877932422484,
+      "inode": 43007515,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/visual_review.md",
+      "new": "Research/abs/score_role_phase2/tables/visual_review.md",
+      "size": 850,
+      "mtime_ns": 1794935174082954055,
+      "inode": 43011506,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/model_diagnostics.csv",
+      "new": "Research/abs/score_role_phase2/tables/model_diagnostics.csv",
+      "size": 820,
+      "mtime_ns": 1794934088997571513,
+      "inode": 42999959,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/value_held_support_warning.json",
+      "new": "Research/abs/score_role_phase2/tables/value_held_support_warning.json",
+      "size": 351,
+      "mtime_ns": 1794934223040936807,
+      "inode": 43008521,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/common_actor_target.csv",
+      "new": "Research/abs/score_role_phase2/tables/common_actor_target.csv",
+      "size": 5349,
+      "mtime_ns": 1794934234635952898,
+      "inode": 43008533,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/opportunity_values.csv.gz",
+      "new": "Research/abs/score_role_phase2/tables/opportunity_values.csv.gz",
+      "size": 7188284,
+      "mtime_ns": 1794933986954154850,
+      "inode": 42997374,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/matched_historical_value_alignment.csv",
+      "new": "Research/abs/score_role_phase2/tables/matched_historical_value_alignment.csv",
+      "size": 1584,
+      "mtime_ns": 1794934223040474099,
+      "inode": 43008520,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/exact_cluster_deletions.csv",
+      "new": "Research/abs/score_role_phase2/tables/exact_cluster_deletions.csv",
+      "size": 16078,
+      "mtime_ns": 1794934151853173116,
+      "inode": 43008419,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/matched_score_results.csv",
+      "new": "Research/abs/score_role_phase2/tables/matched_score_results.csv",
+      "size": 30497,
+      "mtime_ns": 1794934088996460929,
+      "inode": 42999958,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/value_adjustment_change.csv",
+      "new": "Research/abs/score_role_phase2/tables/value_adjustment_change.csv",
+      "size": 602,
+      "mtime_ns": 1794934163169268655,
+      "inode": 43008429,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/verification_results.json",
+      "new": "Research/abs/score_role_phase2/tables/verification_results.json",
+      "size": 1442,
+      "mtime_ns": 1794935245234342627,
+      "inode": 43010944,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/phase2_counts.csv",
+      "new": "Research/abs/score_role_phase2/tables/phase2_counts.csv",
+      "size": 1646,
+      "mtime_ns": 1794933986995049845,
+      "inode": 42997548,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/verification.log",
+      "new": "Research/abs/score_role_phase2/tables/verification.log",
+      "size": 75,
+      "mtime_ns": 1794935245492450889,
+      "inode": 43010921,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/value_explanation.log",
+      "new": "Research/abs/score_role_phase2/tables/value_explanation.log",
+      "size": 2447,
+      "mtime_ns": 1794934234723378596,
+      "inode": 43008519,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/opportunity_value_quality.csv",
+      "new": "Research/abs/score_role_phase2/tables/opportunity_value_quality.csv",
+      "size": 457,
+      "mtime_ns": 1794933984207396456,
+      "inode": 42997373,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/M2_value_Batter_coefficients.csv",
+      "new": "Research/abs/score_role_phase2/tables/M2_value_Batter_coefficients.csv",
+      "size": 55657,
+      "mtime_ns": 1794934016548384257,
+      "inode": 43008270,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/verification_report.md",
+      "new": "Research/abs/score_role_phase2/tables/verification_report.md",
+      "size": 1305,
+      "mtime_ns": 1794935245234471294,
+      "inode": 43010945,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/design.json",
+      "new": "Research/abs/score_role_phase2/tables/design.json",
+      "size": 1276,
+      "mtime_ns": 1794928343233603082,
+      "inode": 42996763,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/run_manifest.json",
+      "new": "Research/abs/score_role_phase2/tables/run_manifest.json",
+      "size": 1161,
+      "mtime_ns": 1794935245240321751,
+      "inode": 43010946,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/matched_magnitude_sensitivity.csv",
+      "new": "Research/abs/score_role_phase2/tables/matched_magnitude_sensitivity.csv",
+      "size": 15266,
+      "mtime_ns": 1794934176618215700,
+      "inode": 43008441,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/tables/decomposition_calibration.csv",
+      "new": "Research/abs/score_role_phase2/tables/decomposition_calibration.csv",
+      "size": 286,
+      "mtime_ns": 1794933877929306942,
+      "inode": 43007521,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/figures/04_geometry_selection.svg",
+      "new": "Research/abs/score_role_phase2/figures/04_geometry_selection.svg",
+      "size": 52337,
+      "mtime_ns": 1794935108214475920,
+      "inode": 43009927,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/figures/05_success_composition.svg",
+      "new": "Research/abs/score_role_phase2/figures/05_success_composition.svg",
+      "size": 49852,
+      "mtime_ns": 1794935108375190819,
+      "inode": 43009930,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/figures/06_validation_and_support.txt",
+      "new": "Research/abs/score_role_phase2/figures/06_validation_and_support.txt",
+      "size": 292,
+      "mtime_ns": 1794935108556421506,
+      "inode": 43009934,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/figures/06_validation_and_support.svg",
+      "new": "Research/abs/score_role_phase2/figures/06_validation_and_support.svg",
+      "size": 53826,
+      "mtime_ns": 1794935108556124423,
+      "inode": 43009933,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/figures/04_geometry_selection.txt",
+      "new": "Research/abs/score_role_phase2/figures/04_geometry_selection.txt",
+      "size": 341,
+      "mtime_ns": 1794935108214789379,
+      "inode": 43009928,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/figures/05_success_composition.txt",
+      "new": "Research/abs/score_role_phase2/figures/05_success_composition.txt",
+      "size": 374,
+      "mtime_ns": 1794935108375512610,
+      "inode": 43009931,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/figures/03_independent_value_alignment.png",
+      "new": "Research/abs/score_role_phase2/figures/03_independent_value_alignment.png",
+      "size": 79797,
+      "mtime_ns": 1794935108030548233,
+      "inode": 43009923,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/figures/03_independent_value_alignment.svg",
+      "new": "Research/abs/score_role_phase2/figures/03_independent_value_alignment.svg",
+      "size": 44049,
+      "mtime_ns": 1794935108082208477,
+      "inode": 43009924,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/figures/06_validation_and_support.png",
+      "new": "Research/abs/score_role_phase2/figures/06_validation_and_support.png",
+      "size": 106939,
+      "mtime_ns": 1794935108493900555,
+      "inode": 43009932,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/figures/05_success_composition.png",
+      "new": "Research/abs/score_role_phase2/figures/05_success_composition.png",
+      "size": 65767,
+      "mtime_ns": 1794935108325376199,
+      "inode": 43009929,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/figures/03_independent_value_alignment.txt",
+      "new": "Research/abs/score_role_phase2/figures/03_independent_value_alignment.txt",
+      "size": 309,
+      "mtime_ns": 1794935108082531185,
+      "inode": 43009925,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/figures/04_geometry_selection.png",
+      "new": "Research/abs/score_role_phase2/figures/04_geometry_selection.png",
+      "size": 52037,
+      "mtime_ns": 1794935108169362467,
+      "inode": 43009926,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/figures/01_adjusted_role_interaction.png",
+      "new": "Research/abs/score_role_phase2/figures/01_adjusted_role_interaction.png",
+      "size": 115155,
+      "mtime_ns": 1794935107736042392,
+      "inode": 43009917,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/figures/02_interaction_robustness.svg",
+      "new": "Research/abs/score_role_phase2/figures/02_interaction_robustness.svg",
+      "size": 47370,
+      "mtime_ns": 1794935107931188703,
+      "inode": 43009921,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/figures/02_interaction_robustness.txt",
+      "new": "Research/abs/score_role_phase2/figures/02_interaction_robustness.txt",
+      "size": 290,
+      "mtime_ns": 1794935107931454869,
+      "inode": 43009922,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/figures/01_adjusted_role_interaction.txt",
+      "new": "Research/abs/score_role_phase2/figures/01_adjusted_role_interaction.txt",
+      "size": 310,
+      "mtime_ns": 1794935107798992676,
+      "inode": 43009919,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/figures/02_interaction_robustness.png",
+      "new": "Research/abs/score_role_phase2/figures/02_interaction_robustness.png",
+      "size": 53735,
+      "mtime_ns": 1794935107892233624,
+      "inode": 43009920,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/figures/01_adjusted_role_interaction.svg",
+      "new": "Research/abs/score_role_phase2/figures/01_adjusted_role_interaction.svg",
+      "size": 58311,
+      "mtime_ns": 1794935107798514884,
+      "inode": 43009918,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/scripts/extras.py",
+      "new": "Research/abs/score_role_phase2/scripts/extras.py",
+      "size": 4605,
+      "mtime_ns": 1794934098816085765,
+      "inode": 43008376,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/scripts/analysis.py",
+      "new": "Research/abs/score_role_phase2/scripts/analysis.py",
+      "size": 17473,
+      "mtime_ns": 1794934098738004899,
+      "inode": 42997238,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/scripts/value_explanation.py",
+      "new": "Research/abs/score_role_phase2/scripts/value_explanation.py",
+      "size": 3489,
+      "mtime_ns": 1794934219743861601,
+      "inode": 43008517,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/scripts/historical.py",
+      "new": "Research/abs/score_role_phase2/scripts/historical.py",
+      "size": 11165,
+      "mtime_ns": 1794928340389048692,
+      "inode": 42996758,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/scripts/decomposition.py",
+      "new": "Research/abs/score_role_phase2/scripts/decomposition.py",
+      "size": 7076,
+      "mtime_ns": 1794933875116736284,
+      "inode": 43007513,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/scripts/verify.py",
+      "new": "Research/abs/score_role_phase2/scripts/verify.py",
+      "size": 12702,
+      "mtime_ns": 1794935226864789436,
+      "inode": 43010863,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/scripts/selection_targets.py",
+      "new": "Research/abs/score_role_phase2/scripts/selection_targets.py",
+      "size": 1845,
+      "mtime_ns": 1794934346493205273,
+      "inode": 43008578,
+      "device": 16777232
+    },
+    {
+      "old": "phase2/scripts/report.py",
+      "new": "Research/abs/score_role_phase2/scripts/report.py",
+      "size": 29577,
+      "mtime_ns": 1794935106326453303,
+      "inode": 43009886,
+      "device": 16777232
+    },
+    {
+      "old": "output/.DS_Store",
+      "new": ".local/legacy_output_metadata/.DS_Store",
+      "size": 6148,
+      "mtime_ns": 1794285182189215520,
+      "inode": 40838938,
+      "device": 16777232
+    },
+    {
+      "old": "output/pdf/project_selection_2026_11_28.pdf",
+      "new": "reports/pdf/project_selection_2026_11_28.pdf",
+      "size": 447635,
+      "mtime_ns": 1795890483088886305,
+      "inode": 44979761,
+      "device": 16777232
+    },
+    {
+      "old": "output/pdf/early_abs_coordination_feasibility_2026_11_28.pdf",
+      "new": "reports/pdf/early_abs_coordination_feasibility_2026_11_28.pdf",
+      "size": 227792,
+      "mtime_ns": 1795922151831655853,
+      "inode": 45050645,
+      "device": 16777232
+    },
+    {
+      "old": "output/pdf/abs_swing_insurance_feasibility_2026_11_28.pdf",
+      "new": "reports/pdf/abs_swing_insurance_feasibility_2026_11_28.pdf",
+      "size": 166957,
+      "mtime_ns": 1795923758291617724,
+      "inode": 45059611,
+      "device": 16777232
+    },
+    {
+      "old": "output/pdf/defensive_abs_hypothesis_feasibility.pdf",
+      "new": "reports/pdf/defensive_abs_hypothesis_feasibility.pdf",
+      "size": 77300,
+      "mtime_ns": 1794280201596162796,
+      "inode": 40835642,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/phase2_critical_audit.md",
+      "new": "Research/abs/decision_2026_11_17/phase2_critical_audit.md",
+      "size": 17064,
+      "mtime_ns": 1794942463163970284,
+      "inode": 43053457,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/validation_plan.md",
+      "new": "Research/abs/decision_2026_11_17/validation_plan.md",
+      "size": 5246,
+      "mtime_ns": 1794942330760595887,
+      "inode": 43053795,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/instructor_proposal.pdf",
+      "new": "Research/abs/decision_2026_11_17/instructor_proposal.pdf",
+      "size": 90668,
+      "mtime_ns": 1794942377287974474,
+      "inode": 43053835,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/limitations.md",
+      "new": "Research/abs/decision_2026_11_17/limitations.md",
+      "size": 1684,
+      "mtime_ns": 1794942330716465037,
+      "inode": 43053794,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/decision_memo.md",
+      "new": "Research/abs/decision_2026_11_17/decision_memo.md",
+      "size": 8447,
+      "mtime_ns": 1794942077127246606,
+      "inode": 43053456,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/README.md",
+      "new": "Research/abs/decision_2026_11_17/README.md",
+      "size": 2274,
+      "mtime_ns": 1794942077090652776,
+      "inode": 43053455,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/proposed_paper.md",
+      "new": "Research/abs/decision_2026_11_17/proposed_paper.md",
+      "size": 13796,
+      "mtime_ns": 1794942330662894695,
+      "inode": 43053506,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/literature_comparison.md",
+      "new": "Research/abs/decision_2026_11_17/literature_comparison.md",
+      "size": 8489,
+      "mtime_ns": 1794942502917066018,
+      "inode": 43053505,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/instructor_proposal.md",
+      "new": "Research/abs/decision_2026_11_17/instructor_proposal.md",
+      "size": 8720,
+      "mtime_ns": 1794942373158560873,
+      "inode": 43053507,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/qa/proposal_page_3.png",
+      "new": "Research/abs/decision_2026_11_17/qa/proposal_page_3.png",
+      "size": 228347,
+      "mtime_ns": 1794942377399101238,
+      "inode": 43053838,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/qa/proposal_page_2.png",
+      "new": "Research/abs/decision_2026_11_17/qa/proposal_page_2.png",
+      "size": 188955,
+      "mtime_ns": 1794942377362368011,
+      "inode": 43053837,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/qa/read_scope.md",
+      "new": "Research/abs/decision_2026_11_17/qa/read_scope.md",
+      "size": 2130,
+      "mtime_ns": 1794942502944670124,
+      "inode": 43053943,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/qa/proposal_page_1.png",
+      "new": "Research/abs/decision_2026_11_17/qa/proposal_page_1.png",
+      "size": 195302,
+      "mtime_ns": 1794942377329136786,
+      "inode": 43053836,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/qa/proposal_extracted_text.txt",
+      "new": "Research/abs/decision_2026_11_17/qa/proposal_extracted_text.txt",
+      "size": 8679,
+      "mtime_ns": 1794942377411348078,
+      "inode": 43053839,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/qa/prior_output_hashes.json",
+      "new": "Research/abs/decision_2026_11_17/qa/prior_output_hashes.json",
+      "size": 118134,
+      "mtime_ns": 1794942076982055956,
+      "inode": 43053447,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/qa/figure_manifest.json",
+      "new": "Research/abs/decision_2026_11_17/qa/figure_manifest.json",
+      "size": 1344,
+      "mtime_ns": 1794942076985690752,
+      "inode": 43053454,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/qa/verification.json",
+      "new": "Research/abs/decision_2026_11_17/qa/verification.json",
+      "size": 1455,
+      "mtime_ns": 1794942527077242296,
+      "inode": 43053975,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/proposal_v2.pdf",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/proposal_v2.pdf",
+      "size": 88406,
+      "mtime_ns": 1794948741460029815,
+      "inode": 43061917,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/proposal_v2.md",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/proposal_v2.md",
+      "size": 5971,
+      "mtime_ns": 1794947538552367519,
+      "inode": 43061736,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/methodological_defense_v2.md",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/methodological_defense_v2.md",
+      "size": 4683,
+      "mtime_ns": 1794947538690680753,
+      "inode": 43061738,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/paper_v2.md",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/paper_v2.md",
+      "size": 24275,
+      "mtime_ns": 1794948740898955508,
+      "inode": 43061145,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/instructor_questions_v2.md",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/instructor_questions_v2.md",
+      "size": 2052,
+      "mtime_ns": 1794947538719858381,
+      "inode": 43061739,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/executive_summary_v2.pdf",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/executive_summary_v2.pdf",
+      "size": 85007,
+      "mtime_ns": 1794948741571276777,
+      "inode": 43061921,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/README.md",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/README.md",
+      "size": 2473,
+      "mtime_ns": 1794947594788885812,
+      "inode": 43061874,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/references_verified.md",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/references_verified.md",
+      "size": 4443,
+      "mtime_ns": 1794947594729929955,
+      "inode": 43061872,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/research_plan_v2.md",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/research_plan_v2.md",
+      "size": 4661,
+      "mtime_ns": 1794947538857752660,
+      "inode": 43061740,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/paper_v2.pdf",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/paper_v2.pdf",
+      "size": 504478,
+      "mtime_ns": 1794948742019114791,
+      "inode": 43061924,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/executive_summary_v2.md",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/executive_summary_v2.md",
+      "size": 3158,
+      "mtime_ns": 1794947538660136843,
+      "inode": 43061737,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/qa/executive_summary_v2_page_01.png",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/qa/executive_summary_v2_page_01.png",
+      "size": 161446,
+      "mtime_ns": 1794948741604743128,
+      "inode": 43065478,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/qa/render_manifest.json",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/qa/render_manifest.json",
+      "size": 228,
+      "mtime_ns": 1794948742411735760,
+      "inode": 43061935,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/qa/proposal_v2_text.txt",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/qa/proposal_v2_text.txt",
+      "size": 5801,
+      "mtime_ns": 1794948741489213836,
+      "inode": 43061918,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/qa/paper_v2_page_01.png",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/qa/paper_v2_page_01.png",
+      "size": 179334,
+      "mtime_ns": 1794948742081425496,
+      "inode": 43065482,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/qa/prior_artifacts.json",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/qa/prior_artifacts.json",
+      "size": 162255,
+      "mtime_ns": 1794947083516567291,
+      "inode": 43060609,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/qa/executive_summary_v2_text.txt",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/qa/executive_summary_v2_text.txt",
+      "size": 3123,
+      "mtime_ns": 1794948741577703398,
+      "inode": 43061922,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/qa/paper_v2_page_02.png",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/qa/paper_v2_page_02.png",
+      "size": 207978,
+      "mtime_ns": 1794948742111578975,
+      "inode": 43065483,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/qa/paper_v2_page_03.png",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/qa/paper_v2_page_03.png",
+      "size": 177604,
+      "mtime_ns": 1794948742138640914,
+      "inode": 43065484,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/qa/paper_v2_page_07.png",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/qa/paper_v2_page_07.png",
+      "size": 163030,
+      "mtime_ns": 1794948742337953230,
+      "inode": 43065488,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/qa/output_manifest.json",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/qa/output_manifest.json",
+      "size": 4755,
+      "mtime_ns": 1794948804688927022,
+      "inode": 43065749,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/qa/paper_v2_page_06.png",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/qa/paper_v2_page_06.png",
+      "size": 125401,
+      "mtime_ns": 1794948742273951567,
+      "inode": 43065487,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/qa/paper_v2_page_04.png",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/qa/paper_v2_page_04.png",
+      "size": 93711,
+      "mtime_ns": 1794948742192466084,
+      "inode": 43065485,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/qa/paper_v2_page_05.png",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/qa/paper_v2_page_05.png",
+      "size": 141217,
+      "mtime_ns": 1794948742251888749,
+      "inode": 43065486,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/qa/paper_v2_page_08.png",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/qa/paper_v2_page_08.png",
+      "size": 166911,
+      "mtime_ns": 1794948742363731211,
+      "inode": 43065489,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/qa/paper_v2_page_09.png",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/qa/paper_v2_page_09.png",
+      "size": 108411,
+      "mtime_ns": 1794948742383331655,
+      "inode": 43065490,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/qa/figure_manifest.json",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/qa/figure_manifest.json",
+      "size": 1344,
+      "mtime_ns": 1794947594954083594,
+      "inode": 43061882,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/qa/paper_v2_text.txt",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/qa/paper_v2_text.txt",
+      "size": 23132,
+      "mtime_ns": 1794948742052978142,
+      "inode": 43061925,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/qa/proposal_v2_page_01.png",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/qa/proposal_v2_page_01.png",
+      "size": 165504,
+      "mtime_ns": 1794948741519684856,
+      "inode": 43065476,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/qa/verification.json",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/qa/verification.json",
+      "size": 1580,
+      "mtime_ns": 1794948804679007529,
+      "inode": 43065748,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/qa/proposal_v2_page_02.png",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/qa/proposal_v2_page_02.png",
+      "size": 160227,
+      "mtime_ns": 1794948741545322754,
+      "inode": 43065477,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/audit/batter_profile_stability.csv",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/audit/batter_profile_stability.csv",
+      "size": 262893,
+      "mtime_ns": 1794947085196795094,
+      "inode": 43060612,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/audit/group_reconciliation.csv",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/audit/group_reconciliation.csv",
+      "size": 312,
+      "mtime_ns": 1794947085459531375,
+      "inode": 43060615,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/audit/final_critical_audit.md",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/audit/final_critical_audit.md",
+      "size": 11443,
+      "mtime_ns": 1794947280410323394,
+      "inode": 43061091,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/audit/profile_summary.csv",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/audit/profile_summary.csv",
+      "size": 344,
+      "mtime_ns": 1794947085199844097,
+      "inode": 43060613,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/audit/essential_diagnostics.json",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/audit/essential_diagnostics.json",
+      "size": 1915,
+      "mtime_ns": 1794947085523104381,
+      "inode": 43060618,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/audit/varying_profile_records.csv",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/audit/varying_profile_records.csv",
+      "size": 545,
+      "mtime_ns": 1794947085438305193,
+      "inode": 43060614,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/audit/boundary_group_counts.csv",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/audit/boundary_group_counts.csv",
+      "size": 346,
+      "mtime_ns": 1794947085463448462,
+      "inode": 43060616,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/audit/decomposition_reconciliation.csv",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/audit/decomposition_reconciliation.csv",
+      "size": 510,
+      "mtime_ns": 1794947085500137989,
+      "inode": 43060617,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/figures/02_boundary_mix.png",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/figures/02_boundary_mix.png",
+      "size": 126279,
+      "mtime_ns": 1794947594951693428,
+      "inode": 43061878,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/figures/02_boundary_mix.svg",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/figures/02_boundary_mix.svg",
+      "size": 34581,
+      "mtime_ns": 1794947594952451136,
+      "inode": 43061879,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/figures/captions_v2.md",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/figures/captions_v2.md",
+      "size": 1588,
+      "mtime_ns": 1794947594761555487,
+      "inode": 43061873,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/figures/01_correction_shares.svg",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/figures/01_correction_shares.svg",
+      "size": 14528,
+      "mtime_ns": 1794947594950760470,
+      "inode": 43061877,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/figures/03_gap_decomposition.png",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/figures/03_gap_decomposition.png",
+      "size": 98537,
+      "mtime_ns": 1794947594953126261,
+      "inode": 43061880,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/figures/03_gap_decomposition.svg",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/figures/03_gap_decomposition.svg",
+      "size": 22081,
+      "mtime_ns": 1794947594953757969,
+      "inode": 43061881,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/figures/01_correction_shares.png",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/figures/01_correction_shares.png",
+      "size": 77504,
+      "mtime_ns": 1794947594949784803,
+      "inode": 43061876,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/scripts/essential_audit.py",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/scripts/essential_audit.py",
+      "size": 8395,
+      "mtime_ns": 1794947083601962855,
+      "inode": 43060610,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/scripts/render_materials.py",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/scripts/render_materials.py",
+      "size": 6969,
+      "mtime_ns": 1794948740937387272,
+      "inode": 43061915,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/scripts/verify_final_package.py",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/scripts/verify_final_package.py",
+      "size": 4163,
+      "mtime_ns": 1794948804066014592,
+      "inode": 43065746,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/figures/02_boundary_mix.png",
+      "new": "Research/abs/decision_2026_11_17/figures/02_boundary_mix.png",
+      "size": 126279,
+      "mtime_ns": 1794942076984101375,
+      "inode": 43053450,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/figures/02_boundary_mix.svg",
+      "new": "Research/abs/decision_2026_11_17/figures/02_boundary_mix.svg",
+      "size": 34581,
+      "mtime_ns": 1794942076984547459,
+      "inode": 43053451,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/figures/README.md",
+      "new": "Research/abs/decision_2026_11_17/figures/README.md",
+      "size": 3483,
+      "mtime_ns": 1794942330797463276,
+      "inode": 43053796,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/figures/01_correction_shares.svg",
+      "new": "Research/abs/decision_2026_11_17/figures/01_correction_shares.svg",
+      "size": 14528,
+      "mtime_ns": 1794942076983337791,
+      "inode": 43053449,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/figures/03_gap_decomposition.png",
+      "new": "Research/abs/decision_2026_11_17/figures/03_gap_decomposition.png",
+      "size": 98537,
+      "mtime_ns": 1794942076985009834,
+      "inode": 43053452,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/figures/03_gap_decomposition.svg",
+      "new": "Research/abs/decision_2026_11_17/figures/03_gap_decomposition.svg",
+      "size": 22081,
+      "mtime_ns": 1794942076985407168,
+      "inode": 43053453,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/figures/01_correction_shares.png",
+      "new": "Research/abs/decision_2026_11_17/figures/01_correction_shares.png",
+      "size": 77504,
+      "mtime_ns": 1794942076982867915,
+      "inode": 43053448,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/scripts/verify_package.py",
+      "new": "Research/abs/decision_2026_11_17/scripts/verify_package.py",
+      "size": 4142,
+      "mtime_ns": 1794942526631647728,
+      "inode": 43053904,
+      "device": 16777232
+    },
+    {
+      "old": "final_project_decision/scripts/build_proposal.py",
+      "new": "Research/abs/decision_2026_11_17/scripts/build_proposal.py",
+      "size": 3569,
+      "mtime_ns": 1794942373191403303,
+      "inode": 43053828,
+      "device": 16777232
+    },
+    {
+      "old": "outputs/team_rosters_2026/all_team_rosters.xlsx",
+      "new": "Research/player_value/outputs/team_rosters_2026/all_team_rosters.xlsx",
+      "size": 294702,
+      "mtime_ns": 1790634010717567340,
+      "inode": 31334769,
+      "device": 16777232
+    },
+    {
+      "old": "outputs/team_rosters_2026/previews/Alabama.png",
+      "new": "Research/player_value/outputs/team_rosters_2026/previews/Alabama.png",
+      "size": 116654,
+      "mtime_ns": 1790634007501767664,
+      "inode": 31334754,
+      "device": 16777232
+    },
+    {
+      "old": "outputs/team_rosters_2026/previews/Vanderbilt.png",
+      "new": "Research/player_value/outputs/team_rosters_2026/previews/Vanderbilt.png",
+      "size": 117357,
+      "mtime_ns": 1790634008234332753,
+      "inode": 31334766,
+      "device": 16777232
+    },
+    {
+      "old": "outputs/team_rosters_2026/previews/Kentucky.png",
+      "new": "Research/player_value/outputs/team_rosters_2026/previews/Kentucky.png",
+      "size": 121071,
+      "mtime_ns": 1790634007772594497,
+      "inode": 31334758,
+      "device": 16777232
+    },
+    {
+      "old": "outputs/team_rosters_2026/previews/Missouri.png",
+      "new": "Research/player_value/outputs/team_rosters_2026/previews/Missouri.png",
+      "size": 120246,
+      "mtime_ns": 1790634007903391800,
+      "inode": 31334760,
+      "device": 16777232
+    },
+    {
+      "old": "outputs/team_rosters_2026/previews/South Carolina.png",
+      "new": "Research/player_value/outputs/team_rosters_2026/previews/South Carolina.png",
+      "size": 120365,
+      "mtime_ns": 1790634008036471399,
+      "inode": 31334762,
+      "device": 16777232
+    },
+    {
+      "old": "outputs/team_rosters_2026/previews/Texas A&M.png",
+      "new": "Research/player_value/outputs/team_rosters_2026/previews/Texas A&M.png",
+      "size": 116405,
+      "mtime_ns": 1790634007432183525,
+      "inode": 31334753,
+      "device": 16777232
+    },
+    {
+      "old": "outputs/team_rosters_2026/previews/Oklahoma.png",
+      "new": "Research/player_value/outputs/team_rosters_2026/previews/Oklahoma.png",
+      "size": 121661,
+      "mtime_ns": 1790634007970064350,
+      "inode": 31334761,
+      "device": 16777232
+    },
+    {
+      "old": "outputs/team_rosters_2026/previews/Louisiana State.png",
+      "new": "Research/player_value/outputs/team_rosters_2026/previews/Louisiana State.png",
+      "size": 120720,
+      "mtime_ns": 1790634007286822901,
+      "inode": 31334751,
+      "device": 16777232
+    },
+    {
+      "old": "outputs/team_rosters_2026/previews/Arkansas.png",
+      "new": "Research/player_value/outputs/team_rosters_2026/previews/Arkansas.png",
+      "size": 118791,
+      "mtime_ns": 1790634007569961842,
+      "inode": 31334755,
+      "device": 16777232
+    },
+    {
+      "old": "outputs/team_rosters_2026/previews/Auburn.png",
+      "new": "Research/player_value/outputs/team_rosters_2026/previews/Auburn.png",
+      "size": 113472,
+      "mtime_ns": 1790634007204897821,
+      "inode": 31334750,
+      "device": 16777232
+    },
+    {
+      "old": "outputs/team_rosters_2026/previews/Mississippi.png",
+      "new": "Research/player_value/outputs/team_rosters_2026/previews/Mississippi.png",
+      "size": 117653,
+      "mtime_ns": 1790634007837909044,
+      "inode": 31334759,
+      "device": 16777232
+    },
+    {
+      "old": "outputs/team_rosters_2026/previews/Mississippi State.png",
+      "new": "Research/player_value/outputs/team_rosters_2026/previews/Mississippi State.png",
+      "size": 117032,
+      "mtime_ns": 1790634007359079004,
+      "inode": 31334752,
+      "device": 16777232
+    },
+    {
+      "old": "outputs/team_rosters_2026/previews/Summary.png",
+      "new": "Research/player_value/outputs/team_rosters_2026/previews/Summary.png",
+      "size": 247172,
+      "mtime_ns": 1790634007115253642,
+      "inode": 31334749,
+      "device": 16777232
+    },
+    {
+      "old": "outputs/team_rosters_2026/previews/Georgia.png",
+      "new": "Research/player_value/outputs/team_rosters_2026/previews/Georgia.png",
+      "size": 119123,
+      "mtime_ns": 1790634007703320984,
+      "inode": 31334757,
+      "device": 16777232
+    },
+    {
+      "old": "outputs/team_rosters_2026/previews/Tennessee.png",
+      "new": "Research/player_value/outputs/team_rosters_2026/previews/Tennessee.png",
+      "size": 119581,
+      "mtime_ns": 1790634008102786448,
+      "inode": 31334764,
+      "device": 16777232
+    },
+    {
+      "old": "outputs/team_rosters_2026/previews/Florida.png",
+      "new": "Research/player_value/outputs/team_rosters_2026/previews/Florida.png",
+      "size": 114582,
+      "mtime_ns": 1790634007635818432,
+      "inode": 31334756,
+      "device": 16777232
+    },
+    {
+      "old": "outputs/team_rosters_2026/previews/Texas.png",
+      "new": "Research/player_value/outputs/team_rosters_2026/previews/Texas.png",
+      "size": 112912,
+      "mtime_ns": 1790634008167586286,
+      "inode": 31334765,
+      "device": 16777232
+    }
+  ],
+  "edited_text_files": [
+    {
+      "old": "Research/quality_analysis.py",
+      "new": "Research/player_value/quality_analysis.py",
+      "before_sha256": "ccda0495c4390a618e80d4d6dd7a12b82f4eb5d2dea5923b662c55a6c15f6a3d",
+      "after_sha256": "7e59034c57a56e87269989ca696b509d35a8d018a4c9d7039172dc165e152a19"
+    },
+    {
+      "old": "Research/RANKING_ALGORITHMS.md",
+      "new": "Research/player_value/RANKING_ALGORITHMS.md",
+      "before_sha256": "9132702a3681385b8c2efe165c8faa2a74b57f7a8930ff402e55ecf179d872a5",
+      "after_sha256": "5e49212d8cfa7718d4925d93ec8b98948b7a6e556b4db9455b4a85abb26471af"
+    },
+    {
+      "old": "Research/team_stats.py",
+      "new": "Research/player_value/team_stats.py",
+      "before_sha256": "2100e18eae7c310c3621f6f4b51fdfc3aa208fe0ebe50cd59a2b7f5c79b8b329",
+      "after_sha256": "aa5da87bfa1588733562a9e3a1a48c70ba8cd9bd2ea8865ada7379103ddc0420"
+    },
+    {
+      "old": "Research/player_stats.py",
+      "new": "Research/player_value/player_stats.py",
+      "before_sha256": "71270ad82a39f602678b964ff21d7bd124d70b8cf909e5a8b045343476310e2b",
+      "after_sha256": "92fddea39ecdcc97401472fd495e6163877ee50ec2f6c7cb2c66985e0b9fef6b"
+    },
+    {
+      "old": "Research/summarize_team_stats.py",
+      "new": "Research/player_value/summarize_team_stats.py",
+      "before_sha256": "fdf08d573fc1407d43752367aa683a7cb324c5295c5807fe24fafb18ad7116fa",
+      "after_sha256": "7031b46f9470834826b775e7da9701b8650e6de7ed1db54b7838c536d331b4aa"
+    },
+    {
+      "old": "Research/rank_all_players.py",
+      "new": "Research/player_value/rank_all_players.py",
+      "before_sha256": "d09a0548466dc0bb35f42aa04b3f10529f00b8a690213b1580ffcaa91ff3c8a9",
+      "after_sha256": "b80d0f3aec341991ce25b8b96d908211653fc279a64f6015ca07ea8d1017a23b"
+    },
+    {
+      "old": "Research/analyze_all_teams.py",
+      "new": "Research/player_value/analyze_all_teams.py",
+      "before_sha256": "391ebab7daecc0b8e6e6ca1de43e26beea1c33c447a5aec4382fa6a8c289b3e4",
+      "after_sha256": "912680cf21bd412d754c6e84beca01b9a50097b54083243b764023d24fac75e7"
+    },
+    {
+      "old": "Research/team_records.py",
+      "new": "Research/player_value/team_records.py",
+      "before_sha256": "e586deeb729c03991d330a8d00d9fc83006ba83aab8e3f45e749c285d3541386",
+      "after_sha256": "36392bff34d8df821bdb525af4dd14d3df67f73b20ca8ba02a481740aacab83b"
+    },
+    {
+      "old": "Research/preview_mlb.py",
+      "new": "Research/player_value/preview_mlb.py",
+      "before_sha256": "383096fc9ab13702be0c28af994024b8c5ebdeb8f7879edc3c59c353dca61c75",
+      "after_sha256": "29d315d9062b977a55458d7500a39a4a90e83f004b62253ac3282a1cd7163015"
+    },
+    {
+      "old": "Research/export_team_spreadsheet.py",
+      "new": "Research/player_value/export_team_spreadsheet.py",
+      "before_sha256": "140e42b347b93976775d5f4390bf33b562888eb413e51411ef4be606f5b71c88",
+      "after_sha256": "c6da5b670764d244d36236cc8a0c4203e3e05173a36c7b55e532fbb057560371"
+    },
+    {
+      "old": "Research/render_team_workbook.mjs",
+      "new": "Research/player_value/render_team_workbook.mjs",
+      "before_sha256": "e7efb913c9a5490e26404639a0de1eae1353ffcb44a4e34389fe03202b7357c4",
+      "after_sha256": "4014c30247b5a742150e33ab7ed59c287dab9752976180847bfd46a967506307"
+    },
+    {
+      "old": "Research/value_players.py",
+      "new": "Research/player_value/value_players.py",
+      "before_sha256": "9df3ba7a6abbb975ebaa3b96d88ff65a90f72c3184a52932dba6c861c558272e",
+      "after_sha256": "e95f9d693df0d2345d9023b5e766269d9ff47efa44eb83bf49e57bb07fe4611e"
+    },
+    {
+      "old": "Research/tests/test_player_integration.py",
+      "new": "Research/player_value/tests/test_player_integration.py",
+      "before_sha256": "b04dd48650b6757fac95552e54d2c06313d221cf894a05bc4778c74e419baea8",
+      "after_sha256": "ba536398af125919469f8b97b235a7c0c587fa9031bb35fbfd2644e360b13a36"
+    },
+    {
+      "old": "abs_research_exploration/research_findings.md",
+      "new": "Research/abs/exploration/research_findings.md",
+      "before_sha256": "58074e4e0be4a0732d45a729b648f5d488a56833e52d0341e4a96782e97d9025",
+      "after_sha256": "9abc996c3a31366dadd2d90f2f9eba70b394331db80dc32e97f59705166650d6"
+    },
+    {
+      "old": "abs_research_exploration/README.md",
+      "new": "Research/abs/exploration/README.md",
+      "before_sha256": "bde5aa7d7ecf10937e6defc37aac8dcac598931ae5e048afe6054544fb8fb45b",
+      "after_sha256": "a29e47ebf09c336d80777cd7d3c56d825674dcb92a33d3412b01f4f8e74388c9"
+    },
+    {
+      "old": "abs_research_exploration/data_audit.md",
+      "new": "Research/abs/exploration/data_audit.md",
+      "before_sha256": "d4206324787dbcc87b3593e770b6d845d98bf052925c2adc61b05d043a4b8e67",
+      "after_sha256": "6a7ab48d5557172cdb5bdfbdc18c8a83d9f21756b616ce06c7f6f4095156e062"
+    },
+    {
+      "old": "abs_research_exploration/literature_review.md",
+      "new": "Research/abs/exploration/literature_review.md",
+      "before_sha256": "703ce9a6a026c2c3e6337d8ca60fa2c8e3ddce0838c036e7a9f11e215adfcc33",
+      "after_sha256": "f9543cbaf5ea881c340428f82833f0fa5a945ca77bc21b25ba1b0a15e174d04b"
+    },
+    {
+      "old": "abs_research_exploration/scripts/explore.py",
+      "new": "Research/abs/exploration/scripts/explore.py",
+      "before_sha256": "af2b1442a64d30342154058aebf1abbb5b6d438fa9e3f923e1e017ae715a7ba7",
+      "after_sha256": "a113629d46fb482f81b899a4d792eaad70c3ee6ce44860d05b22903b2dc7780a"
+    },
+    {
+      "old": "abs_research_exploration/scripts/verify.py",
+      "new": "Research/abs/exploration/scripts/verify.py",
+      "before_sha256": "51799129601a4c784e164402e38d85db292cb009165cac182834cf5eb252a0e9",
+      "after_sha256": "5de84d6f142535ae10cccff0c180e0f507095c870f04c6e53a244f497e858934"
+    },
+    {
+      "old": "abs_research_exploration/scripts/report.py",
+      "new": "Research/abs/exploration/scripts/report.py",
+      "before_sha256": "918bdcc67c06f64ec75bcf83f2af2364d10b483781e66d22205aaa3a2cc2a4e2",
+      "after_sha256": "c756bb8507e480ab1cf7755d259bf28c05f3275bcc949ad71b8caaf44aed1819"
+    },
+    {
+      "old": "abs_research_exploration/scripts/verify_prior.py",
+      "new": "Research/abs/exploration/scripts/verify_prior.py",
+      "before_sha256": "d835ec4b592b36b5c0aa199696c4a00377e1a3c0b7d0f2ef1eab36ecc7a2a2a9",
+      "after_sha256": "c761d6989c180b335e28b0f5860f424b0e26a1cdc73deabbcac5676467c52765"
+    },
+    {
+      "old": "analysis/render_defensive_proposal.py",
+      "new": "analysis/render_defensive_proposal.py",
+      "before_sha256": "d05b954c67bca71e87b29c352745462a3ab71b9a7240168271b48a80c1ec2e16",
+      "after_sha256": "a22d22f9f9ab9e988617966adb9f97423ae459c30ab3e3bf4caf7204caec649d"
+    },
+    {
+      "old": "analysis/develop_trajectory_v3.py",
+      "new": "analysis/develop_trajectory_v3.py",
+      "before_sha256": "a50fcf49506263b4b0a7e01a478c979562a873a35a9335a94401ea530ec870e8",
+      "after_sha256": "48f077a1e47ccd050a5cefb349019aeeb8c210010a3f20ac603584a236386e47"
+    },
+    {
+      "old": "analysis/README.md",
+      "new": "analysis/README.md",
+      "before_sha256": "976025f119d6485d3b543280ccafcf0b48fdebcdfc98f1219344d5287a1c5d6e",
+      "after_sha256": "0bc05b902e1e1034336630366d308346b4e1525cd88e479685a391b475d7c44a"
+    },
+    {
+      "old": "analysis/prepare_abs_candidates.py",
+      "new": "analysis/prepare_abs_candidates.py",
+      "before_sha256": "79d0e8bb22dd92ed8d76874d4bc23d84f8edbe01c56ef9dcb46dd1ef0f9df2eb",
+      "after_sha256": "61ad184330c2f8085eb3327c810b396eeea5356eb0410e059227232bf960e4ab"
+    },
+    {
+      "old": "analysis/audit_trajectory_v2.py",
+      "new": "analysis/audit_trajectory_v2.py",
+      "before_sha256": "a78b6caac203e39b1924261dd3d39bcf71c8e4e8bd3a258b6eb73e53245a557e",
+      "after_sha256": "363621cd594a29b0a3be4b41b6d5263c262c2fb8740cf1a1babde37f60de9b79"
+    },
+    {
+      "old": "analysis/early_abs_coordination_2026_11_28/report.py",
+      "new": "analysis/early_abs_coordination_2026_11_28/report.py",
+      "before_sha256": "c17079d17b16e42c0cdc7f2ce9cf396c9d09421d11873757271467edd5e75ad9",
+      "after_sha256": "238d748f4cb1b2eca92dd9a3ae4c86e0f39947e7ca3a1d90b13c9ffc755d4d6b"
+    },
+    {
+      "old": "analysis/abs_swing_insurance_2026_11_28/report.py",
+      "new": "analysis/abs_swing_insurance_2026_11_28/report.py",
+      "before_sha256": "89c97004d560bfb6ef4f60e0b17a2bf9ebf05b307e14cde88f9b344237e088bd",
+      "after_sha256": "935aa95568e4d26c3b34f6ad4ceaf8b3c08a0e7326bd2c2714569ca051dee82c"
+    },
+    {
+      "old": "analysis/pitcher_location/prepare.py",
+      "new": "analysis/pitcher_location/prepare.py",
+      "before_sha256": "ea2399c05418a60e6f7c055e26082df792caed8df89541dc04e42a84c2049680",
+      "after_sha256": "e059ffe5ceebbc8538969e3fee46aa13e9ccf00c6cde886306680e21ccf7e296"
+    },
+    {
+      "old": "analysis/abs_boundary/analyze.py",
+      "new": "analysis/abs_boundary/analyze.py",
+      "before_sha256": "da9467ee515eb6635af4c7af82fb0edbfa57e4e1abb515a434da0748ae1ce848",
+      "after_sha256": "e23b05a13ecac8ef3881e9dc76a61025a56cca63d362f2905b057eead46ca522"
+    },
+    {
+      "old": "analysis/abs_equity/common.py",
+      "new": "analysis/abs_equity/common.py",
+      "before_sha256": "b1802d84f2330c3a69567316d2a1ae26085a39944aa80ac68fba8dea94c377aa",
+      "after_sha256": "b94a2be26af37116c635d6cd03d7fe5400580075115ce720fb5e3a30b1c62083"
+    },
+    {
+      "old": "analysis/project_selection_2026_11_28/report.py",
+      "new": "analysis/project_selection_2026_11_28/report.py",
+      "before_sha256": "fb849dd6ccc2bd85c5727d3110e41820978a15c8f0ea9b1f1e64ccd6654eeb62",
+      "after_sha256": "f733a18301169ea2b3f907fddb5f9e7be5ffb8b1295776312c2ed2040c558906"
+    },
+    {
+      "old": "phase2/README.md",
+      "new": "Research/abs/score_role_phase2/README.md",
+      "before_sha256": "dd7c8d52f19ac6f3f88d6c6f35bc17504392c04cb1dc5cebb6400dcd8b60dd39",
+      "after_sha256": "9ebb6f4f5d64c6c80dd867e607550fc95fb96701b940ca1a8ab4038814ea02a6"
+    },
+    {
+      "old": "phase2/scripts/analysis.py",
+      "new": "Research/abs/score_role_phase2/scripts/analysis.py",
+      "before_sha256": "2f2445006c0d91f6a3b610024c18fa50de8fc5fa5abb9792ccede4c07508ccf7",
+      "after_sha256": "4367d50e1502f272dea242e5803318b59f8436744d113c6e93201a1137b9811b"
+    },
+    {
+      "old": "phase2/scripts/historical.py",
+      "new": "Research/abs/score_role_phase2/scripts/historical.py",
+      "before_sha256": "eccbf1a99f44f8c7e68febeaefad0310323c60f7a32141826699b62c46001bfe",
+      "after_sha256": "3e629c3f14446eb660f4ac51cdbf5a429d8596d27f60a202bec661f5a858e1df"
+    },
+    {
+      "old": "results/early_abs_coordination_2026_11_28/RUN.txt",
+      "new": "results/early_abs_coordination_2026_11_28/RUN.txt",
+      "before_sha256": "367bcd463a1355b53ec2648afbc939e3e22aee64179cf4b635b07506adef1c7a",
+      "after_sha256": "d104c6c55054f53af482bc7378b601502d265560de54615c77c32c1c33b454af"
+    },
+    {
+      "old": "results/abs_swing_insurance_2026_11_28/RUN.txt",
+      "new": "results/abs_swing_insurance_2026_11_28/RUN.txt",
+      "before_sha256": "00a3423768fa250f8ce981ae9727fa96a2650853cf5adff3e80fa579bd89a7a4",
+      "after_sha256": "7aa2fd3aad764963d8c4fd1723759461703af4fde27be560cb6f57448a3290c0"
+    },
+    {
+      "old": "results/abs_boundary_exploratory/executive_summary.md",
+      "new": "results/abs_boundary_exploratory/executive_summary.md",
+      "before_sha256": "0d600543f9a297fc4e603acccce3526fcb0acc36bd2f6b3d8ff7ef19b9a03da0",
+      "after_sha256": "d572e952add0e8926d7e39b3138e15db5c3414f90a4961aa190580b1f9d8094c"
+    },
+    {
+      "old": "results/trajectory_audit_v2/research_audit_report.md",
+      "new": "results/trajectory_audit_v2/research_audit_report.md",
+      "before_sha256": "37d0855ea69cbedb67a01582914c982547d3e3d66cb05643d6dd414bef9f8f26",
+      "after_sha256": "7efc9ebd9dc6f63e214a3c85bc01a1c5b29bb56d415b7336bb549a76b2c9bb9e"
+    },
+    {
+      "old": "final_project_decision/phase2_critical_audit.md",
+      "new": "Research/abs/decision_2026_11_17/phase2_critical_audit.md",
+      "before_sha256": "584c32d79f7845a23b61ae2b5ec458ef9dfad9a52c5defb30e88f8772e73bb6e",
+      "after_sha256": "96152b2a465f247d94fe6ca973a7cff936c17e489cfae88e3734799fb96e3f3a"
+    },
+    {
+      "old": "final_project_decision/proposed_paper.md",
+      "new": "Research/abs/decision_2026_11_17/proposed_paper.md",
+      "before_sha256": "824e44a3aba5ad00105b2a81f6cc582bfe6edfb499f5ee937310f481c2a441a0",
+      "after_sha256": "4ac042511c4e3bb46d4d160e9489673148d2402e487370df3849e9144bba5f51"
+    },
+    {
+      "old": "final_project_decision/qa/read_scope.md",
+      "new": "Research/abs/decision_2026_11_17/qa/read_scope.md",
+      "before_sha256": "634c815692f83e5114e97e3c0b3720c887e0937be30ee799414873a904ce5147",
+      "after_sha256": "e2cf37cb0d861f5595ddc447ff8434d397e9b9eb73ef69675f49282a463da198"
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/audit/final_critical_audit.md",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/audit/final_critical_audit.md",
+      "before_sha256": "bb80e5e4c41d48ebf2b034c27fa6c2feb63d94a04705947a3f1b261431f3cae3",
+      "after_sha256": "907998bbe119818d445326c89c00b7bea8ac2a1b26e9d356509dae9f4f481bd4"
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/scripts/essential_audit.py",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/scripts/essential_audit.py",
+      "before_sha256": "243e8d5999e195c55d44e9979fbf0063e76fc9e9eb66665d3e3df0cdfdb7ab3f",
+      "after_sha256": "0d2c14e6e47c917cfb60e97c19a887d8bca38ab411018ddaffc5fb9fd8c4fd2e"
+    },
+    {
+      "old": "final_project_decision/v2_instructor_review_2026-11-17/scripts/verify_final_package.py",
+      "new": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/scripts/verify_final_package.py",
+      "before_sha256": "d91d9a2088931dfdaca45b46ea7286b2bb88b0a921386829f77ff2bf59109d90",
+      "after_sha256": "e973414a3dc46f53104e52d757f9f75807c79372df358931f34ea14911516aed"
+    },
+    {
+      "old": "final_project_decision/scripts/verify_package.py",
+      "new": "Research/abs/decision_2026_11_17/scripts/verify_package.py",
+      "before_sha256": "79efade697a876136fa6f2843b279073d6779444d6868f5ee654d23f74cc687a",
+      "after_sha256": "eb83ef7edab1589ae140a6f304adf869197679a5db777ed5e8608edcfb99da8b"
+    },
+    {
+      "old": ".gitignore",
+      "new": ".gitignore",
+      "before_sha256": "77b0b7db413a1fd2397874bce47cbd5b399b889b805e32508a4628a3efb26f62",
+      "after_sha256": "042bc7ac1498cb5444d69002cc6de5ad46bd6f723043711f39d5f8d93a5ab0e8"
+    }
+  ],
+  "originals": "original_text.zip: original pre-edit bytes indexed by original path",
+  "data_policy": "No database or pitch cache opened. Only file metadata inspected. STC221 nested Git checkout and analysis/.venv kept in place.",
+  "historical_manifests": "Frozen research manifests retain their original paths and hashes. This manifest translates relocated paths; original edited text bytes are archived."
+}

@@ -37,7 +37,7 @@ def preservation(initialize=False):
     if initialize and not path.exists():
         records = {}
         # No all-season data artifacts are opened; record metadata only for those.
-        for folder in ['analysis', 'results', 'figures', 'proposal_outputs', 'output']:
+        for folder in ['analysis', 'results', 'figures', 'reports/proposals/trajectory_revision', 'reports']:
             for p in (ROOT/folder).rglob('*'):
                 if not p.is_file() or any(x in p.parts for x in ['.venv', '__pycache__', '.mplconfig', '.matplotlib_cache']):
                     continue

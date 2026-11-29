@@ -38,7 +38,7 @@ def key_hash(f):return hashlib.sha256(f[KEY].to_csv(index=False).encode()).hexdi
 
 def protect():
     files=list((ROOT/'results/trajectory_audit_v2').rglob('*'))+list((ROOT/'results/trajectory_research').rglob('*'))
-    files+=list((ROOT/'proposal_outputs').rglob('*'))+list((ROOT/'figures/trajectory_research').rglob('*'))
+    files+=list((ROOT/'reports/proposals/trajectory_revision').rglob('*'))+list((ROOT/'figures/trajectory_research').rglob('*'))
     files+=list((ROOT/'analysis').glob('*.py'))
     files+=[ROOT/'results/exploratory_directions/game_split.csv',ROOT/'results/exploratory_directions/location_model.json']
     files=[p for p in files if p.is_file() and not p.name.endswith('_v3.py') and p.name!='trajectory_development_models.py']

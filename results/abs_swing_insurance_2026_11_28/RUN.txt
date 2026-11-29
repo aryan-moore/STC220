@@ -5,7 +5,7 @@ Recommendation: abandon as the main paper with the current authorized sample.
 The main constraint is precision on exhausted-inventory borderline pitches.
 
 Main PDF:
-output/pdf/abs_swing_insurance_feasibility_2026_11_28.pdf
+reports/pdf/abs_swing_insurance_feasibility_2026_11_28.pdf
 
 Readable/editable memo:
 results/abs_swing_insurance_2026_11_28/feasibility_report.html

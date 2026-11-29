@@ -227,7 +227,7 @@ def main():
       'IDs. All 483 protected game records were excluded. Independent checks reproduced inventory, '
       'geometry, swing/take denominators and overlap, and preserved all 1,320 earlier file fingerprints.','Small')
 
-    target=ROOT/'output/pdf/abs_swing_insurance_feasibility_2026_11_28.pdf';target.parent.mkdir(exist_ok=True,parents=True)
+    target=ROOT/'reports/pdf/abs_swing_insurance_feasibility_2026_11_28.pdf';target.parent.mkdir(exist_ok=True,parents=True)
     def footer(c,doc):
         c.setStrokeColor(colors.HexColor('#c5d5dd'));c.line(54,42,558,42)
         c.setFillColor(colors.HexColor('#647d8b'));c.setFont('Helvetica',8)

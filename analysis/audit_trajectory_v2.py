@@ -74,7 +74,7 @@ def frozen_design():
 
 def protected_files():
     paths=list(OLD.rglob('*'))+list((ROOT/'figures/trajectory_research').rglob('*'))
-    paths+=list((ROOT/'proposal_outputs').rglob('*'))
+    paths+=list((ROOT/'reports/proposals/trajectory_revision').rglob('*'))
     paths+=[ROOT/'results/exploratory_directions/game_split.csv',
             ROOT/'results/exploratory_directions/location_model.json', CACHE/'manifest.json', CACHE/'prepared.pkl.gz']
     paths += [ROOT/'analysis'/x for x in ['abs_inventory.py','trajectory_models.py','trajectory_features.py',

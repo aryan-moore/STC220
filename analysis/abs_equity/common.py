@@ -28,7 +28,7 @@ def protect():
     path=OUT/'preservation_manifest.json'
     if not path.exists():
         old={}
-        for folder in ['analysis','results','figures','proposal_outputs','output']:
+        for folder in ['analysis','results','figures','reports/proposals/trajectory_revision','reports']:
             for p in (ROOT/folder).rglob('*'):
                 if not p.is_file() or any(v in p.parts for v in ['.venv','__pycache__','.mplconfig','.matplotlib_cache']): continue
                 if OUT in p.parents or ROOT/'analysis/abs_equity' in p.parents: continue

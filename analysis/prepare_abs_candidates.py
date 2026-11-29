@@ -18,7 +18,7 @@ def save(f,name):f.to_csv(OUT/(name+'.csv'),index=False)
 
 
 def original_hashes():
-    dirs=['results/trajectory_research','results/trajectory_audit_v2','results/trajectory_development_v3','proposal_outputs','figures/trajectory_research']
+    dirs=['results/trajectory_research','results/trajectory_audit_v2','results/trajectory_development_v3','reports/proposals/trajectory_revision','figures/trajectory_research']
     files=[p for d in dirs for p in (ROOT/d).rglob('*') if p.is_file()]
     files+=[ROOT/'results/exploratory_directions/game_split.csv',ROOT/'results/exploratory_directions/location_model.json']
     # Preserve every earlier source module; new candidate modules excluded.

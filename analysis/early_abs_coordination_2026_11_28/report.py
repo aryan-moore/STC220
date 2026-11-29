@@ -311,7 +311,7 @@ def report():
       'check_full_sample.py, verify.py, then report.py with the existing analysis/.venv Python. '
       'The original primary results and the labeled full-sample addendum are both retained.','Small')
 
-    output=ROOT/'output/pdf/early_abs_coordination_feasibility_2026_11_28.pdf';output.parent.mkdir(exist_ok=True,parents=True)
+    output=ROOT/'reports/pdf/early_abs_coordination_feasibility_2026_11_28.pdf';output.parent.mkdir(exist_ok=True,parents=True)
     def footer(c,doc):
         c.setStrokeColor(colors.HexColor('#c5d5dd'));c.line(54,42,558,42)
         c.setFillColor(colors.HexColor('#647d8b'));c.setFont('Helvetica',8)

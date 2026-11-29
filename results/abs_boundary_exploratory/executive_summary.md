@@ -15,4 +15,4 @@
 
 Intervals are pointwise 95%, allowing game/batter clustering. The vertical association survives the complete radius/buffer grid, bounded-link and within-player diagnostics. A stricter direct within-batter subset is too small for precision. The detailed-cell decomposition is less decisive than the five-boundary accounting. The data establish observed challenge behavior, not a perceptual deficit or a complete explanation of the hitter-group gap.
 
-Only the existing permitted-game cache was read. No reserved-game records or database queries; no final confirmatory evaluation. Earlier work preserved. See [full report](report.md), [literature audit](literature_audit.md), and [figures](figures/).
+Only the existing permitted-game cache was read. No reserved-game records or database queries; no final confirmatory evaluation. Earlier work preserved. See [full report](report.md), [literature audit](literature_audit.md), and [figures](figures).

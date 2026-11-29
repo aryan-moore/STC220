@@ -5,3 +5,10 @@ Data/*
 __pycache__/
 *.pyc
 .venv/
+
+# Local scratch files and SQLite sidecars
+.local/
+.pytest_cache/
+*.sqlite-shm
+*.sqlite-wal
+*.sqlite-journal

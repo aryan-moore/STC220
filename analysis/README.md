@@ -1,5 +1,13 @@
 # Reproducible ABS inventory audit
 
+For the current folder layout and recent studies, start with the
+[repository README](../README.md) and [research index](../Research/README.md).
+The commands below document historical workflows. Initial full-season audits
+predate the protected-game restriction; do not rerun them under the current
+authorization. New ABS work is limited to the frozen 603 training and 1,339
+exploration games, with all 483 protected games excluded. Historical source-hash
+checks are explained in the [reorganization notes](../docs/REPOSITORY.md).
+
 The initial **Phase 1–2 checkpoint** inspects the SQLite schema, audits available
 data, reconstructs regulation inventories, and produces sample counts and
 descriptive previews. Later exploratory analyses are documented separately below.
@@ -132,7 +140,7 @@ analysis/.venv/bin/python -m pip install -r analysis/requirements-pdf.txt
 analysis/.venv/bin/python analysis/render_defensive_proposal.py
 ```
 
-It writes `output/pdf/defensive_abs_hypothesis_feasibility.pdf` and a compact
+It writes `reports/pdf/defensive_abs_hypothesis_feasibility.pdf` and a compact
 evidence figure. Before delivery, render the PDF and verify that it has exactly
 one page, the extracted values match the saved results, and no text is clipped.
 
