@@ -1,0 +1,15 @@
+{
+  "database": "/Users/aryanmoore/Documents/Classes/STC220/Data/MLB.sqlite",
+  "size": 4124635136,
+  "mtime_ns": 1793888904332896548,
+  "split_sha256": "7f746f81b561b01f72cc0376e262485612f592390aa0ce7a7d72ef8d82d378a9",
+  "years_queried": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "all_2026_records_excluded": true,
+  "reserved_ids_used_only_for_exclusion": true
+}

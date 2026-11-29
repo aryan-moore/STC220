@@ -1,0 +1,19 @@
+{
+  "pdf_pages": 6,
+  "rendering": "PyMuPDF; system Poppler unavailable",
+  "verification_passed": true,
+  "existing_files_preserved": 1254,
+  "protected_games_excluded": 483,
+  "visual_review": "All six pages and both figures inspected; figures exported to PNG, SVG, PDF; final page 1-6 render set is authoritative.",
+  "artifacts": {
+    "output/pdf/early_abs_coordination_feasibility_2026_11_28.pdf": "8d5b380f12e31147454ff6a3bd4476a6d8da69f46e7f1a7013938d38ad8117b7",
+    "results/early_abs_coordination_2026_11_28/feasibility_report.html": "5cb0af6132a679991e7997ff08ca746d66f49643965a5ed357bca7597b5d4b37",
+    "results/early_abs_coordination_2026_11_28/feasibility_report.txt": "8d5f6c3d26b5b422ef76555ae0ae0742dbc0bc979b0007d75fdb61f2d5b2e57c",
+    "results/early_abs_coordination_2026_11_28/figures/01_subsequent_challenge_allocation.pdf": "07e7bd494ef62cd09193ae5bb6e96031119f70e449fa827086d71973b7cdf839",
+    "results/early_abs_coordination_2026_11_28/figures/01_subsequent_challenge_allocation.png": "a18286087daaf3960106c190aac1131321ef64021e11692ba002ffa1b4c09c74",
+    "results/early_abs_coordination_2026_11_28/figures/01_subsequent_challenge_allocation.svg": "0bd8439388d9717f5b8420d21109f995e942c0546137c04117528c2d259f28f1",
+    "results/early_abs_coordination_2026_11_28/figures/02_late_estimated_missed_opportunities.pdf": "82e945f9f6cfd7f7e312cb8a1c16363b67715506b3c745dc3656bf09961ab9cc",
+    "results/early_abs_coordination_2026_11_28/figures/02_late_estimated_missed_opportunities.png": "24cb6cdf786f657efa9b3ec6ccce8d847f65eed05a10f1c23619f1b8780326c7",
+    "results/early_abs_coordination_2026_11_28/figures/02_late_estimated_missed_opportunities.svg": "272f2081bef05566bbfbb53fce1f3cebd3826dd52cefc203c876854402605522"
+  }
+}

@@ -1,0 +1,17 @@
+split,loss_group,role,own_inventory,calls,attempts,games
+exploration,Batter,Batter,0,106,0,32
+exploration,Batter,Batter,1,1723,45,280
+exploration,Batter,Defense,0,256,0,39
+exploration,Batter,Defense,1,3995,68,278
+exploration,Defense,Batter,0,108,0,31
+exploration,Defense,Batter,1,1720,51,289
+exploration,Defense,Defense,0,225,0,32
+exploration,Defense,Defense,1,4067,47,291
+training,Batter,Batter,0,75,0,19
+training,Batter,Batter,1,710,26,113
+training,Batter,Defense,0,179,0,23
+training,Batter,Defense,1,1576,26,113
+training,Defense,Batter,0,56,0,14
+training,Defense,Batter,1,797,21,124
+training,Defense,Defense,0,147,0,17
+training,Defense,Defense,1,1700,26,126

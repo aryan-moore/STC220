@@ -1,0 +1,19 @@
+{
+  "status": "Focused feasibility complete; no full paper drafted",
+  "pdf_pages": 4,
+  "main_figures": 1,
+  "comparison_tables_in_report": 1,
+  "renderer": "PyMuPDF; system Poppler unavailable",
+  "existing_files_preserved": 1320,
+  "protected_games_excluded": 483,
+  "visual_review": "Four report pages and the main figure inspected; axis and footnote overlap corrected in final export.",
+  "artifacts": {
+    "output/pdf/abs_swing_insurance_feasibility_2026_11_28.pdf": "b43bdd7fdfbad2699f2c9844ec5596a96a103579b5e79602d76e78695b08b9ca",
+    "results/abs_swing_insurance_2026_11_28/feasibility_report.html": "6be39444b42bd770e011802e95a7d3706a4c65c5bec8df74380e150a3cfc679b",
+    "results/abs_swing_insurance_2026_11_28/feasibility_report.txt": "0c28658273652980200ef18ef62dc222dfa1f4e0be2bb93ceb2c762bad80c0b0",
+    "results/abs_swing_insurance_2026_11_28/publication_comparison_table.csv": "2e6624534134eeece85701985cdee50858e6bae82afb9a81d19e740da1f77c33",
+    "results/abs_swing_insurance_2026_11_28/figures/01_swing_inventory_specificity.pdf": "4eef8910aeb5fffa318ecf78060d54e86823cf54504dc933f5c40ee0b53dd8be",
+    "results/abs_swing_insurance_2026_11_28/figures/01_swing_inventory_specificity.png": "b04b9fdf92c7e1dce405dd443dae869b16fc1a987e32ff6647e400dcb9fc7934",
+    "results/abs_swing_insurance_2026_11_28/figures/01_swing_inventory_specificity.svg": "8918f09d507e240a8b38cb6ac06737bfb0aed24a0fe801d0087f38ded445029b"
+  }
+}

@@ -1,0 +1,96 @@
+ABS Availability and Two Strike Swing Decisions
+
+STC 220 focused feasibility analysis | November 28, 2026 | No paper drafted
+
+Recommendation: abandon this as the main paper with the current authorized data. The question is practical and appears distinct from the closest located post-call studies. The decisive limitation is precision on exhausted-inventory pitches: the adjusted estimate is compatible with both no insurance response and a substantial one. Do not enlarge the band or change the specification merely to obtain a clearer result.
+
+Question: Does an available ABS challenge let hitters take more borderline pitches with two strikes? The fixed comparison is zero minus at least one remaining challenge in swing probability. The insurance hypothesis predicts a positive difference: more swings without the option to challenge.
+
+Sample and prespecified definition
+
+Only the original 603 training and 1,339 exploration games were used. Their 573,061 pitch events were reconstructed before exclusions. There are 168,394 tracked, delivered regulation two-strike pitches, including both swings and takes. The action/eligibility sample contains 168,280 of them. Borderline means within 1.0 inch on either side of the reconstructed ABS decision boundary, using the validated rounded geometry and 1.45-inch ball radius. No band search was run.
+
+The untrimmed two-strike borderline sample contains 18,812 pitches, 14,511 swings, 629 hitters and 1,941 games. Inventory 0/1/2 contributes 1,341/5,121/12,350 pitches and 1,063/3,934/9,514 swings. Zero inventory has 431 hitters in 538 games; available inventory has 626 hitters in 1,940 games. Raw swing rates are 79.27% versus 76.97%.
+
+Comparison table
+
+Fixed comparison | Zero inventoryswings / pitches | Available inventoryswings / pitches | Hitters /games | Adjusted zero minus availablepp [95% CI] | 
+
+Two strikes, borderline | 819 / 1,02380.06% | 3,340 / 4,22179.13% | 392 /1,781 | +1.88[-1.44, +5.21] | 
+
+Zero strikes, borderline | 645 / 1,77136.42% | 4,799 / 12,85237.34% | 468 /1,941 | -0.99[-3.61, +1.63] | 
+
+One strike, borderline | 725 / 1,20360.27% | 4,200 / 6,79661.80% | 418 /1,903 | -2.92[-6.05, +0.22] | 
+
+Two strikes, 3-5 in. inside | 976 / 1,09089.54% | 5,693 / 6,28890.54% | 400 /1,869 | -1.03[-3.41, +1.34] | 
+
+Two strikes, 3-5 in. outside | 581 / 1,02156.90% | 2,936 / 5,17456.75% | 370 /1,847 | -0.52[-4.23, +3.18] | 
+
+Table: each row uses its own fixed overlap population, so raw counts/rates and the adjusted estimate refer to that same retained sample. Borderline is +/-1 inch; farther regions are signed distance [-5,-3] inches inside and [3,5] outside. Intervals are pointwise and exploratory. Detailed counts by exact inventory, ball-strike count, inning and original split accompany the report as CSV files.
+
+Main figure and simple adjusted model
+
+[Main figure provided separately]Figure. Adjusted swing-rate associations from the five comparisons fixed before estimation. Positive values mean more swings without a challenge, as predicted by the insurance hypothesis. The shaded range shows the prespecified 2-percentage-point practical scale, not an equivalence test. Each comparison has a different supported population.
+
+What the main result establishes
+
+For two-strike borderline pitches, the estimate is +1.88 percentage points (95% CI -1.44 to +5.21). The interval half-width is 3.33 points, compared with the practical yardstick of 2 points, or one swing per 50 opportunities. The rough 80%-power detectable difference is 4.74 points. These data cannot distinguish a modest useful insurance response from zero; they do not establish that there is no response.
+
+One ordinary linear probability regression was used per fixed count/region comparison. It includes additive hitter, pitcher and batting-team effects; exact balls count and inning; score and the 24 base/out states; pitch type, velocity and velocity squared; handedness; opposing inventory; month; signed boundary distance and its square; boundary sector and sector-by-distance slopes; horizontal and normalized vertical location and their squares; and pitch movement. Missing numeric values use fixed imputations and indicators. No outcome-based feature selection was used.
+
+Confidence intervals use two-way game/hitter clustered influence covariance, with a conservative nuisance-degrees-of-freedom correction. Game-only and team-only standard errors are saved. The primary fit pools all authorized games for precision and remains exploratory. The identical exploration-only diagnostic is +4.83 points [-1.08, +10.73]; it is a subset, not an independent replication.
+
+The simple model is a probability-scale projection, not a valid individual forecast: 843 of 5,244 primary fitted values (16.1%) fall outside [0,1] beyond numerical tolerance. This adds a modeling qualification; it was not used to justify switching to a more favorable model.
+
+Overlap and specificity checks
+
+Comparable contexts exist mainly late in games
+
+Before fitting, each exact inning x balls x boundary-sector x inside/outside cell had to contain at least five pitches from three games in each binary inventory state. The retained hitters also had to appear in both states. The two requirements were iterated to a fixed point using support alone. The main fit retains 1,023/1,341 exhausted pitches (76.3%) and 4,221/17,471 available pitches (24.2%), across 392 hitters and 1,781 games. The exhausted observations span 504 games.
+
+The supported main population covers innings 4-9; no early-inning cells survive. 90.4% of retained exhausted exposure occurs in innings 7-9. This estimates a predominantly late-game association, not a balanced early-versus-late comparison. The large available-inventory sample cannot substitute for missing exhausted exposure in early innings.
+
+In the full untrimmed main sample, 428 hitters have at least one pitch in each state, but only 95 have at least five in each. There are 804 hitter-by-inning cells with both states; only four have at least five pitches per state. In innings 7-9, only three such cells meet that denser threshold. Thus additive hitter/inning adjustment has support, while tightly matched within-hitter-and-inning estimates would be sparse.
+
+Within a hitter-game, 259 groups contain both states, but none has five pitches in each. Only 27 team-game-inning groups contain any borderline two-strike pitches in both states (18 in innings 7-9). This is a support diagnostic, not a requirement that an associational study must identify a within-half-inning causal effect.
+
+Useful specificity checks, not causal placebos
+
+The zero- and one-strike borderline associations are -0.99 points [-3.61, +1.63] and -2.92 [-6.05, +0.22]. The two-strike estimates farther inside and outside are -1.03 [-3.41, +1.34] and -0.52 [-4.23, +3.18]. None supplies a precise broad insurance pattern.
+
+Using shared game/hitter covariance, the two-strike minus zero-strike contrast is +2.87 points [-1.22, +6.97]; two strikes minus one strike is +4.80 [+0.29, +9.32]. The latter is an interesting exploratory contrast, but it was one of several prespecified checks and is not substituted for the uncertain primary estimate. These are pointwise intervals without a familywise adjustment.
+
+Inventory may influence earlier-count choices too, and count/region changes produce different hitter and pitch populations. These comparisons test whether the descriptive pattern is concentrated where the hypothesis predicts; they are not placebo tests or causal difference-in-differences.
+
+Literature judgment and project decision
+
+What is and is not already tested
+
+Merry studies whether hitters challenge called strikes, including two-strike context. Its outcome follows a take and a call. [1] Lee et al. restrict their main data to called balls/strikes and model umpire calls and subsequent challenge requests. [2] Neither is a direct availability-versus-exhaustion swing test using both swings and takes.
+
+Challenge or Pass? values challenges along recorded called-pitch sequences; it holds those opportunities fixed rather than estimating pre-call swing responses. [3] High two-strike challenge frequency, post-call restraint, challenge success and pre-call swing probability are different outcomes.
+
+Vogt anticipated swing-decision benefits; that commentary is not an empirical availability test. [4]
+
+Targeted searches did not locate the specific empirical test in the reviewed public sources. This is a qualified novelty assessment, not a universal priority claim. Earlier local work (analysis/compare_research_directions.py) already compared swings across inventory states over all counts. The present contribution would be two-strike specificity with richer participant and location adjustment; the general swing/inventory idea is not new within this project.
+
+Interpretation and decisive feasibility limit
+
+Exhaustion depends on earlier challenges, calls, players and game progression. Conditioning on received pitch location/type describes swing behavior among the pitches received; those pitches may themselves respond to inventory. The models do not observe private confidence, defensive swing intent, coaching permission to challenge, or every technical outage. Remaining bank inventory therefore measures an option permitted by the rules, not necessarily a hitter's perceived usable insurance.
+
+Decision: abandon this as the main STC 220 paper with the current sample. Novelty and baseball usefulness are reasonable, and the data can support a transparent exploratory estimate. The decisive weakness is that the main interval is too wide to resolve the prespecified useful 2-point difference, despite pooling all authorized games. Sparse local overlap and the unbounded simple projection add limitations. A positive point estimate or one favorable specificity contrast does not fix that. Preserve the feasibility work and stop; no additional band or specification search was run, and no full paper was drafted.
+
+Sources and verification
+
+[1] Christopher Merry. The Challenge Threshold: What Makes a Hitter Ask ABS? Methods appendix, 2026. Called-strike challenge opportunities; outcome definitions and decision timing.
+
+[2] Kichang Lee, Gyeongmin Han, Sungmin Lee and JeongGil Ko. When the Strike Zone Becomes Algorithmic: Umpire Judgment and Player Challenge Decisions under AI Review. arXiv:2609.25525v1, September 22, 2026. Sections 3 and 6.
+
+[3] Jonathan Pipping-Gamon, Zach Sissman, Lila Dodson and Abraham J. Wyner. Challenge or Pass? A Dynamic Policy for MLB's Automated Ball-Strike System. arXiv:2610.39452v1, October 29, 2026. Sections 2-3 and 6.2.
+
+[4] MLB. Guardians discuss approach to ABS Challenge System.
+
+[5] Baseball Savant. Statcast Search CSV Documentation. 2026 middle-of-plate location and ABS zone definitions. Accessed November 28, 2026.
+
+Source methods were reviewed for novelty; public full-season performance numbers were not used for specification selection. SQLite was read-only and every raw query whitelisted the 1,942 allowed IDs. All 483 protected game records were excluded. Independent checks reproduced inventory, geometry, swing/take denominators and overlap, and preserved all 1,320 earlier file fingerprints.
+

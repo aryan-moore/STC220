@@ -1,0 +1,17 @@
+Historical year 2021
+Historical year 2022
+Historical year 2023
+Historical year 2024
+Historical year 2025
+ year  raw_rows  games  regulation_states  RE_pitches                                                                               date_scope
+ 2021    712320   2305             674522      615760 Existing local regular-season historical snapshot; schedule/feed completeness unverified
+ 2022    708540   2419             697475      636477 Existing local regular-season historical snapshot; schedule/feed completeness unverified
+ 2023    717969   2425             708811      646561 Existing local regular-season historical snapshot; schedule/feed completeness unverified
+ 2024    711898   2425             701826      640286 Existing local regular-season historical snapshot; schedule/feed completeness unverified
+ 2025    712528   2425             702460      641691 Existing local regular-season historical snapshot; schedule/feed completeness unverified
+ year  pitches  logloss    brier  mean_prediction  home_win_fraction    purpose
+ 2021   674522 0.473257 0.158535         0.524800           0.531095   Training
+ 2022   697475 0.459586 0.153801         0.519018           0.521190   Training
+ 2023   708811 0.477579 0.161173         0.512024           0.508876   Training
+ 2024   701826 0.469616 0.157489         0.514150           0.509122   Training
+ 2025   702460 0.464438 0.155821         0.520035           0.529882 Validation

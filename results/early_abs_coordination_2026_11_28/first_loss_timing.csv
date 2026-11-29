@@ -1,0 +1,13 @@
+split,loss_group,loss_inning,team_games
+exploration,Batter,1,107
+exploration,Batter,2,96
+exploration,Batter,3,101
+exploration,Defense,1,104
+exploration,Defense,2,93
+exploration,Defense,3,109
+training,Batter,1,53
+training,Batter,2,39
+training,Batter,3,35
+training,Defense,1,45
+training,Defense,2,40
+training,Defense,3,50

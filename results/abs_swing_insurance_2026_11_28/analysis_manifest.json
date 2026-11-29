@@ -1,0 +1,7 @@
+{
+  "design_sha256": "e743acf50ac6d36ece0a0b26ef6303f242c934ec2f7173efd9853e0a989c61d4",
+  "analysis_sha256": "2d81edd515d0136f1429173a1cb2c7c5b21345ed1d9f24795c658faf690195e1",
+  "protected_game_records_accessed": false,
+  "all_outcomes_are_exploratory": true,
+  "status": "Fixed feasibility comparisons completed"
+}

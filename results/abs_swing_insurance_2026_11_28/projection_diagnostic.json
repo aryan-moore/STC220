@@ -1,0 +1,14 @@
+{
+  "n": 5244,
+  "outside_counts_by_tolerance": {
+    "0": 883,
+    "1e-08": 843,
+    "1e-06": 843,
+    "0.001": 839,
+    "0.01": 775,
+    "0.05": 543
+  },
+  "min": -0.22539145601306756,
+  "max": 1.3428239708222884,
+  "note": "Reconstructed from saved slopes and the SAME FE projection, with no new fit or model selection."
+}

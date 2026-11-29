@@ -1,0 +1,6 @@
+{
+  "timing": "After original exploration associations; before fitting the identical combined-sample model",
+  "reason": "Assess precision using all authorized training/exploration games rather than reject feasibility from an unnecessarily smaller sample.",
+  "unchanged": "Exposure, context, additive FE, margin/sector/inning support rule and two-way covariance. Original primary result preserved.",
+  "not_confirmation": "All combined results are exploratory, not independent replication of the exploration fit."
+}

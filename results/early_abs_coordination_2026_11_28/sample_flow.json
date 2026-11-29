@@ -1,0 +1,14 @@
+{
+  "authorized_games": 1942,
+  "raw_pitch_events": 573061,
+  "all_challenges": 8414,
+  "regulation_delivered_pitches": 564659,
+  "regulation_team_first_losses": 2752,
+  "early_first_loss_team_games": 872,
+  "early_first_loss_games": 753,
+  "later_adverse_calls": 54619,
+  "later_inventory_supported": 42283,
+  "late_adverse_calls": 20810,
+  "geometry_missing_followup": 20,
+  "catcher_mismatch_followup": 0
+}

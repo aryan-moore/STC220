@@ -1,0 +1,16 @@
+split,grouping,first_loss_role,team_games,no_next,same_half_next,next_attempts
+training,three_roles,Batter,127,25,6,102
+training,three_roles,Catcher,129,36,6,93
+training,three_roles,Pitcher,6,2,0,4
+training,batter_vs_defense,Batter,127,25,6,102
+training,batter_vs_defense,Defense,135,38,6,97
+exploration,three_roles,Batter,304,67,7,237
+exploration,three_roles,Catcher,291,72,9,219
+exploration,three_roles,Pitcher,15,1,0,14
+exploration,batter_vs_defense,Batter,304,67,7,237
+exploration,batter_vs_defense,Defense,306,73,9,233
+combined,three_roles,Batter,431,92,13,339
+combined,three_roles,Catcher,420,108,15,312
+combined,three_roles,Pitcher,21,3,0,18
+combined,batter_vs_defense,Batter,431,92,13,339
+combined,batter_vs_defense,Defense,441,111,15,330

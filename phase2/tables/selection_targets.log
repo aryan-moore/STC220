@@ -1,0 +1,13 @@
+Selection target unfavorable_near
+Selection target tracking_buffer
+Selection target favorable_near
+ estimate       se    ci_low   ci_high  p_exploratory  three_way_se  three_way_variance                     model                 role                   contrast             kind  target_n
+-0.016405 0.006087 -0.028336 -0.004474   7.040018e-03      0.006368            0.000041 geometry_unfavorable_near               Batter late_minus_early_score_gap  risk_difference      9865
+ 0.026743 0.004673  0.017584  0.035902   1.048438e-08      0.005149            0.000027 geometry_unfavorable_near              Defense late_minus_early_score_gap  risk_difference     11155
+ 0.043148 0.007881  0.027702  0.058594   4.371773e-08      0.008507            0.000072 geometry_unfavorable_near Defense_minus_Batter late_minus_early_score_gap role_interaction    188720
+-0.031332 0.012253 -0.055349 -0.007316   1.055504e-02      0.012825            0.000164  geometry_tracking_buffer               Batter late_minus_early_score_gap  risk_difference      2566
+ 0.078398 0.013451  0.052035  0.104761   5.588117e-09      0.014792            0.000219  geometry_tracking_buffer              Defense late_minus_early_score_gap  risk_difference      2520
+ 0.109731 0.018446  0.073577  0.145885   2.701428e-09      0.020085            0.000403  geometry_tracking_buffer Defense_minus_Batter late_minus_early_score_gap role_interaction    188720
+-0.042188 0.018983 -0.079395 -0.004982   2.625430e-02      0.019604            0.000384   geometry_favorable_near               Batter late_minus_early_score_gap  risk_difference      2195
+ 0.109998 0.020919  0.068998  0.150999   1.453228e-07      0.022773            0.000519   geometry_favorable_near              Defense late_minus_early_score_gap  risk_difference      1717
+ 0.152186 0.028674  0.095985  0.208387   1.111510e-07      0.031178            0.000972   geometry_favorable_near Defense_minus_Batter late_minus_early_score_gap role_interaction    188720

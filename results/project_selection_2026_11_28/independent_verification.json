@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "checks": [
+    "All new cached data are pre-2026, unique by game/at-bat/pitch, and disjoint from all 483 reserved IDs.",
+    "Idea 1 held-out MSE, pitch-window sizes and non-bunt swing denominators reproduce from saved starts.",
+    "Idea 2 paired membership, state-specific variance, 2024-only shrinkage forecasts and 2025 error improvement reproduce independently.",
+    "Three evaluation pairs independently recomputed from cached pitches: counts, adjusted speed and unbiased release variance match.",
+    "All 1207 earlier file fingerprints still match; large files including source SQLite verified by size/mtime, small files also by SHA-256."
+  ]
+}

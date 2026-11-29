@@ -1,0 +1,13 @@
+split,role,own_inventory,pitches,attempts,overturns,games
+exploration,Batter,0,4324,0,0,518
+exploration,Batter,1,16612,756,353,1152
+exploration,Batter,2,42008,1849,942,1339
+exploration,Defense,0,10000,0,0,534
+exploration,Defense,1,37438,746,435,1175
+exploration,Defense,2,92662,2357,1364,1339
+training,Batter,0,1989,0,0,226
+training,Batter,1,7461,317,141,515
+training,Batter,2,18648,784,373,603
+training,Defense,0,4599,0,0,242
+training,Defense,1,17263,353,211,530
+training,Defense,2,41178,1084,643,603

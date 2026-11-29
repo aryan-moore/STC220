@@ -1,0 +1,9 @@
+{
+  "source_size": 4124635136,
+  "source_mtime_ns": 1793888904332896548,
+  "split_sha256": "7f746f81b561b01f72cc0376e262485612f592390aa0ce7a7d72ef8d82d378a9",
+  "allowed_games": 1942,
+  "protected_ids_used_only_for_exclusion_check": 483,
+  "protected_game_records_accessed": false,
+  "prepared_opportunities_sha256": "e9855829b3009e4e7bbc414c94a48894983df127bf3f94ec4c2a83d2a0f5b44a"
+}

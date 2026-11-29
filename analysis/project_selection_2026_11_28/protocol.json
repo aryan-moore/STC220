@@ -1,0 +1,48 @@
+{
+  "created_before_pilot_outcomes": true,
+  "purpose": "Compare four feasible STC 220 projects; run only two small pilots, not four modeling pipelines.",
+  "protection": "Use only regular-season pitches with year in 2021..2025 AND game_pk outside the 483 reserved IDs. Do not query any 2026 pitch, game, or challenge records. Read reserved IDs only from the existing split to enforce exclusion.",
+  "split": {"audit": [2021, 2022, 2023, 2024, 2025], "historical_baseline": 2023, "development": 2024, "evaluation": 2025},
+  "selection_before_results": {
+    "criteria": ["originality beyond closest published work", "baseball usefulness", "simplicity", "data quality"],
+    "ratings_out_of_5": {
+      "1_early_fastballs": [3, 5, 4, 4],
+      "2_runner_first": [3, 4, 5, 5],
+      "3_hitter_movement": [2, 5, 2, 3],
+      "4_release_distinguishability": [2, 4, 2, 3]
+    },
+    "pilot_choices": [1, 2],
+    "provisional_winner": 2,
+    "rule": "Finalize on contribution, scope and measurement support, not a p-value or a favorable estimated effect. A null result can support a useful paper. Ratings are qualitative judgments, not measured utilities."
+  },
+  "idea1": {
+    "pitch": "FF only, rather than pooling four-seamers, sinkers and cutters",
+    "early_window": 12,
+    "starter": "First pitcher to deliver a tracked pitch for each game and fielding half; retain only that pitcher's appearance",
+    "history": "Immediately previous season; at least 100 tracked FF and 50 non-bunt swings; shrink prior FF whiff probability toward previous-season league FF whiff probability with 100 pseudo-swings",
+    "features": "Historical whiff probability plus first-12 FF average speed minus previous-season FF average speed. No early outcome is used.",
+    "outcome": "Remaining-game FF whiffs divided by non-bunt swings, strictly after FF number 12; at least 10 remaining swings",
+    "baseline": "2024 OLS calibration of historical whiff probability only; freeze coefficients and score 2025. Also report uncalibrated historical-rate error.",
+    "alternative": "Same OLS plus early velocity deviation; clip probabilities to [0.001,0.999] without tuning",
+    "hypothesis": "Adding early velocity deviation improves 2025 per-start mean squared prediction error for later FF whiff rate",
+    "test": "Paired held-out squared-error reduction, equal weight per start, pitcher-cluster bootstrap 2000 resamples; conditional on fitted training models and historical summaries. Also a joint pitcher-cluster bootstrap across both years with training refitting for 1000 draws; previous-season historical summaries fixed.",
+    "limitations": "Only pitchers who remain long enough have observable outcomes; no causal injury or optimal-removal claims. Prior-season baseline can be stale; 2025 is exploratory evaluation, not an untouched historical confirmation sample."
+  },
+  "idea2": {
+    "states": "Runner on first only versus bases empty, innings 1..9; exclude all states with anyone on second or third",
+    "pitch_types": ["FF", "SI", "FC", "SL", "ST", "CH", "CU", "FS"],
+    "unit": "Pitcher-game-pitch-type pair with at least 5 complete tracked pitches in each state",
+    "quality": "Complete speed, movement, release x/z, count, outs, inning, handedness and score. Speed 60..105 mph; abs(pfx_x), abs(pfx_z)<=3 feet; abs(release_x)<=6 feet; release_z in [0.5,8.5] feet. Quality limits fixed in advance, no outcome-based trimming.",
+    "context": "Within pitcher-game-type OLS on 2024 only: runner indicator by type, count indicators, outs indicators, batter handedness, inning, within-appearance pitch index and its square, and score differential clipped to [-10,10]. Freeze context coefficients for 2025; subtract context contribution only, retaining runner effects and appearance level.",
+    "descriptive_outcomes": ["mean speed mph", "mean arm-side horizontal pfx movement inches", "mean vertical pfx movement inches", "release dispersion = 144*(sample variance x + sample variance z), square inches, separately centered within each state"],
+    "primary_hypothesis": "Pitcher-specific 2024 FF runner-on-first velocity differences predict 2025 matched-appearance velocity differences better than a common 2024 FF effect",
+    "primary_outcome": "2025 adjusted FF state difference in mph for each supported pitcher-game",
+    "prediction": "2024 mean within-game difference by pitcher, shrunk n/(n+10) toward 2024 common mean; fixed 10-pair prior, no tuning. Pitcher must have at least 5 supported FF appearance pairs in 2024. Freeze prediction for each pitcher before 2025 scoring.",
+    "baseline": "Common 2024 FF mean state difference for every supported pitcher",
+    "test": "Paired 2025 squared-error reduction, equal weight per pitcher-game pair, pitcher-cluster bootstrap 2000 draws; also joint pitcher-cluster bootstrap across both years with 2024 nuisance refitting for 1000 draws; preserve each pitcher's train/test identity",
+    "secondary": "2024 and 2025 means by pitch type for all four descriptive outcomes with pitcher-cluster bootstrap CIs; year-to-year FF pitcher mean correlation for pitchers with >=5 paired appearances each season. No individual-pitcher significance screening or model selection.",
+    "limitations": "Runner occupancy is observed, windup/stretch delivery, actual hold effort and slide-step are not. Conditional association, not causal mechanical change; release dispersion is not command. Fixed context adjustment may miss interactions and confounding."
+  },
+  "uncertainty_seed": 2201128,
+  "further_paper_work": "No 2026 confirmation. The two pilots suffice for selection. Any richer adjustment, pitcher-role restriction, or other sensitivity must remain labeled exploratory."
+}

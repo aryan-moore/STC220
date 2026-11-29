@@ -1,0 +1,18 @@
+{
+  "pdf_pages": 7,
+  "renderer": "PyMuPDF (available renderer; Poppler not installed)",
+  "visual_review": "All seven rendered pages and both figures inspected; no clipping or overflow",
+  "preservation_rechecked": true,
+  "original_files_checked": 1207,
+  "artifacts": {
+    "output/pdf/project_selection_2026_11_28.pdf": "27d3f41bd917290635edce9285070a71f1a50f1b4264351ebc98ab0a12763ea3",
+    "results/project_selection_2026_11_28/research_report.html": "2b0e797dc5c53579fa59b2df674b9d61928ab787bb86fcfa67418f2d03ce8d2d",
+    "results/project_selection_2026_11_28/research_report.txt": "55274790e0d195f5c82c36228f77eb6d36b02532aa6a37acc9a8f7d41cebd9d0",
+    "results/project_selection_2026_11_28/figures/01_runner_effects_by_pitch_type.pdf": "7a132af58ca1b959dd14d61f9eb92ce9e19525a1b633fcaf0fceec5c5552048a",
+    "results/project_selection_2026_11_28/figures/01_runner_effects_by_pitch_type.png": "e8c36660097c4b53221813351717895f11e0ae294018b35bf7d322853bf870a7",
+    "results/project_selection_2026_11_28/figures/01_runner_effects_by_pitch_type.svg": "1eb831611d0aea6c207f3b88641333520a790809d0676f3709de77c69a6c1d12",
+    "results/project_selection_2026_11_28/figures/02_pitcher_repeatability.pdf": "1c40bee5e86189fadbad3987fcc44cb21732cc3cec167e8b7e6115b4efaa5238",
+    "results/project_selection_2026_11_28/figures/02_pitcher_repeatability.png": "def414394f27b284de5bfa13663e4f453b413de560ac0f1093d6f3c6f832f384",
+    "results/project_selection_2026_11_28/figures/02_pitcher_repeatability.svg": "5e8e4aba7d3a8b2205b03ad7168722efd95c3356d9dbdd1f4a5d2a71b5e1fe70"
+  }
+}

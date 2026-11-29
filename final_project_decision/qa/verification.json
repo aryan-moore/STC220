@@ -1,0 +1,49 @@
+{
+  "timestamp_utc": "2026-11-17T19:08:47.076624+00:00",
+  "status": "passed",
+  "checks": {
+    "prior_outputs": {
+      "files_checked": 909,
+      "changed": []
+    },
+    "figure_copies": {
+      "existing_figures": 3,
+      "byte_identical_png_svg_files": 6
+    },
+    "saved_decomposition_identities_pp": {
+      "boundary_decomposition.csv": {
+        "Location composition": 1.905933,
+        "Within location": 1.70971258,
+        "Raw gap": 3.61564558
+      },
+      "comparable_location_decomposition.csv": {
+        "Location composition": 1.05984879,
+        "Within location": 2.07220639,
+        "Raw gap": 3.13205518
+      }
+    },
+    "saved_success_identities": "passed for both roles; no nuisance models executed",
+    "proposal": {
+      "pages": 3,
+      "words": 1205,
+      "source_links": 3,
+      "all_three_rendered_pages_visually_reviewed": true
+    },
+    "local_document_links": {
+      "broken": []
+    },
+    "support_audit": {
+      "method": "static code review plus legal score-state reasoning",
+      "finding": "top-first opposite-score assignments have positive early averaging weight",
+      "corrected_estimate_calculated": false
+    },
+    "scope": {
+      "new_analysis_fits": 0,
+      "exploratory_searches": 0,
+      "pitch_cache_reads": 0,
+      "database_connections": 0,
+      "reserved_game_records_accessed": 0,
+      "note": "Scope describes this decision-package task, not prior Phase 2 work."
+    }
+  }
+}

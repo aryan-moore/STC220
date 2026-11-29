@@ -1,0 +1,66 @@
+ABS AVAILABILITY AND TWO-STRIKE SWING DECISIONS
+
+Focused feasibility analysis only. No full paper or optimization model was built.
+Recommendation: abandon as the main paper with the current authorized sample.
+The main constraint is precision on exhausted-inventory borderline pitches.
+
+Main PDF:
+output/pdf/abs_swing_insurance_feasibility_2026_11_28.pdf
+
+Readable/editable memo:
+results/abs_swing_insurance_2026_11_28/feasibility_report.html
+results/abs_swing_insurance_2026_11_28/feasibility_report.txt
+
+Run from the repository root using the existing environment:
+
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 analysis/.venv/bin/python analysis/abs_swing_insurance_2026_11_28/prepare.py
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 analysis/.venv/bin/python analysis/abs_swing_insurance_2026_11_28/analyze.py
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 analysis/.venv/bin/python analysis/abs_swing_insurance_2026_11_28/verify.py
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 analysis/.venv/bin/python analysis/abs_swing_insurance_2026_11_28/report.py
+
+Scope and chronology:
+- Only the original 603 training and 1339 exploration games are authorized.
+- Source SQLite reads are read-only and explicitly whitelist those 1942 IDs.
+- The 483 protected IDs are used only to check exclusion, never to query records.
+- No old full-season pitch audit or protected outcome was used.
+- Design was saved before new count-specific effects and fixes +/-1 inch as
+  the primary band. Earlier local all-count swing work is acknowledged.
+- Overlap tables were saved before the adjusted models. Rules were not relaxed.
+- All five count/region comparisons use the same simple prespecified model.
+- The exploration-only main fit is a subset diagnostic, not confirmation.
+
+Key outputs:
+publication_comparison_table.csv -- the ONE report comparison table, with raw
+counts/rates and adjusted effects referring to the same retained sample.
+figures/01_swing_inventory_specificity.png -- the ONE main figure; SVG/PDF also saved.
+sample_flow.csv -- all events, delivered/tracked pitches, and swing decision samples.
+sample_counts_by_inventory_strikes.csv -- opportunities, swings, hitters, pitchers,
+and games for exact inventory 0/1/2 and strike count, separately by split/region.
+sample_counts_by_exact_count.csv -- exact pre-pitch ball-strike counts.
+sample_counts_by_inning.csv -- borderline opportunity and swing counts by inning.
+within_unit_support.csv -- hitter, inning, hitter-inning, hitter-game and
+team-game-inning support, including separate innings 7-9 diagnostics.
+overlap_retention.csv, overlap_iterations.csv, overlap_cells.csv -- fixed support audit.
+adjusted_results.csv -- estimates, game/hitter clustered intervals and diagnostics.
+count_specificity_contrasts.csv -- two-minus-zero and two-minus-one differences,
+including shared-game/hitter covariance; not causal placebo/DID tests.
+projection_diagnostic.json -- genuine probability-range failures versus roundoff.
+verification.json -- independent inventory, geometry, support and preservation checks.
+query_ledger.json, validation_query_ledger.json -- explicitly restricted source reads.
+
+Interpretation:
+Positive zero-minus-available swing differences are consistent with insurance,
+but do not identify a causal effect. Challenge exhaustion, game progression,
+received pitches, selection into two strikes and team permission to challenge
+remain endogenous or incompletely observed. Outcome is an observed swing/offer,
+not private willingness or defensive intent. The primary supported target is
+innings 4-9, predominantly 7-9; do not generalize it to all early innings.
+
+The public Statcast description defines an observed swing/offer. Swings,
+contact, fouls and bunt attempts are retained. Called takes and hit-by-pitch
+takes are retained. Unknown action, intentional pitchout, inconsistent reviewed
+swing and possible position-player-pitching exclusions are separately audited.
+All tracked delivered two-strike records, including exclusions, are preserved
+in all_tracked_two_strike_pitches.pkl.gz.
+
+No extra bands, threshold sweep, event-study search or policy optimization was run.

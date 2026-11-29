@@ -1,0 +1,32 @@
+[
+  {
+    "source": "results/abs_equity_feasibility/figures/03_realized_protection.png",
+    "copy": "figures/01_correction_shares.png",
+    "sha256": "10f823bab93dd81f7996ec0582ad1de1294e3389d439a4a299734bd108b11320"
+  },
+  {
+    "source": "results/abs_equity_feasibility/figures/03_realized_protection.svg",
+    "copy": "figures/01_correction_shares.svg",
+    "sha256": "d5afa51f54ca8e3447e2a265b83f7271e325ee45c8dde127a52df7b1f000d59c"
+  },
+  {
+    "source": "results/abs_boundary_exploratory/figures/02_error_location_and_group_rates.png",
+    "copy": "figures/02_boundary_mix.png",
+    "sha256": "2ad75eabf37f15ac874619d3649ff5e518951313e87255d0ff91b46fa3683efd"
+  },
+  {
+    "source": "results/abs_boundary_exploratory/figures/02_error_location_and_group_rates.svg",
+    "copy": "figures/02_boundary_mix.svg",
+    "sha256": "980a6bf9f8079b00bc4e532354803cb1f3508eecf30b6b357656db65a7c51c29"
+  },
+  {
+    "source": "results/abs_boundary_exploratory/figures/03_gap_decomposition.png",
+    "copy": "figures/03_gap_decomposition.png",
+    "sha256": "d3c2d249ab30be368ae502678b18cc9617718fbcfee69da9899167678703dc2f"
+  },
+  {
+    "source": "results/abs_boundary_exploratory/figures/03_gap_decomposition.svg",
+    "copy": "figures/03_gap_decomposition.svg",
+    "sha256": "6f623eb1e254e8b81d3af7b24dbefd5eb9c817dbe3191a6df0ad20f7d377b70e"
+  }
+]

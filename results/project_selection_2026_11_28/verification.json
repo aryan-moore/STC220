@@ -1,0 +1,15 @@
+{
+  "original_files_unchanged": true,
+  "existing_files_checked": 1207,
+  "no_2026_records_accessed": true,
+  "no_duplicate_pitch_keys": [
+    2023,
+    2024,
+    2025
+  ],
+  "protocol_sha256": "6089c0d08dbc0e75f349ea667cbe345267dc272061c11fd74e93e4ae02a523c6",
+  "analysis_sha256": "fe79b02ac5ec24bc575243a7dff07ebd5f5b04683e387bff758707b65d24a723",
+  "python": "3.14.2 (v3.14.2:df793163d58, Dec  5 2025, 12:18:06) [Clang 16.0.0 (clang-1600.0.26.6)]",
+  "numpy": "2.5.4",
+  "pandas": "3.1.1"
+}

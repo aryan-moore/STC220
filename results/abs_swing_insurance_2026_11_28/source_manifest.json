@@ -1,0 +1,11 @@
+{
+  "source_size": 4124635136,
+  "source_mtime_ns": 1793888904332896548,
+  "split_sha256": "7f746f81b561b01f72cc0376e262485612f592390aa0ce7a7d72ef8d82d378a9",
+  "authorized_games": 1942,
+  "protected_games_excluded": 483,
+  "protected_game_records_accessed": false,
+  "analysis_sample_sha256": "bf22f173a6449af103557da86d510bd55bc21831b31e80166d4693669dfa66b6",
+  "raw_pitch_events": 573061,
+  "geometry_radius_inches": 1.45
+}

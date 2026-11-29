@@ -1,0 +1,7 @@
+{
+  "design_sha256": "e3addb64106c04ae4b10a492cd0ea78e842918bddc53fc988627ecf36f4ca8d7",
+  "source_sha256": "5adb31006b8e4ab744227381bc053144b1145f79cee44598b75ce3c66978020a",
+  "protected_game_records_accessed": false,
+  "primary_model_split": "exploration",
+  "status": "Exploratory fixed specification completed"
+}

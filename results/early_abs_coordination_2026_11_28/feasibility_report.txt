@@ -1,0 +1,158 @@
+Early ABS Losses and Subsequent Team Behavior
+
+STC 220 feasibility analysis | Aryan Moore | November 28, 2026
+
+Recommendation: abandon this precise question as the main paper due soon. The history-specific comparison appears distinct from the closest located research, and the pooled batter-versus-defense sample is large enough to describe. However, the adjusted comparison has weak support on the estimated incorrect calls that make the coordination question useful. Pitcher-initiated first losses are especially sparse. The data do not justify a confident account of how teams allocate their remaining challenge based on who lost the first one.
+
+This judgment is not based simply on whether an interval excludes zero. There is a small positive defensive attempt-rate association, which is reported below. The obstacles are the mismatch between the broad question and the supported comparison, uncertain allocation and late-call contrasts, and the additional validation needed for a defensible short paper.
+
+Originality assessment
+
+Challenge or Pass? models future offense/defense opportunities and current role, inventory, context and participant/team composition. [1] Pathak models noisy perception and an optimal policy, including shared-versus-separate pools. [2] Neither reviewed model conditions on who initiated an earlier first failure. The potential contribution is observed history-dependent allocation beyond current inventory, rather than a new shared-resource concept or optimal policy.
+
+Savant already defines legal, reasonable and expected challenge opportunities and value. [3] Merry already studies unchallenged estimated errors and errors after exhaustion, while distinguishing decision quality from success. [4] Outcome C would add conditioning on the early initiating role; neither missed errors nor exhaustion is itself a new research population.
+
+The reviewed policy equations condition on the current state, not on a batter/catcher/pitcher indicator for an earlier first failure. I did not locate the exact empirical comparison in these sources or targeted searches. This is a modest potential extension, not a first-publication guarantee. Source methods were reviewed for novelty; their full-season numerical outcomes were not used for model selection.
+
+Actual sample before modeling
+
+First-loss initiator | Team-games | Distinct games | Initiating players | Supported later calls | 
+
+Batter | 431 | 398 | 238 | 20,397 | 
+
+Catcher | 420 | 399 | 86 | 20,784 | 
+
+Pitcher | 21 | 21 | 18 | 1,102 | 
+
+Total: 872 team-games in 753 games; 262 team-games in training and 610 in exploration. All 30 teams appear. There are 42,283 later inventory-supported opportunities and 987 attempts. Game counts by initiator overlap because both teams in a game can enter the cohort. The 21 pitcher-loss team-games are inadequate for a separate adjusted pitcher contrast; pitcher and catcher losses are pooled as defense.
+
+Distinct subsequent batter/catcher/pitcher participants: 561/95/583 after batter losses; 569/91/592 after catcher losses; 143/19/77 after pitcher losses. These counts cover later adverse calls with and without inventory; players can appear in several categories.
+
+Protection: only the original 603 training and 1,339 exploration IDs were queried. SQLite was read-only; every raw query explicitly whitelisted those games. The 483 protected IDs were used only to check exclusion. All earlier work remains unchanged.
+
+Subsequent allocation and attempt rates
+
+A Which role makes the next challenge
+
+First loss | Team-games | Next batter | Next catcher | Next pitcher | No next challenge | 
+
+Batter | 304 | 34.5% | 39.5% | 3.9% | 22.0% | 
+
+Defense | 306 | 41.5% | 32.7% | 2.0% | 23.9% | 
+
+The next-batter share is 7.0 percentage points lower after a batter loss in exploration, with a two-way clustered 95% interval of -14.0 to +0.1 points. In the disjoint training cohort the difference is essentially zero; across all authorized games it is -4.9 points [-10.2, +0.4]. These summaries include teams with no subsequent challenge. They do not equal an attempt-rate comparison: the sequence, number and quality of batting and defensive opportunities differ.
+
+B Attempts per inventory-supported opportunity
+
+First-loss role | Later batter attempts | Later catcher attempts | Later pitcher attempts | 
+
+Batter | 226 / 6,2593.61% | 248 / 14,1381.75% | 21 / 14,1380.15% | 
+
+Catcher | 236 / 6,3423.72% | 221 / 14,4421.53% | 10 / 14,4420.07% | 
+
+Pitcher | 15 / 3664.10% | 10 / 7361.36% | 0 / 7360.00% | 
+
+All authorized games, with exactly one challenge available before the pitch. Batting opportunities are initially adverse called strikes; defensive opportunities are initially adverse called balls. Catcher and pitcher rates use the same defensive denominator, partitioning who initiated the attempt. They are not two independent opportunity populations. Zero pitcher attempts after pitcher losses is a sparse-cell observation, not a skill or policy estimate.
+
+Adjusted comparisons
+
+Association, batter first loss minus defense first loss | Exploration estimate [95% CI], pp | All authorized estimate [95% CI], pp | 
+
+Subsequent batter attempt probability | -0.05 [-1.00, +0.90] | -0.10 [-0.74, +0.55] | 
+
+Subsequent defensive attempt probability | +0.29 [-0.04, +0.61] | +0.38 [+0.12, +0.64] | 
+
+Batter association minus defensive association | -0.34 [-1.24, +0.56] | -0.48 [-1.16, +0.20] | 
+
+The main prespecified comparison uses exploration games. The identical all-authorized fit is a later precision check, not independent confirmation. A small positive defensive association is present in the combined sample (+0.38 points); the broader cross-role contrast remains uncertain. The rough 80%-power detectable contrast is 1.23 points in exploration and 0.93 points in the combined sample, conditional on the fixed specification. These are not prospective power guarantees.
+
+Later estimated missed opportunities
+
+C Uncorrected estimated errors in innings 7-9
+
+Count unchallenged initially adverse calls whose reconstructed wrong-call margin exceeds 0.5 inch. This fixed buffer reduces sensitivity to boundary rounding. Unchallenged classifications are estimates, not official ABS rulings. Upheld reviews are not counted as known missed errors; overturned reviews are corrected and excluded. Nominal zero-buffer counts are retained separately.
+
+Late role and inventory | After batter loss304 team-games | After defensive loss306 team-games | 
+
+BatterOne available | 100 / 1,3567.37 per 100 tracked calls | 110 / 1,5766.98 per 100 tracked calls | 
+
+BatterExhausted | 82 / 9029.09 per 100 tracked calls | 71 / 7699.23 per 100 tracked calls | 
+
+DefenseOne available | 47 / 2,9291.60 per 100 tracked calls | 64 / 3,3111.93 per 100 tracked calls | 
+
+DefenseExhausted | 45 / 2,0272.22 per 100 tracked calls | 41 / 1,6482.49 per 100 tracked calls | 
+
+Numerators are estimated uncorrected calls; denominators are geometry-complete adverse called pitches in that row. With zero inventory, these are unavailable potential opportunities, not legal challenge opportunities. Every original cohort team-game remains in per-game count summaries, including zeros. There are 11 late calls with missing geometry in exploration; they are excluded from rate denominators and cannot contribute an estimated-error count.
+
+Exploration contains 560 buffered estimated uncorrected late calls: 274 after batter losses and 286 after defensive losses. That is 0.90 versus 0.93 per original cohort team-game. These raw means reflect different exposure paths and inventory histories.
+
+Adjusted late-count association | Batter-first minus defense-firstcalls per team-game [95% CI] | 
+
+Batting, one available | +0.02 [-0.09, +0.14] | 
+
+Defense, one available | -0.03 [-0.11, +0.05] | 
+
+Batting, exhausted | +0.06 [-0.06, +0.18] | 
+
+Defense, exhausted | +0.02 [-0.04, +0.08] | 
+
+Total late estimated uncorrected calls | +0.07 [-0.10, +0.23] | 
+
+The adjusted total association is +0.067 calls per team-game [-0.099, +0.234]. The same fixed-cohort model adjusts first-loss timing and pre-loss count, score, base/out state, home status, month, prior attempts, geometry and team composition. It does not condition the total on later inventory survival or adjust away the realized later exposure path.
+
+Timing is also uncertain: first loss in inning 2 versus inning 1 is associated with -0.13 late calls [-0.40, +0.14]; inning 3 versus inning 1 is -0.06 [-0.32, +0.20]. No claim follows that an early failed challenge caused these errors, was a bad decision, or that every missed call would have been challenged.
+
+Figure 1 Subsequent challenge allocation
+
+[Figure provided separately]Figure 1. The role initiating the next regulation challenge after a team's first failed challenge in innings 1-3. Exploration only; all 610 cohort team-games are included, including those with no later challenge. Successful next challenges retain the inventory; this figure concerns the first next attempt rather than who ultimately exhausts the bank.
+
+Only 7 of 237 next attempts after batter losses and 9 of 233 after defensive losses occurred in the same half-inning as the first failure. The adjustment includes a same-half indicator, but this diagnostic does not by itself equalize later opportunity order or quality. The raw next-role distribution should not be interpreted as deliberate compensation by teammates.
+
+The opportunity-based comparison is much less dramatic. In exploration, subsequent batter attempt rates were 163/4,412 = 3.69% after batter losses and 173/4,673 = 3.70% after defensive losses. Defensive rates were 184/9,905 = 1.86% and 167/10,648 = 1.57%. Different batting and defensive denominator frequencies make total challenge counts an inadequate selectivity measure.
+
+Model and uncertainty
+
+Separate linear probability projections compare first-loss groups within each subsequent role. They adjust inning, a fixed piecewise-linear ABS-margin function and boundary sector, count, score, the 24 base/out states, opposing inventory, month, pitch family/speed, handedness, first-loss context and prior challenge attempts. Additive fixed effects account for focal team, batter/catcher actor and pitcher composition. The primary coefficient is a descriptive adjusted risk difference.
+
+Confidence intervals use two-way clustering by game and focal team, including covariance between the two role coefficients, and a t reference with 29 degrees of freedom. This accounts for repeated opportunities within games and teams; player effects address composition, not all possible residual dependence after trades. The fixed effects were computed by an exact projection and independently checked.
+
+Figure 2 Late estimated missed calls
+
+[Figure provided separately]Figure 2. Average buffered estimated uncorrected calls in innings 7-9 per original early-first-loss team-game, including team-games with no such calls. Segments separate one challenge available from complete exhaustion at the pitch. Bars are descriptive observed burdens; whiskers are two-way game/team 95% intervals for each total. The original cohort denominator avoids retaining only teams that still had inventory late.
+
+A late call with a challenge available and a late call after exhaustion are different situations. Neither establishes that a team would have challenged the call under another earlier decision. The breakdown is not an estimate of the cost of the early failure, and success on that earlier challenge is not a measure of whether the decision to challenge was good.
+
+Selection check with a fixed follow-up window
+
+The primary selectivity risk set ends when the second failure exhausts inventory. Thus, later one-bank opportunities select teams that have not yet lost again. As a diagnostic, the first 20 subsequent adverse called pitches per team were kept even after exhaustion, with attempt = 0 when unavailable.
+
+In exploration, this fixed window contains 3,657 batting calls and only 96 batter attempts, below the predeclared 100-event gate for the full adjusted model. Its raw batter-rate difference is -0.33 points [-1.16, +0.50]; the raw defensive-rate difference is +0.50 [+0.08, +0.93]. The positive defensive association is therefore not confined to the primary one-bank risk set, but these are unadjusted, differently targeted comparisons. This diagnostic does not remove endogeneity.
+
+The one-bank coefficient cannot be read as a behavioral change caused by the first loss. Initial challenge willingness, call quality, player and team preferences, game progression and subsequent successes/failures all influence which observations remain in that risk set.
+
+Why this should not become the main paper
+
+The key problem is support on informative calls. The prespecified overlap cells combine current inning, boundary sector and a coarse oriented-margin bin. Each first-loss group must have at least ten opportunities and five games in a retained cell. In exploration, the rule keeps 84% of batting pitches and 93% of defensive pitches, but only 44% and 33% of attempts, and 13% and 15% of buffered estimated incorrect calls. Large pitch counts therefore overstate the information available for a comparable meaningful-opportunity analysis.
+
+Using all authorized games improves retention, but keeps only 56% of batting attempts, 47% of defensive attempts, and about 24% of buffered estimated errors in each role. The adjusted estimate consequently describes a narrower population dominated by correct calls. It cannot be generalized to all later challenge allocation or all estimated errors without extrapolation.
+
+The simple adjustment also has limits. Linear probability models give interpretable probability-scale associations, but 46% of batting and 54% of defensive exploration fitted values fall outside [0,1], mostly reflecting rare outcomes and many fixed effects. These projections are not valid individual probability forecasts. A reliable bounded, partially pooled analysis and a defensible broader support target would require more development than this feasibility exercise.
+
+Measurement and interpretation remain qualified. The reconstruction recovered every authorized inventory without quarantined games. Geometry agreed with all 987 reviewed follow-up calls, but those are selected reviewed pitches, not validation labels for every unchallenged call. Public data do not fully identify technical outages or position-player pitching, so denominators are inventory-supported proxies rather than perfectly verified legal opportunities. [3] [5]
+
+Final judgment. The precise history-conditioned question is original enough to motivate a feasibility study. It has not produced a simple, well-supported whole-population coordination result. The smaller defensive association should be reported, not promoted into a psychological or causal story. Given the deadline, abandon this as the main STC 220 paper and preserve these results as a documented feasibility analysis. Do not use the protected games to decide whether to revive it.
+
+Sources and reproducibility
+
+[1] Challenge or Pass? A Dynamic Policy for MLB's Automated Ball-Strike System. Jonathan Pipping-Gamon, Zach Sissman, Lila Dodson and Abraham J. Wyner. October 29, 2026, arXiv preprint. Sections 3.4 and 6; Appendices A.4-A.5.
+
+[2] Spending a Scarce Option Under Perceptual Noise: Optimal Challenge Policy for Major League Baseball's Automated Ball-Strike System. Poshak Pathak. October 21, 2026, alphaXiv preprint. Sections 4-6 and 14.
+
+[3] Baseball Savant. ABS Metrics Documentation. Challenge Opportunity, Reasonable Pitch and Confidence Level definitions. Accessed November 28, 2026.
+
+[4] Christopher Merry. One in Five: Inside the ABS Recognition Gap. Pascal Institute, September 11, 2026. Especially From Recognition to Decision Quality.
+
+[5] Baseball Savant. Statcast Search CSV Documentation. 2026 middle-of-plate coordinates and ABS zone bounds. Accessed November 28, 2026.
+
+New code: analysis/early_abs_coordination_2026_11_28/. New tables, cohort samples, query ledgers and verification: results/early_abs_coordination_2026_11_28/. Run prepare.py, analyze.py, check_full_sample.py, verify.py, then report.py with the existing analysis/.venv Python. The original primary results and the labeled full-sample addendum are both retained.
+

@@ -1,0 +1,16 @@
+comparison,iteration,before,after,cells,hitters,exhausted
+main_two_strikes,1,18812,5287,108,392,1027
+main_two_strikes,2,5287,5244,107,392,1023
+main_two_strikes,3,5244,5244,107,392,1023
+zero_strikes,1,28763,14623,110,468,1771
+zero_strikes,2,14623,14623,110,468,1771
+one_strike,1,21094,7999,111,418,1203
+one_strike,2,7999,7999,111,418,1203
+far_inside_two,1,16740,7378,74,400,1090
+far_inside_two,2,7378,7378,74,400,1090
+far_outside_two,1,15506,6242,87,371,1027
+far_outside_two,2,6242,6195,86,370,1021
+far_outside_two,3,6195,6195,86,370,1021
+exploration_main,1,12991,2421,80,301,601
+exploration_main,2,2421,2225,73,298,573
+exploration_main,3,2225,2225,73,298,573

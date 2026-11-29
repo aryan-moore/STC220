@@ -1,0 +1,6 @@
+{
+  "status": "completed",
+  "reserved_records_accessed": false,
+  "script_sha256": "fe9155d9a85927344d3c3dedb8ef3f559a6186f880211ce3f686df1726de0e0a",
+  "note": "Uses saved coefficients; rebuilds score-checked Hessians. Magnitude and inventory target sensitivity, joint value-adjustment comparison and formal coefficient interactions."
+}

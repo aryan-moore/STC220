@@ -1,0 +1,46 @@
+{
+  "estimate": 0.06707737609322707,
+  "lo": 0.03343473023489783,
+  "hi": 0.10628878981633537,
+  "se": 0.01859739362794494,
+  "pairs": 1548,
+  "pitchers": 154,
+  "exploratory_p_normal": 0.000309977355731647,
+  "train_supported_ff_pitchers_ge5": 184,
+  "train_common_ff_effect_mph": -0.055440490996125344,
+  "baseline_rmse_mph": 0.5831356282738736,
+  "individual_rmse_mph": 0.5224651039726368,
+  "relative_mse_gain_pct": 19.72590387268396,
+  "refit_ci": [
+    0.033844564695369575,
+    0.10453937211725954
+  ],
+  "training_flow": {
+    "eligible_state_and_types": 525688,
+    "complete_required_columns": 525688,
+    "physical_and_context_quality": 525667,
+    "supported_pitches": 171773,
+    "supported_pairs": 7273,
+    "supported_pitchers": 636,
+    "games": 2339,
+    "empty_pitches": 114976,
+    "first_only_pitches": 56797
+  },
+  "evaluation_flow": {
+    "eligible_state_and_types": 525176,
+    "complete_required_columns": 525077,
+    "physical_and_context_quality": 524983,
+    "supported_pitches": 161486,
+    "supported_pairs": 6915,
+    "supported_pitchers": 633,
+    "games": 2321,
+    "empty_pitches": 108248,
+    "first_only_pitches": 53238
+  },
+  "year_correlation": {
+    "r": 0.7273921384202036,
+    "lo": 0.5948089090565568,
+    "hi": 0.8253464700530722,
+    "pitchers": 111
+  }
+}

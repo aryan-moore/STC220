@@ -1,0 +1,68 @@
+EARLY ABS FIRST LOSSES AND SUBSEQUENT TEAM BEHAVIOR
+
+Conclusion: abandon this precise question as the main STC 220 paper due soon.
+The six-page feasibility report explains the novelty, actual results and limits.
+
+Primary PDF:
+output/pdf/early_abs_coordination_feasibility_2026_11_28.pdf
+
+Editable/readable report:
+results/early_abs_coordination_2026_11_28/feasibility_report.html
+results/early_abs_coordination_2026_11_28/feasibility_report.txt
+
+Run from the repository root, using the existing environment:
+
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 analysis/.venv/bin/python analysis/early_abs_coordination_2026_11_28/prepare.py
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 analysis/.venv/bin/python analysis/early_abs_coordination_2026_11_28/analyze.py
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 analysis/.venv/bin/python analysis/early_abs_coordination_2026_11_28/check_full_sample.py
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 analysis/.venv/bin/python analysis/early_abs_coordination_2026_11_28/verify.py
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 analysis/.venv/bin/python analysis/early_abs_coordination_2026_11_28/report.py
+
+Scope:
+Only the original 603 training and 1339 exploration games are authorized.
+All source queries explicitly whitelist these IDs and open SQLite read-only.
+All 483 protected game IDs are read solely to assert disjoint membership.
+No protected game records or prior protected outcomes enter this analysis.
+Existing reconstruction and geometry functions are reused without modification.
+
+Study sequence:
+1. Construct and audit the cohort; count first losses and follow-up support.
+2. Save the fixed design after cohort counts, before attempt-rate/model results.
+3. Report all authorized descriptive counts; fit the primary exploration comparison.
+4. Apply identical rules to all authorized games as a labeled precision check.
+5. Verify inventories and next challenges independently from restricted source logs.
+
+Numerical note:
+Alternating fixed-effect demeaning did not converge for nearly nested team/player
+effects. It was replaced by an exact least-squares projection onto the SAME
+additive fixed-effect space, without changing covariates, sample or estimand.
+Independent explicit-dummy checks passed.
+
+The first-20-opportunity adjusted sensitivity was not fitted: only 96 exploration
+batter attempts were available, below the fixed 100-event model gate. Its raw
+rates, with exhausted calls retained in the denominator, are reported.
+
+Key files:
+cohort_counts.csv: sample counts, including initiating and subsequent players.
+A_next_challenge_allocation.csv: includes a literal None category for no next
+challenge; read with pandas keep_default_na=False to preserve this label.
+B_attempt_rates.csv: raw role-specific opportunity denominators and rates.
+B_adjusted_role_associations.csv: exploration adjusted associations.
+B_role_interaction.csv: primary allocation contrast, cross-role covariance included.
+B_combined_adjusted_associations.csv and B_combined_role_interaction.csv: same
+specification on all authorized games; exploratory, not independent confirmation.
+support_information_retention.csv: pitch, attempt and estimated-error retention.
+C_late_uncorrected.csv: tracked-call rates and fixed-cohort per-game counts.
+C_adjusted_count_associations.csv: fixed-cohort late-count and timing associations.
+fixed20_raw_rate_comparison.csv: inventory-survival selection diagnostic.
+verification.json: independent scientific and preservation checks.
+query_ledger.json and validation_query_ledger.json: restricted SQLite reads.
+
+Geometry labels are estimates. C uses unchallenged calls with wrong-call margin
+greater than 0.5 inch; nominal zero-buffer counts remain available. Missing
+geometry is excluded from error-rate denominators and reported separately.
+
+Defense means catcher OR pitcher. Both initiating roles share a defensive
+opportunity denominator; do not add their denominators together. Do not interpret
+challenge success as decision quality or the observed associations as causal or
+psychological responses. No model or policy was selected on protected outcomes.

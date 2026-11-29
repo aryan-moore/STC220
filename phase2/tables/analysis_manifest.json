@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "reserved_records_accessed": false,
+  "exploratory": true,
+  "models": 4,
+  "exact_cluster_refits": [
+    [
+      "own_team",
+      "TEX"
+    ],
+    [
+      "own_team",
+      "STL"
+    ],
+    [
+      "actor_id",
+      671056
+    ]
+  ],
+  "script_sha256": "2f2445006c0d91f6a3b610024c18fa50de8fc5fa5abb9792ccede4c07508ccf7",
+  "historical_wp_parameters_sha256": "62c3333e828ebb41937dc9308320b319e958bffc69c8f84e70dddc27b52a2a75"
+}

@@ -1,0 +1,34 @@
+{
+  "estimate": -2.1763672157023496e-05,
+  "lo": -0.00018988835190124687,
+  "hi": 0.00013143191049734201,
+  "se": 8.049566289951808e-05,
+  "pairs": 1642,
+  "pitchers": 142,
+  "exploratory_p_normal": 0.7868750461882762,
+  "train_starts": 1618,
+  "train_pitchers": 144,
+  "test_starts": 1642,
+  "test_pitchers": 142,
+  "baseline_rmse_pp": 11.041156632906098,
+  "early_rmse_pp": 11.051007941085581,
+  "historical_only_rmse_pp": 11.152964726377741,
+  "relative_mse_gain_pct": -0.1785266408029229,
+  "refit_ci": [
+    -0.00028561134094479146,
+    0.000126500416488569
+  ],
+  "slope_per_mph_pp": 1.0348282506024062,
+  "baseline_coefficients": [
+    0.047547249273671745,
+    0.6971136868382262
+  ],
+  "early_coefficients": [
+    0.04785855768794804,
+    0.7021362139846351,
+    0.010348282506024062
+  ],
+  "test_total_rest_swings": 25869,
+  "test_median_rest_swings": 15.0,
+  "observed_underperform_fraction": 0.5980511571254568
+}

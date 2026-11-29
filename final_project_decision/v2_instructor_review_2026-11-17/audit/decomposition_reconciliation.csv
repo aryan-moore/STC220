@@ -1,0 +1,7 @@
+target,component,estimate,small_errors,large_errors,identity_error
+five_boundary,Location composition,0.01905932996691876,1575,1661,0.0
+five_boundary,Within location,0.01709712579218602,1575,1661,0.0
+five_boundary,Raw gap,0.03615645575910478,1575,1661,0.0
+23_shared_cells,Location composition,0.010598487931923297,1392,1451,2.0816681711721685e-17
+23_shared_cells,Within location,0.020722063887273937,1392,1451,2.0816681711721685e-17
+23_shared_cells,Raw gap,0.03132055181919721,1392,1451,2.0816681711721685e-17

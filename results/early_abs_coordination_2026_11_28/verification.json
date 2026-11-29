@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "checks": [
+    "All saved records belong to the 1942 authorized IDs and exclude every one of the 483 reserved IDs; 872 unique early-loss team-games.",
+    "Every first failure, actual initiating player, next challenge role and subsequent pre-pitch inventory independently reproduce from authorized challenge logs.",
+    "All nine first-loss-role by subsequent-initiator rate cells reproduce; defensive initiators use one shared adverse-ball denominator.",
+    "Late counts reproduce for the original fixed cohort, including zero-count team-games; only unchallenged geometry-estimated errors beyond the half-inch buffer are counted.",
+    "Exact additive-FE projection agrees with explicit dummy OLS; two-way cluster covariance agrees with independent groupby algebra on synthetic data.",
+    "Reported allocation contrast equals the difference of the two role-specific adjusted associations; the cross-role covariance is included.",
+    "All 1254 earlier file fingerprints remain unchanged; source SQLite checked by size/mtime and read-only query audit."
+  ]
+}

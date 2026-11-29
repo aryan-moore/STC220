@@ -1,0 +1,8 @@
+{
+  "reviewed_followup": 987,
+  "nominal_agreement_with_official_review": 1.0,
+  "wrong_buffer_inches": 0.5,
+  "missing_geometry_all_followup": 20,
+  "missing_geometry_late": 11,
+  "catcher_attribution_mismatches_followup": 0
+}

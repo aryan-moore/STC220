@@ -1,0 +1,5 @@
+{
+  "weighted_mean_absolute_preWP_discrepancy": 0.3099724036697089,
+  "mean_fraction_discrepancy_gt10pp": 0.6341707963894971,
+  "interpretation": "Held-value counterfactuals frequently contradict the assigned score/inning state. Attenuation under this diagnostic cannot establish mediation, rationality or an identified residual behavioral effect."
+}

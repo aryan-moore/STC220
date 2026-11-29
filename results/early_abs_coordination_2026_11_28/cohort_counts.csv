@@ -1,0 +1,10 @@
+split,first_loss_role,team_games,games,teams,initiating_players,potential_later_calls,supported_later_opportunities,later_attempts,supported_batter_opportunities,supported_defensive_opportunities,batter_actors,catcher_actors,pitcher_actors
+training,Batter,127,116,29,97,8148,6080,148,1847,4233,428,74,349
+training,Catcher,129,122,30,61,8016,6174,148,1891,4283,441,67,333
+training,Pitcher,6,6,5,6,417,391,4,144,247,47,6,24
+exploration,Batter,304,282,30,191,18838,14317,347,4412,9905,531,88,515
+exploration,Catcher,291,277,30,77,18235,14610,319,4451,10159,541,85,518
+exploration,Pitcher,15,15,12,13,965,711,21,222,489,102,13,54
+combined,Batter,431,398,30,238,26986,20397,495,6259,14138,561,95,583
+combined,Catcher,420,399,30,86,26251,20784,467,6342,14442,569,91,592
+combined,Pitcher,21,21,16,18,1382,1102,25,366,736,143,19,77

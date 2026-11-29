@@ -1,0 +1,1 @@
+Points are stable-ID matched player aggregates with ≥1 challenge in both leagues. Marker area increases with MLB trials. Receiver-attributed catcher totals mix initiating catchers and pitchers. Threshold selection and noisy small samples limit skill interpretation.

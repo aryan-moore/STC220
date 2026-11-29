@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-17",
+  "status": "Exploratory follow-up after existing results were inspected; not preregistration",
+  "priority": "#7",
+  "population": "603 training and 1339 exploration only; adjusted #7 uses exploration",
+  "own_score": "bat_score-fld_score for batting challenges; negative for fielding opportunities; pre-pitch only",
+  "contrasts": "Leading minus trailing, tied separate; all phases/inventories reported; no sign-based selection",
+  "model": "Logistic with status\u00d7phase and status\u00d7last-inventory; count, inning, month, base state, outs, handedness, pitch family/speed, home and team; piecewise linear oriented geometry; actor and pitcher penalized intercepts",
+  "inference": "Two-way game/actor sandwich plus empirical standardization target; conditional on fixed penalties; exploratory pointwise intervals",
+  "penalties": "1e-6 nuisance stabilization, 0 leading/tied/intercept; player lambda 1 primary and 5 sensitivity",
+  "strategy": "Fixed training RE288 run stakes; assumed private probabilities/shadow costs. No identified policy-gain comparison",
+  "reserved_records_accessed": false
+}

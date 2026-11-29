@@ -1,0 +1,22 @@
+[
+  {
+    "reference": "Challenge or Pass? A Dynamic Policy for MLB's Automated Ball-Strike System. Jonathan Pipping-Gamon, Zach Sissman, Lila Dodson and Abraham J. Wyner. October 29, 2026, arXiv preprint. Sections 3.4 and 6; Appendices A.4-A.5.",
+    "url": "https://arxiv.org/html/2610.39452v1"
+  },
+  {
+    "reference": "Spending a Scarce Option Under Perceptual Noise: Optimal Challenge Policy for Major League Baseball's Automated Ball-Strike System. Poshak Pathak. October 21, 2026, alphaXiv preprint. Sections 4-6 and 14.",
+    "url": "https://www.alphaxiv.org/abs/2610.baseball-abs-challenge.pdf"
+  },
+  {
+    "reference": "Baseball Savant. ABS Metrics Documentation. Challenge Opportunity, Reasonable Pitch and Confidence Level definitions. Accessed November 28, 2026.",
+    "url": "https://baseballsavant.mlb.com/abs-metrics-documentation"
+  },
+  {
+    "reference": "Christopher Merry. One in Five: Inside the ABS Recognition Gap. Pascal Institute, September 11, 2026. Especially From Recognition to Decision Quality.",
+    "url": "https://www.pascalinitiative.com/insights/one-in-five-inside-the-abs-recognition-gap/"
+  },
+  {
+    "reference": "Baseball Savant. Statcast Search CSV Documentation. 2026 middle-of-plate coordinates and ABS zone bounds. Accessed November 28, 2026.",
+    "url": "https://baseballsavant.mlb.com/csv-docs"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1",
+    "reference": "Eno Sarris. Which Pitcher Stats Have Relevance This Early (With a Note on Clayton Kershaw). FanGraphs, April 14, 2017.",
+    "url": "https://blogs.fangraphs.com/which-pitcher-stats-have-relevance-this-early-with-a-note-on-clayton-kershaw/"
+  },
+  {
+    "id": "2",
+    "reference": "Phil Birnbaum. Does a Pitcher's Stuff Vary From Game to Game? By The Numbers, November 2000, pp. 13-16.",
+    "url": "https://www.philbirnbaum.com/btn2000-11.pdf"
+  },
+  {
+    "id": "3",
+    "reference": "Glenn S. Fleisig, Jonathan S. Slowik, Charles B. Kutz, Rafael F. Escamilla. Comparison of Windup and Stretch Pitching Biomechanics in Baseball With Implications for Safety and Performance. American Journal of Sports Medicine 52(7), 2024, 1671-1675. DOI 10.1177/03635465241247543.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38687464/"
+  },
+  {
+    "id": "4",
+    "reference": "Max Marchi. The Stats Go Marching In: Reaching Back for a Little Extra. Baseball Prospectus, 2012.",
+    "url": "https://www.baseballprospectus.com/news/article/17140/the-stats-go-marching-in-reaching-back-for-a-little-extra/"
+  },
+  {
+    "id": "5",
+    "reference": "Kazuki Wakamiya et al. Relationship between ball release point variability and pitching performance in major league baseball. Frontiers in Sports and Active Living 6, 2024. DOI 10.3389/fspor.2024.1447665.",
+    "url": "https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2024.1447665/full"
+  },
+  {
+    "id": "6",
+    "reference": "Cam Rogers. Using Clustering To Generate Bullpen Matchups. FanGraphs Community Research, August 30, 2021.",
+    "url": "https://community.fangraphs.com/using-clustering-to-generate-bullpen-matchups/"
+  },
+  {
+    "id": "7",
+    "reference": "Paulina. What Can We Learn from Release Point Clusters? Swing Take, May 2, 2024.",
+    "url": "https://swingtakebaseballblog.wordpress.com/2024/05/02/what-can-we-learn-from-release-point-cluster/"
+  },
+  {
+    "id": "8",
+    "reference": "Baseball Savant. Statcast Search CSV Documentation. Field definitions accessed November 28, 2026.",
+    "url": "https://baseballsavant.mlb.com/csv-docs"
+  }
+]

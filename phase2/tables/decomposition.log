@@ -1,0 +1,17 @@
+Decomposition done Batter training 204 evaluation 1459
+Decomposition done Defense training 261 evaluation 1704
+   role population                          component  estimate       se    ci_low   ci_high  early_n  late_n  early_rate  late_rate  training_challenges
+ Batter        All  Observed late-minus-early success -0.076181 0.026390 -0.127905 -0.024456    574.0   885.0    0.538328   0.462147                204.0
+ Batter        All           All measured composition -0.084695 0.024771 -0.133246 -0.036143      NaN     NaN         NaN        NaN                  NaN
+ Batter        All Residual association / model error  0.008514 0.013411 -0.017771  0.034799      NaN     NaN         NaN        NaN                  NaN
+ Batter        All                           location -0.051150 0.027628 -0.105301  0.003001      NaN     NaN         NaN        NaN                  NaN
+ Batter        All                          inventory -0.026322 0.020625 -0.066746  0.014102      NaN     NaN         NaN        NaN                  NaN
+ Batter        All                              count  0.009689 0.006409 -0.002873  0.022250      NaN     NaN         NaN        NaN                  NaN
+ Batter        All                         game_state -0.016911 0.007114 -0.030854 -0.002968      NaN     NaN         NaN        NaN                  NaN
+Defense        All  Observed late-minus-early success -0.179126 0.023086 -0.224374 -0.133878    799.0   905.0    0.670839   0.491713                261.0
+Defense        All           All measured composition -0.148010 0.022862 -0.192820 -0.103200      NaN     NaN         NaN        NaN                  NaN
+Defense        All Residual association / model error -0.031116 0.014623 -0.059777 -0.002455      NaN     NaN         NaN        NaN                  NaN
+Defense        All                           location -0.174621 0.020139 -0.214095 -0.135148      NaN     NaN         NaN        NaN                  NaN
+Defense        All                          inventory  0.021260 0.016840 -0.011745  0.054266      NaN     NaN         NaN        NaN                  NaN
+Defense        All                              count  0.000144 0.003640 -0.006989  0.007278      NaN     NaN         NaN        NaN                  NaN
+Defense        All                         game_state  0.005207 0.008730 -0.011904  0.022318      NaN     NaN         NaN        NaN                  NaN

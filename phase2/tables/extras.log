@@ -1,0 +1,12 @@
+Matched magnitude 1
+Matched magnitude 2
+Matched magnitude 3
+  role  phase             state   status    n  challenges  overturns  mean_run_stake  mean_wp_stake  corrected_win_units_per1000  estimate       se   ci_low  ci_high  p_exploratory  three_way_se  three_way_variance
+Batter      0      close_abs1_2  Leading 3975         149         81        0.122949       0.011500                     0.377760  0.037484 0.003127 0.031356 0.043613   4.127787e-33      0.002957            0.000009
+Batter      0      close_abs1_2 Trailing 4015         127         65        0.117991       0.012778                     0.395440  0.031631 0.002950 0.025849 0.037413   7.973471e-27      0.002902            0.000008
+Batter      0 large_margin5plus  Leading  378          15          7        0.123776       0.002579                     0.072184  0.039683 0.009926 0.020228 0.059137   6.389255e-05      0.010053            0.000101
+Batter      0 large_margin5plus Trailing  501          15          7        0.123730       0.004513                     0.065262  0.029940 0.007555 0.015132 0.044748   7.404320e-05      0.007383            0.000055
+Batter      0    competitive_WP  Leading 4947         181        100        0.122173       0.010598                     0.342087  0.036588 0.002689 0.031318 0.041858   3.614804e-42      0.002563            0.000007
+ estimate       se    ci_low   ci_high  p_exploratory  three_way_se  three_way_variance              comparison                                                                  interpretation
+ 0.003248 0.001061  0.001168  0.005329       0.002211      0.001144            0.000001       M2_value_minus_M1 Change in fitted triple risk contrast; not causal mediation or optimal strategy
+-0.027377 0.010842 -0.048626 -0.006127       0.011567      0.011260            0.000127 M2_values_held_minus_M1 Change in fitted triple risk contrast; not causal mediation or optimal strategy

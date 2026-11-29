@@ -1,0 +1,1 @@
+May–September exploration challenges only; nuisance fits use 204 hitter /261 fielding pre-May training challenges. Shapley allocation across location/inventory/count/game-state predictive blocks, plus residual. Components sum to observed gap; intervals are joint training-fit/target influence clustered by game/actor. This is descriptive accounting, not causal mediation.

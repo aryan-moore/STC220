@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "checks": [
+    "All saved pitch/review records are authorized and unique; tracked two-strike audit includes swings and takes, and primary sample is 18,812 pitches / 14,511 swings.",
+    "Radius-expanded signed distance reproduces independently from the standard rectangle SDF, including corners; no boundary band was fitted to outcomes.",
+    "Pre-pitch batting inventory independently reproduces for every analyzed pitch from official failure keys, decrementing strictly after the failure pitch.",
+    "Every fitted comparison meets the original cell/hitter overlap thresholds at a fixed point; saved sample sizes, exposure totals and swing totals match.",
+    "Exact additive fixed-effect projection matches independently fitted explicit-dummy OLS on synthetic data.",
+    "Specificity contrasts reproduce as differences of the fixed count-specific estimates and retain shared game/hitter covariance.",
+    "Primary fitted-range audit separates genuine out-of-range projections from floating-point roundoff without changing the model.",
+    "All 1320 earlier file fingerprints match; source SQLite remains unchanged by size/mtime and was queried read-only."
+  ]
+}

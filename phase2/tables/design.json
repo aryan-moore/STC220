@@ -1,0 +1,16 @@
+{
+  "status": "Exploratory refinement after Phase 1; specifications recorded before Phase 2 fits",
+  "date": "2026-11-17",
+  "reserved_games": "483 excluded; do not repurpose",
+  "primary": "Role difference in change of standardized leading-minus-trailing request probability from innings1\u20133 to7\u20139; matched absolute scores1\u20133 and identical common within-role pitch/player target",
+  "models": [
+    "M1 location/context/player",
+    "M2 add independent historical RE/WP stakes and own pre-WP",
+    "M3 M2 score abs<=3 fit",
+    "M4 M2 geometry +/-0.5inch buffered and stronger player shrinkage"
+  ],
+  "uncertainty": "Joint game/person clustered influence; all formal risk interaction contrasts; conditional on historical rulers and penalties",
+  "historical": "2021\u201324 regular season; validate WP on2025, never2026 training; only historical SQL allowed",
+  "decomposition": "Sequential standardized composition accounting on actual challenges, then Shapley group replacement using small regularized working success model; order sensitivity and residual shown",
+  "robustness": "Fixed alternatives, game/actor dependence, matched1/2/3 scores, close and low-prewin/high-prewin, value quartiles, exact leave-team and influential-player refits if feasible"
+}

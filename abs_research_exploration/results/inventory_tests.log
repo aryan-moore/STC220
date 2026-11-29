@@ -1,0 +1,13 @@
+   role                   contrast                  scale  estimate       se    ci_low   ci_high  ratio_of_odds_ratios  p_exploratory
+ Batter               leading_last   Log-odds interaction  0.163660 0.129159 -0.089492  0.416812              1.177814   2.051123e-01
+ Batter             leading_phase1   Log-odds interaction -0.046486 0.134853 -0.310797  0.217825              0.954578   7.303084e-01
+ Batter             leading_phase2   Log-odds interaction -0.273284 0.139194 -0.546105 -0.000463              0.760876   4.960818e-02
+ Batter inventory1_minus2_Trailing Probability difference -0.014379 0.002408 -0.019099 -0.009659                   NaN   2.363998e-09
+ Batter     inventory1_minus2_Tied Probability difference -0.014911 0.004173 -0.023090 -0.006732                   NaN   3.525663e-04
+ Batter  inventory1_minus2_Leading Probability difference -0.009145 0.002621 -0.014282 -0.004009                   NaN   4.835992e-04
+Defense               leading_last   Log-odds interaction  0.001605 0.122213 -0.237933  0.241143              1.001606   9.895235e-01
+Defense             leading_phase1   Log-odds interaction  0.503824 0.170209  0.170215  0.837433              1.655038   3.076025e-03
+Defense             leading_phase2   Log-odds interaction  0.620593 0.117885  0.389538  0.851648              1.860030   1.406595e-07
+Defense inventory1_minus2_Trailing Probability difference -0.012937 0.001178 -0.015246 -0.010627                   NaN   4.711507e-28
+Defense     inventory1_minus2_Tied Probability difference -0.010723 0.002079 -0.014797 -0.006648                   NaN   2.494949e-07
+Defense  inventory1_minus2_Leading Probability difference -0.014042 0.001222 -0.016438 -0.011647                   NaN   1.463202e-30
