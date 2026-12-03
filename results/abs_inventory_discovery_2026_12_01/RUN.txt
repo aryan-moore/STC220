@@ -1,0 +1,48 @@
+ABS inventory discovery search - December 1, 2026
+
+Finished report: reports/pdf/abs_inventory_discovery_2026_12_01.pdf
+Code folder: analysis/abs_inventory_discovery_2026_12_01/
+Results: this folder, including the complete 148-test primary screen.
+
+Run from the repository root with OPENBLAS_NUM_THREADS=1 and OMP_NUM_THREADS=1.
+Use the existing analysis/.venv/bin/python interpreter.
+
+Ordered script commands:
+analysis/.venv/bin/python analysis/abs_inventory_discovery_2026_12_01/prepare.py
+analysis/.venv/bin/python -m unittest discover -s analysis/abs_inventory_discovery_2026_12_01 -p 'test_*.py'
+analysis/.venv/bin/python analysis/abs_inventory_discovery_2026_12_01/analyze.py
+analysis/.venv/bin/python analysis/abs_inventory_discovery_2026_12_01/followup.py
+analysis/.venv/bin/python analysis/abs_inventory_discovery_2026_12_01/logistic_check.py
+analysis/.venv/bin/python analysis/abs_inventory_discovery_2026_12_01/accuracy_checks.py
+analysis/.venv/bin/python analysis/abs_inventory_discovery_2026_12_01/other_discoveries.py
+analysis/.venv/bin/python analysis/abs_inventory_discovery_2026_12_01/verify.py
+analysis/.venv/bin/python analysis/abs_inventory_discovery_2026_12_01/report.py
+analysis/.venv/bin/python analysis/abs_inventory_discovery_2026_12_01/qa.py
+
+Visually inspect all rendered report pages/contact sheets in qa/ before delivery.
+Software versions and completed verification checks are in verification.json.
+
+Scope and interpretation:
+- Original 603 training and 1339 exploration games only; all483 protected games
+  excluded. New preparation reuses hash-verified authorized caches. No full-season
+  outcome file or protected-game pitch record is read.
+- The primary screen contains 148 associations. FDR and Holm adjustments apply
+  to this screen, not to all previous research searches. All nulls are retained.
+- The main one-versus-two request association is exploratory but robust in
+  direction. Its magnitude depends on the comparison and support target.
+- Zero-state inability to challenge is mechanical and is not treated as a new
+  behavioral discovery.
+- One remaining also means one earlier failure. The repeat-after-first-review
+  cohort cannot separate feedback from remaining inventory.
+- Selected-request success is conditional selection, not perceptual ability.
+- Reproduction in previously explored training games is not independent
+  confirmation. No causal, novelty, irrationality or optimal-policy claim.
+
+Outputs to start with:
+primary_screen.csv / ranked_associations.csv: all148 primary associations.
+raw_challenge_rates.csv: exact numerator/denominator by role/inventory/split.
+challenge_robustness.csv / logistic_robustness.csv: all request robustness fits.
+accuracy_robustness.csv: stress tests of conditional request success.
+repeat_challenge_rates.csv / repeat_challenge_differences.csv: direct repeat use.
+other_discovery_robustness.csv: both additional FDR leads, including failures.
+verification.json / source_manifest.json: numerical checks and provenance.

@@ -1,0 +1,8 @@
+{
+  "spaces_presentation_creation_available": false,
+  "artifact_tool_module_available": false,
+  "workspace_dependency_loader_available": false,
+  "local_node": "/opt/homebrew/bin/node",
+  "fallback": "Direct OpenXML editable PowerPoint plus vector PDF and PNG from a shared layout;no python-pptx authoring",
+  "native_powerpoint_application_validation_available": false
+}

@@ -1,0 +1,12 @@
+{
+  "training_reviews": 1437,
+  "training_games": 547,
+  "intercept": -0.027916055139981924,
+  "slope": 8.82861292113469,
+  "clip_in": 4,
+  "inputs": [
+    "margin"
+  ],
+  "C": 1,
+  "warning": "P(official success|measured distance,selected reviewed training opportunities), not validated unchallenged truth or player private probability"
+}

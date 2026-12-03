@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "checks": 42,
+  "all_checks_passed": true,
+  "independent_paired_coefficient": 0.055920216880122976,
+  "paired_difference": 2.4015511801422917e-14,
+  "ranking_rows": 100,
+  "evidence_categories": {
+    "reused": 43,
+    "support": 35,
+    "new": 11,
+    "blocked": 11
+  },
+  "protected_games": 483,
+  "protected_outcomes_accessed": false,
+  "preserved_preexisting_files": 2831,
+  "deliverable_sha256": {
+    "final_decision_report.md": "b070f2aa43d45615fef4dcbdaf2d9379f18c713075ae429e0419eb1af5acc1eb",
+    "full_ranking.md": "1e051b9f1306d1bf61c7f063100052c3baaf71f9e97eae0fcb320ef5cdde6e6b",
+    "research_ranking.csv": "f5fabff0d56db590976b19893ca1e21cb67605ba801c2a2ec15adbbc21389e2e",
+    "top_10_candidates.md": "276947f513ba61bde4bde38875a4122aeb0f9d1e60a9e0d10a6fc7f3d0bab1ee",
+    "five_research_proposals.md": "af1f93a49b3aa826ccea6b4fa8720ba3f16d80839422ed06e863c3b7247465f5",
+    "evidence_coverage.csv": "ee140fe400bcb71bc1d0d999b7cc4a62c5db6fbf6a177e2ed9caf3f0daf6fe02",
+    "methodology.md": "765058bfaba791673956f63b4a3e97c3741699fd4f8718f0d9934dcde82e4de3",
+    "data_audit.md": "4d03c26e2b2872dccca9dfde543f9f01b321c4cdf88802dd3c7e5ba07b0adbd8",
+    "literature_review.md": "ff9f5691a6e731ecd374c640e1182b777a3f10b080c3810a4ed635cb0d51ee07",
+    "README.md": "eb51c61921c97b617f42ea7577afe9c3b9db1c495c76046c35413de49589340b"
+  }
+}

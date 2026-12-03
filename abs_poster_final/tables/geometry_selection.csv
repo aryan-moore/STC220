@@ -1,0 +1,5 @@
+role,geometry_side,n,population_share,retained,retained_fraction,requests,corrections,corrections_retained
+Batter,Favors original call in reconstruction,51890,0.8869630617233304,39841,0.7677972634418964,1309,0,0
+Batter,Favors overturn in reconstruction,6613,0.11303693827666957,1771,0.2678058369877514,1295,1294,178
+Defense,Favors original call in reconstruction,124129,0.9564128642534634,114061,0.9188908313125861,1303,0,0
+Defense,Favors overturn in reconstruction,5657,0.04358713574653661,847,0.14972600318189852,1800,1799,198

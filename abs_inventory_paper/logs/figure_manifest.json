@@ -1,0 +1,13 @@
+{
+  "figures": [
+    "01_three_outcomes.png",
+    "01_three_outcomes.svg",
+    "02_target_sensitivity.png",
+    "02_target_sensitivity.svg",
+    "03_yield_accounting.png",
+    "03_yield_accounting.svg",
+    "04_selection_and_support.png",
+    "04_selection_and_support.svg"
+  ],
+  "protected_outcomes_accessed": false
+}

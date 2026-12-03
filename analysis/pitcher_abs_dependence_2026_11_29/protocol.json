@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-29",
+  "scope": "Focused feasibility; no swing-insurance respecification, paper, challenge optimization, or reserved evaluation",
+  "authorization": "Only 2024-2025 regular season and frozen 603 training/1339 exploration games in 2026; 483 reserved identifiers used only for exclusion",
+  "historical_measure": "Cross-fitted called-strike residual on historical operator-zone exterior takes, summed per all takes, normal-normal empirical Bayes shrinkage; outside is a within-era proxy, never an ABS-error label",
+  "historical_nuisance": "Fixed specification logistic regression: tensor cubic location splines interacted with batter/pitcher hand; count/location interaction, type, catcher, batter, park, year, zone height, speed. Two game-disjoint folds; no pitcher IDs in nuisance",
+  "baselines": ["Intercept", "Historical borderline-take share", "Historical called-strike rate", "Both simple measures", "Both simple measures plus adjusted historical dependence", "Both simple measures plus raw exterior-called-strike share"],
+  "cohort": "At least 200 tracked historical takes in 2024-2025; evaluate every tracked regulation ordinary take in permitted 2026 cache, including zero-inventory takes; eligibility determined without correction outcomes",
+  "outcome": "Verified batter challenge, original strike, final ball, overturned; per all eligible takes. This is realized gross unfavorable correction burden for pitchers, not total ABS impact or net defensive review value",
+  "secondary": "Correction stakes using existing RE288 ruler trained solely on 603 training games; conditional rate per initial called strike and known catcher continuity diagnostics",
+  "prediction": "Only pre-2026 pitcher profiles as inputs; grouped binomial logistic mapping trained on 603 games. Ridge penalties 0.1,1,10,100 chosen by five game-disjoint training-fold log loss. Exploration outcomes opened for evaluation after coefficients frozen",
+  "primary_comparison": "Both simple measures plus adjusted dependence versus both simple measures, paired exploration log loss; Brier and pitcher rate RMSE also reported",
+  "uncertainty": "2000 paired cluster bootstrap draws separately by pitcher and game, conditional on frozen fits; 500 paired pitcher-cluster training-map refits with fixed penalty and historical features. Historical-measure/nuisance uncertainty not fully propagated",
+  "historical_benchmark": "2024 to 2025 reliability of same within-era measures, plus predict 2025 historical exterior called strikes using 2024 profile with mapping trained on a game-disjoint 2025 half; not an ABS-effect placebo",
+  "decision": "Pursue only if adjusted measure improves exploration log loss by at least 1 percent relative to both simple baselines, 95 percent paired intervals exclude zero under both cluster schemes, and no material worsening in pitcher rate RMSE. One percent is an advance planning yardstick, not a clinical or baseball-established cutoff",
+  "freeze": "Written before cohort-level 2026 outcome analysis. Existing authorized cache and example challenge records had been inspected for schema only; these exploration games have been reused by prior projects and are not pristine confirmation"
+}

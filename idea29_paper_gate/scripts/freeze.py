@@ -1,0 +1,15 @@
+from common import *
+if (OUT/'logs/protocol.json').exists():raise RuntimeError('Protocol already frozen')
+dump('logs/preservation_before.json',snapshot())
+dump('logs/protocol.json',{
+ 'scope':'Complete newly requested inventory-state and early/late sequence interactions,and clarify standardized risk differences. Reuse finished audits,prediction comparisons,equivalence,literature;no broad search or duplicate bootstrap.',
+ 'existing_decision':'Most recent package returned NO-GO29,RETURN_TO_INVENTORY. Reassess only on new evidence,do not draft paper unless gate changes toGO.',
+ 'new_interactions':'Per role2 models: switch×own-bank1 versusbank2 over full exploration;switch×late(7-9) versusearly(1-3),middle4-6 excluded. Both main bank/inning effects already in nuisance controls. Same3 participantFE,current/prior physics,geometry/context as validated29 model.',
+ 'multiplicity':'Combine4 new interaction differences with existing5(role,direction,late-close) into one9-test Holm family,not a newly trimmed family. Subgroup intervals pointwise,not proof of subgroup equivalence.',
+ 'standardized_RD':'Primary current-pitch extended ridge-logit model,standardize flag1-versus0 predictions to identical chronological evaluation covariates per role. Exclude prior-family sensitivity model from this operation because toggling switch with BOTH actual families fixed is structurally inconsistent. Refit each already-defined extended model once to recover coefficients/Hessian and verify saved predictions;no retuning.',
+ 'RD_uncertainty':'First-order ridge-estimating-equation sandwich for training coefficient fitting plus evaluation target variation,including shared actor/team/game cluster dependence. Feature basis/preprocessing fixed;regularization bias and model selection uncertainty not covered. Report95%CI and original/half/quarter TOST as secondary model-specific summaries,not a replacement for full-exploration primaryLPM equivalence.',
+ 'timing':'Prior fit beforeJuly1 and later exploration evaluate rows unchanged. All alreadyexplored,not independent confirmation.483 reserved games untouched.',
+ 'stopping':'No more sequence definitions,models or thresholds selected from p-values. GO requires defensible substantive baseball contribution,not merely another smallp. NO-GO means no full paper draft and recommend inventory fallback with explicit replication/extension limits.'})
+inputs=['idea29_final_validation/logs/analysis_rows.pkl.gz','idea29_final_validation/logs/evaluation_predictions.pkl.gz','idea29_final_validation/logs/prediction_models.json','idea29_final_validation/results/interaction_tests.csv','idea29_final_validation/results/prediction_gains.csv','idea29_final_validation/results/equivalence.csv','idea29_final_validation/logs/final_verification.json','finalist_validation/scripts/models.py','idea29_final_validation/scripts/forecast_methods.py']
+dump('logs/input_manifest.json',dict(protocol_sha256=sha(OUT/'logs/protocol.json'),inputs={p:sha(ROOT/p) for p in inputs},prior_files=preserve(),protected_games=483,protected_outcomes_accessed=False))
+print('Frozen missing-check protocol; preserved',preserve())

@@ -1,0 +1,30 @@
+LITERATURE AND ORIGINALITY AUDIT - 2026-11-30
+
+Pipping2026: Primary full HTML, methods and discussion. Dynamic run-value policy and retained/spent inventory; discussion identifies a win-probability objective as an extension. No published numerical performance used for specification selection.
+https://arxiv.org/html/2610.39452v1
+
+Pathak2026: Primary PDF, especially Sections3,5-7 and14. Win-probability stakes, dynamic shadow prices and rule simulations are already central. Modeled accumulated reversal value is not a count of actual games won.
+https://www.alphaxiv.org/abs/2610.baseball-abs-challenge.pdf
+
+Savant: Primary definitions of legal challenge opportunity, reasonable pitch, run-value confidence benchmark and separation of framing from challenge value. Position-player and outage exclusions cannot be fully verified in our source.
+https://baseballsavant.mlb.com/abs-metrics-documentation
+
+ChallengeUmp: Primary methodology explicitly uses standings and Pearson correlations between team challenge performance and winning. This is season-level association, not a held-out inventory-at-landmark ablation. No numerical correlations imported.
+https://challengetheump.com/methodology/
+
+Arora2026: Repository README describes win-probability dynamic allocation, realized-versus-modeled reversal value and model calibration. It does not establish our landmark inventory increment in actual-game winner prediction.
+https://github.com/AyanArora29/use-it-or-lose-it
+
+ABSCharts: Primary methods describe a dynamic option cost and a win-probability engine. A win-value engine is not an empirical A/B held-out winner-prediction comparison.
+https://abscharts.com/writeup/methodology/
+
+Clemens2026: Primary article distinguishes run-value stakes, retrospective win value, selected challenges and future resource cost. No data or numerical results imported.
+https://blogs.fangraphs.com/an-early-nerdy-look-at-the-challenge-system/
+
+MLBWE: Official definition: current-state win probability. Our predictions are trained independently.
+https://www.mlb.com/glossary/advanced-stats/win-expectancy
+
+MLBschema: Official pre/post score, pre-pitch state and geometry conventions. 2026 coordinates are middle-of-plate and zone bounds ABS-defined; our geometry analyses use2026 only.
+https://baseballsavant.mlb.com/csv-docs
+
+Qualified contribution: fixed-landmark held-out inventory increment in actual winner prediction. No first-ever claim. Numerical verdict: no demonstrated increment; no-go.

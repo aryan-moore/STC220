@@ -1,0 +1,34 @@
+{
+  "02_calibration.svg": {
+    "bytes": 37847,
+    "sha256": "9afaf490a8d3f74d3f62a7b61aba8dd1bc780beb05bcd0c5bc16acc55427c82f"
+  },
+  "01_predictive_increment.svg": {
+    "bytes": 20899,
+    "sha256": "f1cf5c02235c320cbb140c0c17c7f685add47e14bae5ad6f38515f5a2ef9dcf4"
+  },
+  "03_equivalence_margins.svg": {
+    "bytes": 18513,
+    "sha256": "818736ac6726cef8a29fdf130736eac3d80c6aeabaf6454589870d3a9853bb78"
+  },
+  "04_interactions.png": {
+    "bytes": 95979,
+    "sha256": "f14503e0da7933801e2fedc3899abf0ce617179030c50e7a350a45c5695b289b"
+  },
+  "04_interactions.svg": {
+    "bytes": 15129,
+    "sha256": "8648e1bf9af5e4f127c3755777bc7522c056327ce1a5347ac9df30ce3448b90a"
+  },
+  "01_predictive_increment.png": {
+    "bytes": 96387,
+    "sha256": "0fabf2c00b8974636b6a04aeb736097d51ea15f550a317138baa39e1073b393f"
+  },
+  "03_equivalence_margins.png": {
+    "bytes": 86372,
+    "sha256": "d1b6706bb31512be18535773850d468758c3a62c875e29f061d628be91564c39"
+  },
+  "02_calibration.png": {
+    "bytes": 129814,
+    "sha256": "51dcd5a91759a9b9548a2b5d715969a90a8c97335d048294887c889a49bc465e"
+  }
+}

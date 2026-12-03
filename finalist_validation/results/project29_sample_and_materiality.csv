@@ -1,0 +1,3 @@
+role,n,requests,games,catchers,pitchers,batters,teams,switches,team_games,prior_bound,bound_requests_per_team_game,bound_requests_per162
+Batter,31246,2122.0,1339,110,774,636,30,14600.0,2678,0.01,0.11667662434652726,18.901613144137414
+Defense,93900,2313.0,1339,110,783,643,30,51914.0,2678,0.005,0.17531740104555638,28.40141896938013

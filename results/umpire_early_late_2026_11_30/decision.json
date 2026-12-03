@@ -1,0 +1,12 @@
+{
+  "go": false,
+  "decision": "Finalize the existing boundary-composition paper",
+  "reason": "All authorized umpire IDs missing; mandatory identity-independent forecasting comparison cannot be completed with the current validated database",
+  "predictive_effect_tested": true,
+  "predictive_effect_zero_claimed": false,
+  "forecast_models_fitted": 6,
+  "source_checks_passed": 11,
+  "earlier_artifacts_preserved": 2621,
+  "protected_games_accessed": false,
+  "predictive_effect_scope": "Game-level history diagnostic, not identity-adjusted umpire learning"
+}

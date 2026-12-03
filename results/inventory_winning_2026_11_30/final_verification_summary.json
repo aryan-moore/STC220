@@ -1,0 +1,9 @@
+{
+  "scientific_checks": 133,
+  "package_checks": 24,
+  "all_passed": true,
+  "prior_artifacts_preserved": 2508,
+  "protected_database_outcomes_accessed": false,
+  "pdf_pages": 7,
+  "visual_review": "All seven final page PNGs and the main figure inspected; no clipping, overlap or missing glyphs observed."
+}

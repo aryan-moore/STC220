@@ -1,0 +1,22 @@
+[
+  {
+    "role": "Batter",
+    "saved_prediction_max_difference": 0.0,
+    "solve_max_error": 7.144892316679474e-17,
+    "influence_sum": 2.2768245622195593e-18,
+    "warnings": [],
+    "gradient_norm": 0.08541496459561632,
+    "gamma_unit_scale": -0.03277052182698477,
+    "se_target_only": 4.6314439691967254e-05
+  },
+  {
+    "role": "Defense",
+    "saved_prediction_max_difference": 0.0,
+    "solve_max_error": 5.551115123125783e-17,
+    "influence_sum": -1.7618285302889447e-19,
+    "warnings": [],
+    "gradient_norm": 0.026592959169926624,
+    "gamma_unit_scale": -0.01855178045534196,
+    "se_target_only": 8.108672684228684e-06
+  }
+]

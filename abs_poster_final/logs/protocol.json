@@ -1,0 +1,18 @@
+{
+  "objective": "Audit matching discrepancy and exact originality before choosing a poster story. No broad screen or protected outcomes.",
+  "population": "Original188289 exploration opportunities from1339 games;reuse full-role weights and influence records.483 reserved games excluded.",
+  "matching": "Independently rebuild inning,count/stance,margin-bin,score-band cells;5 opportunities and3 games per bank. Audit missing counterparts,small counts andfew games separately. Tabulate retained/excluded opportunities,requests,official overturns by geometry,count,inning,bank,participants,team. No outcome-based cell selection.",
+  "bridge": [
+    "Original full-population rich overlap estimate,reused",
+    "Same full-fitted propensity function restricted and renormalized on matched support,including original-fit and target uncertainty",
+    "Same fixed rich overlap model refit only on matched support,two role-specific fits",
+    "Original strict-cell harmonic weighting on those same rows,reused"
+  ],
+  "interpretation": "First bridge holds adjustment function fixed while changing retained target. Refit changes fitted adjustment and overlap target. Rich overlap versus harmonic cells use same rows but different weights/controls and target. Do not attribute every difference purely to population or favor one result automatically.",
+  "uncertainty": "Reuse joint R1,C1,R2,C2 influence methods and largest candidate game/player/team/cross-cluster variance,t29. Treat support selection and preprocessing fixed;ridge bias and earlier topic selection excluded. New bridge intervals descriptive,not new confirmatory discoveries.",
+  "support": "Compare fitted propensity distributions,overlap effective sample sizes,balance,nearest opposite-bank geometry distance;no trimming thresholds searched. Overlap weighting is observed-data weighting,not outcome-regression extrapolation. Sparse cells and extreme fitted propensities still limit target coverage.",
+  "new_fits": 2,
+  "stopping": "No further model definitions or cutpoints after these diagnostics. Use verified audit to choose A/B/C poster framing. Optional fifth figure only if substantively needed.",
+  "poster": "Course schedule directly verified40in wide\u00d730in high,not provisional48\u00d736. Four scientific figures SVG/PDF/300dpiPNG. Editable local PowerPoint and vector print PDF from one layout if supported. Author placeholders;restrained orange;no invented branding.",
+  "originality": "Direct Lee6.3.3,Pipping-Gamon etal ChallengeorPass,andSavant methods. Broad conservation/frequency-accuracy-value tradeoff already established. Exact empirical matching/retention result may be distinctive,but priority unverified."
+}

@@ -1,0 +1,3 @@
+outcome,schedule_weekend_games_upper_bound,idealized_full_weekend_mde,interpretation
+requests_per_team_game,1149,0.3780877890117672,"Hypothetical independent-game extrapolation from pilot variance, not causal power; outcomes, mode exceptions and complete season coverage not verified."
+corrections_per_team_game,1149,0.2715256044962596,"Hypothetical independent-game extrapolation from pilot variance, not causal power; outcomes, mode exceptions and complete season coverage not verified."

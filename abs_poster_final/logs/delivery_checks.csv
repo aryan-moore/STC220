@@ -1,0 +1,91 @@
+check,passed,detail
+PowerPoint ZIP integrity,True,
+PowerPoint40×30 inches,True,
+Single poster slide,True,
+Native text editable,True,
+Native chart series/error bars request,True,
+Embedded chart data/CI requestBatter2,True,
+Embedded chart data/CI requestBatter3,True,
+Embedded chart data/CI requestDefense2,True,
+Embedded chart data/CI requestDefense3,True,
+Native chart series/error bars success,True,
+Embedded chart data/CI successBatter2,True,
+Embedded chart data/CI successBatter3,True,
+Embedded chart data/CI successDefense2,True,
+Embedded chart data/CI successDefense3,True,
+Native chart series/error bars yield,True,
+Embedded chart data/CI yieldBatter2,True,
+Embedded chart data/CI yieldBatter3,True,
+Embedded chart data/CI yieldDefense2,True,
+Embedded chart data/CI yieldDefense3,True,
+Vector comparison panels available,True,
+PDF40×30 inches,True,
+PDF graphics remain vector,True,
+PDF author placeholders visible,True,
+PDF main evidence present,True,
+No declared text overflow,True,
+Scientific figure PNG 1,True,
+300dpi export 1,True,
+Scientific figure vector 1pdf,True,
+Scientific figure vector 1svg,True,
+Scientific figure PNG 2,True,
+300dpi export 2,True,
+Scientific figure vector 2pdf,True,
+Scientific figure vector 2svg,True,
+Scientific figure PNG 3,True,
+300dpi export 3,True,
+Scientific figure vector 3pdf,True,
+Scientific figure vector 3svg,True,
+Scientific figure PNG 4,True,
+300dpi export 4,True,
+Scientific figure vector 4pdf,True,
+Scientific figure vector 4svg,True,
+Scientific figure PNG 5,True,
+300dpi export 5,True,
+Scientific figure vector 5pdf,True,
+Scientific figure vector 5svg,True,
+package_integrity,True,"{
+  ""chart_count"": 3,
+  ""claim_boundary"": ""Structural package checks only; no slide text, notes, formulas, chart values, or native PowerPoint execution were inspected."",
+  ""finding_count"": 0,
+  ""findings"": [],
+  ""notes_parts_skipped"": 0,
+  ""relationship_part_count"": 8,
+  ""slide_count"": 1,
+  ""status"": ""pass""
+}
+"
+layout_geometry,True,"{
+  ""finding_count"": 0,
+  ""findings"": [],
+  ""font_policy"": {
+    ""checked_text_script_count"": 66,
+    ""native_font_rendering_verified"": false,
+    ""observed_font_families"": [
+      ""Arial""
+    ],
+    ""observed_font_use_counts"": {
+      ""Arial"": 66
+    },
+    ""passed"": true,
+    ""performed"": true
+  },
+  ""slide_count"": 1,
+  ""slide_size_in"": [
+    40.0,
+    30.0
+  ],
+  ""warning_count"": 0,
+  ""warnings"": []
+}
+"
+Visual review current poster_print.pdf,True,
+Visual review current poster_preview.png,True,
+Visual review current poster_editable.pptx,True,
+Visual review current figures/05_count_composition.png,True,
+Visual review current figures/02_frequency_success_corrections.png,True,
+Visual review current figures/03_matching_discrepancy.png,True,
+Visual review current figures/01_challenge_rates.png,True,
+Visual review current figures/04_geometry_and_retention.png,True,
+Human-readable visual assessment recorded,True,
+Preview pixels reproduce final PDF,True,

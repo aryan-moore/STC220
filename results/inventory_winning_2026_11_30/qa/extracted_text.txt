@@ -1,0 +1,365 @@
+PRINCETON STC 220  |  INVENTORY AND WINNING  |  EXPLORATORY FEASIBILITY
+November 30, 2026  |  Version 1  |  Protected outcomes excluded
+1
+No-go: inventory did not improve winning predictions
+Decision. Do not switch the one-week final project to inventory and winning. At the prespecified seventh-inning
+landmark, the fixed inventory model predicts exploration-game winners slightly worse than the baseline. Training
+uncertainty remains too wide to conclude that inventory has no useful signal in general. The optional pitcher study is
+underpowered. No full paper was built.
+Landmark
+Baseline A
+log loss / Brier
++ Inventory B
+log loss / Brier
+Log-loss improvement
+A minus B; fit-aware 95% CI
+5
+0.51774 / 0.17344
+0.51826 / 0.17371
+-0.00052
+[-0.01006, +0.00171]
+7
+0.37585 / 0.11947
+0.37722 / 0.11988
+-0.00136
+[-0.01223, +0.00169]
+9
+0.21874 / 0.06628
+0.21862 / 0.06639
++0.00012
+[-0.00694, +0.00179]
+602 training games; 1,337 exploration games at every landmark. Lower log loss and Brier are better; positive
+A-minus-B improvement favors inventory. Inning 7 is primary. Fifth/ninth are secondary uses of the same games, not
+independent replications.
+Figure 1. Home win probability at start of the top of inning 7, opponent inventory 2, equal 2025 team strength and
+zero pre-landmark pitch/opportunity differences. Bars are 95% training-game-refit intervals. Shown cells require at
+least 5 training and 10 exploration games and interpolation within observed covariate combinations in both samples.
+Unsupported points are omitted. Right-panel labels give training / exploration game counts. Zero inventory has only
+one supported score here: tied, with 5 /12 games. These fitted differences do not establish causal inventory value or
+improved prediction.
+Practical reading. Remaining challenges give teams a way to correct later calls, but the observed stock does not
+deliver a validated winner-prediction improvement in this study. Resource value and incremental predictive
+information are different quantities.
+
+
+PRINCETON STC 220  |  INVENTORY AND WINNING  |  EXPLORATORY FEASIBILITY
+November 30, 2026  |  Version 1  |  Protected outcomes excluded
+2
+Literature and originality audit
+Closest source
+What is already studied
+Potential contribution here
+Challenge or Pass?
+Pipping-Gamon et al.,2026
+Dynamic run-value challenge policy; future
+opportunity cost; temporal policy evaluation.
+Win probability is discussed as an extension.
+Observed stock at a fixed inning, evaluated by
+actual winner-prediction loss. This does not
+create a new optimization or option-value
+theory.
+Spending a Scarce Option
+Pathak,2026
+Perceptual noise, a win-probability objective,
+inventory shadow prices, retained successful
+reviews and rule simulations.
+Game-disjoint incremental prediction of realized
+wins. Modeled accumulated win-probability
+reversal value is not a count of actual wins
+caused.
+Baseball Savant
+Official ABS definitions
+Legal and reasonable opportunities,
+count/base/out run value, challenge confidence
+benchmark and framing/challenge separation.
+One audited landmark dataset and an inventory
+ablation. We do not discover that failures spend
+a scarce option.
+Challenge The Ump
+Public dashboard
+Season-level standings correlations with
+challenge performance; notes selectivity and
+organizational confounding.
+Avoid season-level aggregation and
+future-ever-exhausted grouping; compare
+predictions on held-out games at a known time.
+Use It or Lose It; ABS Charts
+Public research/methods
+Win-probability allocation benchmarks, future
+inventory cost and context-dependent decision
+thresholds.
+An actual-winner prediction ablation remains
+narrower than these allocation questions.
+Another win-value engine would add little
+originality.
+Clemens (2026) also discusses current call stakes versus future review cost. The existing literature is crowded
+around inventory pricing, challenge policy and modeled reversal value. Our defensible possible extension is therefore
+empirical and narrow: does currently observed stock improve a fixed landmark predictor of the eventual winner?
+Existing inventory-versus-wins work. The inspected dashboard methods explicitly correlate team challenge
+performance with season wins. Pathak and the public dynamic-program projects already express inventory value in
+win-probability terms. In the targeted primary sources inspected here, we did not locate the exact held-out
+beginning-of-inning 5/7/9 A/B prediction test. That limited search is not proof of first-ever novelty. None of their
+published full-season numerical estimates or game-level records enters our analysis.
+Originality verdict. The proposed distinction is real but modest. A strong, calibrated held-out increment could justify
+an undergraduate empirical extension. With no demonstrated improvement here, the mechanism alone is too familiar
+to support changing projects at this deadline. Sources, URLs, status and verification notes are saved in the
+bibliography.
+
+
+PRINCETON STC 220  |  INVENTORY AND WINNING  |  EXPLORATORY FEASIBILITY
+November 30, 2026  |  Version 1  |  Protected outcomes excluded
+3
+Sample construction, outcomes and inventory support
+Every 2026 database query explicitly names only the authorized 1,942-game whitelist (603 training,1,339
+exploration). The 483 reserved IDs are exclusion metadata only. Existing authorized cache hashes and IDs were
+checked before reuse; original calls and regulation inventory were independently reconstructed again from authorized
+official review logs. The source is read-only/query-only and all 8,414 review and overturn totals reconcile.
+Actual database fields. Pitches contain game/team IDs, inning/half, pre-pitch balls/strikes, outs/runners, pre/post
+home/away scores, catcher/pitcher/batter IDs, pitch location, ABS zone bounds and official-review joins. The games
+table contains venue/weather, not an independent final-status or winner field. Required supplemented score columns
+are complete on 573,061 authorized pitch-event rows. The 2026 geometry fields have 2,015 missing rows in the
+validated source; only tracked ordinary calls enter the mechanism.
+Outcome audit. The last ordered pitch supplies the final post-score, checked against a terminal baseball event or a
+stored 0/1 final win-expectancy endpoint. Of 1,942 games,1,939 pass this internal audit; three uncertified endings are
+quarantined (one training, two exploration). Eight retained endings rely on the endpoint check: three hit descriptions
+also record a runner thrown out; five are truncated PAs with terminal endpoints. There is no claim of independent
+official-final-status verification. The ending audit and text checks are saved.
+Prediction time. Both teams share the moment before the first event at the top of innings 5,7 and 9. Require empty
+bases, zero outs,0-0 count and a known 0/1/2 inventory before that event. This yields 11,634 team-landmark rows:
+two teams x three landmarks x 1,939 games. Scores are from before the event. The winner is always the eventual
+game winner;171 games later reach extras. No extra-inning inventory or mechanism pitches are analyzed, and no
+game is excluded merely because it later goes to extras.
+Landmark
+Training team observations
+0 /1 /2 remaining
+Exploration team observations
+0 /1 /2 remaining
+5
+42 /327 /835
+89 /711 /1,874
+7
+119 /456 /629
+239 /994 /1,441
+9
+219 /535 /450
+527 /1,136 /1,011
+Game and score overlap. The seventh-inning zero bank appears in 119 training team observations (112 games)
+and 239 exploration observations (226 games). Both banks zero occurs in only 7 training and 13 exploration games.
+For home zero versus opponent 2, there are 35 training and 56 exploration games across all scores. At a tied score
+only 5 /12 remain, versus 22 /55 for two-versus-two. All three tied reference contexts interpolate observed covariates;
+six otherwise count-supported score points fail that context screen and are omitted from Figure 1.
+The full first-exhaustion inning is saved separately as descriptive event history. A landmark records it only when the
+second unsuccessful review strictly precedes that prediction time; later exhaustion is blank. Teams are never
+classified by whether they will eventually exhaust their bank.
+
+
+PRINCETON STC 220  |  INVENTORY AND WINNING  |  EXPLORATORY FEASIBILITY
+November 30, 2026  |  Version 1  |  Protected outcomes excluded
+4
+Fixed prediction test, calibration and exhaustion timing
+Baseline A. Separate ridge logistic models at innings 5,7 and 9 use home advantage, current score margin (clipped
+at+/-8, odd linear-spline hinges at absolute margins 1 and 3), pre-2026 team-strength difference, and differences in
+delivered pitches faced and original adverse-call opportunities accumulated before the landmark. Team strength is
+(2025 wins+5)/(2025 games+10), based on 2,427 internally certified historical endings; three other 2025 endings are
+omitted. No 2026 season standings or future team totals enter a predictor.
+Inventory B. Add own-zero minus opponent-zero and own-one minus opponent-one indicators, with two as
+reference. This parsimonious form uses both stocks and assumes equal-and-opposite inventory log-odds
+contributions; it does not test every absolute-stock interaction. Feature RMS scaling is fit on training games only,
+without mean subtraction; ridge penalty 1 is fixed. Fit one home outcome per game, then assign the opponent the
+complementary probability. No tuning, threshold search, recalibration or exploration-outcome model selection is
+performed.
+Primary result. Seventh-inning log-loss improvement is -0.00136: conditional 95% CI [-0.00294, +0.00028],
+training/test-refit 95% CI [-0.01223, +0.00169]. Brier improvement is -0.00041: fit-aware 95% CI [-0.00425,
++0.00070]. Both point estimates favor A. The fixed trained models do not show a meaningful gain; the broader refit
+interval still permits the pre-fit 0.001 log-loss planning gain, so a universal absence of inventory information is not
+established.
+Uncertainty. Conditional intervals use 2,000 paired exploration-game resamples with fitted models fixed. Fit-aware
+intervals use 1,000 independent training-game and exploration-game resamples, refitting scaling and both models
+each time. A game carries both teams together; losses are calculated once per home-game outcome. Intervals are
+pointwise percentile intervals, with a skewed refit distribution in these small training samples. All primary and
+secondary results are reported.
+Inning 7 home calibration
+Model A
+Model B
+Observed home win rate
+51.38%
+51.38%
+Mean predicted home win rate
+52.88%
+52.96%
+Calibration intercept (95% CI)
+-0.125 [-0.279,+0.029]
+-0.131 [-0.285,+0.022]
+Calibration slope (95% CI)
+1.035 [0.906,1.163]
+1.026 [0.898,1.153]
+Fixed-decile calibration error
+3.31 percentage points
+3.36 percentage points
+Calibration diagnostics use home predictions because pooling complementary team predictions forces the mean to
+50%. The decile file includes counts, observed win rates, mean predictions and intervals. B shows no clear calibration
+advantage. Both ninth-inning models are somewhat underconfident (slopes around 1.21); no secondary model is
+selected or repaired after observing this.
+Does earlier exhaustion add information? Secondary model C at inning 7 adds the difference in inning-index
+distance since already-observed exhaustion, set to zero while a bank remains. C-minus-B performance is evaluated
+as B minus C: log loss -0.00125, fit-aware 95% CI [-0.00824, +0.00196]; Brier -0.00067. Timing worsens the point
+predictions and provides no validated increment. No future-ever-exhausted groups or already-ended games enter this
+comparison.
+
+
+PRINCETON STC 220  |  INVENTORY AND WINNING  |  EXPLORATORY FEASIBILITY
+November 30, 2026  |  Version 1  |  Protected outcomes excluded
+5
+Missed corrections after the seventh-inning landmark
+Follow the 1,337 exploration games from the top of inning 7 through the end of regulation. Each tracked ordinary call
+contributes one adverse-side opportunity: an original strike to the batting team, an original ball to the fielding team.
+Original calls are restored before classification. Estimated errors require more than 0.5 inches in the adverse direction
+beyond the rounded 2026 ABS boundary (17-inch rectangle plus 1.45-inch ball radius). Unreviewed classifications
+remain estimates, not official ABS rulings.
+Subsequent regulation quantity
+Positive bank at 7
+Zero bank at 7
+Team observations / distinct games
+2,435 /1,324
+239 /226
+Adverse-side tracked calls
+58,252
+5,716
+Estimated adverse errors
+2,460
+251
+All official corrections
+1,036
+0
+Corrections of these estimated errors
+764
+0
+Uncorrected estimated errors
+1,696
+251
+Errors encountered with current bank 0
+193
+251
+Estimated errors /100 calls
+4.22
+4.39
+Uncorrected errors /100 calls
+2.91
+4.39
+Estimated errors left uncorrected
+68.94%
+100%
+Incoming error exposure. Zero-minus-positive difference in estimated errors per 100 calls is+0.17, game-bootstrap
+95% CI[-0.39,+0.75]. There is no clear evidence of a higher incoming-error rate. Uncorrected calls. The
+corresponding difference in uncorrected errors is+1.48 per 100 calls, CI[+0.93,+2.04]. All 251 errors for zero-bank
+teams remain uncorrected. These are descriptive group differences; the zero-bank correction restriction is
+mechanical, not an identified causal effect of earlier challenge decisions.
+Denominators matter. The 1,036 official corrections include 272 near-boundary calls outside this half-inch
+estimated-error cohort; subtract only 764 when calculating 2,460-764=1,696. Teams positive at 7 can exhaust
+later:193 of their subsequent errors occur at current inventory 0. Those are not reclassified as zero-at 7.
+Three-thousand game resamples preserve both teams together. Counts and rate intervals are saved.
+Game context of the 251 zero-bank errors. There are 151 original strikes against hitters and 100 original balls
+against the fielding team. For 101 errors the pre-call score is within two runs;21 occur on a potentially PA-ending call
+(two strikes for hitters, three balls for fielders). The full role/inning/score/count table is saved.
+Potential stakes. Applying the saved 2021-2024 historical RE288 call-flip ruler to these 251 errors gives 32.64
+potential run-expectancy units:18.83 batting and 13.81 fielding. This holds the current count/base/out comparison
+fixed. It is not 32.64 actual runs lost, not a forecast of attainable corrections, and not wins lost. Recognition, challenge
+choice, altered subsequent pitches and downstream game paths are unobserved. Historical-ruler uncertainty is not
+included in that descriptive sum.
+The database lacks a per-pitch technical-outage flag and an authoritative player-position pitching flag. Ordinary
+pitching uses the existing conservative same-game fielding proxy. These denominators approximate usable
+opportunities. The geometry uses 2026 coordinates/bounds only, so no historical common-zone assumption enters.
+
+
+PRINCETON STC 220  |  INVENTORY AND WINNING  |  EXPLORATORY FEASIBILITY
+November 30, 2026  |  Version 1  |  Protected outcomes excluded
+6
+Pitcher gate, practical interpretation and final
+recommendation
+Pitcher feasibility only. Count failed opposing-batter reviews per inventory-supported ordinary tracked called strike
+in all authorized games, including those with quarantined winner labels. This screen uses no winner outcome and
+precedes ability estimation.
+Pitcher-screen quantity
+Training 603
+Exploration 1,339
+Called-strike opportunities
+26,093
+58,503
+Pitchers observed
+719
+791
+Failed opposing-batter reviews
+587
+1,310
+Pitchers with at least 5 failures
+8
+62
+Pitchers with at least 10 failures
+0
+3
+Maximum failures for one pitcher
+6
+11
+The fixed gate requires at least 50 pitchers with 200 opportunities and 10 failed reviews in each independent game
+split. None qualifies; the training maximum is six failures. The main predictive gate also fails. Ability, repeatability,
+pitch-characteristic adjustment and borderline-frequency models are therefore stopped. Sparse counts do not resolve
+whether such pitcher differences exist; no intentional manipulation or benefit is claimed.
+What is useful for baseball
+A live report should distinguish score-based win probability, remaining review stock and exposure to estimated
+correctable calls. This study validates no extra win-probability adjustment for inventory. The mechanism supports
+reporting missed opportunities separately from challenge success; it supplies no optimal conservation rule or claim
+that avoiding a failure would have won a game.
+Main limitations
+Inventory reflects prior calls, perceptions, team policy, opponents and game progression. Team-strength and
+workload controls are imperfect; umpire, personnel and tactical changes remain possible confounders. Only 602
+training outcomes support the coefficients, with sparse exact zero-bank contexts. Endings are internally
+reconstructed. Extra-inning replenishment may reduce the information in regulation stock.
+The game-disjoint split is not a chronological deployment test: training spans the season, while each feature uses
+only information known at its landmark. These games appeared in earlier exploratory projects. A negative result is
+limited to the fixed relative-inventory form and baseline; it does not prove every richer model would fail. No rescue
+model search is run.
+Definite decision
+No-go for an inventory-predicts-winning final paper. Both primary scoring rules worsen, refit uncertainty
+establishes no meaningful gain, exact zero-bank comparisons are sparse and inventory value is already studied. The
+familiar mechanism cannot establish predictive value; the pitcher extension is underpowered. Preserve this feasibility
+result and keep the final project on a previously supported question.
+
+
+PRINCETON STC 220  |  INVENTORY AND WINNING  |  EXPLORATORY FEASIBILITY
+November 30, 2026  |  Version 1  |  Protected outcomes excluded
+7
+Verified bibliography and reproducibility
+[Pipping2026] Jonathan Pipping-Gamon, Zach Sissman, Lila Dodson and Abraham J. Wyner (2026). Challenge or
+Pass? A Dynamic Policy for MLB's Automated Ball-Strike System. arXiv:2610.39452 v 1, October 29; preprint.
+Primary source.
+[Pathak2026] Poshak Pathak (2026). Spending a Scarce Option Under Perceptual Noise: Optimal Challenge Policy
+for Major League Baseball's Automated Ball-Strike System. alphaXiv working paper, October 21; direct 28-page PDF.
+Primary source.
+[Savant] MLB Advanced Media (2026). ABS Metrics Documentation. Baseball Savant, official definitions. Primary
+source.
+[ChallengeUmp] Challenge The Ump (2026). Methodology. Independent public dashboard. Primary source.
+[Arora2026] AyanArora29 (2026). Use It or Lose It - MLB's 2026 ball-strike challenges. Public research repository;
+README inspected, no external game data fetched. Primary source.
+[ABSCharts] The ABS Challenge (2026). Methodology. Independent public analysis. Primary source.
+[Clemens2026] Ben Clemens (2026). An Early, Nerdy Look At The Challenge System. FanGraphs, April 1; original
+public analysis. Primary source.
+[MLBWE] Major League Baseball (n.d.). Win Expectancy (WE). Official glossary. Primary source.
+[MLBschema] MLB Advanced Media (n.d.). Statcast Search CSV Documentation. Baseball Savant. Primary source.
+Reproduce and verify
+Numerical/source verification passed 132/132 checks. Independent BFGS optimization reproduces the seven fixed
+fits, their predictions and the first resampled training fits; independent calculations reproduce log loss, Brier score and
+paired bootstrap intervals. Prefix checks reconstruct inventories, exhaustion timing, score and workload before each
+landmark. Team outcomes/probabilities sum to one, and source/quarantine/geometry/denominator checks pass.
+Prior-file preservation covers 2,508 existing artifacts.
+Run the dated scripts in order: prepare.py, analyze.py, mechanism.py, audit_support.py, verify.py, report.py, then the
+package finalizer after visual inspection. Exact commands and measurement notes are in RUN.txt. The protocol is an
+internal pre-fit design, not external preregistration. The stricter figure-context check is documented and does not alter
+any model or prediction result.
+Saved files include the complete team-landmark dataset, descriptive inventory and joint-score support tables,
+first-exhaustion events, certified/uncertified ending audits, baseline/inventory/timing fits and row-level predictions,
+calibration tables, paired bootstrap draws and coefficient refits, the reference-context figure and underlying data,
+missed-correction rows/context/run stakes, pitcher sample screen, verified references, SQL ledgers, source hashes
+and verification reports. All files stay in this new dated directory or its matching analysis directory.
+The 483 protected games were not queried. The original SQLite size/mtime and prior artifacts remain unchanged. No
+external 2026 game-level research dataset, standings or model performance numbers were imported. Literature was
+read for method comparison only; no full paper or submission was produced.

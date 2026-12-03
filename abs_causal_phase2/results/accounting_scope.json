@@ -1,0 +1,10 @@
+{
+  "narrow_quantity_identified_under_stated_rule": true,
+  "strategic_behavior_identified": false,
+  "no_grant_legal_opportunity_rate_defined": false,
+  "accuracy_difference_defined": false,
+  "net_call_correctness_or_run_effect_identified": false,
+  "novel_causal_design": false,
+  "causal_regression_models_fit": 0,
+  "warning": "Known-zero count accounting does not validate RDiT, difference-in-discontinuities or comparison with nonexhausted teams."
+}

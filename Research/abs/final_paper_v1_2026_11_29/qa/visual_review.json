@@ -1,0 +1,35 @@
+{
+  "all_final_pages_reviewed": true,
+  "paper_pages_reviewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "summary_pages_reviewed": [
+    1
+  ],
+  "figures_legible": true,
+  "no_overlap_or_clipping": true,
+  "summary_one_page": true,
+  "equations_verified": true,
+  "table_titles_and_notes_verified": true,
+  "figure_legends_clear_of_intervals": true,
+  "render_method": "PyMuPDF at 1.25x; Poppler unavailable",
+  "corrected_before_delivery": [
+    "Lazy image-width scaling reset",
+    "Orphan table heading",
+    "Figure legends overlapping intervals",
+    "Two-line conclusion overflow page"
+  ]
+}

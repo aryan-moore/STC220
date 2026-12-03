@@ -1,0 +1,12 @@
+{
+  "status": "Added after observing the planned review-exclusion sign reversal; explanatory diagnostic, not independently prespecified evidence",
+  "reason": "Failed defense reviews select balls outside the ABS zone, failed batter reviews select strikes inside it; anchors are correctly assigned old inventory but can create endogenous differences.",
+  "specifications": [
+    "Remove only reviewed pitches, retaining the immediately following pitches",
+    "Repeat local-half comparison after removing only review anchors",
+    "Use both inventories at the first event of the half-inning, before current-half locations can cause losses",
+    "First pitch of every plate appearance, excluding anchors"
+  ],
+  "selection_based_on_outcomes": true,
+  "protected_outcomes_accessed": false
+}

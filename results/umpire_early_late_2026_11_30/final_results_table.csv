@@ -1,0 +1,7 @@
+population_and_metric,baseline_A,early_history_B,A_minus_B_and_95CI
+All later calls / Log loss,0.139182,0.138900,"0.000282 [0.000112, 0.000451]"
+All later calls / Brier,0.043106,0.043038,"0.000068 [0.000007, 0.000124]"
+Uncertain baseline / Log loss,0.561035,0.560153,"0.000882 [0.000081, 0.001637]"
+Uncertain baseline / Brier,0.189009,0.188708,"0.000301 [-0.000023, 0.000599]"
+Early-location mix / Log loss,0.185868,0.184793,"0.001075 [0.000540, 0.001583]"
+Early-location mix / Brier,0.058059,0.057723,"0.000336 [0.000144, 0.000526]"

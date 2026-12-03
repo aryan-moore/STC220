@@ -1,0 +1,26 @@
+{
+  "inputs": {
+    "results/exploratory_directions/game_split.csv": "7f746f81b561b01f72cc0376e262485612f592390aa0ce7a7d72ef8d82d378a9",
+    "analysis/abs_inventory_discovery_2026_12_01/protocol.json": "49fe5e222f9a8b6c30c07818120d8cf9966fefafbe93eb6ae76445e44feadf79",
+    "analysis/abs_inventory_discovery_2026_12_01/methods.py": "e2264ad94fea9373d5d4e1f5a6dcd3a9fc4d86deb99cf0c7ebab5a27fde69a01",
+    "analysis/abs_inventory_pitch_behavior_2026_12_01/methods.py": "f9dd4c3d8c0211a2014c680689d7f6c667c0f87203f1f7455a04eb334e6313c3",
+    "finalist_validation/scripts/models.py": "69f03390cb28aa50969cbe2067843e2c2a14c30aacdaf4d97d1b7de1b22424c3",
+    "results/abs_inventory_discovery_2026_12_01/authorized_pitches.pkl.gz": "215b38182f473bb89bb4eecc9789cc4b7081d14fe477c2328317d4bec1ea5a05",
+    "results/abs_inventory_discovery_2026_12_01/opportunities.pkl.gz": "ea6c90dc39ebaf7ae4df102b9d057513abcc540333010874fc1cc5f95f5ae8ef",
+    "results/abs_inventory_discovery_2026_12_01/repeat_cohort.pkl.gz": "499ad4154bbdc1e8daac31ff8153156fabef5d933c89457da12ee271611084ed",
+    "results/abs_inventory_discovery_2026_12_01/source_manifest.json": "428538d58c2765abd221cb7b0107db0f33a663515d88353232f2fbfa0d4705cd",
+    "results/abs_inventory_discovery_2026_12_01/verification.json": "6c64dfb9c4c7e1b57b11607dfe075ce94ac00388a22ab961ed9700968ab97e3a",
+    "results/abs_inventory_discovery_2026_12_01/primary_screen.csv": "fc00315b12d743ccb5a87b3f359fbd0456185832c83980aa13b96a914ba33695",
+    "results/abs_inventory_discovery_2026_12_01/challenge_models.csv": "3ec67aa51695d49502cb2d1598a1a30e73e1688790fc51a4301963c360a5d825",
+    "results/abs_inventory_discovery_2026_12_01/challenge_robustness.csv": "842b7029f88faf5c149a346e455176bb3fb795bf1a80569b11616428988af011",
+    "results/abs_inventory_discovery_2026_12_01/accuracy_robustness.csv": "1b677fa32785066140de1f85c201d3a3ef3786a30bd1451c8b964d230b9c0ac0",
+    "results/abs_inventory_discovery_2026_12_01/repeat_challenge_rates.csv": "6f1a911ae63cdc6a50f5c9586c8c04ba031516fa85cadf54936dc5e328b1d630",
+    "results/abs_inventory_discovery_2026_12_01/raw_challenge_rates.csv": "ea536b9af632a439be01bf9c6a9d4ad999c7604721a9755d822219a369c7019d",
+    "results/abs_inventory_discovery_2026_12_01/logistic_robustness.csv": "76df8debe6e24d407bfd5efdae6eb81409db04b0d1f3f71e674eb597703c3ee6",
+    "results/abs_inventory_discovery_2026_12_01/screen_manifest.json": "2d3b92b74f39509f76d2519ddb0e9032cbe42e3339766caed19112c9b60ecb94"
+  },
+  "protocol_sha256": "4a8d394d8f262a5a881bb49d9c449fb1e0155bd4e85484cd0065fdd701336f6b",
+  "prior_files": 3063,
+  "protected_games": 483,
+  "protected_outcomes_accessed": false
+}

@@ -1,0 +1,14 @@
+{
+  "inputs": {
+    "finalist_validation/logs/authorized_opportunities.pkl.gz": "66a66012bd6aaf79197b6b0727ad64f39faa74991c4519bd528a2d573e565161",
+    "finalist_validation/logs/project29_analysis_rows.pkl.gz": "c50ce81ae9df8c69a729a334bff02bec4e4d143a5016a1b11b60a9e95d94cab5",
+    "finalist_validation/results/project29_models.csv": "757a785ed81bf7995a80c62822092d6ab8e471f48c0a9c99a8d4c6866a17b302",
+    "results/abs_inventory_discovery_2026_12_01/authorized_pitches.pkl.gz": "215b38182f473bb89bb4eecc9789cc4b7081d14fe477c2328317d4bec1ea5a05",
+    "results/exploratory_directions/game_split.csv": "7f746f81b561b01f72cc0376e262485612f592390aa0ce7a7d72ef8d82d378a9",
+    "finalist_validation/scripts/models.py": "69f03390cb28aa50969cbe2067843e2c2a14c30aacdaf4d97d1b7de1b22424c3"
+  },
+  "protocol_sha256": "54a31d6e3b978508100ffba0cc6d68b894ed9c7b441890942d989484b155e665",
+  "prior_files": 2952,
+  "protected_games": 483,
+  "protected_outcomes_accessed": false
+}

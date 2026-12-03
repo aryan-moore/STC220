@@ -1,0 +1,13 @@
+{
+  "protocol_sha256": "3a391d21ef7ab140bc1fc4d766544da514febf5873b4e117e465934ea0873646",
+  "inputs": {
+    "abs_research_100_ideas/logs/opportunities.pkl.gz": "77eaf00a22326d5367098acee1b2eca6a0245dadbf26ba5fa6ef222f9217222f",
+    "results/abs_inventory_discovery_2026_12_01/authorized_pitches.pkl.gz": "215b38182f473bb89bb4eecc9789cc4b7081d14fe477c2328317d4bec1ea5a05",
+    "results/abs_research_candidates/mlb_opportunities.pkl.gz": "cd75fcd0aec5eaee659410c09a0db45428ced6a263cecb51066070cceb573cf4",
+    "results/exploratory_directions/game_split.csv": "7f746f81b561b01f72cc0376e262485612f592390aa0ce7a7d72ef8d82d378a9",
+    "analysis/trajectory_features.py": "bd22e31485f68386bb6e441337432b7405b424958273d5992c646f2aa8b656d8"
+  },
+  "prior_files": 2885,
+  "protected_games": 483,
+  "protected_outcomes_accessed": false
+}

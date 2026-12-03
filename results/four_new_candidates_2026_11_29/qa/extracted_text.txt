@@ -1,0 +1,307 @@
+PRINCETON STC 220  |  FOUR-CANDIDATE FEASIBILITY  |  EXPLORATORY
+Version 1  |  Protocol dated November 29, 2026  |  Protected games excluded
+1
+Decision: proceed with the hard-contact candidate
+Recommendation. Choose Candidate 4 for a narrow, descriptive paper: does recorded hard contact predict the next
+batter's first-pitch fastball use, after accounting for the resulting situation? The useful result is a precisely estimated
+average near zero. The supported sample excludes home runs and requires the pitcher to continue. It does not
+demonstrate a profitable scouting edge or that pitchers never adjust.
+Rank / candidate
+Analyzed n
+(exposed / control)
+Adjusted pp
+95% interval
+Decision
+1. C4: hard contact
+80,169
+32,417 / 47,752
++0.07
+[-0.65, +0.79]
+Proceed: focused
+null-result paper
+2. C1: ABS review
+50,289
+3,651 / 46,638
+-0.26
+[-1.95, +1.43]
+Backup; weaker
+comparison
+3. C3: home venue
+3,261
+1,602 / 1,659
++1.23
+[-1.51, +3.97]
+Too uncertain
+for this deadline
+4. C2: familiarity
+774
+447 / 327
+-5.08
+[-34.31, +24.15]
+Insufficient
+within-player overlap
+Exposed means hard contact, reviewed pitch, home batting, or established pair, respectively. C1-C3 use only 2026
+exploration games. C4 uses 2025 chronological evaluation. Outcomes differ across candidates, so the effects are not
+directly interchangeable.
+Figure 1. Adjusted rate differences from the fixed models. Thick blue bars: pointwise 95% intervals; thin gray bars:
+98.75% intervals allowing for four headline comparisons. Shading marks the pre-fit planning ranges of +/-3, 5, 3 and 2
+pp. Panels use different horizontal scales. All intervals account for game and focal-player clustering. These are
+exploratory associations.
+
+
+PRINCETON STC 220  |  FOUR-CANDIDATE FEASIBILITY  |  EXPLORATORY
+Version 1  |  Protocol dated November 29, 2026  |  Protected games excluded
+2
+Data audit and comparable observations
+All analyses use the existing read-only Data/MLB.sqlite. Every 2026 pitch, challenge and game query names the
+frozen 1,942-game whitelist explicitly: 603 training and 1,339 exploration games. The 483 protected game IDs are
+read only as exclusion metadata; their pitch and challenge outcomes are never queried. Historical queries request
+only 2024 or 2025 regular-season records and defensively exclude those IDs.
+Source
+Pitch-event rows
+Games
+Use
+2024 regular season
+711,898
+2,429
+C2 prior exposure; C4 development
+2025 regular season
+712,528
+2,430
+C2 prior exposure; C4 evaluation
+2026 authorized
+573,061
+1,942
+C1-C3; 8,414 official reviews
+Actual schema and missingness are saved, not inferred from documentation. Keys, pitcher, batter, catcher
+(fielder_2), count, inning/half, outs, teams and score are complete in all queried years. In 2026, pitch type and each
+location/zone field are missing on 2,015 rows; speed is missing on 2,084. Historical pitch-type gaps are 2,674 (2024)
+and 2,620 (2025). Nonmissing historical launch_speed occurs on 237,594 and 235,712 rows; these counts include
+foul-contact records, so they are not the study denominators. C4 requires a terminal in-play contact with recorded exit
+velocity and a known next pitch family. Statcast can include estimated exit velocities for some untracked balls
+[MLBschema].
+Geometry and original calls
+Public coordinates and zone bounds change meaning in 2026: locations move from the front to the middle of the
+plate, and operator-set vertical bounds become ABS-defined bounds [MLBschema]. C1-C3 therefore use only 2026
+geometry. C2's historical input is a shared-pitch count, and C4 uses pitch type and exit velocity; neither compares
+historical zone coordinates with 2026. No common-zone assumption is needed.
+For reviewed pitches, the official original call replaces the final Statcast description. Inventory is reconstructed before
+each pitch from both teams' unsuccessful reviews, shared across offense and defense; regulation innings avoid
+extra-inning replenishment. All game review/overturn totals reconcile. Estimated errors use the 17-inch rectangle and
+a 1.45-inch ball radius with rounded corners. C2 requires an original ball more than 0.5 inches inside; C3 an original
+strike more than 0.5 inches outside. These are estimated opportunities, not official rulings on unreviewed pitches.
+Positive inventory and ordinary pitching are eligibility proxies; no outage flag or private recognition is observed.
+Candidate
+Eligible before support
+Final supported sample
+Retention
+C1: exploration
+57,149 anchors
+50,289; 466 pitchers
+88.0%
+C2: exploration
+3,053 zero / 300+ errors
+774; 82 pitchers, 82 catchers
+25.4%
+C3: exploration
+4,401 estimated errors
+3,261; 305 batters
+74.1%
+C4: 2024
+91,149 next-batter transitions
+80,659; 623 pitchers
+88.5%
+C4: 2025
+91,562 next-batter transitions
+80,169; 609 pitchers
+87.6%
+Support is checked using exposure and context before fitting, never the model outcome. Sparse cells and players
+lacking both comparison groups are removed by the fixed rules on pages 3-4. The full funnel and cell audit are
+provided. One official catcher review has a catcher-ID disagreement with Statcast; it lies outside the candidate
+populations and affects none of the reported fits.
+
+
+PRINCETON STC 220  |  FOUR-CANDIDATE FEASIBILITY  |  EXPLORATORY
+Version 1  |  Protocol dated November 29, 2026  |  Protected games excluded
+3
+Candidates 1 and 2: post-review strategy and
+familiarity
+C1. Does a review predict the immediately following pitch?
+One outcome/comparison. Next pitch is a fastball (FF, SI, FC, FA or FT), reviewed versus unreviewed preceding
+call. Require the same pitcher, batter and plate appearance, a tracked ordinary call within 3 inches of the 2026 ABS
+boundary, regulation play, and a next count that exactly reconciles with the final ruling. Terminal counts and
+intervening count-changing automatic events are excluded.
+Overlap/model. Resulting-count x anchor-family x final-call cells need at least 5 reviews, 20 controls and 3 games in
+each group; pitchers need 3 reviews and 20 controls. The linear probability model includes pitcher fixed effects, exact
+resulting count, final call, preceding family and speed, normalized horizontal/vertical coordinates and their squares,
+signed boundary distance, and next bases, outs, exact inning, score category, batter hand and month.
+Actual result. -0.26 pp (95% CI [-1.95, +1.43]). The 50,289 anchors cover all 1,339 exploration games and 466
+pitchers. Reviews: 2,026 fastballs / 3,651 next pitches (55.49%); controls: 25,971 / 46,638 (55.69%). The
+four-comparison interval is [-2.41, +1.90] pp and also lies inside the +/-3 pp planning range.
+Closest research/contribution. Yi, Shah and Morris (2025) already investigate missed calls and later pitch location;
+their indexed CMU report considers up to five following pitches. Lee et al. (2026) study umpire response to overturns.
+Our extension would be the immediate fastball mix after an official review, conditional on the resulting count. It would
+not discover that missed calls can affect strategy [Yi2025; Lee2026].
+Use and weakness. A potential scouting use is checking a generic post-review fastball tendency. The small estimate
+offers no demonstrated edge. Reviews are selected by geometry, count and player decisions; overturns also change
+counts. Conditioning on the final count and requiring the PA to continue define a selected comparison, not a causal
+direct review effect. Pitcher/catcher/bench intentions and review duration are not observed. Pooling challenger roles
+and successful/failed reviews limits scope. Rank 2: a viable null-result backup, but a more fragile comparison than
+C4.
+C2. Does recorded prior battery familiarity predict catcher challenges?
+One outcome/comparison. Actual catcher-initiated review of an estimated incorrect called ball, established pairs (at
+least 300 shared delivered MLB pitches in 2024-2025) versus zero observed shared pitches. The 1-299 group is
+excluded. This prior window is complete without reading protected 2026 games; zero is not proof of no minor-league,
+bullpen or earlier experience.
+Overlap/model. Boundary x depth-bin (0.5-1, 1-2, 2-3, >3 inches) x two-strike cells need 5 errors and 3 games per
+group; each pitcher needs 2 errors in each group. The model includes pitcher and catcher fixed effects, depth and
+hinges at 1 and 3 inches, boundary, exact count, fielding inventory, family/speed, batter hand, three-inning phase,
+bases, outs, score category and month.
+Actual result. -5.08 pp (95% CI [-34.31, +24.15]). Only 774 errors in 491 games survive: 135 catcher reviews / 447
+established-pair errors (30.20%) versus 139 / 327 zero-history errors (42.51%). Only 4.6% of unadjusted familiarity
+variation remains after the fixed effects and controls. The wide interval is an overlap/identification problem, not
+evidence that familiarity hurts.
+Contribution and decision. Sullivan (2014) found little aggregate framing deterioration after pitcher team changes;
+ABS error-challenge behavior would be a distinct, modest extension [Sullivan2014]. Familiarity may help staff
+communication, but actual initiation mixes recognition, strategy and pitcher-catcher coordination. Assignment to
+batteries is selective. Rank 4: reject for this deadline; do not relax controls to obtain a result.
+
+
+PRINCETON STC 220  |  FOUR-CANDIDATE FEASIBILITY  |  EXPLORATORY
+Version 1  |  Protocol dated November 29, 2026  |  Protected games excluded
+4
+Candidates 3 and 4: venue and hard-contact response
+C3. Do hitters challenge estimated mistakes more often at home?
+One outcome/comparison. Batter-initiated review among original called strikes more than 0.5 inches outside the
+reconstructed ABS region, with positive batting inventory: home versus away for the same hitter. Support cells are
+boundary x distance-bin x two-strike x inventory, requiring 10 errors and 3 games per venue; batters need 2 errors
+per venue.
+One model. A linear probability model with batter fixed effects, distance and hinges at 1 and 3 inches, boundary,
+exact count, inventory, pitch family/speed, pitcher hand, three-inning phase, bases, outs, score category and month.
+Actual result. +1.23 pp (95% CI [-1.51, +3.97]). There are 3,261 errors in 1,186 games and 305 batters. Home: 341
+challenges / 1,602 errors (21.29%); away: 326 / 1,659 (19.65%). The four-comparison interval is [-2.27, +4.73] pp. A
+positive difference is plausible, but a 3 pp home advantage is not ruled out; neither is no difference.
+Closest research/contribution. Hsu (2024) studies home favoritism in umpire calls, a different outcome. Merry
+(2026) already includes half-inning in contextual challenge prediction. A clearly reported within-hitter home contrast
+would be a focused extension, not the first use of home context in ABS analysis [Hsu2024; Merry2026].
+Use and weakness. This could inform venue-aware reporting of hitter challenge activity if a stable association were
+established. Here it is inconclusive. Home batting is always the bottom half, so venue and batting order cannot be
+separated. Park/tracking conditions, travel, opponent catchers/umpires, team policies and selection into an
+incorrect-call denominator remain possible explanations. It cannot identify a crowd or discrimination mechanism.
+Rank 3: reject as the one-week final project.
+C4. After hard contact, does the next batter get a different first pitch?
+One outcome/comparison. A 0-0 first-pitch fastball after the preceding batter's terminal recorded contact of at least
+95 mph versus below 95 mph. The cutoff follows MLB's definition [MLBhard]. Require the immediately next PA
+number, the same pitcher and half-inning, known contact event/type and pitch families, and a first delivered record at
+0-0. Inning breaks and pitcher changes are excluded.
+Overlap/model. Freeze previous-event x next-batter-hand x next-outs x next-base-occupancy cells using 2024: at
+least 20 observations and 5 games per contact group. Each analyzed pitcher must have 10 hard and 10 softer
+transitions in that year. There are 100 retained cells, all with both groups in each year. No home runs or sacrifice
+bunts survive these fixed rules. The same model includes pitcher fixed effects, previous event, batted-ball type and
+pitch family, next batter hand, bases, outs, phase, score category, month and cumulative pitcher-game pitch number.
+C4 never uses 2026 outcomes.
+Actual result. 2024 development: -0.40 pp (95% CI [-1.12, +0.31]), n = 80,659. 2025 chronological evaluation: +0.07
+pp (95% CI [-0.65, +0.79]), n = 80,169 across 2,430 games and 609 pitchers. Hard-contact transitions produce
+19,039 fastballs / 32,417 first pitches (58.73%); softer contact produces 28,311 / 47,752 (59.29%). The adjusted
+four-comparison interval, [-0.85, +0.99] pp, is entirely inside +/-2 pp.
+Contribution and decision. Steinhardt and Borowiak (2025) study within-PA sequencing and learning; Jae Sik Lee
+(2022) studies pitch prediction. Our precise next-batter hard-contact contrast is narrower and was not located in those
+sources [Steinhardt2025; JLee2022]. Rank 1: proceed with a focused null-result paper. The data do not support a
+league-average fastball-reset shortcut in this selected sample. This is not a test of pitch location, velocity, individual
+responses, emotions or every strategic adjustment.
+
+
+PRINCETON STC 220  |  FOUR-CANDIDATE FEASIBILITY  |  EXPLORATORY
+Version 1  |  Protocol dated November 29, 2026  |  Protected games excluded
+5
+Inference, practical value and final recommendation
+What the intervals mean
+Each candidate has one fixed binary outcome, comparison and adjusted linear probability model. The internal
+protocol was written before outcome aggregates or fits; it is not an externally registered analysis plan. Both exposure
+and outcome are residualized against the specified context and player effects. C2 absorbs pitcher and catcher effects
+jointly; all other models absorb one focal player. Sparse cells are checked before fitting. Training games supply speed
+medians and categorical levels for C1-C3; the adjusted associations are estimated only in exploration games. C4
+uses 2024 levels/support and the identical specification in 2025, refitting coefficients within each year. It is a
+chronological association comparison, not an out-of-sample forecast.
+For the exposure coefficient, clustered score contributions are aggregated by game, focal player, and their
+intersection. We compute the usual two-way game + player - intersection variance and report the largest of that,
+game-only and player-only, with finite-cluster and residual-degree corrections. The focal player is the pitcher for
+C1/C4, catcher for C2, batter for C3. Pointwise intervals use a t critical value with min(game clusters, player
+clusters)-1 degrees of freedom. Four-headline Bonferroni intervals use 98.75% coverage per comparison. These
+approximate intervals address within-game and repeated-player dependence; they do not remove confounding,
+measurement error, dependence between all teammates, or the wider history of exploratory project selection.
+Linear probability coefficients are easy to read in percentage points. Some fitted values fall outside [0,1]: C1
+753/50,289, C2 89/774, C3 585/3,261, C4 387/80,659 (2024) and 256/80,169 (2025). We therefore do not interpret
+them as calibrated individual probabilities or publish player rankings. No alternative link, endpoint, cutoff or subgroup
+search was run. A single implementation error in C1 (phase instead of exact inning) was corrected to match the
+protocol; its audit trail is saved.
+Why C4 wins the four-way comparison
+Originality: moderate and specific, extending prior sequencing work to immediately following batters after a standard
+hard-contact threshold. The focused public search does not certify a first-ever result. Simplicity: strongest; a single
+pitch-type indicator and an ordinary baseball threshold, with no ABS geometry reconstruction in the estimate.
+Statistical support: strongest; over 80,000 comparable transitions per year and a narrow 2025 interval. Baseball
+usefulness: a useful limit on an intuitive scouting shortcut, rather than evidence for a new intervention. C1 has an
+interesting ABS feedback question but more selection problems; C3 has lower originality and insufficient precision;
+C2 lacks credible overlap.
+Main weakness of C4. Common-support rules exclude all home runs: the eligible 2025 transitions include 5,221
+hard-contact homers but only 85 softer homers spread across contexts. Thus, the paper concerns supported
+non-home-run contact, not a pitcher's response after homers. It also conditions on the pitcher continuing, previous
+contact outcome and the next base/out/score situation. Hard contact is not randomized. The result cannot identify its
+total causal effect or separate pitcher from catcher/bench choices. Next-batter quality and intent are not fully
+observed; recorded exit velocity may include tracking estimates; a zero average can conceal opposing individual
+changes.
+Definite recommendation: proceed to a concise paper on C4. A suitable title is After Non-Home-Run Contact,
+Does Contact Quality Predict the Next Batter's First Pitch? Lead with the near-zero adjusted average and the
+exclusion of the pre-fit +/-2 pp planning range under this model. Those planning values are editorial yardsticks, not
+validated economic thresholds. The 2024-2025 pattern supports feasibility but remains exploratory. Do not claim a
+causal absence of adjustment or guaranteed hitter gains.
+One-week scope. Use these frozen definitions, the chronological comparison, one effect figure and a denominator
+table. Spend the remaining effort on writing, figure explanation, data-quality discussion and instructor feedback. Do
+not rescue C2, add alternate pitch/location outcomes, scan subgroups or use the protected games. No further
+hypothesis search is needed for this recommendation.
+
+
+PRINCETON STC 220  |  FOUR-CANDIDATE FEASIBILITY  |  EXPLORATORY
+Version 1  |  Protocol dated November 29, 2026  |  Protected games excluded
+6
+Verified sources and reproducibility
+Sources were checked against primary pages or primary publisher metadata during this feasibility review. Original
+public analyses and course reports are distinguished from journal articles and preprints. No full-text access is claimed
+where retrieval was restricted or failed.
+[Yi2025] Brandon Yi, Jai Shah, and Greg Morris (2025). The Effect of Missed Calls on Pitching Strategies. Carnegie
+Mellon 36-460/660 course report, Spring 2025. Source. Access note: CMU showcase verifies authors/title; publisher
+search-index excerpts verify initial call and subsequent five-pitch location analysis. Direct PDF retrieval returned 404.
+Course report, not peer-reviewed journal evidence.
+[Lee2026] Kichang Lee, Gyeongmin Han, Sungmin Lee, and JeongGil Ko (2026). When the Strike Zone Becomes
+Algorithmic: Umpire Judgment and Player Challenge Decisions under AI Review. arXiv:2609.25525v1, September
+22; preprint. Source.
+[Sullivan2014] Jeff Sullivan (2014). Familiarity and Framing, Investigated. FanGraphs, March 3; original public
+analysis. Source.
+[Merry2026] Christopher Merry (2026). The Challenge Threshold: What Makes a Hitter Ask ABS?; accompanying
+methodology. Pascal Institute, September; original public analysis. Source.
+[Hsu2024] Mike Hsu (2024). Umpire Home Bias in Major League Baseball. Journal of Sports Economics 25(4),
+423-442; DOI 10.1177/15270025231222631. Source. Access note: Publisher abstract and bibliographic metadata
+verified; full text restricted. Studies umpire calls in 2010-2019, not ABS challenge choices.
+[Steinhardt2025] Charles Steinhardt and Zach Borowiak (2025). Hitter and Catcher Adaptation in Major League
+Baseball. Baseball Research Journal, Fall 2025; SABR web edition. Source.
+[JLee2022] Jae Sik Lee (2022). Prediction of pitch type and location in baseball using ensemble model of deep
+neural networks. Journal of Sports Analytics; DOI 10.3233/JSA-200559. Source.
+[MLBhard] Major League Baseball (n.d.). Hard-hit Rate. Statcast glossary. Source.
+[MLBschema] Major League Baseball (n.d.). Statcast Search CSV Documentation. Baseball Savant. Source.
+Files, verification and repeatability
+The numerical audit passed 77/77 checks. A separate full sparse-design least-squares calculation reproduces every
+absorbed-model coefficient and clustered standard error to better than 0.00001 pp. Checks cover keys, authorized
+games, original calls, official totals, final-count consistency, chronology, recorded contact threshold, inventory, saved
+numerators/denominators, source-file preservation and geometry agreement on reviewed estimated errors. All 287
+reviewed estimated errors in C2 are official overturns (274 catcher-initiated, 13 pitcher-initiated); all 667 in C3 are
+official overturns. That agreement does not validate unreviewed pitches with official rulings.
+The result directory contains this memo, its editable HTML, the scientific figure in PNG/SVG/PDF, the ranked CSV
+table, raw rates, full sample funnel, support cells, field/schema audit, row keys with binary exposures/outcomes,
+model metadata, numerical cross-checks, verification checks, bibliography, source manifest and explicit SQL query
+ledger. The three extraction caches are restricted to authorized 2026 or pre-2026 records. Analysis scripts and the
+frozen protocol are in the matching analysis directory.
+Run prepare.py, then analyze.py, verify.py, and report.py with the existing analysis/.venv Python. Use
+PYTHONDONTWRITEBYTECODE=1 to preserve older bytecode artifacts; restrict BLAS threads to one. The source
+SQLite is opened in read-only/query-only mode. The current database size and mtime, frozen split hash and
+authorized cache hash are recorded. The preservation comparison reports no earlier research artifact changed. An
+extraction rerun refreshes its own preservation baseline; retain the saved baseline for the original run.

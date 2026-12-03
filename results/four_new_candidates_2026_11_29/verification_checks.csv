@@ -1,0 +1,78 @@
+check,passed,detail
+1942 authorized games,True,
+603 training games,True,
+1339 exploration games,True,
+no protected outcomes queried,True,
+pitch keys unique,True,
+all official original calls recovered,True,
+official review count reconciles,True,
+C1 key uniqueness,True,
+C1 n,True,
+C1 saved exposures,True,
+C1 saved outcomes,True,
+C1 exploration only,True,
+C1 authorized outcomes,True,
+C1 regulation,True,
+C1 final count consistency,True,
+C1 independent full-design coefficient,True,"absolute difference 3.7e-10 pp, lsmr stop 2, iterations 36"
+C1 independent clustered standard error,True,absolute difference 1.25e-12 pp
+C1 raw denominators,True,
+C2 no ambiguous catcher IDs in analysis,True,
+C2 key uniqueness,True,
+C2 n,True,
+C2 saved exposures,True,
+C2 saved outcomes,True,
+C2 exploration only,True,
+C2 authorized outcomes,True,
+C2 regulation,True,
+C2 familiarity predates 2026,True,
+C2 beyond geometry margin,True,
+C2 positive inventory,True,
+C2 independent full-design coefficient,True,"absolute difference 3.76e-10 pp, lsmr stop 2, iterations 151"
+C2 independent clustered standard error,True,absolute difference 1.53e-09 pp
+C2 raw denominators,True,
+C2 geometry agreement with official reviews (descriptive audit),True,"287 estimated-error reviews, 0 official confirmations; not silently recoded"
+C3 key uniqueness,True,
+C3 n,True,
+C3 saved exposures,True,
+C3 saved outcomes,True,
+C3 exploration only,True,
+C3 authorized outcomes,True,
+C3 regulation,True,
+C3 beyond geometry margin,True,
+C3 positive inventory,True,
+C3 independent full-design coefficient,True,"absolute difference 7.21e-10 pp, lsmr stop 2, iterations 35"
+C3 independent clustered standard error,True,absolute difference 8.63e-12 pp
+C3 raw denominators,True,
+C3 geometry agreement with official reviews (descriptive audit),True,"667 estimated-error reviews, 0 official confirmations; not silently recoded"
+C4_2024 key uniqueness,True,
+C4_2024 n,True,
+C4_2024 saved exposures,True,
+C4_2024 saved outcomes,True,
+C4_2024 chronological source,True,
+C4_2024 0-0 next batter,True,
+C4_2024 same pitcher,True,
+C4_2024 no half-inning breaks,True,
+C4_2024 measured contact threshold,True,
+C4_2024 final cells contain both exposure groups,True,100 cells; smallest soft/hard groups 21/19
+C4_2024 home-run exclusion disclosed,True,
+C4_2024 independent full-design coefficient,True,"absolute difference 1.09e-11 pp, lsmr stop 2, iterations 29"
+C4_2024 independent clustered standard error,True,absolute difference 1.4e-13 pp
+C4_2024 raw denominators,True,
+C4_2025 key uniqueness,True,
+C4_2025 n,True,
+C4_2025 saved exposures,True,
+C4_2025 saved outcomes,True,
+C4_2025 chronological source,True,
+C4_2025 0-0 next batter,True,
+C4_2025 same pitcher,True,
+C4_2025 no half-inning breaks,True,
+C4_2025 measured contact threshold,True,
+C4_2025 final cells contain both exposure groups,True,100 cells; smallest soft/hard groups 13/11
+C4_2025 home-run exclusion disclosed,True,
+C4_2025 independent full-design coefficient,True,"absolute difference 9.35e-11 pp, lsmr stop 2, iterations 29"
+C4_2025 independent clustered standard error,True,absolute difference 1.05e-12 pp
+C4_2025 raw denominators,True,
+earlier artifacts preserved,True,
+database unchanged,True,
+protocol unchanged since model execution,True,

@@ -1,0 +1,10 @@
+{
+  "pages": 5,
+  "visual_review_all_pages": true,
+  "rendering": "PyMuPDF; Poppler unavailable",
+  "one_figure_one_table": true,
+  "numerical_summary_checked": true,
+  "references_clickable": 7,
+  "text_inside_page": true,
+  "no_clipping_or_overlap_observed": true
+}

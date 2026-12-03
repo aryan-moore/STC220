@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://statsapi.mlb.com/api/v1.1/game/825000/feed/live",
+    "file": "permitted_outlier_825000.json",
+    "bytes": 813556,
+    "sha256": "2587a9abf2189dec7eb848fbdb071e1e83a3c49d54340ab3ef42d59631dac8a1"
+  },
+  {
+    "url": "https://builds.mlbstatic.com/baseballsavant.mlb.com/v1/sections/leaderboard/builds/e721c3b2765ceb729538cef98eb2d6b1c5a510d8/scripts/build/abs.js",
+    "file": "official_abs_static.js",
+    "bytes": 105138,
+    "sha256": "13aadcdf7f3da19ea03f2f06fbc7229361c7f371732572b6b477c9f05c24520f"
+  }
+]

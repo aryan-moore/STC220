@@ -1,0 +1,6 @@
+subset,takes,events,pitchers,games,relative_logloss_gain_pct,note
+seen_pitcher_catcher,84499,523,353,1226,0.00706796729998669,"Frozen all-take probabilities, no subgroup refitting"
+new_pitcher_catcher,81310,547,458,1277,-0.006505056805213427,"Frozen all-take probabilities, no subgroup refitting"
+positive_batting_inventory,154616,1070,515,1339,-0.00024917004200104663,"Frozen all-take probabilities, no subgroup refitting"
+zero_batting_inventory,11193,0,369,494,0.04125750888434997,"Frozen all-take probabilities, no subgroup refitting"
+initial_called_strikes,51507,1070,520,1339,-0.0007252390992487407,Initial-called-strike subset uses frozen all-take probabilities and is not a calibrated conditional prediction model

@@ -1,0 +1,46 @@
+{
+  "sql": "SELECT des FROM pitches WHERE year=2026 AND game_type='R' AND game_pk=? AND at_bat_number=? AND pitch_number=?",
+  "params": [
+    [
+      822773,
+      84,
+      2
+    ],
+    [
+      823265,
+      65,
+      3
+    ],
+    [
+      823836,
+      80,
+      5
+    ],
+    [
+      824450,
+      84,
+      7
+    ],
+    [
+      824463,
+      77,
+      2
+    ],
+    [
+      824844,
+      65,
+      2
+    ],
+    [
+      824888,
+      70,
+      3
+    ],
+    [
+      825031,
+      78,
+      2
+    ]
+  ],
+  "rows": 8
+}

@@ -1,0 +1,9 @@
+{
+  "hashes": {
+    "results/abs_inventory_discovery_2026_12_01/challenge_models.csv": "3ec67aa51695d49502cb2d1598a1a30e73e1688790fc51a4301963c360a5d825",
+    "results/abs_inventory_discovery_2026_12_01/challenge_robustness.csv": "842b7029f88faf5c149a346e455176bb3fb795bf1a80569b11616428988af011",
+    "results/abs_inventory_discovery_2026_12_01/accuracy_robustness.csv": "1b677fa32785066140de1f85c201d3a3ef3786a30bd1451c8b964d230b9c0ac0"
+  },
+  "timing": "Recorded at report assembly; earlier metadata preservation snapshot also covers these unchanged files",
+  "new_models": false
+}

@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="309.6pt" viewBox="0 0 864 309.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-03T01:11:20.611251</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 309.6 
+L 864 309.6 
+L 864 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 172.8 232.2 
+L 838.08 232.2 
+L 838.08 52.632 
+L 172.8 52.632 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="339.12" y="244.818125" transform="rotate(-0 339.12 244.818125)">Before</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="505.44" y="244.817187" transform="rotate(-0 505.44 244.817187)">June 25, 2024</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="671.76" y="244.818125" transform="rotate(-0 671.76 244.818125)">After</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end" x="169.3" y="187.785972" transform="rotate(-0 169.3 187.785972)">Pacific Coast League</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end" x="169.3" y="106.164153" transform="rotate(-0 169.3 106.164153)">International League</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_6">
+    <path d="M 172.8 101.605091 
+L 498.7872 101.605091 
+" clip-path="url(#p5fbef71fe3)" style="fill: none; stroke: #dc680b; stroke-width: 18"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 512.0928 101.605091 
+L 838.08 101.605091 
+" clip-path="url(#p5fbef71fe3)" style="fill: none; stroke: #dc680b; stroke-width: 18"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 172.8 183.226909 
+L 498.7872 183.226909 
+" clip-path="url(#p5fbef71fe3)" style="fill: none; stroke: #216681; stroke-width: 18"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 512.0928 183.226909 
+L 838.08 183.226909 
+" clip-path="url(#p5fbef71fe3)" style="fill: none; stroke: #216681; stroke-width: 18"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 505.44 232.2 
+L 505.44 52.632 
+" clip-path="url(#p5fbef71fe3)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #696969; stroke-width: 1.5"/>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="339.12" y="105.242357" transform="rotate(-0 339.12 105.242357)">3 challenges</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="671.76" y="105.242357" transform="rotate(-0 671.76 105.242357)">2 challenges</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="339.12" y="186.864175" transform="rotate(-0 339.12 186.864175)">3 challenges</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="671.76" y="186.864175" transform="rotate(-0 671.76 186.864175)">3 challenges</text>
+   </g>
+  </g>
+  <g id="text_10">
+   <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle" x="432" y="21.4455" transform="rotate(-0 432 21.4455)">A league-level allowance change, alongside a shared system change</text>
+  </g>
+  <g id="text_11">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #444444" transform="translate(17.28 291.090551)">Before: challenge system scheduled Friday–Sunday; other weekdays full ABS. After: challenge system scheduled every day.</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #444444" transform="translate(17.28 301.893012)">Pilot compares Fridays throughout. Both leagues also began the second half on June 25. Assignment units: one treated league, one control league.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p5fbef71fe3">
+   <rect x="172.8" y="52.632" width="665.28" height="179.568"/>
+  </clipPath>
+ </defs>
+</svg>

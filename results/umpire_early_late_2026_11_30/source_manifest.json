@@ -1,0 +1,19 @@
+{
+  "database": "/Users/aryanmoore/Documents/Classes/STC220/Data/MLB.sqlite",
+  "size": 4124635136,
+  "mtime_ns": 1793888904332896548,
+  "cache": "/Users/aryanmoore/Documents/Classes/STC220/results/four_new_candidates_2026_11_29/authorized_2026.pkl.gz",
+  "cache_sha256": "8530e56aa77bb99679d347bd73b977b367e7e5c03fc123d2f3591b300b04fb8b",
+  "split_sha256": "7f746f81b561b01f72cc0376e262485612f592390aa0ce7a7d72ef8d82d378a9",
+  "protected_outcomes_accessed": false,
+  "authorized_games": 1942,
+  "protected_games_excluded": 483,
+  "raw_pitches": 573061,
+  "official_reviews": 8414,
+  "valid_called_pitches": 294063,
+  "geometry_missing_raw": 2015,
+  "forecast_models_fitted": 6,
+  "reason": "Required historical umpire-identity control and same-person linkage unavailable",
+  "audit_stage_forecast_models_fitted": 0,
+  "forecast_scope": "Game-level diagnostic; historical umpire-identity control unavailable"
+}

@@ -1,0 +1,9 @@
+{
+  "authorized_games": 1942,
+  "reserved_games": 483,
+  "reserved_outcomes_accessed": false,
+  "models": 20,
+  "scalar_contrasts": 18,
+  "preserved_files": 2831,
+  "plan_sha256": "0db3ce5ec099f08d8c94c13971a8566ca312f36273ac9170d1dd758d3eb1c986"
+}

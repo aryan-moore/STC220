@@ -1,0 +1,50 @@
+ABS inventory and pitch behavior - December 1, 2026
+
+Report: reports/pdf/abs_inventory_pitch_behavior_2026_12_01.pdf
+Code: analysis/abs_inventory_pitch_behavior_2026_12_01/
+Tables and figures: this folder
+
+Run from the repository root with the existing analysis/.venv interpreter.
+Set OPENBLAS_NUM_THREADS=1 and OMP_NUM_THREADS=1 for reproducible resource use.
+Commands, in order:
+
+analysis/.venv/bin/python analysis/abs_inventory_pitch_behavior_2026_12_01/prepare.py
+analysis/.venv/bin/python -m unittest discover -s analysis/abs_inventory_pitch_behavior_2026_12_01 -p 'test_*.py'
+analysis/.venv/bin/python analysis/abs_inventory_pitch_behavior_2026_12_01/analyze.py
+analysis/.venv/bin/python analysis/abs_inventory_pitch_behavior_2026_12_01/prediction.py
+analysis/.venv/bin/python analysis/abs_inventory_pitch_behavior_2026_12_01/diagnostics.py
+analysis/.venv/bin/python analysis/abs_inventory_pitch_behavior_2026_12_01/events.py
+analysis/.venv/bin/python analysis/abs_inventory_pitch_behavior_2026_12_01/selection_audit.py
+analysis/.venv/bin/python analysis/abs_inventory_pitch_behavior_2026_12_01/heterogeneity.py
+analysis/.venv/bin/python analysis/abs_inventory_pitch_behavior_2026_12_01/heterogeneity_selection_check.py
+analysis/.venv/bin/python analysis/abs_inventory_pitch_behavior_2026_12_01/verify.py
+analysis/.venv/bin/python analysis/abs_inventory_pitch_behavior_2026_12_01/report.py
+analysis/.venv/bin/python analysis/abs_inventory_pitch_behavior_2026_12_01/qa.py
+
+Visually inspect all rendered pages/contact sheets in qa/ before delivery.
+
+All 483 protected games remain excluded. Do not rerun historical full-season
+audits to regenerate these inputs. Preparation reuses two known permitted
+caches and explicitly whitelists the 1,942 authorized games in new SQLite
+queries. The database is opened read-only. Existing research artifacts are
+preserved. The only new finished report outside the dated folders is the PDF
+named above; it is explicitly excluded from the preservation snapshot.
+
+Protocol timing:
+protocol.json was saved before new outcome models, with earlier location
+results already known. Arm-angle exclusion was based on availability, not
+its effect. selection_diagnostic_addendum.json and heterogeneity_addendum.json
+label post-result explanatory probes. Exact-match uncertainty is suppressed
+below 20 game/pitcher clusters and for zero estimated outcome variance.
+
+Interpretation:
+Exploratory observational associations, not causal effects or untouched
+confirmation. Main total family: 29 outcomes x 4 nonredundant contrasts.
+Conditional-type family: 19 outcomes x 4 contrasts. No physical outcome or
+pitch-type/family survives the main family adjustment. The main defensive
+location signal reverses after excluding reviewed pitches. The batting
+location pattern remains small and model-dependent.
+
+All fitted alternatives, score contributions, event matches, prediction folds,
+missingness, support, source digests, tests and package versions are retained.
+Read verification.json for actual numerical checks and software versions.

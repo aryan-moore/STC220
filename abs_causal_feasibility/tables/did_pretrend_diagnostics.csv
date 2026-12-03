@@ -1,0 +1,4 @@
+outcome,pre_weeks,gap_slope_per_week,time_series_se,ci_low,ci_high,descriptive_p,drift_resolution_per_week,within_resolution,uncertainty
+requests_per_team_game,8,0.04642857142857128,0.11235213709059598,-0.2284872043198734,0.32134434717701593,0.6937922533556276,0.05,False,HAC lag1 and t6 working time-series interval; 8 weeks; not league-assignment-valid inference
+corrections_per_team_game,8,0.01011904761904757,0.05877712925528985,-0.1337034065320014,0.15394150177009658,0.8689721961934255,0.025,False,HAC lag1 and t6 working time-series interval; 8 weeks; not league-assignment-valid inference
+success_percent,8,-0.36105696225127754,0.8087266119891274,-2.3399396934638004,1.6178257689612454,0.6709325389726549,1.0,False,HAC lag1 and t6 working time-series interval; 8 weeks; not league-assignment-valid inference

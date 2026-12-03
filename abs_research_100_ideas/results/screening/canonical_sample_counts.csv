@@ -1,0 +1,9 @@
+split,role,own_inventory,n,requests,overturns,games,actors
+exploration,Batter,1,16612,756,353,1152,615
+exploration,Batter,2,42008,1849,942,1339,644
+exploration,Defense,1,37438,746,435,1175,108
+exploration,Defense,2,92662,2357,1364,1339,110
+training,Batter,1,7461,317,141,515,576
+training,Batter,2,18648,784,373,603,611
+training,Defense,1,17263,353,211,530,101
+training,Defense,2,41178,1084,643,603,105

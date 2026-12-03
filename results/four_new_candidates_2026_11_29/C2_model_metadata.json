@@ -1,0 +1,242 @@
+{
+  "results": {
+    "candidate": "C2",
+    "headline": true,
+    "n": 774,
+    "games": 491,
+    "player_cluster": "fielder_2",
+    "players": 82,
+    "pitchers": 82,
+    "batters": 334,
+    "catchers": 82,
+    "n0": 327,
+    "n1": 447,
+    "y0": 139,
+    "y1": 135,
+    "rate0": 0.42507645259938837,
+    "rate1": 0.30201342281879195,
+    "effect_pp": -5.079361649963231,
+    "se_pp": 14.692146110648679,
+    "lo95_pp": -34.312123828551435,
+    "hi95_pp": 24.153400528624967,
+    "lo_family_pp": -42.61347235562073,
+    "hi_family_pp": 32.454749055694265,
+    "pvalue": 0.7304498103919574,
+    "df": 81,
+    "rank_full": 199,
+    "rank_context": 42,
+    "rank_fixed_effects": 156,
+    "absorption_iterations": 6024,
+    "variance_game": 0.019532977372242816,
+    "variance_player": 0.021585915733664914,
+    "variance_two_way": 0.021266215511302526,
+    "variance_intersection": 0.019852677594605204,
+    "variance_choice": "maximum of game, player, two-way",
+    "treatment_partial_ss": 8.694091138871046,
+    "treatment_total_ss": 188.84883720930236,
+    "fitted_outside_unit_interval": 89,
+    "fixed_effects": [
+      "pitcher",
+      "fielder_2"
+    ],
+    "categories": [
+      "boundary",
+      "count",
+      "def_inventory",
+      "family",
+      "stand",
+      "bases",
+      "outs_when_up",
+      "phase",
+      "score",
+      "month"
+    ],
+    "numeric": [
+      "release_speed",
+      "depth",
+      "depth_hinge1",
+      "depth_hinge3"
+    ]
+  },
+  "controls": {
+    "boundary": {
+      "levels": [
+        "Corner",
+        "Inside",
+        "Lower",
+        "Outside",
+        "Upper",
+        "Unknown"
+      ],
+      "unknown_rows": 0
+    },
+    "count": {
+      "levels": [
+        "0-0",
+        "0-1",
+        "0-2",
+        "1-0",
+        "1-1",
+        "1-2",
+        "2-0",
+        "2-1",
+        "2-2",
+        "3-0",
+        "3-1",
+        "3-2",
+        "Unknown"
+      ],
+      "unknown_rows": 0
+    },
+    "def_inventory": {
+      "levels": [
+        "1.0",
+        "2.0",
+        "Unknown"
+      ],
+      "unknown_rows": 0
+    },
+    "family": {
+      "levels": [
+        "Breaking",
+        "Fastball",
+        "Offspeed",
+        "Unknown"
+      ],
+      "unknown_rows": 0
+    },
+    "stand": {
+      "levels": [
+        "L",
+        "R",
+        "Unknown"
+      ],
+      "unknown_rows": 0
+    },
+    "bases": {
+      "levels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "Unknown"
+      ],
+      "unknown_rows": 0
+    },
+    "outs_when_up": {
+      "levels": [
+        "0",
+        "1",
+        "2",
+        "Unknown"
+      ],
+      "unknown_rows": 0
+    },
+    "phase": {
+      "levels": [
+        "0",
+        "1",
+        "2",
+        "Unknown"
+      ],
+      "unknown_rows": 0
+    },
+    "score": {
+      "levels": [
+        "-1",
+        "0",
+        "1",
+        "Unknown"
+      ],
+      "unknown_rows": 0
+    },
+    "month": {
+      "levels": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "Unknown"
+      ],
+      "unknown_rows": 0
+    },
+    "release_speed": {
+      "imputed": 1,
+      "reference_median": 91.25
+    },
+    "depth": {
+      "imputed": 0,
+      "reference_median": 1.145883956472345
+    },
+    "depth_hinge1": {
+      "imputed": 0,
+      "reference_median": 0.1458839564723451
+    },
+    "depth_hinge3": {
+      "imputed": 0,
+      "reference_median": 0.0
+    }
+  },
+  "columns": [
+    "boundary=Corner",
+    "boundary=Inside",
+    "boundary=Lower",
+    "boundary=Outside",
+    "boundary=Upper",
+    "count=0-0",
+    "count=0-1",
+    "count=0-2",
+    "count=1-0",
+    "count=1-1",
+    "count=1-2",
+    "count=2-0",
+    "count=2-1",
+    "count=2-2",
+    "count=3-0",
+    "count=3-1",
+    "count=3-2",
+    "def_inventory=1.0",
+    "def_inventory=2.0",
+    "family=Breaking",
+    "family=Fastball",
+    "family=Offspeed",
+    "stand=L",
+    "stand=R",
+    "bases=0",
+    "bases=1",
+    "bases=2",
+    "bases=3",
+    "bases=4",
+    "bases=5",
+    "bases=6",
+    "bases=7",
+    "outs_when_up=0",
+    "outs_when_up=1",
+    "outs_when_up=2",
+    "phase=0",
+    "phase=1",
+    "phase=2",
+    "score=-1",
+    "score=0",
+    "score=1",
+    "month=3",
+    "month=4",
+    "month=5",
+    "month=6",
+    "month=7",
+    "month=8",
+    "month=9",
+    "release_speed",
+    "release_speed_missing",
+    "depth",
+    "depth_hinge1"
+  ],
+  "protocol_sha256": "f90247dfeb290b0360d6d8302cc4598d14de6fdf7ecb8f582c2b2fed2a70c930"
+}

@@ -1,0 +1,66 @@
+Pitcher pre-ABS favorable-call dependence feasibility - November 29, 2026
+
+Decision: DO NOT PURSUE for the one-week STC 220 deadline.
+Start with feasibility_brief.pdf or feasibility_brief.html.
+The single figure is predictive_performance.png/.svg.
+The single presentation table is performance_table.csv/.html.
+All other CSV/JSON files are supporting numerical audits, not paper tables.
+
+From repository root:
+  analysis/.venv/bin/python analysis/pitcher_abs_dependence_2026_11_29/prepare.py
+  OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 analysis/.venv/bin/python analysis/pitcher_abs_dependence_2026_11_29/analyze.py
+  analysis/.venv/bin/python analysis/pitcher_abs_dependence_2026_11_29/diagnostics.py
+  analysis/.venv/bin/python analysis/pitcher_abs_dependence_2026_11_29/verify.py
+  analysis/.venv/bin/python analysis/pitcher_abs_dependence_2026_11_29/report.py
+
+To regenerate only the brief/figure/table, run report.py. It reads only saved
+results and does not access the database or pitch-record caches.
+
+Source restriction:
+  Only 2024-2025 regular-season pitch rows are extracted for historical fitting.
+  Actual 2026 schema-value auditing explicitly whitelists 1,942 authorized games.
+  2026 modeling reuses the byte-verified authorized eligible-pitch cache from
+  results/abs_swing_insurance_2026_11_28/analysis_pitches.pkl.gz.
+  Its old specifications are not refit, revised or rescued.
+  The inherited eligible cache excludes extras, missing/invalid coordinates,
+  automatic events, pitchouts, ambiguous reviews and possible position pitchers.
+  Frozen split: results/exploratory_directions/game_split.csv.
+  The 483 reserved IDs are read only as an exclusion list. No reserved pitch,
+  challenge, game or full-season pitch-audit records are read.
+  Source SQLite is opened read-only, query_only=ON, with no index creation.
+
+Important outputs:
+  protocol: analysis/pitcher_abs_dependence_2026_11_29/protocol.json
+  source_manifest.json, query_ledger.json, schema_audit_query.json
+  schema.json, raw_called_pitch_schema_audit.csv
+  historical_profile_2024_2025.csv, historical_profile_2024.csv,
+  historical_profile_2025.csv, shrinkage_priors.json
+  historical_nuisance_calibration.csv, historical_exterior_calibration.csv
+  frozen_2026_models.json, training_cv.csv
+  exploration_predictions.csv, exploration_performance.csv
+  sample_flow.csv, pitcher_event_support.csv
+  historical_stability.csv, historical_benchmark_performance.csv
+  secondary_run_performance.csv, secondary_run_uncertainty.json
+  composition_diagnostics.csv, opportunity_composition_shift.csv
+  training_map_refit_uncertainty.json, decision.json
+  verification.json, preservation_before.json, environment.json
+
+Uncertainty:
+  Fixed-profile/maps paired bootstrap: 2,000 draws separately by pitcher and game.
+  Training-map refit: 500 paired pitcher-cluster draws, chosen penalty fixed.
+  Historical nuisance, EB priors, historical profiles and run rulers remain fixed.
+  This does not fully propagate historical-estimation/model-selection uncertainty.
+
+Historical benchmark:
+  Annual correlations use the same historical measurement definitions.
+  The supplementary 2025 game-disjoint mapping benchmark uses a nuisance model
+  estimated on 2024-2025. It is not a clean 2024-only hindcast or causal placebo.
+
+Rendering:
+  PDF rendered with PyMuPDF because pdftoppm is not installed on this host.
+  qa_page_1.png through qa_page_5.png were visually inspected for all five pages.
+  No prior project data, result, protocol, figure or report was changed.
+
+The work is a feasibility test of one new hypothesis. It is not a paper draft,
+ABS challenge optimization model, causal ABS-effect estimate, or definitive
+rejection of every possible historical scouting measure.

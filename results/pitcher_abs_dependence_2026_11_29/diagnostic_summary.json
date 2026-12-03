@@ -1,0 +1,13 @@
+{
+  "historical_takes": 727609,
+  "historical_pitchers": 1111,
+  "historical_pitchers_ge200": 726,
+  "median_historical_catchers": 4.0,
+  "median_primary_catcher_share": 0.523347477421364,
+  "new_catcher_pair_share": 0.4903835135607838,
+  "matched_take_share": 0.8186764626011563,
+  "unmatched_2026_pitchers_include_rookies_or_insufficient_history": true,
+  "tracking": "Hawk-Eye family across eras; no serial-number, park calibration, technical-failure flag or historical registered ABS height available. No geometric transport or common-zone counterfactual attempted.",
+  "exterior_nuisance_calibration_imperfect": true,
+  "model_revised_after_evaluation": false
+}

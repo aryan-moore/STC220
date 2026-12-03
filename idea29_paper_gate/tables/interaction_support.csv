@@ -1,0 +1,9 @@
+test,role,group,n,requests,switches,games
+inventory,Batter,1.0,9029,604,4082,1113
+inventory,Batter,2.0,22217,1518,10518,1338
+phase,Batter,early1-3,11573,585,5421,1336
+phase,Batter,late7-9,9104,864,3998,1307
+inventory,Defense,1.0,27109,549,14742,1165
+inventory,Defense,2.0,66791,1764,37172,1339
+phase,Defense,early1-3,34782,714,19560,1339
+phase,Defense,late7-9,26364,810,13692,1321

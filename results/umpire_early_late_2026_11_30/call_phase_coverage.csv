@@ -1,0 +1,5 @@
+split,phase,calls,games,original_strikes
+exploration,early1-3,70204,1339,21938
+exploration,later4-9,132733,1339,40977
+training,early1-3,31613,603,9830
+training,later4-9,59513,603,18264

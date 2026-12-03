@@ -1,0 +1,10 @@
+{
+  "pitchers_with_200_opportunities_both": 0,
+  "pitchers_with_10_failed_reviews_both": 0,
+  "pitchers_meeting_both": 0,
+  "required_pitchers": 50,
+  "sample_gate_passed": false,
+  "main_prediction_gate_passed": false,
+  "pitcher_ability_model_fitted": false,
+  "reason": "Stop: insufficient dual-split event support for an adjusted repeatability study"
+}

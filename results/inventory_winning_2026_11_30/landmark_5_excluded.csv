@@ -1,0 +1,4 @@
+game_pk,at_bat_number,pitch_number,home_team,away_team,complete,state_valid,balls,strikes,outs_when_up,bases
+823820,43,1,MIA,NYM,False,True,0,0,0,0
+824295,40,1,DET,STL,False,True,0,0,0,0
+824807,35,1,BAL,PHI,False,True,0,0,0,0

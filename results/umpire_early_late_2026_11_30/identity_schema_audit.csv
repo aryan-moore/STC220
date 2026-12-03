@@ -1,0 +1,5 @@
+table,umpire_related_columns,identity_join_available
+pitches,umpire,False
+games,,False
+abs_challenges,,False
+abs_games,,False

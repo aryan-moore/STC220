@@ -1,0 +1,13 @@
+{
+  "stake_mean": 0.16908288140437627,
+  "mean_squared_pitcher_game_error_gain": 1.1901982610624056e-07,
+  "pitcher_ci": [
+    -6.055916211827903e-07,
+    8.406920661923331e-07
+  ],
+  "game_ci": [
+    -5.623611436940998e-07,
+    8.207201913951851e-07
+  ],
+  "caveat": "Mean squared pitcher-game run-stake error; mapping fit with fractional binomial quasi-score and fixed training ruler, not a causal value estimate"
+}

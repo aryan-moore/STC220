@@ -1,0 +1,7 @@
+{
+  "scope": "Implementation corrections only; no outcome, comparison, threshold or substantive model search.",
+  "corrections": [
+    "Pandas 3 exposes read-only NumPy views; numeric covariates now request a writable copy for prespecified median imputation. This occurred before any successful fit.",
+    "The first C1 implementation accidentally used three-inning phase instead of the protocol's inning category. Corrected to exact resulting inning. The initial implementation gave -0.3074 pp (95% interval -2.0004 to 1.3855); only the protocol-compliant exact-inning fit is reported as C1. All other substantive specifications remain fixed."
+  ]
+}

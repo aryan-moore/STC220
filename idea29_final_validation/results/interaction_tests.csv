@@ -1,0 +1,6 @@
+test,role,estimate,se,ci_low,ci_high,p_value,n,df,interpretation,holm_p
+Role interaction: Defense minus Batter,Both,0.001097198662605902,0.0031681154054347322,-0.005382324874286481,0.007576722199498285,0.7315984540396416,125146,29,"Formal difference of separately adjusted role coefficients,shared cluster covariance",1.0
+Direction interaction,Batter,0.01578226525758628,0.024726622586898065,-0.03478935620696569,0.06635388672213824,0.5283064261229463,16980,29,F->Offspeed versus Offspeed->F conditional request contrasts;Breaking excluded;reference repeat-current family,1.0
+Late-close interaction,Batter,-0.007012211750077967,0.00897541610010119,-0.02536899880848003,0.011344575308324098,0.4409762195157872,31246,29,"Pressure proxy,not validated win-leverage index:inning>=7 and absolute score<=2",1.0
+Direction interaction,Defense,-0.015535126280446596,0.007425832328924581,-0.030722658677070483,-0.0003475938838227114,0.04530102812891334,46587,29,F->Offspeed versus Offspeed->F conditional request contrasts;Breaking excluded;reference repeat-current family,0.2265051406445667
+Late-close interaction,Defense,0.00354524977828241,0.002771818676618356,-0.0021237559417544953,0.009214255498319316,0.21102545617278703,93900,29,"Pressure proxy,not validated win-leverage index:inning>=7 and absolute score<=2",0.8441018246911481

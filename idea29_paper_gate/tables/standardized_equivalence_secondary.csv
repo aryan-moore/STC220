@@ -1,0 +1,7 @@
+role,margin,bound,rd,se,tost_p,equivalent_05,qualifier,t_lower,t_upper
+Batter,original,0.01,-0.001397225927252313,0.0029727937248340895,0.0035770472275527126,True,Secondary standardized-ridge estimand;does not replace original LPM inference,2.8938348466232062,-3.833843509572259
+Batter,half_pp,0.005,-0.001397225927252313,0.0029727937248340895,0.11766349866141422,False,Secondary standardized-ridge estimand;does not replace original LPM inference,1.21191525757434,-2.151923920523392
+Batter,quarter_pp,0.0025,-0.001397225927252313,0.0029727937248340895,0.35668343672927355,False,Secondary standardized-ridge estimand;does not replace original LPM inference,0.3709554630499069,-1.3109641259989593
+Defense,original,0.005,-0.0002449730557573134,0.0010952707244004563,7.862067057522466e-05,True,Secondary standardized-ridge estimand;does not replace original LPM inference,4.341417001577903,-4.78874577664657
+Defense,half_pp,0.005,-0.0002449730557573134,0.0010952707244004563,7.862067057522466e-05,True,Secondary standardized-ridge estimand;does not replace original LPM inference,4.341417001577903,-4.78874577664657
+Defense,quarter_pp,0.0025,-0.0002449730557573134,0.0010952707244004563,0.024293749419914443,True,Secondary standardized-ridge estimand;does not replace original LPM inference,2.058876307021785,-2.5062050820904513

@@ -1,0 +1,7 @@
+role,outcome,removed_rows,original,omit_PA_fixed_weights,change,qualification
+Batter,request_difference,0,-15.865796270537386,-15.865796270537379,7.105427357601002e-15,"Data-quality point sensitivity,existing propensity weights held fixed;not a full model refit"
+Batter,success_difference,0,2.2719973807578118,2.271997380757779,-3.2862601528904634e-14,"Data-quality point sensitivity,existing propensity weights held fixed;not a full model refit"
+Batter,yield_difference,0,-6.104527103319209,-6.104527103319223,-1.4210854715202004e-14,"Data-quality point sensitivity,existing propensity weights held fixed;not a full model refit"
+Defense,request_difference,3,-14.484314386480765,-14.482276618826274,0.0020377676544907075,"Data-quality point sensitivity,existing propensity weights held fixed;not a full model refit"
+Defense,success_difference,3,9.414616743581622,9.414616743581645,2.3092638912203256e-14,"Data-quality point sensitivity,existing propensity weights held fixed;not a full model refit"
+Defense,yield_difference,3,-5.409868912275882,-5.408670295501128,0.0011986167747535248,"Data-quality point sensitivity,existing propensity weights held fixed;not a full model refit"

@@ -1,0 +1,168 @@
+STC 220  |  EARLY-TO-LATE CALL FORECAST FEASIBILITY  |  NOVEMBER 30, 2026
+Exploratory game-level diagnostic  |  Protected games excluded
+1
+Early calls predict a little. The final-project decision is no-go.
+Question: can teams learn an umpire's zone during a game? A fixed game-level test finds a small positive increment
+from first-three-inning calls. It cannot establish an increment beyond historical umpire identity because every authorized
+umpire ID is missing. Finalize the existing boundary-composition paper.
+Exploration: innings 4-9
+Baseline A
++ history B
+Gain [pointwise 95% CI]
+All later calls / Log loss
+0.139182
+0.138900
+0.000282 [0.000112, 0.000451]
+All later calls / Brier
+0.043106
+0.043038
+0.000068 [0.000007, 0.000124]
+Uncertain baseline / Log loss
+0.561035
+0.560153
+0.000882 [0.000081, 0.001637]
+Uncertain baseline / Brier
+0.189009
+0.188708
+0.000301 [-0.000023, 0.000599]
+Early-location mix / Log loss
+0.185868
+0.184793
+0.001075 [0.000540, 0.001583]
+Early-location mix / Brier
+0.058059
+0.057723
+0.000336 [0.000144, 0.000526]
+Table 1. Positive A minus B favors early history. All targets contain 1,339 games. Primary and uncertain-pitch metrics
+weight pitches equally; the spatial check weights games equally after reweighting common cells. Natural-log loss and
+Brier have different units. Intervals are paired game-bootstrap intervals conditional on the fitted training procedure, not
+independent confirmation.
+Figure 1. A: log-loss gains with 2,000 paired game-bootstrap intervals. The common-mix row has a different, restricted
+target population. B: fixed-decile calibration residuals with game-bootstrap uncertainty for observed rates. Horizontal
+zero denotes calibration. Differences between A and B are small.
+Primary log loss improves by 0.000282 per pitch (0.203%); Brier improves by 0.0000676. Mean absolute probability
+changes are 0.39 pp overall and 1.68 pp among 24,562 pitches with baseline probability 0.1-0.9. These are forecast
+changes, not extra correct calls, runs or wins. The primary gain misses the pre-fit planning benchmark of 0.001 log loss
+per pitch; that benchmark is editorial, not a validated baseball utility threshold.
+
+
+STC 220  |  EARLY-TO-LATE CALL FORECAST FEASIBILITY  |  NOVEMBER 30, 2026
+Exploratory game-level diagnostic  |  Protected games excluded
+2
+Data, timing and the single fixed comparison
+Actual authorized coverage. Training: 603 games, 177,218 raw events, 91,126 usable initial calls (31,613 early;
+59,513 later). Exploration: 1,339 games, 395,843 raw events, 202,937 usable initial calls (70,204 early; 132,733 later).
+Every game has both phases. The 483 protected games are excluded from all data queries and cached observations.
+The outcome is the original human call, strike=1 and ball=0, including calls later overturned. All 8,414 authorized
+review records reconcile with the initial-call reconstruction. Retain ball, blocked_ball and called_strike descriptions with
+valid coordinates/zone bounds, innings 1-9; exclude pitchouts and automatic events. No future whole-game
+position-player filter is used. These are called-pitch observations, not legal ABS challenge opportunities.
+Fatal identity gap. All 573,061 authorized pitch rows have SQL NULL in umpire. The four MLB tables provide no
+alternative umpire assignment. Thus historical person effects, repeated-umpire clustering and within-game umpire
+replacements cannot be audited. Game ID is used for grouping only, never treated as an umpire ID or predictive feature.
+Official Statcast documentation also labels umpire deprecated [6].
+Baseline A and frozen early-history update B
+A is one fixed histogram gradient-boosted probability model: 100 iterations, learning rate 0.1, 15 leaves, minimum leaf
+size 100, L2 penalty 10, no early stopping or tuning. Inputs are horizontal/vertical location, measured zone bounds,
+normalized vertical position and rounded-zone signed distance; count, batter/pitcher hand, pitch type/speed, catcher ID,
+batting/fielding team, inning/half, outs, base occupancy, clipped score margin and month. Training-only category maps
+handle missing/unseen values. There is no participant outcome, final ruling, game ID or future total among inputs.
+Five fixed game-disjoint folds generate out-of-game training probabilities. For each game's innings 1-3, compute
+residual sum r = sum(y - p) and information I = sum[p(1 - p)]. Training early calls alone determine mu = sum(r)/sum(I)
+and tau-squared = max{0, sum[(r - mu I)2 - I]/sum(I2)}. The approximate empirical-Bayes offset is a = tau-squared(r - mu
+I)/(1 + tau-squared I).
+Estimated mu = -0.0642; tau-squared = 0.0820. The median exploration shrinkage weight is 0.153: most noisy early
+deviations are pulled strongly toward zero. B = logistic[logit(A) + a], with coefficient fixed at 1. No later call is used to
+estimate its own game's offset. This scalar strike-propensity update does not learn a directional boundary shape.
+The final A model fits only the 603 training games and supplies exploration probabilities. Innings 1-3 are the complete
+game-history input; innings 4-9 are the evaluation outcomes. Each later pitch's actual geometry/current context is
+conditioned on when that pitch is evaluated. This does not forecast unknown pitch locations at the end of inning 3.
+Because the frozen training split spans the season, this is retrospective game-disjoint validation, not a chronologically
+deployed live system.
+
+
+STC 220  |  EARLY-TO-LATE CALL FORECAST FEASIBILITY  |  NOVEMBER 30, 2026
+Exploratory game-level diagnostic  |  Protected games excluded
+3
+What the diagnostic establishes and leaves unresolved
+Location composition and calibration
+The baseline already conditions flexibly on current pitch geometry, and A and B are scored on exactly the same later
+pitches. A pre-fixed distribution check groups normalized horizontal location in 0.25-unit cells, normalized vertical
+location in 0.20-unit cells, and batter hand. Within each game, retain cells observed in both phases and weight later cell
+losses by that game's early common-cell proportions; then average games equally.
+This retains 14,715 later calls (11.1%) and 13,867 early calls. All 1,339 games contribute, but most later locations lack
+exact early-cell support. Standardized log-loss gain is 0.001075 [0.000540, 0.001583]; Brier gain is 0.000336
+[0.000144, 0.000526]. A positive increment survives this coarse check. It does not rule out within-cell misspecification,
+geometry interactions or selection into the small common-support subset, and cannot be substituted for the primary
+full-sample effect.
+Evaluation-only logistic calibration gives intercept/slope A: 0.091 / 1.003; B: 0.079 / 1.005. Game-clustered 95%
+intervals are A intercept [0.059, 0.123], slope [0.988, 1.018]; B intercept [0.047, 0.111], slope [0.990, 1.020]. Ideal joint
+values are 0 and 1. Both retain overall strike underprediction; middle-probability bins show larger local deviations
+(Figure 1). Adding history changes calibration only modestly. These diagnostics do not recalibrate the forecasts.
+Uncertainty and attribution
+Resample exploration games in paired draws, retaining both models' losses on every sampled game. The 2,000
+percentile intervals preserve dependence within games. They condition on the final baseline, cross-fits and
+training-derived shrinkage; no training refit uncertainty is included. Umpire clustering across games is impossible
+without IDs and could widen uncertainty. All intervals are pointwise and do not account for the broader history of
+exploratory topic selection.
+The gain could reflect stable umpire identity, catcher/pitcher/batter composition, park/tracking conditions or baseline
+misspecification. Catcher and team adjustment cannot establish that those alternatives are absent. The study therefore
+demonstrates a small game-level forecast association, not identified umpire learning beyond a known historical zone,
+and not a causal effect of early calls or ABS.
+Practical reading
+The early signal moves uncertain-pitch probabilities by an average 1.68 pp [1.62, 1.76]; overall changes average 0.39
+pp [0.37, 0.41]. This could motivate a modest confidence update in a research tool. It does not validate take/swing
+advice, challenge decisions, pitcher targeting, run prevention or win improvement. A scalar propensity estimate cannot
+tell a hitter which specific edge to change behavior on. Given the small primary gain and unresolved identity check, the
+current data do not justify replacing the completed final project.
+
+
+STC 220  |  EARLY-TO-LATE CALL FORECAST FEASIBILITY  |  NOVEMBER 30, 2026
+Exploratory game-level diagnostic  |  Protected games excluded
+4
+Originality assessment and final recommendation
+Originality is plausible only in a narrow evaluation design. The primary methods inspected do not establish the
+exact frozen innings-1-3 to innings-4-9 increment after historical-identity adjustment. That bounded search result is not
+proof of priority. Individual zones, within-game consistency, small-sample zone estimation and sequential call
+dependence are already studied; a new cutoff or the 2026 season alone is not a substantial contribution.
+[1] Sameer K. Deshpande and Abraham Wyner (2017). A hierarchical Bayesian model of pitch framing.
+Umpire-specific called-strike probabilities, partial pooling and held-out prediction are established. The paper explicitly
+proposes incorporating earlier calls as future work. Its evaluated models do not perform this frozen
+first-three-to-later-innings ablation. Primary source.
+[2] Riley Post, Jun Tang and Dale L. Zimmerman (2025). On the evolution of the accuracy, within-game consistency,
+and geometry of the called strike zone in Major League Baseball from 2008-2023. Whole-game convex-hull consistency
+and zone geometry are studied retrospectively; this is different from forecasting later decisions using only early calls.
+Primary source.
+[3] Daniel L. Chen, Tobias J. Moskowitz and Kelly Shue (2016). Decision Making Under the Gambler's Fallacy:
+Evidence from Asylum Judges, Loan Officers, and Baseball Umpires. Reports negative serial dependence in calls after
+case-quality adjustment. Sequential dependence is established, although this is not the requested frozen early-game
+forecasting comparison. Publisher abstract/search record and primary working-paper record inspected. Primary source.
+[4] Emily-Anne Patt and James Stockton (n.d.). Noisy Judgments: A probability surface-based analysis of umpiring
+variability. The primary conference abstract describes a historical probability surface, low-pitch-count validation and
+within-game evaluation. This is close to the proposed practical motivation. The full-paper link failed to open; the exact
+forecasting protocol could not be verified. Primary source.
+[5] Kichang Lee, Gyeongmin Han, Sungmin Lee and JeongGil Ko (2026). When the Strike Zone Becomes
+Algorithmic: Umpire Judgment and Player Challenge Decisions under AI Review. This preprint examines spatially
+specific subsequent-call adjustments following overturns and persistence into the next game. It studies feedback
+response rather than the same frozen first-three-inning predictive ablation. Primary source.
+[6] MLB Advanced Media. Statcast Search CSV Documentation. Official documentation labels umpire deprecated and
+describes 2026 midpoint coordinates/ABS zone bounds. This study uses only 2026 geometry and makes no cross-era
+common-zone assumption. Official documentation.
+Choose the already written boundary-composition paper
+No-go for a new umpire-learning paper at this deadline. The numerical signal is positive, but the required
+identity-independent increment is unverified and the full-sample improvement is small. The closest low-pitch-count work
+also prevents a strong novelty claim. Do not start a new metadata-repair project or another topic search.
+Finalize Boundary Mix and Apparent ABS Correction Gaps Across Strike-Zone Profiles. Its saved descriptive result is an
+observed 3.62 pp correction gap, with a five-boundary composition component of +1.91 pp [0.90, 2.91] and a finer
+23-cell component of +1.06 pp [-0.26, 2.38]. The latter retains 87.9% of extreme-group estimated errors. Different
+resolution and retained populations explain why these are not interchangeable; the finer estimate is less conclusive.
+Make that coarse/fine comparison the main result, keep all estimates exploratory, and explain how error exposure helps
+interpret hitter correction rates. Missing umpire IDs limits causality but does not prevent descriptive accounting. Retain
+the existing limits: measured zone profiles are not physical height; upper/lower asymmetry is established; no
+discrimination, causal mediation or guaranteed player-development gain is identified.
+Reproduce: run audit.py, forecast.py, verify_forecast.py, report.py and finalize.py in the matching dated analysis
+directory using the existing analysis/.venv environment. RUN.txt lists exact commands, package versions and artifact
+roles. The fixed protocol, row-level predictions, fold assignments, signal summaries, calibration tables and query ledger
+are saved. All 2,621 earlier artifacts and the source SQLite/cache remain unchanged; protected outcomes are not
+accessed. The archived development_data_gate_only folder describes the earlier audit phase, not the final numerical
+analysis.

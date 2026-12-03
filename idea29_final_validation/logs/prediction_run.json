@@ -1,0 +1,8 @@
+{
+  "chronological": true,
+  "independent_confirmation": false,
+  "training_refits": 100,
+  "evaluation_bootstraps": 1000,
+  "prior_files_preserved": 2952,
+  "protected_outcomes_accessed": false
+}

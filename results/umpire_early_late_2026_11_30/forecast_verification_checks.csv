@@ -1,0 +1,30 @@
+check,passed
+Authorized cache hash unchanged,True
+Cache includes only1942 allowed games and zero protected games,True
+Exact ordinary-call cohort counts,True
+Exploration later cohort exactly matches valid4-9 keys,True
+All1339 exploration games have early and late observations,True
+History contains only innings1-3; outcomes only4-9,True
+Training and exploration games disjoint,True
+Each training game belongs to exactly one held-out fold,True
+"Outcome is original human call, not final ABS ruling",True
+"Features exclude future flags, final rulings, game identity and outcomes",True
+One fixed specification with five crossfits and one final fit,True
+Protocol file unchanged since prediction fit,True
+Saved baseline predictions reproduce from final model,True
+Shrinkage hyperparameters reproduce using training early calls only,True
+Frozen offsets use exploration early calls only,True
+Updated predictions reproduce fixed coefficient1 formula,True
+All probabilities finite and strictly within0-1,True
+A saved losses independently reproduce,True
+B saved losses independently reproduce,True
+all_later_calls ll paired game CI and metrics reproduce,True
+all_later_calls bs paired game CI and metrics reproduce,True
+baseline_borderline_p0.1_0.9 ll paired game CI and metrics reproduce,True
+baseline_borderline_p0.1_0.9 bs paired game CI and metrics reproduce,True
+"Common support retains14715 later pitches, all1339 games, with unit game weights",True
+Spatial ll point estimate and game CI reproduce,True
+Spatial bs point estimate and game CI reproduce,True
+Unresolved identity criterion is explicitly a no-go,True
+SQLite unchanged since data audit,True
+2621 previous artifacts preserved,True

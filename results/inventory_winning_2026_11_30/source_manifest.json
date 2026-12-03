@@ -1,0 +1,21 @@
+{
+  "database": "/Users/aryanmoore/Documents/Classes/STC220/Data/MLB.sqlite",
+  "size": 4124635136,
+  "mtime_ns": 1793888904332896548,
+  "cache_source": "/Users/aryanmoore/Documents/Classes/STC220/results/four_new_candidates_2026_11_29/authorized_2026.pkl.gz",
+  "cache_source_sha256": "8530e56aa77bb99679d347bd73b977b367e7e5c03fc123d2f3591b300b04fb8b",
+  "split_sha256": "7f746f81b561b01f72cc0376e262485612f592390aa0ce7a7d72ef8d82d378a9",
+  "authorized_2026_games": 1942,
+  "training_games": 603,
+  "exploration_games": 1339,
+  "protected_games_excluded": 483,
+  "protected_outcomes_accessed": false,
+  "authorized_pitch_rows": 573061,
+  "official_reviews": 8414,
+  "complete_2026_games": 1939,
+  "incomplete_2026_games": 3,
+  "complete_2025_games": 2427,
+  "future_extra_games_retained": 171,
+  "landmark_rows": 11634,
+  "protocol_sha256": "3c122347ab452d5164cbb6d6af6d77e1ee62051fbb40a3f09c0f9979e1a2746c"
+}

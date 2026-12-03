@@ -1,0 +1,17 @@
+{
+  "database_size": 4124635136,
+  "database_mtime_ns": 1793888904332896548,
+  "split_sha256": "7f746f81b561b01f72cc0376e262485612f592390aa0ce7a7d72ef8d82d378a9",
+  "protocol_sha256": "59e89d2619d425e836ecf3a1d0b1b165ffb6430e775a20d0267a19033f9b958b",
+  "permitted_games": 1942,
+  "protected_excluded": 483,
+  "protected_outcomes_accessed": false,
+  "raw_rows": 573061,
+  "analysis_rows": 564412,
+  "cache_sha256": "9e5de3d3000664790eced3671ee1dd6baaaebc7d9dcb08b4adfef9e856e205f1",
+  "inventory_independent_replay": true,
+  "inputs": {
+    "results/pitcher_location_abs/permitted_pitch_events.pkl.gz": "bab4ba9aadff5157782fa68d8e91a31ee8b6337cd69ff35bb92321ba3ee81022",
+    "analysis/.trajectory_cache/prepared.pkl.gz": "068f42bf996df0403b63bf0d07cf1a5e832bea089782e2c08a94bf6e12b8d624"
+  }
+}

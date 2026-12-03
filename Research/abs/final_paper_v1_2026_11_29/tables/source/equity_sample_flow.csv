@@ -1,0 +1,9 @@
+stage,split,rows,games
+queried,training,177218,603
+queried,exploration,395843,1339
+regulation,training,175545,603
+regulation,exploration,390457,1339
+ordinary_called,training,91138,603
+ordinary_called,exploration,203044,1339
+valid_geometry,training,91126,603
+valid_geometry,exploration,202937,1339

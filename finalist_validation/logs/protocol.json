@@ -1,0 +1,56 @@
+{
+  "purpose": "Focused validation of19,29,46 only; all exploration remains exploratory. Decisions based on identification, magnitude, precision, robustness and contribution, not minimum p.",
+  "data": "Existing caches only,603 training/1339 exploration;483 protected outcomes excluded. No external season downloads.",
+  "19_primary_geometry": {
+    "rectangle": "ball center x in[-8.5,8.5]in, z in[12sz_bot,12sz_top]in",
+    "ball_radius_in": 1.45,
+    "signed_distance": "Euclidean signed distance to base rectangle minus radius; positive outside expanded ABS zone",
+    "corner": "center beyond BOTH a horizontal and vertical base-rectangle edge, corresponding to rounded quarter-circle sector",
+    "comparison": "Adjacent straight-edge sectors whose tangential distance from nearest base-rectangle vertex is<=3in",
+    "distance_common_support_in": [
+      -1.25,
+      3.0
+    ],
+    "ambiguity_exclusion_in": 0.5,
+    "rationale": "Arc sectors have no depth below-radius; restrict faces to common geometric domain and local neighboring edges before outcome comparison."
+  },
+  "19_alternatives": [
+    "same arc definition versus all straight edges in common distance domain",
+    "strict arc: both offsets>=.25in, exclude other arc rows, compare adjacent faces",
+    "two-boundary neighborhood: within2in in each coordinate of a base vertex, versus other near-boundary locations",
+    "primary with .25in ambiguity exclusion",
+    "primary quadratic instead of cubic location basis",
+    "primary plus game FE",
+    "exclude three catchers with most primary corner opportunities",
+    "exclude three teams with most primary corner opportunities"
+  ],
+  "19_outcomes": "Request primary; official won and lost requests per opportunity secondary. Selected success/spatial distribution descriptive. Estimated wrong/correct strata separate, explicitly geometric estimates, not unchallenged ground truth.",
+  "19_probability_comparison": "Fit ridge logistic score on training defensive review outcome using signed distance only, clipped4in. Apply to exploration calls. Audit on selected exploration reviews. Exact common cells: score decile,count,inventory,family,stance,throwing hand,phase. Require>=5 each group and>=3 games each; harmonic overlap weights; conditional clustered CI. Score trained on selected reviews is not validated unchallenged truth.",
+  "19_consistency": "Four fixed catcher-view quadrants (top-left/right,bottom-left/right), one joint model. Raw role-specific catcher/team contrasts with support and CIs, no ranking of skill; leave-top3 exposure sensitivities. Report opportunity and information-effective independent units.",
+  "29_exposure": "Previous DELIVERED pitch in same game,PA,pitcher,batter with smaller pitch number. Fastball/breaking/offspeed only; exclude Other/unknown. family change versus same current family.",
+  "29_primary": "Separate batting/defensive request models; hitter,pitcher,receiver FE; current and prior velocity and movement/changes, current type, hand, location, count,score,bases,outs,inning,month,inventory,workload,park/team. Overall family switch primary; no transition-selection search.",
+  "29_transitions": "Two fixed contrasts: entering Fastball from Breaking/Offspeed vs repeated Fastball; entering Breaking/Offspeed from Fastball vs repeated same nonfastball family. Nonfastball-to-different-nonfastball omitted from that secondary comparison. Four rows over two roles.",
+  "29_equivalence": {
+    "alpha": 0.05,
+    "primary_bounds_probability": {
+      "Batter": 0.01,
+      "Defense": 0.005
+    },
+    "basis": "Bounds proposed before this validation in prior decision report; about one-fifth of prior overall role request rates. One extra request per100 batter or200 defensive adverse calls is a substantial behavior change. Report actual per-game/season translation, do not call smaller changes irrelevant.",
+    "stricter_sensitivity": 0.005,
+    "method": "Clustered t-based two one-sided tests;90%CI for equivalence,95%CI for effect; both roles must pass for broad two-role equivalence. Pointwise working inference, no claim of equivalence for all specific transitions."
+  },
+  "29_robustness": [
+    "half-inch boundary exclusion",
+    "current pitcher-game FE plus hitter and receiver effects",
+    "same original control set without movement/velocity (less-conditioned comparison)",
+    "fixed exact overlap cells current family,count,stance,throwing hand,phase,inventory with>=5 change/repeat each and>=3 games each"
+  ],
+  "46_stop_gate": {
+    "target_difference_pp": 10,
+    "check_before_new_models": "Actual paired initiators,eligible opportunities per role,batting review counts,contamination from pitcher initiation. Reuse prior12.8ppMDE; compare optimistic binomial precision with adjusted evidence.",
+    "stop": "If existing adjusted detectable effect>10pp or role comparison cannot identify viewpoint, do not fit new46 outcome models. Document selected descriptive estimand and why same-person design does not eliminate call-direction selection."
+  },
+  "controls_and_uncertainty": "New HDFE solver with explicit rank checks. Cluster game,catcher/actor,pitcher,batter,team; max single and game+actor two-way SE. At least19 df for inferential rows. Save information concentration. Full sensitivity table, no selective omission. Holm summaries within19 and29 scalar families; equivalence reported separately from difference tests.",
+  "stopping_rule": "Run listed specifications only. No additions chosen by p-values. Numerical/identification repairs documented. Decide pursue19,pursue29,pursue46,returninventory,or rejectallfour based on evidence and novelty; no next-stage development automatically."
+}

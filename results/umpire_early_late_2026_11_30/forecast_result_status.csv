@@ -1,0 +1,10 @@
+metric,target,baseline_value,early_signal_value,increment,status
+ll,all_later_calls,0.13918248527479293,0.13890007655575848,0.00028240871903445025,Game-level forecast only; historical umpire-identity adjustment unavailable
+bs,all_later_calls,0.043105631845746895,0.04303802623418242,6.760561156447463e-05,Game-level forecast only; historical umpire-identity adjustment unavailable
+abs_change,all_later_calls,,,0.003903758383015424,Game-level forecast only; historical umpire-identity adjustment unavailable
+ll,baseline_borderline_p0.1_0.9,0.5610347420519458,0.5601529083876862,0.0008818336642596306,Game-level forecast only; historical umpire-identity adjustment unavailable
+bs,baseline_borderline_p0.1_0.9,0.189009185366799,0.18870829397054484,0.00030089139625415385,Game-level forecast only; historical umpire-identity adjustment unavailable
+abs_change,baseline_borderline_p0.1_0.9,,,0.016844002551445924,Game-level forecast only; historical umpire-identity adjustment unavailable
+ll,early_location_standardized,0.18586822161600075,0.18479337095206239,0.0010748506639383748,Game-level forecast only; historical umpire-identity adjustment unavailable
+bs,early_location_standardized,0.058059128897443864,0.057722849912032866,0.0003362789854109848,Game-level forecast only; historical umpire-identity adjustment unavailable
+abs_change,early_location_standardized,,,0.005307848962688683,Game-level forecast only; historical umpire-identity adjustment unavailable

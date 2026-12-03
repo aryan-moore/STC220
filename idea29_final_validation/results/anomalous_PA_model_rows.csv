@@ -1,0 +1,4 @@
+game_pk,at_bat_number,pitch_number,role,split,forecast_sample,attempt
+824212,43,5,Defense,exploration,fit,0.0
+824212,43,7,Defense,exploration,fit,0.0
+824212,43,9,Defense,exploration,fit,0.0

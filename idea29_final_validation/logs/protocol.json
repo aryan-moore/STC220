@@ -1,0 +1,27 @@
+{
+  "purpose": "Final research decision for29, not a search for new projects. All analyses of existing games exploratory;483 protected games untouched.",
+  "audit": "Reconstruct immediate prior delivered pitch within game/PA, require same pitcher/batter; check original family mapping,unique keys and review count,independent inventory replay,pre-pitch count updates from prior final outcome; state unresolved legal eligibility.",
+  "forecast_split": {
+    "fit": "All permitted training/exploration observations before2026-07-01",
+    "evaluation": "Exploration observations from2026-07-01 onward",
+    "excluded": "Training-labeled games on/afterJuly1 not evaluated or used for fitting. No reserved IDs.",
+    "meaning": "Chronological evaluation within already-explored data, not independent confirmation"
+  },
+  "forecast_primary": "Separate roles; fixed C1 ridge logistic,unweighted outcomes,train-only preprocessing,penalized hitter/pitcher/receiver and team intercepts; baseline current location,type,velocity,movement,count,inning,score,banks,hands,workload,base/out,park. Extended adds one family-switch flag only. No hyperparameter search.",
+  "forecast_sensitivity": "Same baseline augmented with prior family,prior speed and movement; compare adding the same switch flag. No change to evaluation rows.",
+  "forecast_metrics": [
+    "per-opportunity log loss",
+    "Brier",
+    "calibration intercept/slope,mean prediction and fixed probability bins"
+  ],
+  "forecast_uncertainty": "Paired baseline-minus-extended losses. Game/player/pitcher/batter/team clustered t intervals(max candidate covariance as reused methods);1000 evaluation-game paired resamples;100 paired early-training-game model-refit/later-game evaluation bootstrap replicates for primary. Preprocessing held fixed in refit bootstrap and shared across models. Report conditional and refit uncertainty separately, no claim complete cross-period actor uncertainty.",
+  "forecast_materiality": "Report upper95% limits on possible gain and relative baseline scores,not accuracy alone; no ungrounded mapping to runs or policy value. No threshold selected after metrics.",
+  "equivalence": "Reuse validated primary coefficients and influence; preserve\u00b11pp batting/\u00b1.5defense; additional sensitivities\u00b1.5pp and\u00b1.25pp; all margins in results; translate per1000 opportunities and relative actual rates.",
+  "interactions": {
+    "role": "Formal defense-minus-batting overall coefficient contrast using common game/player clustered covariance of saved influence vectors",
+    "direction": "Only FF,FO,OF,OO pairs. Per role two indicators for F->O andO->F versus repeating current family; omit redundant prior-family main effects; formal direction difference",
+    "pressure": "Per role switch effect and switch\u00d7late-close interaction,with late-close main effect; late-close=inning>=7 and absolute score<=2. Other situations comparison. Not actual LI.",
+    "multiplicity": "Five primary interaction tests(role1,direction2,late-close2),Holm across5. Subgroup intervals pointwise and separately Holm scalar summaries, no subgroup search."
+  },
+  "stop": "Run only fixed comparisons. Report identification failures rather than rescue complicated models. Reassess pursue29 versus returninventory based on originality,usefulness,precision and incremental prediction; no automatic full-paper drafting beyond requested abstract/outline."
+}

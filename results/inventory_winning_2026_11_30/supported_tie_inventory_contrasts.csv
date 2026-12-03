@@ -1,0 +1,3 @@
+own_inventory,reference_own_inventory,opponent_inventory,margin,point_difference_pp,fit_lo95_pp,fit_hi95_pp,training_games,exploration_games,comparison_training_games,comparison_exploration_games
+0,2,2,0,-5.936787072112049,-18.845051406949423,8.456333922776746,5,12,22,55
+1,2,2,0,-1.0398692095427653,-10.872760205919578,8.195283963759564,20,36,22,55

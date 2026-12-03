@@ -1,0 +1,24 @@
+{
+  "python": "3.14.2 (v3.14.2:df793163d58, Dec  5 2025, 12:18:06) [Clang 16.0.0 (clang-1600.0.26.6)]",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2",
+    "reportlab": "5.1.0",
+    "pymupdf": "2.1"
+  },
+  "scripts": {
+    "forecast.py": "c4902d3221f91062e60a7d9d81f177d8df341b61d5699128bcbabe0fcc068b1d",
+    "audit.py": "bfc13c4df7ff21b34e3239eaddddf47a3642383ff940233f5c42a1567efd4ca5",
+    "finalize.py": "78ab239cd45e7797ab244ed23d98ba249ff220e69ab00b02c69f6e30119df907",
+    "report.py": "6174f0166e5b33a22c29ea293074502d3aabb55585e82c5af90f5bbbcc407013",
+    "verify_forecast.py": "2a1488a85ec1f56a839f1ff09c61d25a6599553dc243efd6e073687af01643c1"
+  },
+  "protocol_sha256": "04522e7c41ad2fa44a7d88bd937f53adb594fbf784845a9126089083e89b2b11",
+  "rng_seed": 20261130,
+  "bootstrap_seed": 20261131,
+  "bootstrap_draws": 2000
+}

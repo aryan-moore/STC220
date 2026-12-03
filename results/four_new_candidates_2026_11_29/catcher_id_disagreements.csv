@@ -1,0 +1,2 @@
+game_pk,at_bat_number,pitch_number,game_date,year,game_type,batter,pitcher,catcher,challenging_player_id,challenging_player_name,challenging_player_type,challenge_team_id,challenge_team,original_call,final_call,is_overturned,is_in_progress,edge_distance_ft,fielder_2,human_call,review
+824234,63,3,2026-08-26,2026,R,805808,669330,700652,700652,Kenny Piper,catcher,139,TB,B,B,0,0,0.2571447667338427,663743,B,1

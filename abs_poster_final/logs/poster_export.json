@@ -1,0 +1,16 @@
+{
+  "dimensions_inches": [
+    40,
+    30
+  ],
+  "editable_text": true,
+  "native_charts": 3,
+  "embedded_workbooks": 3,
+  "vector_comparison_panels": 2,
+  "comparison_panels_editing": "Replaceable SVG graphics;source CSV/scripts supplied",
+  "pdf_vector": true,
+  "powerpoint_gui_render_verified": false,
+  "pdf_and_png_render_verified": true,
+  "authorship_placeholders": true,
+  "prior_files_preserved": 3162
+}

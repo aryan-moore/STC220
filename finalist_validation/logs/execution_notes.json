@@ -1,0 +1,11 @@
+{
+  "scientific_protocol_unchanged": true,
+  "numerical_solver_repair": "Largest-block Schur elimination replaces full Gram FE solve; identical estimand; completed fits resumed; independently checked against dense SVD",
+  "unidentified_transition_repair": "Omit prior-family main effect only in fixed restricted transition comparisons, where it encodes exposure exactly; retain four failed diagnostics",
+  "error_capture_gate": "Declared full model leaves12 residual df and is not estimated; no substitute model selected",
+  "project46": "No additional outcome models",
+  "figure_QA": "Five PNGs viewed; footer overlaps corrected; paired scatter annotation moved outside data",
+  "protected_games": 483,
+  "protected_outcomes_accessed": false,
+  "prior_files_preserved": 2885
+}

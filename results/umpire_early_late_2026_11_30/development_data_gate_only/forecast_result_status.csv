@@ -1,0 +1,6 @@
+metric,baseline_value,early_signal_value,increment,status
+log_loss,,,,Not estimated: critical umpire-identity gate failed; not a zero-effect estimate
+brier_score,,,,Not estimated: critical umpire-identity gate failed; not a zero-effect estimate
+calibration,,,,Not estimated: critical umpire-identity gate failed; not a zero-effect estimate
+game_bootstrap_improvement_CI,,,,Not estimated: critical umpire-identity gate failed; not a zero-effect estimate
+identity_adjusted_increment,,,,Not estimated: critical umpire-identity gate failed; not a zero-effect estimate

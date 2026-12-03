@@ -1,0 +1,180 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "Source input unchanged results/abs_inventory_pitch_behavior_2026_12_01/authorized_events.pkl.gz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Source input unchanged results/four_new_candidates_2026_11_29/authorized_2026.pkl.gz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Source input unchanged results/abs_inventory_pitch_behavior_2026_12_01/analysis_sample.pkl.gz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Prepared cache digest authorized_pitches.pkl.gz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Prepared cache digest opportunities.pkl.gz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Prepared cache digest plate_appearances.pkl.gz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Protocol unchanged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Frozen split unchanged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Protected games excluded from pitches",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Protected games excluded from opportunities",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Protected games excluded from PA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Protected games excluded from repeat cohort",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Unique raw pitch keys",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Unique adverse-call role per pitch",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "No attempt with zero inventory",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Requests partition into wins and losses",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Sequential inventory replay",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PA exposure is at start, not result",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Raw denominators reconcile",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All 148 declared primary associations retained",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Multiplicity fdr_bh",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Multiplicity holm",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Fitted request accounting Batter",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Fitted request accounting Defense",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Repeat cohort uses exactly next10 adverse calls",
+      "passed": true,
+      "detail": "3300 team-game anchors"
+    },
+    {
+      "check": "Repeat rates reconcile",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Logistic Newton optimization converged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Logistic directions agree with main",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Every challenge-request robustness estimate negative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Prior artifacts preserved",
+      "passed": true,
+      "detail": "2774 files"
+    }
+  ],
+  "protected_outcomes_accessed": false,
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0",
+    "patsy": "1.0.3",
+    "reportlab": "5.1.0",
+    "matplotlib": "3.11.2",
+    "PyMuPDF": "2.1"
+  },
+  "code_sha256": {
+    "test_methods.py": "4f0e23c183a87c30198d8ed819ff89b85ce1dd0fe0913f24f9d5f9156db1d206",
+    "methods.py": "e2264ad94fea9373d5d4e1f5a6dcd3a9fc4d86deb99cf0c7ebab5a27fde69a01",
+    "logistic_check.py": "0a0117530bb5d4b8663cf9b2d2015272abb90d5a32bbaa14e074fbff4e3f43c2",
+    "accuracy_checks.py": "9f57f23bce4ea642ffaae1ee9c44401aa563b6865064e665a645d8bd6066571b",
+    "followup.py": "fab521ced890a679984da025c14af368c89c71d469d84e8ed5b47b8b0ec699a3",
+    "common.py": "b1edc9dec5b17547b839a48fb9816c7706f6b260598e151b724b7b8710395472",
+    "other_discoveries.py": "f507278fc70b240850b7cce45cfd13e16ea3f3c4c4d85404a5624e2b1ab68df9",
+    "verify.py": "27eaca3ccce9f89535d6a153f59f349b7edbed78b7554e7e5e3e959f2b444f0b",
+    "report.py": "2bfdd63c8cc7a29153eff6a5e2322c874c33cfdd0d20ad228f654a20efcd91a7",
+    "prepare.py": "8557fb2bc861d7c9779f9408ff9bf6e2d7839e1944a8628b2e67d998a0df344b",
+    "qa.py": "fce6d7357ed3df6b0c71ff12157a1ab28b5b4b2a2888fdbf704f96000307cf38",
+    "analyze.py": "b3a76173b5d7deebf981ef62148ffd0e727aeaffd34152727b2c05a02ce93a57"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "go": false,
+  "primary_landmark": 7,
+  "reason": "Inventory worsens point logloss and Brier; fit-aware uncertainty includes no improvement and small positive gains; sparse exact zero-stock support; modest distinctiveness; pitcher extension underpowered",
+  "main_logloss_gain": -0.0013625273329584153,
+  "fit_lo95": -0.012228839096154668,
+  "fit_hi95": 0.0016863025326114,
+  "no_full_paper_created": true
+}

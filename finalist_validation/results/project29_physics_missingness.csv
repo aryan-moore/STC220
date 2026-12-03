@@ -1,0 +1,13 @@
+role,field,n,missing
+Batter,release_speed,31246,7
+Batter,prev_speed,31246,6
+Batter,arm_side_move,31246,7
+Batter,vertical_move,31246,7
+Batter,prev_arm_move,31246,6
+Batter,prev_vert_move,31246,6
+Defense,release_speed,93900,19
+Defense,prev_speed,93900,18
+Defense,arm_side_move,93900,18
+Defense,vertical_move,93900,18
+Defense,prev_arm_move,93900,18
+Defense,prev_vert_move,93900,18

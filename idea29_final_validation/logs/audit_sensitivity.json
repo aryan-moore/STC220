@@ -1,0 +1,11 @@
+{
+  "reason": "Count replay found one raw foul-row inconsistency;three later defensive nonrequests in same PA are also quarantined here to assess uncertainty",
+  "new_hypothesis": false,
+  "primary_cohort_unchanged": true,
+  "extra_model_fits": "One previously defined conditional model and one baseline/extended forecast pair;no model selection",
+  "removed_model_rows": 3,
+  "removed_fitting_rows": 3,
+  "removed_evaluation_rows": 0,
+  "prior_files_preserved": 2952,
+  "protected_outcomes_accessed": false
+}

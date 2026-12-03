@@ -1,0 +1,38 @@
+FINAL VERIFICATION - INVENTORY AND WINNING
+
+Scientific/source checks:133/133 passed.
+Package checks:24/24 passed.
+Visual quality: all seven final report pages and the main figure inspected.
+No clipping, overlapping content or missing glyphs observed. Data tables and
+figure labels agree with the saved statistical outputs. Final page PNGs are in
+qa/final; older layout previews in qa are development artifacts only.
+
+Primary result: start of top7,602 training games,1,337 exploration games.
+Baseline log loss0.3758549321; inventory0.3772174594.
+Paired improvement A-minus-B:-0.0013625273.
+Conditional95% interval:[-0.0029350198,+0.0002788683].
+Training/test-refit95% interval:[-0.0122288391,+0.0016863025].
+Brier scores:0.1194686431 versus0.1198794429 (inventory worse).
+Timing addition does not improve the held-out point scores.
+
+Mechanism:251 estimated errors after7 for teams already at zero, all uncorrected.
+Incoming estimated-error rate difference is inconclusive. Uncorrected-error rate
+difference is descriptive and is not a causal loss-of-challenge effect. The32.64
+run-expectancy units are gross potential call-flip stakes, not actual runs or wins.
+
+Pitcher extension: gate failed. Training maximum6 failed batter challenges;
+zero pitchers meet the predeclared dual-split support rule. No ability model fit.
+
+Scope: all estimates exploratory, game-disjoint rather than prospective
+chronological validation; no future-onset predictors. Relative-inventory feature
+form and sparse reference contexts are explicit limitations. Outcome completion
+is internally audited; three uncertain2026 endings are quarantined, not declared
+officially incomplete. Eight other endings rely on stored terminal endpoints.
+
+Preserved:2508 earlier artifacts. SQLite size/mtime unchanged. Every2026 query
+has an explicit authorized-game whitelist. Protected483 outcomes not queried.
+
+Decision:NO-GO for a new winning-prediction paper. Feasibility report only.
+
+Final report SHA-256:5ad82a17be422bffb53ccb4c6ab79c5dfaf9f07f2c6f72892a1a87f85451d43d
+Main figure SHA-256:4f457ec2c60a1e5899d3c24785fea6f136a15a079872677a58de9b601ce79ddc

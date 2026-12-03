@@ -1,0 +1,10 @@
+{
+  "original_models_reproduced": 4,
+  "new_selected_geometry_sensitivities": 2,
+  "comparison_checks": 6,
+  "max_estimate_difference": 2.3592239273284576e-16,
+  "max_original_se_difference": 3.469446951953614e-17,
+  "harmonized_intervals": "Same candidate cluster routine and t29 as unified table,not the narrower published actor-df intervals",
+  "protected_outcomes_accessed": false,
+  "prior_files_preserved": 3063
+}

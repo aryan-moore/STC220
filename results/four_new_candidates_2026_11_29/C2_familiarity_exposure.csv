@@ -1,0 +1,7 @@
+split,prior_shared_pitches,n,events,games
+exploration,zero,1907,747,915
+exploration,1-299,450,159,317
+exploration,300+,1146,422,628
+training,zero,879,347,414
+training,1-299,219,81,146
+training,300+,517,193,275

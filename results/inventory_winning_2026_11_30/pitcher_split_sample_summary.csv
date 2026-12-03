@@ -1,0 +1,3 @@
+split,opportunities,games,pitchers,failed_batter_reviews,pitchers_with_1plus_failed,pitchers_with_5plus_failed,pitchers_with_10plus_failed,max_failed_per_pitcher
+exploration,58503,1339,791,1310,517,62,3,11
+training,26093,603,719,587,352,8,0,6

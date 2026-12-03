@@ -1,0 +1,7 @@
+{
+  "draws": 500,
+  "estimate": -0.007467241781352864,
+  "lo": -0.11059653101726853,
+  "hi": 0.019147679170700885,
+  "interpretation": "Paired pitcher cluster bootstrap refits training603 mapping, holds historical nuisance/profiles, standardization and chosen penalties fixed; not full pipeline uncertainty"
+}

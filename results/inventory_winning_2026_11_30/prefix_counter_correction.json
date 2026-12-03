@@ -1,0 +1,10 @@
+{
+  "reason": "Baseline past-call feature inherited a whole-game position-player flag; replaced by strictly pre-landmark observed ordinary calls without that flag.",
+  "landmarks_with_changed_prefix": 28,
+  "called_records_affected": 480,
+  "old_primary_logloss_improvement": -0.0013625273329584153,
+  "old_primary_fit_lo95": -0.012228839096154668,
+  "old_primary_fit_hi95": 0.0016863025326114,
+  "old_primary_brier_improvement": -0.0004107997823650329,
+  "substantive_model_search": false
+}

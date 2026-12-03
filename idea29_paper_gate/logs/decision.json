@@ -1,0 +1,9 @@
+{
+  "decision": "NO-GO",
+  "scope": "Main STC220 paper for idea29",
+  "recommendation": "RETURN_TO_INVENTORY",
+  "paper_drafted": false,
+  "inventory_models_run": 0,
+  "standardized_defensive_quarter_point_equivalence": true,
+  "reason": "Narrow feature-validation contribution; negligible demonstrated predictive increment; batting and subgroup limits remain; inventory tradeoff more consequential but prior-art overlap explicit"
+}

@@ -1,0 +1,9 @@
+{
+  "scope_deviations": [],
+  "additional_outcome_models": "Only four frozen interaction models and two exact recoveries of existing extended ridge fits; no baseline refit or new inventory analysis",
+  "initial_verification_attempt": "Numerical checks completed, then artifact-presence check failed because the figure process was still building its first font cache. Waited for the figure to finish and reran the verifier; no model or threshold changed.",
+  "verification_metadata_fix": "The next attempt passed all checks and wrote their CSV, then failed assembling final JSON because a TOST p-value variable shadowed the previous-audit metadata variable. Renamed the metadata variable and reran verification. This did not affect estimates, uncertainty or the decision.",
+  "visual_qa": "Viewed final_validation.png. Both panels, labels, confidence intervals and caveats are readable and uncut.",
+  "literature": "Focused reopening of existing primary references; no new hypothesis search. Gray Markov abstract verification carried forward from preceding package; tunneling paper inspected only at record/abstract level.",
+  "paper_gate": "NO-GO main idea29 paper; conditional full-paper directory not created; no inventory development automatically launched"
+}

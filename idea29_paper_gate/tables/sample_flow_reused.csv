@@ -1,0 +1,21 @@
+stage,split,role,n,requests,games
+Positive inventory ordinary geometry opportunities,exploration,Batter,58503,2604,1339
+Positive inventory ordinary geometry opportunities,exploration,Defense,129786,3103,1339
+Positive inventory ordinary geometry opportunities,training,Batter,26093,1101,603
+Positive inventory ordinary geometry opportunities,training,Defense,58392,1437,603
+Has previous delivered pitch in same PA,exploration,Batter,31286,2122,1339
+Has previous delivered pitch in same PA,exploration,Defense,94038,2314,1339
+Has previous delivered pitch in same PA,training,Batter,13830,865,603
+Has previous delivered pitch in same PA,training,Defense,42360,1066,603
+Immediate prior has same pitcher and batter,exploration,Batter,31279,2122,1339
+Immediate prior has same pitcher and batter,exploration,Defense,94022,2314,1339
+Immediate prior has same pitcher and batter,training,Batter,13828,865,603
+Immediate prior has same pitcher and batter,training,Defense,42353,1066,603
+Three known families and strict order,exploration,Batter,31246,2122,1339
+Three known families and strict order,exploration,Defense,93900,2313,1339
+Three known families and strict order,training,Batter,13818,865,603
+Three known families and strict order,training,Defense,42305,1064,603
+Quarantine unverifiable count timing,exploration,Batter,31246,2122,1339
+Quarantine unverifiable count timing,exploration,Defense,93900,2313,1339
+Quarantine unverifiable count timing,training,Batter,13818,865,603
+Quarantine unverifiable count timing,training,Defense,42305,1064,603

@@ -1,0 +1,18 @@
+[
+  {
+    "fold": 0,
+    "train_takes": 363836,
+    "validation_takes": 363773,
+    "iterations": 425,
+    "train_games": 2443,
+    "validation_games": 2416
+  },
+  {
+    "fold": 1,
+    "train_takes": 363773,
+    "validation_takes": 363836,
+    "iterations": 443,
+    "train_games": 2416,
+    "validation_games": 2443
+  }
+]

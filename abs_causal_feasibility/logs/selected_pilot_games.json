@@ -1,0 +1,17 @@
+{
+  "aaa_games": [
+    752170,
+    751424,
+    752156,
+    751408,
+    752152,
+    751406,
+    752232,
+    751488,
+    752230,
+    751484,
+    752143,
+    751477
+  ],
+  "selection": "Lowest game_pk per league/date; fixed dates spanning pre-weekday, two pre-weekends, post weekday and two post weekends. Not selected by outcomes."
+}

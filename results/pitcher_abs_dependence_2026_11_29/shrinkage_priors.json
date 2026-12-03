@@ -1,0 +1,29 @@
+[
+  {
+    "label": "2024",
+    "mu": -0.003028446943124813,
+    "tau2": 1.1548352329397149e-05,
+    "pitchers": 852,
+    "supported_pitchers": 513,
+    "median_reliability": 0.16606822498314888,
+    "adjusted_sd_pp": 0.15256205720317398
+  },
+  {
+    "label": "2025",
+    "mu": -0.005110995033147191,
+    "tau2": 3.380873251476431e-06,
+    "pitchers": 872,
+    "supported_pitchers": 526,
+    "median_reliability": 0.06487457652032208,
+    "adjusted_sd_pp": 0.05615243766031823
+  },
+  {
+    "label": "2024_2025",
+    "mu": -0.004072730570640697,
+    "tau2": 9.189076195856675e-06,
+    "pitchers": 1111,
+    "supported_pitchers": 726,
+    "median_reliability": 0.19965110541176403,
+    "adjusted_sd_pp": 0.14989270617460715
+  }
+]

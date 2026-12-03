@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "earlier_files_unchanged": 2265,
+  "source_unchanged": true,
+  "reserved_records_accessed": false,
+  "reserved_ids_excluded": 483,
+  "authorized_raw_batter_strike_to_ball_events": 1847,
+  "events_in_eligible_takes": 1808,
+  "events_outside_eligible_cache": 39,
+  "training_games": 603,
+  "exploration_games": 1339,
+  "game_overlap": 0,
+  "independent_losses_recomputed": true,
+  "challenge_players_matched": true,
+  "shrinkage_recomputed": true,
+  "pitcher_rate_rmse_recomputed": true,
+  "primary_cluster_intervals_independently_recomputed": {
+    "pitcher": [
+      -0.009174301075782928,
+      0.009608140056910802
+    ],
+    "game_pk": [
+      -0.008190868363479292,
+      0.008738598436710257
+    ]
+  },
+  "frozen_model_fingerprint_matches": true
+}

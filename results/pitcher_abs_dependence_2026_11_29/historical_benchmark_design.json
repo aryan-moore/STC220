@@ -1,0 +1,8 @@
+{
+  "training_games": 1200,
+  "evaluation_games": 1229,
+  "training_events": 4141,
+  "evaluation_events": 4253,
+  "evaluation_pitchers": 426,
+  "label": "2025 game-disjoint mapping diagnostic with 2024 profiles; nuisance functions used 2024-2025 covariates/outcomes, so this is a stability benchmark, not a clean 2024-only prediction placebo"
+}

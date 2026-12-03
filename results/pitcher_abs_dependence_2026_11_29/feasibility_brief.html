@@ -1,0 +1,106 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Pitcher ABS dependence feasibility</title><style>body{font:16px/1.5 system-ui;max-width:1060px;margin:45px auto;color:#20303b;padding:0 20px}h1{font-size:30px}h2{margin-top:38px;color:#087e8b}.lead{font-size:19px;border-left:4px solid #ba5c28;padding-left:18px}.small{font-size:13px;color:#52616a}table{border-collapse:collapse;width:100%;font-size:13px}th,td{text-align:left;padding:10px;border-bottom:1px solid #ddd}th{background:#e8f1f2}img{width:100%;height:auto}a{color:#087e8b}</style>
+<h1 class="title">Can pre-ABS called-strike profiles identify pitchers who lose favorable calls?</h1>
+<p class="subtitle">STC 220 | Focused feasibility brief | November 29, 2026</p>
+<p class="lead">Do not pursue this as the final project under the one-week deadline. Adding the adjusted 2024-2025 profile improves 2026 exploration log loss by only 0.00017%, with a pitcher-clustered 95% interval of [-0.0092, +0.0096]%. The practical signal does not exceed the simple baselines. The existing boundary-composition project is the safer choice, framed as a descriptive replication and decomposition with limited novelty.</p>
+<h2 class="h">What was tested</h2>
+<p class="body">The target is a pitcher's realized gross correction burden: a batter challenges an initial strike and ABS changes it to a ball. The primary outcome is the number of these verified events per 1,000 eligible taken pitches. Zero-inventory takes remain in the denominator because an overall scouting forecast should reflect actual exposure. The initial human call is recovered from the challenge log, since Statcast descriptions may reflect the reviewed ruling. This outcome does not include all missed calls, defensive reversals, umpire adaptation, or downstream plate-appearance effects.</p>
+<p class="body">Historical construction uses 727,609 tracked regulation takes from 2024-2025 and 1,111 pitchers. A fixed minimum of 200 historical takes leaves 726 potential profiles. The training mapping uses all 603 authorized training games, 504 matched pitchers, 73,729 takes and 433 corrections. Evaluation uses all 1,339 exploration games: 520 pitchers, 165,809 takes and 1,070 corrections (6.45 per 1,000 takes).</p>
+<p class="body">Only 68 exploration pitchers have at least five corrections and 5 have at least ten; the median is 2. The matched cohort covers 81.9% of eligible exploration takes. Another 295 pitchers have insufficient pre-2026 history and are not scored. There are 51,507 initial strikes in the matched sample, of which 2.08% are overturned.</p>
+<h2 class="h">Is this an extension of prior work?</h2>
+<p class="body">Rosales and Spratt (2015) already separated pitcher, catcher, batter and umpire contributions to calls using Strike Zone Plus/Minus. Deshpande and Wyner (2017) modeled participant, location and count effects with hierarchical shrinkage. Doan (2022) also found pitcher contributions to called strikes. Pitcher-specific favorable-call measurement is therefore established. [1-3]</p>
+<p class="body">Cho and Lee (2026), a KBO full-ABS preprint, distinguish removed discretion from changed zone geometry and document adaptation. MLB retains human calls and uses selective reviews, so a pre-2026-to-2026 prediction test is a distinct, modest practical extension. The reviewed sources do not establish the exact incremental scouting test performed here; that is not a claim of first-ever novelty. [4]</p>
+<h2 class="page">Predictive performance</h2>
+<p class="body">All forecasts use pre-2026 pitcher features. No 2026 pitch location, catcher identity, challenge inventory, or review result is a predictor. The mapping from those features to correction rates is estimated on the 603 training games. Six fixed model classes are compared; only their ridge penalties are selected by five game-disjoint folds within training. The frozen mapping is applied once to exploration games. Players can overlap across splits; games cannot.</p>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Model</th>
+      <th>Log loss x1000</th>
+      <th>Brier x1000</th>
+      <th>Pitcher RMSE /1000 takes</th>
+      <th>Relative log-loss gain %, 95% pitcher CI</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Constant rate</td>
+      <td>39.00496</td>
+      <td>6.41190</td>
+      <td>4.8562</td>
+      <td>+0.0339 [-0.0172, +0.0825]</td>
+    </tr>
+    <tr>
+      <td>Borderline frequency</td>
+      <td>39.01797</td>
+      <td>6.41205</td>
+      <td>4.8712</td>
+      <td>+0.0005 [-0.0139, +0.0153]</td>
+    </tr>
+    <tr>
+      <td>Called-strike rate</td>
+      <td>39.00541</td>
+      <td>6.41191</td>
+      <td>4.8567</td>
+      <td>+0.0327 [-0.0164, +0.0806]</td>
+    </tr>
+    <tr>
+      <td>Both simple measures</td>
+      <td>39.01817</td>
+      <td>6.41205</td>
+      <td>4.8714</td>
+      <td>+0.0000 [+0.0000, +0.0000]</td>
+    </tr>
+    <tr>
+      <td>+ Adjusted dependence</td>
+      <td>39.01810</td>
+      <td>6.41205</td>
+      <td>4.8712</td>
+      <td>+0.0002 [-0.0092, +0.0096]</td>
+    </tr>
+    <tr>
+      <td>+ Raw exterior calls</td>
+      <td>39.02918</td>
+      <td>6.41217</td>
+      <td>4.8840</td>
+      <td>-0.0282 [-0.0588, +0.0004]</td>
+    </tr>
+  </tbody>
+</table>
+<p class="small">Table 1. The same 520 pitchers and 165,809 takes support every row. Lower loss and RMSE are better. Gains compare each row with both simple measures; positive gains are better. Pitcher RMSE is exposure-weighted error in each pitcher's observed corrections per 1,000 takes. Log loss is Bernoulli cross-entropy; Brier is squared probability error. Intervals resample pitchers in 2,000 paired draws and condition on fitted profiles and maps.</p>
+<img alt="Intervals around essentially zero predictive improvement" src="predictive_performance.png">
+<p class="small">Figure 1. Incremental value of adjusted dependence beyond historical borderline frequency and called-strike rate. The first two intervals use 2,000 paired cluster draws with frozen fits. The third uses 500 paired pitcher-cluster draws that refit the 2026 training mapping with fixed penalties and historical features. All points show the original fitted gain; bootstrap percentile intervals need not center on it.</p>
+<p class="body">Adding dependence changes pitcher RMSE from 4.8714 to 4.8712 corrections per 1,000 takes. The mapping-refit interval for relative log-loss gain is [-0.111, +0.019]%. Training cross-validation selects borderline frequency as the best simple model. The adjusted model offers no useful advantage over it or the constant-rate forecast. The combined baseline predicts 974 exploration corrections versus 1,070 observed, so even overall calibration shifts across splits.</p>
+<p class="body">The secondary RE288-weighted burden reaches 193.75 descriptive run stakes. Adding dependence changes pitcher run-stake RMSE from 1.1646 to 1.1645 per 1,000 takes. Game- and pitcher-clustered intervals for its squared-error improvement include zero. These stakes use a common ruler derived only from training games; they are not observed causal run losses.</p>
+<h2 class="page">Measurement and historical construction</h2>
+<h2 class="h">The common field names do not mean a common strike zone.</h2>
+<p class="body">The actual database has one union Statcast pitches schema. A read-only column audit and year-specific field audit show plate_x, plate_z, sz_top and sz_bot are present in all three seasons. MLB documentation explicitly says that through 2025 coordinates are front-of-plate and zone heights are operator estimates; from 2026 they are midplate and ABS-defined heights. Historical pitches therefore cannot be reclassified under the 2026 zone by simply reusing these columns. [5]</p>
+<p class="body">In the raw ordinary-take audit, 2024 has 367,016 rows (144 missing coordinates/zone), 2025 has 368,925 (82 missing), and the 1,942 authorized 2026 games have 297,473 (119 missing). All audited catchers are recorded; every umpire field is missing. Median zone height changes from 1.80 and 1.83 feet to 1.59 feet. The 2026 top/bottom ratio matches 53.5/27 in every tracked audited row; the corresponding historical share is about 1%. Within-batter zone-top standard deviation is about 0.09-0.10 feet historically and zero in 2026. These are measurement diagnostics, not causal season contrasts. [5]</p>
+<p class="body">Hawk-Eye powers Statcast and ABS. [7] That shared technology does not establish unchanged calibration or measurement conventions. The local data lack hardware-version and park-calibration records, technical-failure flags and registered historical ABS heights. The analysis uses each era's own measurements and actual logged reversals; it does not backcast an ABS zone or calculate a common-zone before/after effect.</p>
+<h2 class="h">Adjusted favorable-call dependence</h2>
+<p class="body">Within 2024-2025 only, an exterior pitch is defined relative to a 17-inch rectangle using that pitch's operator top/bottom estimates, expanded by a 1.45-inch ball radius with rounded corners. This is an exterior-location proxy, not proof of an umpire error under the three-dimensional rulebook zone or the later ABS zone. Borderline frequency is the fraction of takes within 3 inches of this same proxy boundary.</p>
+<p class="body">A fixed ridge logistic nuisance model estimates historical called-strike probability from a cubic tensor spline of horizontal position and operator-normalized height, interacted with pitcher/batter handedness. It also includes exact count, count-specific marginal location curves, pitch type, catcher, batter, home park, year, release speed and zone height. The model contains no pitcher identity. Each pitch is scored by a nuisance fit from the other game-disjoint historical half, avoiding in-sample residuals. Both fits converge.</p>
+<p class="body">For each pitcher, dependence starts as the sum of exterior-pitch residuals (observed called strike minus expected probability), divided by all eligible historical takes. The rate is shrunk toward the league residual mean using a normal-normal empirical Bayes estimate. Its sampling variance is the larger of Bernoulli noise and a within-pitcher game-cluster estimate. The between-pitcher variance is the nonnegative observed variance minus mean sampling variance among pitchers with at least 200 takes. A positive score relative to the league mean denotes more favorable exterior calls after measured adjustment.</p>
+<p class="body">The pooled profile's median reliability is 0.20, meaning about 80% shrinkage toward the league mean for a typical supported pitcher. Simple called-strike, borderline and raw exterior-call rates receive the same fixed 200-take prior. The raw exterior-call share is tested separately so that an unhelpful residual adjustment cannot by itself hide a useful crude scouting measure.</p>
+<h2 class="page">Limits, historical benchmark and final choice</h2>
+<h2 class="h">Why the result is not a causal ABS estimate</h2>
+<p class="body">A logged strike-to-ball reversal is an observed correction, but variation in its frequency depends on initial umpire calls, batter challenge decisions, available inventory, receiving, pitch selection and the ABS zone. It does not identify how many extra strikes a pitcher would have retained without ABS. Unchallenged pitches are not verified correct. MLB also accounts for initial-call framing separately from review value. [6]</p>
+<p class="body">The matched historical sample has a median of 4 catchers per pitcher, but the primary catcher still receives about 52% of takes. In exploration, 49.0% of takes involve a pitcher-catcher pair absent from 2024-2025. The fixed model's gain is +0.0071% for previously seen pairs and -0.0065% for new pairs; neither is evidence of practical transportability. The median change in pitch-type composition has total variation 0.156 and count composition 0.077. The pitcher cohort also excludes rookies and thin histories. These checks document changed opportunities; they do not eliminate confounding.</p>
+<p class="body">Historical nuisance calibration is imperfect. On exterior takes, observed versus predicted strike rates are 6.06% versus 6.50% in 2024 and 4.65% versus 5.41% in 2025. The corresponding residual means are -0.303 and -0.511 percentage points per all takes. Thus the adjusted score cannot be treated as a purified pitcher skill. No model is revised after seeing the exploration result. The unadjusted exterior-call comparator also fails to improve 2026 prediction, reducing the case for further model work within this deadline.</p>
+<h2 class="h">Historical stability benchmark</h2>
+<p class="body">Among 342 pitchers with at least 200 takes in each historical season, adjusted dependence has a 2024-2025 Pearson correlation of 0.236 [0.128, 0.339], versus 0.618 [0.549, 0.679] for called-strike rate and 0.395 [0.284, 0.492] for raw exterior-call share (pitcher-bootstrap 95% intervals). The profile is somewhat repeatable, but less stable than the simple called-strike rate.</p>
+<p class="body">A supplementary 2025 game-disjoint mapping diagnostic predicts historical exterior called strikes from 2024 profiles. Raw exterior-call share improves log loss by 0.146% [0.025, 0.265] beyond the simple measures; the adjusted score improves it by 0.032% [-0.040, 0.109]. Historical nuisance estimation uses both 2024 and 2025, so this is a stability check, not a clean prospective placebo or an ABS treatment test. The transferable raw historical signal seen within the old measurement system does not yield useful 2026 scouting gains here.</p>
+<h2 class="h">Recommendation for the next week</h2>
+<p class="body">The planned feasibility threshold required at least 1% relative log-loss improvement beyond both simple measures, positive lower bounds under pitcher and game clustering, and no material pitcher-RMSE worsening. That threshold is a planning convention. The observed improvement falls far short, and mapping-refit uncertainty includes deterioration. Sparse per-pitcher corrections, weak profile reliability, imperfect adjustment and a measurement break make a stronger claim inconclusive. Do not spend the week expanding specifications or building a paper around this result. Use the existing boundary-composition project, with a narrow descriptive question and explicit limits on novelty and mechanism.</p>
+<p class="small">Full-pipeline uncertainty remains incomplete: bootstrap intervals hold historical profiles, nuisance estimates, selected penalties and run rulers fixed; the mapping-refit check relaxes only mapping coefficients. Exploration games have been used in earlier project searches and are not pristine confirmation. These limits weaken a positive claim; they do not turn the negligible measured gain into a feasible final project.</p>
+<h2 class="page">Reproducibility and references</h2>
+<p class="body">Only 2024-2025 historical records and the original 603 training/1,339 exploration games were used. All 483 reserved-game records remain excluded. The independent verifier reconciles 1,808 eligible logged corrections with pitch/player identifiers; 39 additional authorized raw corrections fall outside the inherited tracked-regulation eligible cache. All 2,265 earlier files covered by the preservation manifest retain their size/mtime and, for small text files, their hashes. The SQLite source is unchanged. No prior study results or protocols were edited.</p>
+<p class="body">The complete protocol, SQL ledgers and ID lists, actual schema, raw yearly field audit, nuisance calibration, shrinkage priors, game-level predictions, model coefficients, cluster intervals, historical comparisons and verification record are beside this brief in results/pitcher_abs_dependence_2026_11_29/. Code and fixed protocol are in analysis/pitcher_abs_dependence_2026_11_29/. RUN.txt gives regeneration commands. The report consumes saved results and never opens the database. The brief contains one figure and one model-comparison table; supporting audits are machine-readable CSV/JSON files.</p>
+<p class="ref">[1] Joe Rosales and Scott Spratt (2015). Who Is Responsible for a Called Strike?. <a href="https://www.sloansportsconference.com/research-papers/who-is-responsible-for-a-called-strike">https://www.sloansportsconference.com/research-papers/who-is-responsible-for-a-called-strike</a></p>
+<p class="ref">[2] Sameer K. Deshpande and Abraham J. Wyner (2017). A Hierarchical Bayesian Model of Pitch Framing. <a href="https://arxiv.org/abs/1704.00823">https://arxiv.org/abs/1704.00823</a></p>
+<p class="ref">[3] Connelly Doan (2022). Caught Looking: How Responsible Are Pitchers For Called Strikes?. <a href="https://sabr.org/journal/article/caught-looking-how-responsible-are-pitchers-for-called-strikes/">https://sabr.org/journal/article/caught-looking-how-responsible-are-pitchers-for-called-strikes/</a></p>
+<p class="ref">[4] Seung Jin Cho and Jun Yeong Lee (2026). Who Gains When the Umpire Is a Machine? Evidence from the Automated Ball-Strike System (ABS). <a href="https://arxiv.org/abs/2610.27576">https://arxiv.org/abs/2610.27576</a></p>
+<p class="ref">[5] MLB Baseball Savant (2026). Statcast Search CSV Documentation. <a href="https://baseballsavant.mlb.com/csv-docs">https://baseballsavant.mlb.com/csv-docs</a></p>
+<p class="ref">[6] MLB Baseball Savant (2026). ABS Metrics Documentation. <a href="https://baseballsavant.mlb.com/abs-metrics-documentation">https://baseballsavant.mlb.com/abs-metrics-documentation</a></p>
+<p class="ref">[7] MLB (2026). MLB ABS System Explainer. <a href="https://www.mlb.com/interactive/mlb-abs-system-explainer">https://www.mlb.com/interactive/mlb-abs-system-explainer</a></p>
+<p class="small">Local comparison: results/abs_boundary_exploratory/executive_summary.md and report.md. The earlier boundary study supports a replication/decomposition scope and explicitly rejects a new perceptual-mechanism claim.</p>
+</html>

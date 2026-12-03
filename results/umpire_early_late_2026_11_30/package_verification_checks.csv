@@ -1,0 +1,24 @@
+check,passed
+11 source and29 forecast checks passed,True
+573061 rows have zero recorded umpire identity,True
+294063 geometry-classifiable original calls,True
+All1942 games have early and later calls,True
+"One model specification, six fits and positive game-level estimate",True
+Four complete report pages,True
+No missing glyphs,True
+Missing historical identity distinguished from game-level signal,True
+Primary forecast metrics and intervals present,True
+Restricted location coverage and noncausal interpretation explicit,True
+No novelty priority claim,True
+Both boundary estimates and uncertainty quoted,True
+Existing boundary source supports quoted numbers,True
+Final PDF and figure hashes match renderer,True
+Final results table includes six rows and conditional intervals,True
+Exact protocol unchanged since fitting,True
+All saved output images and tables exist,True
+Earlier audit-only phase explicitly archived,True
+2621 earlier artifacts preserved,True
+SQLite source unchanged,True
+Original authorized cache unchanged,True
+Protected outcomes not accessed,True
+No-go and boundary-paper recommendation explicit,True

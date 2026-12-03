@@ -1,0 +1,18 @@
+{
+  "pursue": false,
+  "relative_logloss_gain_pct": 0.00017311017349269347,
+  "pitcher_ci": [
+    -0.009174301075782928,
+    0.009608140056910802
+  ],
+  "game_ci": [
+    -0.008190868363479292,
+    0.008738598436710258
+  ],
+  "planned_minimum_relative_gain_pct": 1,
+  "exploration_reused": true,
+  "causal_abs_effect_identified": false,
+  "frozen_models_sha256": "674ce0ecde6d65c8a0fc458dc3867b99f77b7e4e3d5ed07d13ae7dbc18c282e2",
+  "models_unchanged": true,
+  "historical_measure_uncertainty_fully_propagated": false
+}

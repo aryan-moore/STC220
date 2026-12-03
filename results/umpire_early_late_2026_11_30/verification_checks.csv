@@ -1,0 +1,12 @@
+check,passed
+1942 authorized source games,True
+603 training games,True
+1339 exploration games,True
+No reserved records returned,True
+573061 raw pitch rows,True
+Zero nonnull umpire IDs,True
+All cache game sizes agree with actual database,True
+Reconstructed initial human calls match validated cache,True
+8414 official reviews reconciled,True
+No duplicate pitch keys,True
+No usable identity mapping in MLB table schemas,True

@@ -1,0 +1,1346 @@
+[
+  {
+    "game_pk": 751400,
+    "url": "https://statsapi.mlb.com/api/v1/game/751400/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 82699,
+    "wire_bytes": 5355,
+    "sha256": "5424376e3d20943e9117be8e8b03fcf95b8de666a3e19754cd61bf19a53a10e3",
+    "cached": false
+  },
+  {
+    "game_pk": 751406,
+    "url": "https://statsapi.mlb.com/api/v1/game/751406/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 89707,
+    "wire_bytes": 5932,
+    "sha256": "4ab7d8bf886a3dd4a4f9b77dd9bb0c354714e5d7e728915e9150ede255fbb7a8",
+    "cached": false
+  },
+  {
+    "game_pk": 751411,
+    "url": "https://statsapi.mlb.com/api/v1/game/751411/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 82084,
+    "wire_bytes": 5358,
+    "sha256": "57e11dfa3c695cd7348ca12fb17ab75e426d88e34d9a1dad912f1f9d97d04289",
+    "cached": false
+  },
+  {
+    "game_pk": 751418,
+    "url": "https://statsapi.mlb.com/api/v1/game/751418/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 81959,
+    "wire_bytes": 5440,
+    "sha256": "93492a2f25776b3e7abddecce2464acab747718a0ae87226664a0fd53202b634",
+    "cached": false
+  },
+  {
+    "game_pk": 751424,
+    "url": "https://statsapi.mlb.com/api/v1/game/751424/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 71890,
+    "wire_bytes": 4850,
+    "sha256": "78afba324723d93c5f94e9577024dfdf65d171f9324d91afd3d5ed5b87cd475b",
+    "cached": false
+  },
+  {
+    "game_pk": 751477,
+    "url": "https://statsapi.mlb.com/api/v1/game/751477/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 81394,
+    "wire_bytes": 5211,
+    "sha256": "fed72a86b2e106fbdaed38f184835127d12872b3f1f14af0626f5dc9fd7b721e",
+    "cached": false
+  },
+  {
+    "game_pk": 751478,
+    "url": "https://statsapi.mlb.com/api/v1/game/751478/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 81482,
+    "wire_bytes": 5293,
+    "sha256": "7c3ed25f4c00c37e156e29f84852aa4d71c37056c8ce1d7bc7a2000af5eaa650",
+    "cached": false
+  },
+  {
+    "game_pk": 751484,
+    "url": "https://statsapi.mlb.com/api/v1/game/751484/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 75761,
+    "wire_bytes": 5166,
+    "sha256": "bf30654d075352ecfdc61cf0ecb0d14e84e27b540062c5cb6e474ccbf67af253",
+    "cached": false
+  },
+  {
+    "game_pk": 751492,
+    "url": "https://statsapi.mlb.com/api/v1/game/751492/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 88988,
+    "wire_bytes": 5738,
+    "sha256": "ab128b8a08672056c56ba56abba7f4c6565caa48b0a1673292d673d301b85be6",
+    "cached": false
+  },
+  {
+    "game_pk": 751495,
+    "url": "https://statsapi.mlb.com/api/v1/game/751495/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 81257,
+    "wire_bytes": 5296,
+    "sha256": "f59bda6063711ab2f28c3a2a3c9c42b6697d106ba2f71b3e005708cd979e2933",
+    "cached": false
+  },
+  {
+    "game_pk": 751504,
+    "url": "https://statsapi.mlb.com/api/v1/game/751504/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 81198,
+    "wire_bytes": 5259,
+    "sha256": "fcbf9448ec3f14a5c8c86e7d71a0923f6e833af1612a705359b6af1374d9bd14",
+    "cached": false
+  },
+  {
+    "game_pk": 751548,
+    "url": "https://statsapi.mlb.com/api/v1/game/751548/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 78761,
+    "wire_bytes": 5467,
+    "sha256": "f1d8c5e5cc250e5b65387502c55383fa1219dc771763bbeef47f91a01d41c3f9",
+    "cached": false
+  },
+  {
+    "game_pk": 751551,
+    "url": "https://statsapi.mlb.com/api/v1/game/751551/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 82835,
+    "wire_bytes": 5602,
+    "sha256": "66ececfc80884deac9ad58adb1130a6a214abdfeb9e0ec1e059c606305e66c4a",
+    "cached": false
+  },
+  {
+    "game_pk": 751559,
+    "url": "https://statsapi.mlb.com/api/v1/game/751559/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 80607,
+    "wire_bytes": 5248,
+    "sha256": "e1f5481f3df370a0ef92e76558f7e3a9f3686cffad79e2f7e5df085e0c403c0a",
+    "cached": false
+  },
+  {
+    "game_pk": 751565,
+    "url": "https://statsapi.mlb.com/api/v1/game/751565/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 89400,
+    "wire_bytes": 5698,
+    "sha256": "4cb64e8ef81737137aa28ff77ca68484e53880c8dd4fdc1c48ca041ad8c33c56",
+    "cached": false
+  },
+  {
+    "game_pk": 751572,
+    "url": "https://statsapi.mlb.com/api/v1/game/751572/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 69118,
+    "wire_bytes": 4718,
+    "sha256": "84ce9a7610cf5ccf8246c0f825037b7dce5316c74ad6c9e4eb3fdd2dee5f59bb",
+    "cached": false
+  },
+  {
+    "game_pk": 751575,
+    "url": "https://statsapi.mlb.com/api/v1/game/751575/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 69425,
+    "wire_bytes": 4714,
+    "sha256": "769d106880fb1f50bd523e56827b4db4e08f3861aa8a5d81433ade7ca0112b5c",
+    "cached": false
+  },
+  {
+    "game_pk": 751622,
+    "url": "https://statsapi.mlb.com/api/v1/game/751622/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 80400,
+    "wire_bytes": 5367,
+    "sha256": "96e5aed4ce2cbe56187374a8a5dbe7d4b18cd5b55f5a6351b0578e5de847e861",
+    "cached": false
+  },
+  {
+    "game_pk": 751623,
+    "url": "https://statsapi.mlb.com/api/v1/game/751623/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 76297,
+    "wire_bytes": 5028,
+    "sha256": "90d01704193a1879b06cdf254d49e1fa3c05e96ec7ffc58fecbd92d4e3b362e3",
+    "cached": false
+  },
+  {
+    "game_pk": 751631,
+    "url": "https://statsapi.mlb.com/api/v1/game/751631/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 73580,
+    "wire_bytes": 5042,
+    "sha256": "88e8b3bac210f3a3c0727626281112d75db389fa41a67c92f2d3b50187b33b68",
+    "cached": false
+  },
+  {
+    "game_pk": 751637,
+    "url": "https://statsapi.mlb.com/api/v1/game/751637/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 81497,
+    "wire_bytes": 5326,
+    "sha256": "e1a04f1490aad20115250b97d9914766adb7705d6bbf9b1a76beae758fe1576b",
+    "cached": false
+  },
+  {
+    "game_pk": 751641,
+    "url": "https://statsapi.mlb.com/api/v1/game/751641/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 71936,
+    "wire_bytes": 4844,
+    "sha256": "f93e4fec5b8bf08707e236c46349e709235c416185956ede5d491dcab294ff8f",
+    "cached": false
+  },
+  {
+    "game_pk": 751647,
+    "url": "https://statsapi.mlb.com/api/v1/game/751647/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 88695,
+    "wire_bytes": 5991,
+    "sha256": "3b8b1e9246fb3615fc24016626a739f54ef2f4b6ae050f544eb41fe00837aa51",
+    "cached": false
+  },
+  {
+    "game_pk": 751692,
+    "url": "https://statsapi.mlb.com/api/v1/game/751692/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 97005,
+    "wire_bytes": 6247,
+    "sha256": "9fd3f9def4554ce23097843c17d1e53d4a29a71f4e3663b723ca605c75c0e36d",
+    "cached": false
+  },
+  {
+    "game_pk": 751702,
+    "url": "https://statsapi.mlb.com/api/v1/game/751702/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 78566,
+    "wire_bytes": 5100,
+    "sha256": "245ac190fc441d594c7ff29ef624735b49c2a205bd1ed3948983cfac650bf4fd",
+    "cached": false
+  },
+  {
+    "game_pk": 751704,
+    "url": "https://statsapi.mlb.com/api/v1/game/751704/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 88552,
+    "wire_bytes": 6017,
+    "sha256": "135552a61a23b564b477d8760621fceaa0cddcc049130a443a3f9bcb4169022c",
+    "cached": false
+  },
+  {
+    "game_pk": 751712,
+    "url": "https://statsapi.mlb.com/api/v1/game/751712/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 90292,
+    "wire_bytes": 5765,
+    "sha256": "4dc7efb1b0f727314945302ddfdfd59643599dfcb86e33a368308ae0e1afb95a",
+    "cached": false
+  },
+  {
+    "game_pk": 751715,
+    "url": "https://statsapi.mlb.com/api/v1/game/751715/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 81749,
+    "wire_bytes": 5359,
+    "sha256": "a204f3dcf9a16cedca2092da8c8f8dc7d092fbfbe0f6fe3551c3cc4e5cd5908a",
+    "cached": false
+  },
+  {
+    "game_pk": 751725,
+    "url": "https://statsapi.mlb.com/api/v1/game/751725/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 85393,
+    "wire_bytes": 5668,
+    "sha256": "dbc7c4adf4a4697115a2f45ad0716bca4b7aa698a66aac34cc3f909347afb561",
+    "cached": false
+  },
+  {
+    "game_pk": 751775,
+    "url": "https://statsapi.mlb.com/api/v1/game/751775/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 93384,
+    "wire_bytes": 6102,
+    "sha256": "7080a3df5b2865713a0ed17f4ccc33f9ce26838b1f9e0d2f6d52734c2555056d",
+    "cached": false
+  },
+  {
+    "game_pk": 751778,
+    "url": "https://statsapi.mlb.com/api/v1/game/751778/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 75577,
+    "wire_bytes": 5217,
+    "sha256": "bb064eb401968e69d8383dd960aa979f01d8cca2da1de5f343213ce25b15ab34",
+    "cached": false
+  },
+  {
+    "game_pk": 751783,
+    "url": "https://statsapi.mlb.com/api/v1/game/751783/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 76900,
+    "wire_bytes": 5014,
+    "sha256": "56801cce56abe21f8056ea1fc387ed1d52078918b28ce72359527c9d0cfb1c5a",
+    "cached": false
+  },
+  {
+    "game_pk": 751788,
+    "url": "https://statsapi.mlb.com/api/v1/game/751788/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 94773,
+    "wire_bytes": 5966,
+    "sha256": "5e6ee2b23e7e31814f7a1ca8f7bbc66ef8425b0f34d076a32325064240fbd490",
+    "cached": false
+  },
+  {
+    "game_pk": 751797,
+    "url": "https://statsapi.mlb.com/api/v1/game/751797/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 101605,
+    "wire_bytes": 6732,
+    "sha256": "5190e0ec126e095926c98e2b3ae1ee9eb6e20712a9fdba4e00306e203d592ae9",
+    "cached": false
+  },
+  {
+    "game_pk": 751802,
+    "url": "https://statsapi.mlb.com/api/v1/game/751802/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 95913,
+    "wire_bytes": 6133,
+    "sha256": "45c03a5a3ceb4b86fcc935a14eaa38b6bdf0f43ba227be0ca66faa945af614cb",
+    "cached": false
+  },
+  {
+    "game_pk": 751850,
+    "url": "https://statsapi.mlb.com/api/v1/game/751850/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 94647,
+    "wire_bytes": 6116,
+    "sha256": "cd7c997b80b545cf3892798edadaa288858b8d8fc395c7f07787de7a72889c38",
+    "cached": false
+  },
+  {
+    "game_pk": 751855,
+    "url": "https://statsapi.mlb.com/api/v1/game/751855/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 88391,
+    "wire_bytes": 5744,
+    "sha256": "ca31309c9a85654e95fcf8620deaaaddae4c83e7aedc54c59ba7ae53fefbea1d",
+    "cached": false
+  },
+  {
+    "game_pk": 751859,
+    "url": "https://statsapi.mlb.com/api/v1/game/751859/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 84608,
+    "wire_bytes": 5455,
+    "sha256": "7590f9f046701b6a5c6e6fd617b61b9945bb32586079dc32eef30cb5ba8a77f9",
+    "cached": false
+  },
+  {
+    "game_pk": 751863,
+    "url": "https://statsapi.mlb.com/api/v1/game/751863/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 83901,
+    "wire_bytes": 5357,
+    "sha256": "bf9d6ef0d78cc118bd657f27ebbcdf58e479674358b38f0180ba2a244bc72e7e",
+    "cached": false
+  },
+  {
+    "game_pk": 751870,
+    "url": "https://statsapi.mlb.com/api/v1/game/751870/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 79337,
+    "wire_bytes": 5192,
+    "sha256": "ef997da5db8fa28ac575986da51d41d7c69d21b4ec4cc8a3948a7f686e152791",
+    "cached": false
+  },
+  {
+    "game_pk": 751876,
+    "url": "https://statsapi.mlb.com/api/v1/game/751876/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 67270,
+    "wire_bytes": 4547,
+    "sha256": "792c9f6e8aca690d20791d38ba98449be1aa0a0973a5dc928269d769aa3afb48",
+    "cached": false
+  },
+  {
+    "game_pk": 751920,
+    "url": "https://statsapi.mlb.com/api/v1/game/751920/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 72730,
+    "wire_bytes": 5221,
+    "sha256": "181a32d827e8eab308f6a556c11f1bb6e261dd0db42ca7455d2e4ef03b260eb0",
+    "cached": false
+  },
+  {
+    "game_pk": 751922,
+    "url": "https://statsapi.mlb.com/api/v1/game/751922/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 106533,
+    "wire_bytes": 6587,
+    "sha256": "41130cd5709b7b45dc225c7c81f24708618d4292f179a9063d0ee8c50f871f9b",
+    "cached": false
+  },
+  {
+    "game_pk": 751933,
+    "url": "https://statsapi.mlb.com/api/v1/game/751933/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 86086,
+    "wire_bytes": 5636,
+    "sha256": "d9c04bbabcc83e65bac2a5613237aeed2e599e3897d3c63cd9d10a6e20bb9f8b",
+    "cached": false
+  },
+  {
+    "game_pk": 751937,
+    "url": "https://statsapi.mlb.com/api/v1/game/751937/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 99400,
+    "wire_bytes": 6370,
+    "sha256": "a699331dd6552bc5661c567655e1d1bbd2a3489b89ae425c1f2c120d8a0ca2bf",
+    "cached": false
+  },
+  {
+    "game_pk": 751942,
+    "url": "https://statsapi.mlb.com/api/v1/game/751942/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 80363,
+    "wire_bytes": 5265,
+    "sha256": "a020c3e986293f95f280eca0fb37d5b514a53e77286c44c4f96989d9a8be505c",
+    "cached": false
+  },
+  {
+    "game_pk": 751949,
+    "url": "https://statsapi.mlb.com/api/v1/game/751949/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 97179,
+    "wire_bytes": 6437,
+    "sha256": "a2cbd65ba9a7a6f3d8bf04d450aef8f896e4c283595a054da8229d89757c3c48",
+    "cached": false
+  },
+  {
+    "game_pk": 751992,
+    "url": "https://statsapi.mlb.com/api/v1/game/751992/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 87738,
+    "wire_bytes": 5837,
+    "sha256": "8ca8678c519cc444a4d9d48bdcf6bca4166ba3025f9e8b8be07a05f82a82e9ed",
+    "cached": false
+  },
+  {
+    "game_pk": 751997,
+    "url": "https://statsapi.mlb.com/api/v1/game/751997/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 102589,
+    "wire_bytes": 6799,
+    "sha256": "4f5258b709c8b8ce95b99dd86fa43b2b0749dac168b763a7a087404c16e17adf",
+    "cached": false
+  },
+  {
+    "game_pk": 752003,
+    "url": "https://statsapi.mlb.com/api/v1/game/752003/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 71585,
+    "wire_bytes": 5031,
+    "sha256": "a00a337227cedd702310b344a1fcd22e6c9848db4a45b8b090993008cd14ac7a",
+    "cached": false
+  },
+  {
+    "game_pk": 752007,
+    "url": "https://statsapi.mlb.com/api/v1/game/752007/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 90021,
+    "wire_bytes": 6011,
+    "sha256": "70e100a6370533ea4ff96b72b00863ebe8b73c92103604b692bcede2fcc6f515",
+    "cached": false
+  },
+  {
+    "game_pk": 752013,
+    "url": "https://statsapi.mlb.com/api/v1/game/752013/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 95165,
+    "wire_bytes": 6398,
+    "sha256": "9253cf89bdbc3593d91d91c4c1fe3c84095be460aabfa46f4100711c6ee80dd3",
+    "cached": false
+  },
+  {
+    "game_pk": 752019,
+    "url": "https://statsapi.mlb.com/api/v1/game/752019/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 69712,
+    "wire_bytes": 4893,
+    "sha256": "047f1588bbc9ec83be9cb202652395df537816dc744e5eeec0ecfc6b49b05dcf",
+    "cached": false
+  },
+  {
+    "game_pk": 752027,
+    "url": "https://statsapi.mlb.com/api/v1/game/752027/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 83956,
+    "wire_bytes": 5529,
+    "sha256": "97d8350471918ea39d6408950e6d3dbe17dafad967ff1ad32196536f705a9b27",
+    "cached": false
+  },
+  {
+    "game_pk": 752070,
+    "url": "https://statsapi.mlb.com/api/v1/game/752070/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 80810,
+    "wire_bytes": 5434,
+    "sha256": "90198494c57dc8bbefbec631cc68b01d8374d9c978fa2d06600d8a7b3602fbc7",
+    "cached": false
+  },
+  {
+    "game_pk": 752075,
+    "url": "https://statsapi.mlb.com/api/v1/game/752075/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 100044,
+    "wire_bytes": 6691,
+    "sha256": "1da93b6c287b8826e7a9e7535fc75df216902fb3cd2839e50b620f3fae3411f0",
+    "cached": false
+  },
+  {
+    "game_pk": 752082,
+    "url": "https://statsapi.mlb.com/api/v1/game/752082/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 85462,
+    "wire_bytes": 5422,
+    "sha256": "31d80a049377c9a068549b643b4de35f11b05fd0d64ba1dddfaab28beda181e4",
+    "cached": false
+  },
+  {
+    "game_pk": 752089,
+    "url": "https://statsapi.mlb.com/api/v1/game/752089/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 98963,
+    "wire_bytes": 6238,
+    "sha256": "ff7525e93292fa476940a1602045cb482e5024c167a44978fa5482ea7124e98c",
+    "cached": false
+  },
+  {
+    "game_pk": 752096,
+    "url": "https://statsapi.mlb.com/api/v1/game/752096/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 93983,
+    "wire_bytes": 6268,
+    "sha256": "d3780ab41d77a875e0a70380e48ccd37eb7c27db8494305c488f36d342767c74",
+    "cached": false
+  },
+  {
+    "game_pk": 752097,
+    "url": "https://statsapi.mlb.com/api/v1/game/752097/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 88322,
+    "wire_bytes": 5736,
+    "sha256": "f27d29cf1800084562ca39951c8e8afc74fa31d5acbe8b22ebd866ec4cd7950f",
+    "cached": false
+  },
+  {
+    "game_pk": 752143,
+    "url": "https://statsapi.mlb.com/api/v1/game/752143/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 89425,
+    "wire_bytes": 5682,
+    "sha256": "742cdbe43acb7084eb5e4b270fdde43c273ac00360e655fabd05f590031bafdb",
+    "cached": false
+  },
+  {
+    "game_pk": 752148,
+    "url": "https://statsapi.mlb.com/api/v1/game/752148/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 82464,
+    "wire_bytes": 5254,
+    "sha256": "a2992edd53fc03b6bd59aff095dbe873ae7518b522cb1d4de04e778c7b0a3771",
+    "cached": false
+  },
+  {
+    "game_pk": 752152,
+    "url": "https://statsapi.mlb.com/api/v1/game/752152/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 74899,
+    "wire_bytes": 4861,
+    "sha256": "8e3d7ab8b1484b4e5eb712f8f0b73d71873d537775b055bf77be481b0a0add5f",
+    "cached": false
+  },
+  {
+    "game_pk": 752160,
+    "url": "https://statsapi.mlb.com/api/v1/game/752160/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 80478,
+    "wire_bytes": 5168,
+    "sha256": "8b50072175604274f2a0b9586a894ef1442be14fa31e9a002a76a4655ab15a1e",
+    "cached": false
+  },
+  {
+    "game_pk": 752163,
+    "url": "https://statsapi.mlb.com/api/v1/game/752163/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 99241,
+    "wire_bytes": 6313,
+    "sha256": "8f4e834448c349281df6bb1789ebe77f5112740c08adff1d39bd6d6d915872ec",
+    "cached": false
+  },
+  {
+    "game_pk": 752170,
+    "url": "https://statsapi.mlb.com/api/v1/game/752170/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 88978,
+    "wire_bytes": 5906,
+    "sha256": "ea7fdf90428c4a398ef4138c523c25a45f500352f23de798d7524699ae44ab10",
+    "cached": false
+  },
+  {
+    "game_pk": 752174,
+    "url": "https://statsapi.mlb.com/api/v1/game/752174/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 80921,
+    "wire_bytes": 5589,
+    "sha256": "794543ee2e3a08656150f908d5771e0ec99a4ca987b7e44bd404a75e35dafa32",
+    "cached": false
+  },
+  {
+    "game_pk": 752226,
+    "url": "https://statsapi.mlb.com/api/v1/game/752226/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 96302,
+    "wire_bytes": 5921,
+    "sha256": "a12874066fac662dd890ac9066b87f1485ab6f4267210a4937391fdd6743e274",
+    "cached": false
+  },
+  {
+    "game_pk": 752242,
+    "url": "https://statsapi.mlb.com/api/v1/game/752242/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 70980,
+    "wire_bytes": 5039,
+    "sha256": "8361bf022ff53e2e7576698706c3bcd29f5e8e6f698bf08d57168a06cb6373b6",
+    "cached": false
+  },
+  {
+    "game_pk": 752246,
+    "url": "https://statsapi.mlb.com/api/v1/game/752246/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 79183,
+    "wire_bytes": 5276,
+    "sha256": "5f97f1496f09e0d72335a6b6f683336e5c7790f744a5a3af365d4dd37d848724",
+    "cached": false
+  },
+  {
+    "game_pk": 752294,
+    "url": "https://statsapi.mlb.com/api/v1/game/752294/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 82426,
+    "wire_bytes": 5524,
+    "sha256": "fb889d6cb4898937f99eb4725501bd8121f35fdb9dad93f1a1d3fef525e1bc7d",
+    "cached": false
+  },
+  {
+    "game_pk": 752297,
+    "url": "https://statsapi.mlb.com/api/v1/game/752297/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 72690,
+    "wire_bytes": 4830,
+    "sha256": "f47603394a85e390881ad051cc4fdc8ead28971049101056262cfc8641e2ee3c",
+    "cached": false
+  },
+  {
+    "game_pk": 752307,
+    "url": "https://statsapi.mlb.com/api/v1/game/752307/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 62495,
+    "wire_bytes": 4333,
+    "sha256": "fa6cc6527f971fa6b1f8c605cf08421644f92bd051bfe3b0dd751a3c80262988",
+    "cached": false
+  },
+  {
+    "game_pk": 752315,
+    "url": "https://statsapi.mlb.com/api/v1/game/752315/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 77904,
+    "wire_bytes": 5068,
+    "sha256": "6e3eeffce6aafe2c7be5cac628ca2888122f9dd6120a4fd982843ece686cbb00",
+    "cached": false
+  },
+  {
+    "game_pk": 752323,
+    "url": "https://statsapi.mlb.com/api/v1/game/752323/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 90150,
+    "wire_bytes": 5698,
+    "sha256": "34f1439ec2baefc0fda73e04d3923f61955054671bfc77b56b18c73914a8eeac",
+    "cached": false
+  },
+  {
+    "game_pk": 752375,
+    "url": "https://statsapi.mlb.com/api/v1/game/752375/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 87045,
+    "wire_bytes": 5621,
+    "sha256": "e090272a6284ecbc015ebc302b497db6b3e3483eebdfe12799fd59295d5e7789",
+    "cached": false
+  },
+  {
+    "game_pk": 752381,
+    "url": "https://statsapi.mlb.com/api/v1/game/752381/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 91081,
+    "wire_bytes": 5613,
+    "sha256": "b025fb3df22a4a75a315d9ff892b6fd54788e59074c56b2a1aff64a6cf54b4c4",
+    "cached": false
+  },
+  {
+    "game_pk": 752389,
+    "url": "https://statsapi.mlb.com/api/v1/game/752389/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 80330,
+    "wire_bytes": 5081,
+    "sha256": "3dac2313bfb4c491b97440959b7f4e4d6a04062cb536f7af1aa6e20aaa6cc0a1",
+    "cached": false
+  },
+  {
+    "game_pk": 752394,
+    "url": "https://statsapi.mlb.com/api/v1/game/752394/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 69952,
+    "wire_bytes": 4751,
+    "sha256": "c1cad2bf40ceba2aafa1166f98fa2b65290b45d3cee1e57cc2b25b8176ee84ec",
+    "cached": false
+  },
+  {
+    "game_pk": 752400,
+    "url": "https://statsapi.mlb.com/api/v1/game/752400/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 60167,
+    "wire_bytes": 4014,
+    "sha256": "60c06781b38a3512c8875f3e9edea6839e1b65bff2a50e21ab2b193308906b04",
+    "cached": false
+  },
+  {
+    "game_pk": 752448,
+    "url": "https://statsapi.mlb.com/api/v1/game/752448/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 87304,
+    "wire_bytes": 5841,
+    "sha256": "70e983943b51b714ed54212c8b059bfd35c214b421d3fe7b8ff3ed8acb9e3c8c",
+    "cached": false
+  },
+  {
+    "game_pk": 752453,
+    "url": "https://statsapi.mlb.com/api/v1/game/752453/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 86253,
+    "wire_bytes": 5832,
+    "sha256": "296229e18c83dde460eff040d92a1e832d6a6aa04fb3ff5e3d1c62458424815c",
+    "cached": false
+  },
+  {
+    "game_pk": 752462,
+    "url": "https://statsapi.mlb.com/api/v1/game/752462/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 82313,
+    "wire_bytes": 5574,
+    "sha256": "3501a41fc53eeaa2c096b9f8071f7e8023f824cc4d563eb4a4311aa5ad14ada7",
+    "cached": false
+  },
+  {
+    "game_pk": 752467,
+    "url": "https://statsapi.mlb.com/api/v1/game/752467/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 85195,
+    "wire_bytes": 5611,
+    "sha256": "09f20564309da1ae34db06992c3f66265b488eb8949b324291cd578298f770a8",
+    "cached": false
+  },
+  {
+    "game_pk": 752524,
+    "url": "https://statsapi.mlb.com/api/v1/game/752524/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 90458,
+    "wire_bytes": 6013,
+    "sha256": "4a0db9ffd60f758a965979656b865466606ff633a04bb3387e100d290d1bcaec",
+    "cached": false
+  },
+  {
+    "game_pk": 752529,
+    "url": "https://statsapi.mlb.com/api/v1/game/752529/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 95047,
+    "wire_bytes": 6313,
+    "sha256": "3e2138c4a6dd7921a065e4c59d10821de7f6008897c45cb27f8e776f7c8c3182",
+    "cached": false
+  },
+  {
+    "game_pk": 752533,
+    "url": "https://statsapi.mlb.com/api/v1/game/752533/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 81379,
+    "wire_bytes": 5234,
+    "sha256": "b71a057926526d0562f2641193d9dcdf525d8a79a89c31d1373e825c57a8b2d3",
+    "cached": false
+  },
+  {
+    "game_pk": 752540,
+    "url": "https://statsapi.mlb.com/api/v1/game/752540/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 78712,
+    "wire_bytes": 5391,
+    "sha256": "e8d9f076bcf93987c6ab8d7925c0e59dd47b34cab25ebd9a8efa85d1eed8b957",
+    "cached": false
+  },
+  {
+    "game_pk": 752550,
+    "url": "https://statsapi.mlb.com/api/v1/game/752550/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 89233,
+    "wire_bytes": 5940,
+    "sha256": "45cb68254f34ffa81390856bc031800c882e5bd2952b047ef3211caaf712f02d",
+    "cached": false
+  },
+  {
+    "game_pk": 752592,
+    "url": "https://statsapi.mlb.com/api/v1/game/752592/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 87086,
+    "wire_bytes": 5478,
+    "sha256": "aa02fe413f13be5fdbf17d94a624b0921b5fee217d2f3ae6a342cc8f6fd1fcd6",
+    "cached": false
+  },
+  {
+    "game_pk": 752598,
+    "url": "https://statsapi.mlb.com/api/v1/game/752598/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 92507,
+    "wire_bytes": 5947,
+    "sha256": "69ee2075820ae625c2aeec1aa28321ad25836c2a8ddc7c87a672120b39c7e623",
+    "cached": false
+  },
+  {
+    "game_pk": 752608,
+    "url": "https://statsapi.mlb.com/api/v1/game/752608/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 76883,
+    "wire_bytes": 5161,
+    "sha256": "f5712c1852c13b5dea4c32c896c3d5580222ebdd358a884ae25dc130988ab0b6",
+    "cached": false
+  },
+  {
+    "game_pk": 752621,
+    "url": "https://statsapi.mlb.com/api/v1/game/752621/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 80919,
+    "wire_bytes": 5215,
+    "sha256": "571bd818eed9d3d3a60ecec49d802adb6dd5a7d8dad44b81ea63863a7d4fc2d4",
+    "cached": false
+  },
+  {
+    "game_pk": 752625,
+    "url": "https://statsapi.mlb.com/api/v1/game/752625/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 88979,
+    "wire_bytes": 5806,
+    "sha256": "057b63abc5e96cb3ea4a9ffbe7d78ca69618dfbdb922331dc06ab7e76bd7a7b8",
+    "cached": false
+  },
+  {
+    "game_pk": 752676,
+    "url": "https://statsapi.mlb.com/api/v1/game/752676/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 93641,
+    "wire_bytes": 6428,
+    "sha256": "e666f365fa86e0f3cdc4c62d30d480270776fee221838098708b9ecbbcb38819",
+    "cached": false
+  },
+  {
+    "game_pk": 752679,
+    "url": "https://statsapi.mlb.com/api/v1/game/752679/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 82002,
+    "wire_bytes": 5311,
+    "sha256": "cadb11f9edf7e74380f430e79a8b6b173f0adb4e3d9e1777da670f659601f6cc",
+    "cached": false
+  },
+  {
+    "game_pk": 752689,
+    "url": "https://statsapi.mlb.com/api/v1/game/752689/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 83279,
+    "wire_bytes": 5368,
+    "sha256": "b9f15baa629f755241bc3707a6f8c6af0d9c0897b68b30e3edb4d97d7bcfef30",
+    "cached": false
+  },
+  {
+    "game_pk": 752690,
+    "url": "https://statsapi.mlb.com/api/v1/game/752690/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 81597,
+    "wire_bytes": 5275,
+    "sha256": "e18b9214ce8ff8903572d7be1a27558faf3aeb30dc5a1551d1b8fd559af8ada9",
+    "cached": false
+  },
+  {
+    "game_pk": 752702,
+    "url": "https://statsapi.mlb.com/api/v1/game/752702/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 78297,
+    "wire_bytes": 5291,
+    "sha256": "bcc6ac8d4d4e2d33afa4b7751593f7639f1c33382f9e9053c404cbc98a18d8b4",
+    "cached": false
+  },
+  {
+    "game_pk": 752748,
+    "url": "https://statsapi.mlb.com/api/v1/game/752748/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 82715,
+    "wire_bytes": 5377,
+    "sha256": "d2616a254f8d5af670cc53b10746c0c579914192fd51a4643a1e07a5f16dc5b5",
+    "cached": false
+  },
+  {
+    "game_pk": 752755,
+    "url": "https://statsapi.mlb.com/api/v1/game/752755/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 77372,
+    "wire_bytes": 5358,
+    "sha256": "e3d65639c6f5fd51dd01c2f7ae52d9dcf92749ed7d87847784ffbff20417da70",
+    "cached": false
+  },
+  {
+    "game_pk": 752757,
+    "url": "https://statsapi.mlb.com/api/v1/game/752757/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 82319,
+    "wire_bytes": 5402,
+    "sha256": "a49e1d99e335693edf9430a35176b327a1342796ce4641f0882f01ca36f536ec",
+    "cached": false
+  },
+  {
+    "game_pk": 752768,
+    "url": "https://statsapi.mlb.com/api/v1/game/752768/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 82253,
+    "wire_bytes": 5462,
+    "sha256": "ee7a84941137ef02a2d03533b44db82223a721b8dbd6d5660840d9fc5d957ccd",
+    "cached": false
+  },
+  {
+    "game_pk": 752773,
+    "url": "https://statsapi.mlb.com/api/v1/game/752773/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 73508,
+    "wire_bytes": 4800,
+    "sha256": "e3a7a0fa6480807897e37169716f070f0e1ba260a129385d39d4131d4829b8d5",
+    "cached": false
+  },
+  {
+    "game_pk": 752778,
+    "url": "https://statsapi.mlb.com/api/v1/game/752778/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 67303,
+    "wire_bytes": 4281,
+    "sha256": "f93452aaafe7393796c72d29e94388d63b6e8c23a06980992614abdbd5566bff",
+    "cached": false
+  },
+  {
+    "game_pk": 752819,
+    "url": "https://statsapi.mlb.com/api/v1/game/752819/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 86564,
+    "wire_bytes": 5387,
+    "sha256": "8bee5a33d2533e124e6b29d5a13b5215936da4935c870fbca1c02d76eebc91eb",
+    "cached": false
+  },
+  {
+    "game_pk": 752823,
+    "url": "https://statsapi.mlb.com/api/v1/game/752823/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 85235,
+    "wire_bytes": 5523,
+    "sha256": "2a4ddbbe758908301ad5ffb7fb55a50b908755b51b2a7d19d0fee9b46f9f568e",
+    "cached": false
+  },
+  {
+    "game_pk": 752831,
+    "url": "https://statsapi.mlb.com/api/v1/game/752831/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 80215,
+    "wire_bytes": 5373,
+    "sha256": "0a54a06336280d9e0cccc8a57ddb505bc480d6334676ff3016391c8dad98d4b0",
+    "cached": false
+  },
+  {
+    "game_pk": 752835,
+    "url": "https://statsapi.mlb.com/api/v1/game/752835/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 75382,
+    "wire_bytes": 4835,
+    "sha256": "2e6dfb5bbbb1a0280fe9e9c25b8022765f596f7ddde6289926e23722c5556f63",
+    "cached": false
+  },
+  {
+    "game_pk": 752842,
+    "url": "https://statsapi.mlb.com/api/v1/game/752842/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 97715,
+    "wire_bytes": 6399,
+    "sha256": "8f787432f2eaddf8b07bf33deee7c7fa6b5818968a91d566ad494fd2a88ba970",
+    "cached": false
+  },
+  {
+    "game_pk": 752852,
+    "url": "https://statsapi.mlb.com/api/v1/game/752852/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 97243,
+    "wire_bytes": 6468,
+    "sha256": "78de3126eae8495a023809a94fba9ec1a78c3bfd9fa73df7c0eb44d5b671c0b8",
+    "cached": false
+  },
+  {
+    "game_pk": 752894,
+    "url": "https://statsapi.mlb.com/api/v1/game/752894/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 92066,
+    "wire_bytes": 5977,
+    "sha256": "cb8c277facdc1ce1b1ec4c5086ead651f01c2fc044c48718f6364fea6bc4e18e",
+    "cached": false
+  },
+  {
+    "game_pk": 752901,
+    "url": "https://statsapi.mlb.com/api/v1/game/752901/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 75415,
+    "wire_bytes": 4917,
+    "sha256": "7d015c537d5a6d175bb82d3aa3819e87b3cbbe58b2f56c345e404af697118541",
+    "cached": false
+  },
+  {
+    "game_pk": 752902,
+    "url": "https://statsapi.mlb.com/api/v1/game/752902/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 88264,
+    "wire_bytes": 5765,
+    "sha256": "c4a4d7b2d3b653b41a1a2611e420a52958579bf988db4bd86d41e48a0b91909c",
+    "cached": false
+  },
+  {
+    "game_pk": 752912,
+    "url": "https://statsapi.mlb.com/api/v1/game/752912/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 75697,
+    "wire_bytes": 4937,
+    "sha256": "3e5044112540d50d6ed1b1c7bea37ab2bc67db7844774b26965aafd08d5074f0",
+    "cached": false
+  },
+  {
+    "game_pk": 752926,
+    "url": "https://statsapi.mlb.com/api/v1/game/752926/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 71877,
+    "wire_bytes": 4991,
+    "sha256": "2b94241b5b2213a8e76ae1498c9faf63ad2fd26e1abcc00b0f82a8872ebd0943",
+    "cached": false
+  },
+  {
+    "game_pk": 752969,
+    "url": "https://statsapi.mlb.com/api/v1/game/752969/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 95520,
+    "wire_bytes": 6250,
+    "sha256": "f933cb921c98aa19929b579774c7c49d656d4a659a56fa17260d0a3a2d673f84",
+    "cached": false
+  },
+  {
+    "game_pk": 752972,
+    "url": "https://statsapi.mlb.com/api/v1/game/752972/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 81346,
+    "wire_bytes": 5268,
+    "sha256": "68ba0d4fb8bd3e6a213af27c39776274a35d551857d0e3da953933551ccbcde7",
+    "cached": false
+  },
+  {
+    "game_pk": 752980,
+    "url": "https://statsapi.mlb.com/api/v1/game/752980/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 77039,
+    "wire_bytes": 5132,
+    "sha256": "51bec8c8b3dccc82e828f076024fb46449e59b921fe16eba74cda08bd089f5ea",
+    "cached": false
+  },
+  {
+    "game_pk": 752985,
+    "url": "https://statsapi.mlb.com/api/v1/game/752985/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 73909,
+    "wire_bytes": 4817,
+    "sha256": "ce3cf72e0f4189a58a9c06f1e7a46c83d13e3245448502deacdfb189e22feabe",
+    "cached": false
+  },
+  {
+    "game_pk": 752993,
+    "url": "https://statsapi.mlb.com/api/v1/game/752993/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 103503,
+    "wire_bytes": 6557,
+    "sha256": "1e0247c6453ac30e8a289a31dfc2608e231f3248d98fc7a3f3b8bba87e80a096",
+    "cached": false
+  },
+  {
+    "game_pk": 752999,
+    "url": "https://statsapi.mlb.com/api/v1/game/752999/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 90506,
+    "wire_bytes": 6008,
+    "sha256": "965371231f5bacd87c82769a1f388f65e6e50079e3bdbca3cede0c2a131b474f",
+    "cached": false
+  },
+  {
+    "game_pk": 753051,
+    "url": "https://statsapi.mlb.com/api/v1/game/753051/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 89430,
+    "wire_bytes": 5511,
+    "sha256": "7492e6f83c566c7b20d0772a7d50e01e7571971ac7f6c766c0ee7bd80b06010f",
+    "cached": false
+  },
+  {
+    "game_pk": 753055,
+    "url": "https://statsapi.mlb.com/api/v1/game/753055/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 70848,
+    "wire_bytes": 4823,
+    "sha256": "655d47e655617c53a865834630bbb423ae3b27922b9de3f2a33b8df01989ce4c",
+    "cached": false
+  },
+  {
+    "game_pk": 753062,
+    "url": "https://statsapi.mlb.com/api/v1/game/753062/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 79503,
+    "wire_bytes": 5432,
+    "sha256": "cee091063437acbec1df26f63f91666e382e36a47ca8b76438cae1b137a54990",
+    "cached": false
+  },
+  {
+    "game_pk": 753065,
+    "url": "https://statsapi.mlb.com/api/v1/game/753065/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 77475,
+    "wire_bytes": 5146,
+    "sha256": "1ef252067b263280149950d042b042057c3f75b64c9c2986be309e1f68534228",
+    "cached": false
+  },
+  {
+    "game_pk": 753075,
+    "url": "https://statsapi.mlb.com/api/v1/game/753075/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 78104,
+    "wire_bytes": 5170,
+    "sha256": "508df4db140390aa6c3ca5213f99ee924fe126ae372104a252b422ee0a9a1cb0",
+    "cached": false
+  },
+  {
+    "game_pk": 753123,
+    "url": "https://statsapi.mlb.com/api/v1/game/753123/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 86306,
+    "wire_bytes": 5539,
+    "sha256": "92c4f0dd38284612dc20ca0585aff4434c7959e6ebd84360d9bd047c23f063fd",
+    "cached": false
+  },
+  {
+    "game_pk": 753125,
+    "url": "https://statsapi.mlb.com/api/v1/game/753125/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 77532,
+    "wire_bytes": 5047,
+    "sha256": "2f7f897799eb29129b0b21043a34ddd3db4b9ac5823f37c6ae4eeef4b4b8aa9e",
+    "cached": false
+  },
+  {
+    "game_pk": 753134,
+    "url": "https://statsapi.mlb.com/api/v1/game/753134/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 68325,
+    "wire_bytes": 4610,
+    "sha256": "4fda1e56822e15248bea040d60ef9e943d632c33cb2d8aa7fc84a710094f80f8",
+    "cached": false
+  },
+  {
+    "game_pk": 753140,
+    "url": "https://statsapi.mlb.com/api/v1/game/753140/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 78809,
+    "wire_bytes": 5467,
+    "sha256": "cd9e0801fd5dc9c59993c2615d3959e1dcfad24d401bc809d7372fb005398756",
+    "cached": false
+  },
+  {
+    "game_pk": 753143,
+    "url": "https://statsapi.mlb.com/api/v1/game/753143/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 98360,
+    "wire_bytes": 6146,
+    "sha256": "f9d3fc462501c8e4eca799a5bfdd306851893e12f7f1debb634762f6eeddb276",
+    "cached": false
+  },
+  {
+    "game_pk": 753148,
+    "url": "https://statsapi.mlb.com/api/v1/game/753148/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 84989,
+    "wire_bytes": 5552,
+    "sha256": "669dc34174c5b4fffbea74cf2f5da68fc8760adfce17f1718c3f347f94ef7a5c",
+    "cached": false
+  },
+  {
+    "game_pk": 753199,
+    "url": "https://statsapi.mlb.com/api/v1/game/753199/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 87687,
+    "wire_bytes": 5781,
+    "sha256": "7cd9c804efd91aff8f3220659e64ffe1cc9813ed36d2041c37bb527b130e0807",
+    "cached": false
+  },
+  {
+    "game_pk": 753202,
+    "url": "https://statsapi.mlb.com/api/v1/game/753202/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 72143,
+    "wire_bytes": 4901,
+    "sha256": "f8ec049dba62af390520c994ac14836c10fe976127746fab8e5328da7fd094f9",
+    "cached": false
+  },
+  {
+    "game_pk": 753210,
+    "url": "https://statsapi.mlb.com/api/v1/game/753210/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 86894,
+    "wire_bytes": 5558,
+    "sha256": "a160658749a7daa804f2eba9072b8dca74912afadf93775709c6b16e097eeeb2",
+    "cached": false
+  },
+  {
+    "game_pk": 753216,
+    "url": "https://statsapi.mlb.com/api/v1/game/753216/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 82601,
+    "wire_bytes": 5218,
+    "sha256": "28cda3c05d75b0029a4a808901a626245ff529eab559e704905ce5bf68ec0e08",
+    "cached": false
+  },
+  {
+    "game_pk": 753217,
+    "url": "https://statsapi.mlb.com/api/v1/game/753217/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 95854,
+    "wire_bytes": 6232,
+    "sha256": "f160f3a41b114fe14cc645c2eff812885d4b2faa2577451e16365dbffc0157c7",
+    "cached": false
+  },
+  {
+    "game_pk": 753223,
+    "url": "https://statsapi.mlb.com/api/v1/game/753223/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 91490,
+    "wire_bytes": 6090,
+    "sha256": "c5089fe25f5dc041acf28b1b53d03917cb0981b7b518a6861a4baba4b3fbd8db",
+    "cached": false
+  },
+  {
+    "game_pk": 753271,
+    "url": "https://statsapi.mlb.com/api/v1/game/753271/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 83567,
+    "wire_bytes": 5567,
+    "sha256": "c3d6b58a2dd8b55bfe4ebc8ca442dbf465e87af3e539160163e22a5f575bc3bf",
+    "cached": false
+  },
+  {
+    "game_pk": 753275,
+    "url": "https://statsapi.mlb.com/api/v1/game/753275/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 87088,
+    "wire_bytes": 5781,
+    "sha256": "ca1d817fd1cc869ec331a731ec5564e45cd9656f113d7f0234b26271cdcf1cb6",
+    "cached": false
+  },
+  {
+    "game_pk": 753284,
+    "url": "https://statsapi.mlb.com/api/v1/game/753284/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 74838,
+    "wire_bytes": 4934,
+    "sha256": "daa69e761ddc216f2117ce66800c7a55e9e312e88bdfd7230225d766e9e22710",
+    "cached": false
+  },
+  {
+    "game_pk": 753289,
+    "url": "https://statsapi.mlb.com/api/v1/game/753289/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 89591,
+    "wire_bytes": 5855,
+    "sha256": "fb790ab0b8c82b342cc40395da4f2115e62b3a2523d5a5593d4d439e121d2ec9",
+    "cached": false
+  },
+  {
+    "game_pk": 753295,
+    "url": "https://statsapi.mlb.com/api/v1/game/753295/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 72281,
+    "wire_bytes": 4947,
+    "sha256": "5b57b6db3cdef4e7fdf9d7c94a9d3e56cb2040f3240e03d3fc7359f1999d2f07",
+    "cached": false
+  },
+  {
+    "game_pk": 753301,
+    "url": "https://statsapi.mlb.com/api/v1/game/753301/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 88953,
+    "wire_bytes": 5854,
+    "sha256": "9840cd5d21fad9e70d9d2a0be83e82709820058cccdaaa6f0228022aedf2e197",
+    "cached": false
+  },
+  {
+    "game_pk": 753346,
+    "url": "https://statsapi.mlb.com/api/v1/game/753346/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 80414,
+    "wire_bytes": 5278,
+    "sha256": "f771bfe0a70425de6048c5394ea4d343ed830daf6404c2790e32d082680bac81",
+    "cached": false
+  },
+  {
+    "game_pk": 753352,
+    "url": "https://statsapi.mlb.com/api/v1/game/753352/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 73912,
+    "wire_bytes": 4892,
+    "sha256": "d41b7fc5fa1183fd1dc6007b3034e72e24d303b4d9472815e96ae9c24f3a5785",
+    "cached": false
+  },
+  {
+    "game_pk": 753359,
+    "url": "https://statsapi.mlb.com/api/v1/game/753359/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 71796,
+    "wire_bytes": 4721,
+    "sha256": "87f8b37ad4a30505766b41e28704f57f55d7a17427d34d9b16ba7481a70f2289",
+    "cached": false
+  },
+  {
+    "game_pk": 753366,
+    "url": "https://statsapi.mlb.com/api/v1/game/753366/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 82651,
+    "wire_bytes": 5213,
+    "sha256": "f88b98d116a99db6e4d1a40eac3d8f6998c7964740925d084c9db85693317e8c",
+    "cached": false
+  },
+  {
+    "game_pk": 753371,
+    "url": "https://statsapi.mlb.com/api/v1/game/753371/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 72541,
+    "wire_bytes": 5018,
+    "sha256": "5c906767a4faf0a1ef7f41d18c206f23233c0986934d14962ac0f4b3fcfe5801",
+    "cached": false
+  },
+  {
+    "game_pk": 753375,
+    "url": "https://statsapi.mlb.com/api/v1/game/753375/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 86456,
+    "wire_bytes": 5626,
+    "sha256": "3439f16f130f449c749eb66aa19e78b7bbde3fdac7424f2c32b531510ff7fffa",
+    "cached": false
+  },
+  {
+    "game_pk": 753423,
+    "url": "https://statsapi.mlb.com/api/v1/game/753423/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 81271,
+    "wire_bytes": 5528,
+    "sha256": "bef59bd97f135cdd65c1ffe445d52288bd85e4fd0d188184b3cc0aeedd9afa7e",
+    "cached": false
+  },
+  {
+    "game_pk": 753434,
+    "url": "https://statsapi.mlb.com/api/v1/game/753434/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 88900,
+    "wire_bytes": 5872,
+    "sha256": "05d1dd4be9fdf566830031320a4c3ea0796921b0beb87ac3e73053254c5e114b",
+    "cached": false
+  },
+  {
+    "game_pk": 753440,
+    "url": "https://statsapi.mlb.com/api/v1/game/753440/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 84078,
+    "wire_bytes": 5576,
+    "sha256": "2fdbfc62c17c1b31af689ea808e20c83b69b7919508cc38deb9207f313ff20f0",
+    "cached": false
+  },
+  {
+    "game_pk": 753446,
+    "url": "https://statsapi.mlb.com/api/v1/game/753446/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 75109,
+    "wire_bytes": 5185,
+    "sha256": "1ef1a7a6482b813431f051549df66add7c2a8a6e4a0f15c90cc96948dc2dd4cc",
+    "cached": false
+  },
+  {
+    "game_pk": 753453,
+    "url": "https://statsapi.mlb.com/api/v1/game/753453/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 91494,
+    "wire_bytes": 5942,
+    "sha256": "3d0a246d3ca1e88d1cab021693740e41421bca30fa7e66604df654f08da9a90f",
+    "cached": false
+  },
+  {
+    "game_pk": 753494,
+    "url": "https://statsapi.mlb.com/api/v1/game/753494/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 81235,
+    "wire_bytes": 5306,
+    "sha256": "d328d7309c8d8be9a58ce83f01e7a302a3f26f9aa57067b6d0b189c78e6a22d2",
+    "cached": false
+  },
+  {
+    "game_pk": 753499,
+    "url": "https://statsapi.mlb.com/api/v1/game/753499/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 72289,
+    "wire_bytes": 4900,
+    "sha256": "410ca6e5f8a12a50d8ec02300c086b5cecd23cccaa68e6501dcf8a779b2e57e8",
+    "cached": false
+  },
+  {
+    "game_pk": 753504,
+    "url": "https://statsapi.mlb.com/api/v1/game/753504/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 80528,
+    "wire_bytes": 5376,
+    "sha256": "398b017cf23e1030c011f96a3bb0d92003990439b7aba2fc364a53a283e28291",
+    "cached": false
+  },
+  {
+    "game_pk": 753511,
+    "url": "https://statsapi.mlb.com/api/v1/game/753511/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 86423,
+    "wire_bytes": 5638,
+    "sha256": "8d21625895ed81f2375d186d53d732a215febefbcf76d2cf8d8f69684fb14f47",
+    "cached": false
+  },
+  {
+    "game_pk": 753512,
+    "url": "https://statsapi.mlb.com/api/v1/game/753512/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 98847,
+    "wire_bytes": 6224,
+    "sha256": "2b7a470bcc75538b0a4fe17c0c6579dbf39ac56878ed432ba16bff39968f68fa",
+    "cached": false
+  },
+  {
+    "game_pk": 753521,
+    "url": "https://statsapi.mlb.com/api/v1/game/753521/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 84991,
+    "wire_bytes": 5886,
+    "sha256": "985cb9454bfc04e645bb44eef3ccd0d7cfa963bb188284297a51b7135bf3aed3",
+    "cached": false
+  },
+  {
+    "game_pk": 753527,
+    "url": "https://statsapi.mlb.com/api/v1/game/753527/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 79714,
+    "wire_bytes": 5018,
+    "sha256": "ce1de566cb96e1b74e52e0b6f04e4f9e7f302dd2fe9bb279f52350132d1eca0b",
+    "cached": false
+  },
+  {
+    "game_pk": 753576,
+    "url": "https://statsapi.mlb.com/api/v1/game/753576/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 78643,
+    "wire_bytes": 5147,
+    "sha256": "b70daabb052dc3d77dd0c45a45d4c6d3b14da76fbb1f3f08da807c94e51265e4",
+    "cached": false
+  },
+  {
+    "game_pk": 753580,
+    "url": "https://statsapi.mlb.com/api/v1/game/753580/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 82825,
+    "wire_bytes": 5339,
+    "sha256": "91d7f51457e56bfeb3694487d469c9df608ea595e9f8f33e5e2c161909d0caf0",
+    "cached": false
+  },
+  {
+    "game_pk": 753583,
+    "url": "https://statsapi.mlb.com/api/v1/game/753583/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 79038,
+    "wire_bytes": 5146,
+    "sha256": "23ae6aeb2c62f83b2e50a9c1b3da2a7e3299b1d11eb8fe1c278c0db2c491e905",
+    "cached": false
+  },
+  {
+    "game_pk": 753593,
+    "url": "https://statsapi.mlb.com/api/v1/game/753593/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 72703,
+    "wire_bytes": 5088,
+    "sha256": "eee7f70027adb4920b9c6b366897bd6104265af04bd234319dd27c45c19fd86d",
+    "cached": false
+  },
+  {
+    "game_pk": 753598,
+    "url": "https://statsapi.mlb.com/api/v1/game/753598/playByPlay?fields=allPlays%2Cabout%2Cinning%2CisTopInning%2CatBatIndex%2Cresult%2Cdescription%2CeventType%2CplayEvents%2Cindex%2CisPitch%2CpitchNumber%2Cdetails%2Ccall%2Ccode%2CreviewDetails%2CisOverturned%2CinProgress%2CreviewType%2CchallengeTeamId%2Ccount%2Cballs%2Cstrikes%2Couts%2Cmatchup%2Cpitcher%2Cid",
+    "bytes": 94728,
+    "wire_bytes": 6233,
+    "sha256": "e55e2230d693c9756c3b89a3150731116a8011cadd70094d0c753300f783e9d9",
+    "cached": false
+  }
+]

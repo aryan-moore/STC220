@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "reviewed_artifact_sha256": {
+    "poster_print.pdf": "4add9dcfbfcadfe158390915c935285b6baae6985d7459dd1835cd78246fb9fe",
+    "poster_preview.png": "efeb6fe93f94953b94092756ba148b7d0e964c00a8921a29d318333f0463217b",
+    "poster_editable.pptx": "a6daff5db66722e7f01ac482c84a25393c8ff03fb3cca069e43d5a5ec3e8a9f0",
+    "figures/05_count_composition.png": "07d5a66049c65019765268acbbaaaa586ff2e82a807eced3d4674f735512dcfc",
+    "figures/02_frequency_success_corrections.png": "bdbfb15fa54cee44d6ac51e1c2f2bf7245905a970592f87ca83cca5c391ddaa0",
+    "figures/03_matching_discrepancy.png": "f77f15784cb3cf3a2ca10af464f880ea5da533ee13e390deaf7392709f1affd4",
+    "figures/01_challenge_rates.png": "1a4a67194f459cf5c028008735162aac586ea17eae06d608dcf8594298caa09d",
+    "figures/04_geometry_and_retention.png": "16cdaf5f2aa229aba9000d04b8b583c017ad53608d1d2a1e6852fd82648c648d"
+  },
+  "review_method": "Final PDF preview inspected with view_image; figures 2, 3 and 5 inspected in the final PDF layout, figures 1 and 4 inspected as standalone PNGs.",
+  "observations": [
+    "No text clipping or unintended overlaps observed.",
+    "Challenge-rate labels clear confidence intervals.",
+    "Bridge estimates clear axes; all four confidence intervals visible.",
+    "Count-composition legend clears labels and axes.",
+    "Large scientific panels, restrained orange and blue, author placeholders intentional."
+  ],
+  "native_powerpoint_render_verified": false,
+  "reviewer": "Codex visual inspection",
+  "client_date": "2026-12-02"
+}

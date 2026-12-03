@@ -1,0 +1,10 @@
+{
+  "rows": 293591,
+  "games": 1942,
+  "protected_games": 483,
+  "reserved_outcomes_accessed": false,
+  "geometry_distance_max_difference": 0.0,
+  "corner_agreement_with_old": 1.0,
+  "paired46_stopped": true,
+  "preserved_files": 2885
+}

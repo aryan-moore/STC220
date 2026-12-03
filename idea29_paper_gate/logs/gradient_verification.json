@@ -1,0 +1,12 @@
+[
+  {
+    "role": "Batter",
+    "max_gradient_error": 1.6106560529749459e-13,
+    "columns_checked": 4
+  },
+  {
+    "role": "Defense",
+    "max_gradient_error": 5.3849286141272046e-14,
+    "columns_checked": 4
+  }
+]

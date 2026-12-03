@@ -1,0 +1,23 @@
+{
+  "paired_players": 73,
+  "batter_requests": 293,
+  "catcher_requests": 2548,
+  "batter_opportunities": 6638,
+  "catcher_opportunities": 108573,
+  "batter_median_requests": 2.0,
+  "catcher_median_requests": 35.0,
+  "players_with_at_least5_each": 23,
+  "pitcher_initiated_attributed_to_paired_receivers": 70,
+  "catcher_id_mismatches": 0,
+  "optimistic_independent_binomial_mde80_pp": 8.641237396992281,
+  "prior_adjusted_effect_pp": 5.592021688014699,
+  "prior_adjusted_ci_pp": [
+    -3.454881542099586,
+    14.638924918128984
+  ],
+  "prior_adjusted_mde80_pp": 12.762573371376062,
+  "target_difference_pp": 10,
+  "new_outcome_models_fitted": 0,
+  "decision": "STOP: prior adjusted detectable effect exceeds10pp; roles remain selected opposing call populations; no pure viewpoint estimand",
+  "source": "abs_research_100_ideas/logs/missing_screen_results.csv model46_pitcher_identity"
+}

@@ -1,0 +1,80 @@
+FOUR NEW BASEBALL CANDIDATES - REPRODUCIBILITY
+
+Run from /Users/aryanmoore/Documents/Classes/STC220 using the existing venv.
+No additional dependencies, source downloads or protected-game outcomes are needed.
+
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 analysis/.venv/bin/python analysis/four_new_candidates_2026_11_29/prepare.py
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 analysis/.venv/bin/python analysis/four_new_candidates_2026_11_29/analyze.py
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 analysis/.venv/bin/python analysis/four_new_candidates_2026_11_29/verify.py
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 analysis/.venv/bin/python analysis/four_new_candidates_2026_11_29/report.py
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 analysis/.venv/bin/python analysis/four_new_candidates_2026_11_29/finalize.py
+
+Visually inspect all final PDF page previews before finalize.py; the finalizer's
+visual-review statement records that completed inspection, not an automated
+substitute for it. The current saved run has been visually inspected.
+
+If the extraction caches are already present, start with analyze.py. It never
+opens the database. The original extraction baseline in preservation_before.json
+should be retained when auditing this run; prepare.py refreshes its own baseline
+when intentionally rerun. All generated outputs stay in this dated directory.
+
+The frozen protocol is an internal pre-fit feasibility protocol, not an external
+preregistration. No alternate substantive model search was conducted. See
+implementation_log.json for two coding corrections. The C1 exact-inning correction
+was required by the protocol, and its earlier coding-error result is disclosed.
+
+Authorized source selection:
+- 603 training and 1,339 exploration games from the frozen game_split.csv.
+- Every 2026 source query has an explicit IN whitelist of those 1,942 IDs.
+- The 483 reserved IDs are exclusion metadata only; no reserved outcomes queried.
+- Historical source queries explicitly request only 2024 or 2025 regular seasons
+  and also exclude all 483 IDs defensively.
+- Database mode=ro and PRAGMA query_only=ON.
+- C1-C3 coefficients are estimated only in exploration games. Training supplies
+  feature levels, speed imputation and a support preview.
+- C4 common cells and encoding levels come from 2024, with the same model refit
+  in 2025. This is chronological association evaluation, not a forecast test or
+  never-seen external confirmation.
+
+Measurement clarifications:
+- In the internal protocol, 'measured contact' means a nonmissing recorded
+  launch_speed. Official Statcast documentation says some entries may be estimated.
+  No per-contact direct-tracking flag was used or assumed available.
+- pitcher_game_pitch is the ordinal of recorded pitch events for the pitcher in
+  the game, including automatic events. It is an approximate workload control.
+- First-pitch fastball includes FF, SI, FC, FA and FT.
+- Home is batting in the bottom half; the design cannot separate these concepts.
+- C2 zero history is zero shared MLB pitches in 2024-2025, not proven unfamiliarity.
+- C2 pitcher-initiated reviews count as zero for the CATCHER-initiation outcome.
+- Unreviewed estimated errors are geometric estimates, not official ABS rulings.
+- The one source catcher-ID disagreement is outside all candidate populations.
+- All home-run and sacrifice-bunt transitions fail C4's frozen common-support
+  rule. C4 must be described as a supported non-home-run continuation comparison.
+
+Uncertainty:
+One fixed linear probability model per candidate (C4 fit separately by year).
+Absorbed fixed effects are numerically checked against a full sparse design.
+Reported coefficient variance is the maximum of game-only, focal-player-only,
+and game+player-intersection two-way cluster estimates, with finite-sample factors.
+The t reference uses min(game clusters, player clusters)-1 degrees of freedom.
+Pointwise 95% and secondary four-headline Bonferroni 98.75% intervals are saved.
+No individual-player probability calibration or player-ranking claim is made.
+
+Deliverables:
+- feasibility_memo.pdf and feasibility_memo.html: complete six-page feasibility memo.
+- ranked_feasibility_table.csv: ranked headline effects, intervals and denominators.
+- candidate_effects.png/.svg/.pdf: one four-panel scientific figure.
+- effects.csv / raw_rates.csv: all five year/candidate estimates and raw counts.
+- sample_funnel.csv / support_cells.csv / C4_contact_events.csv: support audit.
+- actual_schema.json / field_audit.csv: actual source schema and completeness.
+- verified_references.csv / references.txt: bibliography and access limitations.
+- numerical_crosscheck.csv / verification_checks.csv: independent numeric checks.
+- source_manifest.json / query_ledger.json: source identity and actual SQL selection.
+- verification_summary.json / FINAL_VERIFICATION.txt: final validation summary.
+- C*_analysis_rows.csv: game/pitch keys, actor IDs, exposures and outcomes.
+- C*_model_metadata.json: all fixed covariates, encoding and fit metadata.
+
+Rendering uses Matplotlib, ReportLab, embedded macOS Arial fonts and PyMuPDF.
+The report renderer writes its font cache and page previews inside this new
+directory. On another operating system, update only the font path in report.py.
+All prior research artifacts are preserved; nothing has been submitted or sent.

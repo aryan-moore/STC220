@@ -1,0 +1,26 @@
+check,passed
+All 77 numerical/source checks passed,True
+Exactly four headline contrasts and one historical benchmark,True
+C1 95% interval formula,True
+C1 98.75% interval formula,True
+C2 95% interval formula,True
+C2 98.75% interval formula,True
+C3 95% interval formula,True
+C3 98.75% interval formula,True
+C4_2024 95% interval formula,True
+C4_2024 98.75% interval formula,True
+C4_2025 95% interval formula,True
+C4_2025 98.75% interval formula,True
+C4 2025 four-comparison interval inside planning range,True
+PDF has six complete pages,True
+No missing-glyph replacement characters,True
+Memo contains each reported adjusted point estimate,True
+Scope restriction disclosed,True
+Chronological interpretation disclosed,True
+Literature access limits disclosed,True
+All page previews exist,True
+Memo hash matches renderer,True
+Figure hash matches renderer,True
+2448 previous artifacts unchanged,True
+No protected game outcomes accessed,True
+SQLite size and modification time unchanged,True

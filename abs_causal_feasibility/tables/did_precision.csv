@@ -1,0 +1,4 @@
+outcome,pilot_games,pilot_team_games,idealized_independent_game_se,idealized_80pct_mde,assignment_level_mde,warning
+requests_per_team_game,168,336,0.3566238750011796,0.9985468500033028,Not estimable credibly from one treated and one control league,"Optimistic sampling calculation only; ignores league shocks, serial dependence, policy selection, counter error and pretrend uncertainty"
+corrections_per_team_game,168,336,0.25867639805200715,0.72429391454562,Not estimable credibly from one treated and one control league,"Optimistic sampling calculation only; ignores league shocks, serial dependence, policy selection, counter error and pretrend uncertainty"
+success_percent,168,336,7.071425631384921,19.799991767877778,Not estimable credibly from one treated and one control league,"Optimistic sampling calculation only; ignores league shocks, serial dependence, policy selection, counter error and pretrend uncertainty"

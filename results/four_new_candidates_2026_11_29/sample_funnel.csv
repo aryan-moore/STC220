@@ -1,0 +1,23 @@
+candidate,stage,n,games,pitchers,batters,catchers,treated,outcomes
+C1,eligible training preview,26007,603,726,621,107,1804,14463
+C1,eligible exploration,57149,1339,800,644,110,3983,31761
+C1,common support iteration 0,50381,1339,466,641,109,3655,28081
+C1,common support iteration 1,50289,1339,466,641,109,3651,27997
+C1,common support iteration 2,50289,1339,466,641,109,3651,27997
+C2,all estimated eligible errors before familiarity restriction,5118,1771,687,555,109,1663,1949
+C2,eligible exploration zero or300+,3053,1165,595,515,106,1146,1169
+C2,eligible training preview zero or300+,1396,522,435,435,100,517,540
+C2,common support iteration 0,894,534,88,361,83,514,330
+C2,common support iteration 1,774,491,82,334,82,447,274
+C2,common support iteration 2,774,491,82,334,82,447,274
+C3,eligible exploration,4401,1257,673,563,108,2148,986
+C3,eligible training preview,1907,556,536,489,102,882,389
+C3,common support iteration 0,3333,1191,636,307,108,1638,697
+C3,common support iteration 1,3261,1186,634,305,108,1602,667
+C3,common support iteration 2,3261,1186,634,305,108,1602,667
+C4_2024,eligible immediate transitions,91149,2429,829,647,100,37667,54347
+C4_2025,eligible immediate transitions,91562,2430,838,666,111,39681,53992
+C4_2024,2024 common cells,83003,2429,827,645,100,31753,49571
+C4_2024,pitcher overlap,80659,2429,623,645,100,30886,48154
+C4_2025,2024 common cells,83063,2430,836,666,111,33485,49113
+C4_2025,pitcher overlap,80169,2430,609,665,111,32417,47350

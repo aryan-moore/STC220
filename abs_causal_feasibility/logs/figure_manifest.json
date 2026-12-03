@@ -1,0 +1,26 @@
+[
+  {
+    "figure": "01_did_weekly_trends",
+    "caption": "168 games, all 30 clubs; eight pre-policy and four post-policy Fridays. June 25 dashed. Official source counters, not independently certified totals.\nNo assignment-valid confidence interval is implied by these descriptive lines. Zero-request games remain included."
+  },
+  {
+    "figure": "02_did_pretrend_gaps",
+    "caption": "Intervals use a working HAC(1) time-series model with t(6), not valid inference from two league assignments.\nFailure to reject a pre-trend is not evidence of equivalence or a causal identification test passed."
+  },
+  {
+    "figure": "03_did_measurement_audit",
+    "caption": "Only games ending by inning 9, so both summaries cover regulation. Conservative review recovery includes explicit pitch-result play objects.\nSource counters are not treated as ground truth; uncertain or stale review objects and unverified rule exceptions remain unresolved."
+  },
+  {
+    "figure": "04_policy_design",
+    "caption": "Before: challenge system scheduled Friday\u2013Sunday; other weekdays full ABS. After: challenge system scheduled every day.\nPilot compares Fridays throughout. Both leagues also began the second half on June 25. Assignment units: one treated league, one control league."
+  },
+  {
+    "figure": "05_rd_margin_diagnostics",
+    "caption": "3,547 first reviews with two challenges before the index. Positive proxy margin favors overturn. Geometry uses tracked location and modeled ball radius.\nThe official source distance is unsigned; the exact signed assignment measure remains unverified. These are feasibility diagnostics, not a causal RD."
+  },
+  {
+    "figure": "06_rd_covariate_diagnostics",
+    "caption": "Triangular local-linear fits on both sides of the independent geometry proxy. Working 95% intervals use max(game, team) cluster variance and t(29).\nMultiple unadjusted diagnostics, not proof of balance, randomization, valid running-variable measurement or a causal effect."
+  }
+]

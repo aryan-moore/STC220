@@ -1,0 +1,20 @@
+{
+  "status": "Exploratory probes added after pooled results, all prespecified splits retained",
+  "splits": [
+    "Two strikes vs fewer",
+    "Starter proxy vs reliever proxy",
+    "Innings7-9 with absolute score margin<=2 vs other"
+  ],
+  "outcomes": [
+    "outside2",
+    "in_zone",
+    "fastball",
+    "breaking",
+    "offspeed",
+    "speed",
+    "spin",
+    "arm_side_move",
+    "vertical_move"
+  ],
+  "formal_test": "Difference of separately adjusted subgroup coefficients; game+pitcher clustered covariance without subtracting intersection, conservative; Holm over all tests. Different subgroup support remains a limitation."
+}

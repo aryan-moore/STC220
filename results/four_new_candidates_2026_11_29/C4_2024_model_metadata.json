@@ -1,0 +1,210 @@
+{
+  "results": {
+    "candidate": "C4_2024",
+    "headline": false,
+    "n": 80659,
+    "games": 2429,
+    "player_cluster": "pitcher",
+    "players": 623,
+    "pitchers": 623,
+    "batters": 645,
+    "catchers": 100,
+    "n0": 49773,
+    "n1": 30886,
+    "y0": 29851,
+    "y1": 18303,
+    "rate0": 0.5997428324593655,
+    "rate1": 0.5925985883571845,
+    "effect_pp": -0.4040392727134235,
+    "se_pp": 0.36360208120146725,
+    "lo95_pp": -1.1180756699272392,
+    "hi95_pp": 0.3099971245003922,
+    "lo_family_pp": -1.314859681669542,
+    "hi_family_pp": 0.5067811362426948,
+    "pvalue": 0.26690612547594045,
+    "df": 622,
+    "rank_full": 658,
+    "rank_context": 34,
+    "rank_fixed_effects": 623,
+    "absorption_iterations": 1,
+    "variance_game": 1.28477307392834e-05,
+    "variance_player": 1.3220647345403838e-05,
+    "variance_two_way": 1.3077697567137637e-05,
+    "variance_intersection": 1.29906805175496e-05,
+    "variance_choice": "maximum of game, player, two-way",
+    "treatment_partial_ss": 16700.111921506606,
+    "treatment_total_ss": 19059.111543659106,
+    "fitted_outside_unit_interval": 387,
+    "fixed_effects": [
+      "pitcher"
+    ],
+    "categories": [
+      "prev_events",
+      "prev_bb_type",
+      "prev_family",
+      "stand",
+      "bases",
+      "outs_when_up",
+      "phase",
+      "score",
+      "month"
+    ],
+    "numeric": [
+      "pitcher_game_pitch"
+    ]
+  },
+  "controls": {
+    "prev_events": {
+      "levels": [
+        "catcher_interf",
+        "double",
+        "double_play",
+        "field_error",
+        "field_out",
+        "fielders_choice",
+        "fielders_choice_out",
+        "force_out",
+        "grounded_into_double_play",
+        "home_run",
+        "sac_bunt",
+        "sac_fly",
+        "sac_fly_double_play",
+        "single",
+        "triple",
+        "Unknown"
+      ],
+      "unknown_rows": 0
+    },
+    "prev_bb_type": {
+      "levels": [
+        "fly_ball",
+        "ground_ball",
+        "line_drive",
+        "popup",
+        "Unknown"
+      ],
+      "unknown_rows": 0
+    },
+    "prev_family": {
+      "levels": [
+        "Breaking",
+        "Fastball",
+        "Offspeed",
+        "Unknown"
+      ],
+      "unknown_rows": 0
+    },
+    "stand": {
+      "levels": [
+        "L",
+        "R",
+        "Unknown"
+      ],
+      "unknown_rows": 0
+    },
+    "bases": {
+      "levels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "Unknown"
+      ],
+      "unknown_rows": 0
+    },
+    "outs_when_up": {
+      "levels": [
+        "0",
+        "1",
+        "2",
+        "Unknown"
+      ],
+      "unknown_rows": 0
+    },
+    "phase": {
+      "levels": [
+        "0",
+        "1",
+        "2",
+        "Unknown"
+      ],
+      "unknown_rows": 0
+    },
+    "score": {
+      "levels": [
+        "-1",
+        "0",
+        "1",
+        "Unknown"
+      ],
+      "unknown_rows": 0
+    },
+    "month": {
+      "levels": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "Unknown"
+      ],
+      "unknown_rows": 0
+    },
+    "pitcher_game_pitch": {
+      "imputed": 0,
+      "reference_median": 24.0
+    }
+  },
+  "columns": [
+    "prev_events=double",
+    "prev_events=field_error",
+    "prev_events=field_out",
+    "prev_events=fielders_choice_out",
+    "prev_events=force_out",
+    "prev_events=grounded_into_double_play",
+    "prev_events=sac_fly",
+    "prev_events=single",
+    "prev_events=triple",
+    "prev_bb_type=fly_ball",
+    "prev_bb_type=ground_ball",
+    "prev_bb_type=line_drive",
+    "prev_bb_type=popup",
+    "prev_family=Breaking",
+    "prev_family=Fastball",
+    "prev_family=Offspeed",
+    "stand=L",
+    "stand=R",
+    "bases=0",
+    "bases=1",
+    "bases=2",
+    "bases=3",
+    "bases=4",
+    "bases=5",
+    "bases=6",
+    "bases=7",
+    "outs_when_up=0",
+    "outs_when_up=1",
+    "outs_when_up=2",
+    "phase=0",
+    "phase=1",
+    "phase=2",
+    "score=-1",
+    "score=0",
+    "score=1",
+    "month=3",
+    "month=4",
+    "month=5",
+    "month=6",
+    "month=7",
+    "month=8",
+    "month=9",
+    "pitcher_game_pitch"
+  ],
+  "protocol_sha256": "f90247dfeb290b0360d6d8302cc4598d14de6fdf7ecb8f582c2b2fed2a70c930"
+}

@@ -1,0 +1,24 @@
+{
+  "inputs": {
+    "abs_inventory_paper/logs/analysis_rows.pkl.gz": "6cc520a60c0e5ae38be38383fb6b24b88d39232c44b376c77d9fecc62ce3a608",
+    "abs_inventory_paper/logs/final_verification.json": "5f55fef2b07544ee0c550baf51244b2594d380f999d3bcaa3157ca11f581bf5b",
+    "abs_inventory_paper/scripts/methods.py": "bb086c2542e7929431147fa758ba1a7997c4aa4df550273c8ef8edec83e89242",
+    "abs_inventory_paper/tables/unified_outcomes.csv": "cfcc4d73e8ec4f82d751caff6d7ee1afae233cda20200aa164dc8661fef84eb1",
+    "abs_inventory_paper/tables/common_support_retention.csv": "58d96dd618b43c459db71df1cd8f5374bc0941f833fd38598f77df555cdbe368",
+    "abs_inventory_paper/tables/unified_three_outcomes.csv": "3fd057cff9a63820783b6ca54717963f19fb86aff6ae3f210bec6165fb44d235",
+    "abs_inventory_paper/tables/primary_six_contrasts.csv": "b0f3ca2f31a1514ff99637e699125ca4341d3a76b0d4ec2db71b38f810503c8c",
+    "results/exploratory_directions/game_split.csv": "7f746f81b561b01f72cc0376e262485612f592390aa0ce7a7d72ef8d82d378a9",
+    "analysis/abs_inventory_discovery_2026_12_01/methods.py": "e2264ad94fea9373d5d4e1f5a6dcd3a9fc4d86deb99cf0c7ebab5a27fde69a01",
+    "finalist_validation/scripts/models.py": "69f03390cb28aa50969cbe2067843e2c2a14c30aacdaf4d97d1b7de1b22424c3",
+    "abs_inventory_paper/logs/weights_overlap_geometry_Batter.pkl.gz": "cc3ac5c04569b584f1f9f04f344ccd88dbcd8a21c79c8a57d4306a6d7cf06402",
+    "abs_inventory_paper/logs/weights_exact_common_cells_Batter.pkl.gz": "da25d63d04cc4cdec76d1d6549ac1bd0df1951685211bf3f7c30ad51dabbd954",
+    "abs_inventory_paper/logs/model_overlap_geometry_Batter.json": "94bb7819ac842281b0640b97d34c7f4c0367bfff632cbc4273d540fcc4ccd853",
+    "abs_inventory_paper/logs/weights_overlap_geometry_Defense.pkl.gz": "670844578461e21e7755dbffa1c3061ef90b4e60d7b1e170c3f244384a97670b",
+    "abs_inventory_paper/logs/weights_exact_common_cells_Defense.pkl.gz": "7d9f5040911b675ae9ae8a0b12699cb61edf5ac0e115090bcbefa49aeac69d58",
+    "abs_inventory_paper/logs/model_overlap_geometry_Defense.json": "e45b0469bbe2cbec161bfa3c59f79e0fb4cc131497e7cff9292d2b0d148000b7"
+  },
+  "protocol_sha256": "72cd64d7dfceb28974602e502c8743836cbc4204a0a8c436ccafd6b94ac3a53b",
+  "prior_files": 3162,
+  "protected_games": 483,
+  "protected_outcomes_accessed": false
+}

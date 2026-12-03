@@ -1,0 +1,22 @@
+{
+  "raw_rows": 573061,
+  "raw_games": 1942,
+  "opportunity_rows": 293591,
+  "family_mismatches": 0,
+  "family_source": "analysis/pitcher_location/prepare.py mapping used by existing29;FA explicitly Other,not silently combined with broader mapping in another older study",
+  "unique_keys": true,
+  "review_rows": 8414,
+  "inventory_discrepancies": 0,
+  "count_checks": 425819,
+  "count_discrepancies": 1,
+  "cohort_change": {
+    "old_exploration": 125146,
+    "new_exploration": 125146,
+    "old_only": 0,
+    "new_only": 0
+  },
+  "eligible_proxy_not_fully_verified": "Technical outages and all position-player/legal eligibility exclusions cannot be authenticated from these caches; do not call this exact official legal population.",
+  "count_timing": "Current count validated against preceding final outcome where replayable; terminal PA rows need no later count; source documented pre-pitch counts; individual catcher initiator not assumed from receiver",
+  "prior_files_preserved": 2952,
+  "protected_outcomes_accessed": false
+}

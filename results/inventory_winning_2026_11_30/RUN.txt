@@ -1,0 +1,122 @@
+STC 220 - ABS INVENTORY AND WINNING - NOVEMBER 30, 2026
+
+Result: NO-GO for changing the final paper to inventory and winning.
+This is a feasibility package, not a full research paper.
+
+Run from /Users/aryanmoore/Documents/Classes/STC220 using the existing venv:
+
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 analysis/.venv/bin/python analysis/inventory_winning_2026_11_30/prepare.py
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 analysis/.venv/bin/python analysis/inventory_winning_2026_11_30/analyze.py
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 analysis/.venv/bin/python analysis/inventory_winning_2026_11_30/mechanism.py
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 analysis/.venv/bin/python analysis/inventory_winning_2026_11_30/audit_support.py
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 analysis/.venv/bin/python analysis/inventory_winning_2026_11_30/verify.py
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 analysis/.venv/bin/python analysis/inventory_winning_2026_11_30/report.py
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 analysis/.venv/bin/python analysis/inventory_winning_2026_11_30/finalize.py
+
+Visually inspect the PDF page previews before running the finalizer. Its visual
+review statement records completed inspection, not an automated substitute.
+Final previews are in qa/final. Older layout previews in qa are development
+artifacts and are not the final report's page set.
+
+If authorized_pitches.pkl.gz and landmarks.csv exist, start at analyze.py.
+The original preservation_before.json should be retained for an audit of this
+run. An intentional prepare.py rerun refreshes its own preservation baseline.
+No installation or external game-data download is required. PDF rendering uses
+macOS Arial fonts; adapt only the font path if running on another OS.
+
+Source and authorization:
+- Frozen game_split.csv: 603 training, 1,339 exploration, 483 protected IDs.
+- Every 2026 query explicitly whitelists authorized IDs; historical endpoint
+  queries explicitly request year2025 and keys checked against protected IDs.
+- The existing authorized cache hash is validated before reuse. Original calls
+  and inventory are reconstructed again from authorized official challenge logs.
+- SQLite is read-only/query-only, and its size/mtime are checked unchanged.
+- All earlier research remains unchanged. New outputs stay in this directory.
+
+Sample:
+- 1,942 authorized source games; 3 final outcomes cannot be certified internally.
+- 1,939 included games: 602 training and 1,337 exploration at every landmark.
+- 11,634 team-game-landmark rows = 1,939 games x2 teams x3 landmarks.
+- Beginning of inning means before the first event at the TOP of5,7,9, with
+  bases empty, zero outs and0-0 count. Both teams share this prediction time.
+- Games that later reach extras are retained for eventual-winner outcomes.
+  No extra-inning feature, inventory or mechanism records are analyzed.
+- The database has no independent official final-status column. The final
+  post-pitch score is accepted only with a terminal baseball event or stored
+  terminal0/1 expectancy endpoint. Eight2026 endings use the endpoint condition.
+  Those include runner-out-on-hit or truncated-PA endings. This is internal
+  certification, not an independent official-scoreboard validation.
+
+Fixed predictive specification:
+- One home outcome per game; away predictions are complementary.
+- A: home advantage; clipped score margin with fixed odd spline hinges;
+  strictly pre2026 team-strength prior; prelandmark workload/opportunity contrasts.
+- The prior is (wins+5)/(games+10) from2,427 internally certified2025 endings.
+- B: A plus own-minus-opponent zero-bank and one-bank indicator contrasts.
+  This imposes equal-and-opposite log-odds contributions and does not exhaust
+  all possible absolute-inventory interaction models.
+- C at7 only: B plus own-minus-opponent observed exhaustion-age index.
+  This is landmark inning minus the already-observed exhaustion inning;
+  zero for a team that has not yet exhausted. No future-onset feature is used.
+- Feature RMS scaling from training only; ridge lambda1 on summed game loss.
+- No tuning, variable search, alternative penalties or recalibration.
+- Final leakage review corrected the past-call counter, which had inherited a
+  whole-game position-player flag. It now counts strictly earlier ordinary calls
+  without a roster eligibility filter.28 landmark counters and480 call records
+  change; all fixed comparisons were rerun. Superseded numeric outputs are in
+  development_pre_prefix_fix and are not alternative models selected by results.
+- The internal protocol predates landmark outcome aggregates/model fits; it is
+  not externally preregistered. Analysis remains exploratory and game-disjoint,
+  rather than a chronological prospective deployment test.
+
+Uncertainty:
+- Positive A-minus-B loss improvement favors inventory.
+- 2,000 conditional test-game bootstrap draws keep trained models fixed.
+- 1,000 training/test game bootstrap draws refit scaling and models.
+- Both teams remain together through game-level resampling; losses counted once
+  per game. These are pointwise percentile intervals, not independent replications
+  across landmarks and not protection against the broader history of exploration.
+- Home-perspective calibration avoids the automatic50% pooled complementary mean.
+- Figure intervals reflect training-game refit uncertainty at the fixed context.
+- Figure count screen: >=5 training and>=10 exploration games per exact score/
+  stock cell. A further covariate interpolation screen omits6 otherwise eligible
+  points. This quality check alters no model or performance result.
+
+Mechanism:
+- Group by inventory at the start of7 and follow ordinary tracked calls through9.
+- Each call has one adversely affected side: hitter on an original strike,
+  fielding team on an original ball. Estimated errors must exceed a half inch
+  beyond the rounded2026 ABS boundary in the adverse direction.
+- Current stock and landmark stock are different. Positive-at7 teams may exhaust
+  later;193 of their estimated errors occur after that happens.
+- 251 zero-at7 errors remain uncorrected. This is not251 games lost.
+- 1,036 total official corrections in the positive-at7 group include272 calls
+  outside the half-inch error cohort; only764 correct this cohort's errors.
+- Historical run_stake values come from the saved2021-24 RE288 ruler. Gross
+  potential call-flip sums do not equal actual runs or wins lost. Historical
+  ruler uncertainty is not included in those descriptive sums.
+- Per-pitch technical outages and authoritative position-player flags are missing;
+  the established conservative ordinary-pitching proxy is retained.
+
+Pitcher extension:
+- Count screen uses all603+1,339 authorized games, not only certified winners.
+- Fixed gate: >=50 pitchers with>=200 called-strike opportunities and>=10 failed
+  opposing-batter reviews in EACH split. Zero qualify; training maximum is6
+  failures. No ability, repeatability or borderline-adjusted pitcher model fitted.
+
+Main deliverables:
+- feasibility_report.pdf / .html: complete feasibility report and recommendation.
+- win_probability_inventory.png / .svg / .pdf: one main supported-context figure.
+- literature_originality_audit.txt / verified_references.csv / references.txt.
+- landmarks.csv / first_exhaustion_onsets.csv / inventory_by_inning.csv.
+- prediction_metrics.csv / paired_prediction_comparisons.csv / calibration_*.csv.
+- home_game_predictions.csv / team_game_predictions.csv / model_metadata.json.
+- bootstrap_coefficients_*.npy / paired_refit_bootstrap_draws.csv.
+- mechanism_summary.csv / mechanism_error_rows.csv / missed_correction_context.csv.
+- pitcher_gate.json / pitcher_split_sample_summary.csv / pitcher_sample_screen.csv.
+- source_manifest.json / query_ledger.json / endpoint_text_query_ledger.json.
+- verification_checks.csv / independent_fit_crosscheck.csv / FINAL_VERIFICATION.txt.
+
+All public literature is used for methodological comparison. External full-season
+2026 game-level datasets, standings and published numerical policy performance
+are not used as inputs to these analyses. Nothing has been submitted or sent.

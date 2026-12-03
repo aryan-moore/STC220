@@ -1,0 +1,9 @@
+role,exposure,opportunities_per162_team_games,outcome,difference_on_scale,ci_low,ci_high,interpretation
+Batter,all_measured_opportunities,3539.01643017177,request,-56.1493136791898,-71.55504383977495,-40.743583518604645,Arithmetic benchmark only;fixed exposure scale;not a causal policy or season forecast
+Batter,all_measured_opportunities,3539.01643017177,yield,-21.604021717075565,-31.322873713464706,-11.885169720686424,Arithmetic benchmark only;fixed exposure scale;not a causal policy or season forecast
+Batter,observed_bank1_exposure,1002.1859596713966,request,-15.900478261339376,-20.263104649224,-11.53785187345475,Arithmetic benchmark only;fixed exposure scale;not a causal policy or season forecast
+Batter,observed_bank1_exposure,1002.1859596713966,yield,-6.117871353380012,-8.87007587321966,-3.3656668335403657,Arithmetic benchmark only;fixed exposure scale;not a causal policy or season forecast
+Defense,all_measured_opportunities,7851.132188200149,request,-113.71826690370963,-130.0239916045484,-97.41254220287087,Arithmetic benchmark only;fixed exposure scale;not a causal policy or season forecast
+Defense,all_measured_opportunities,7851.132188200149,yield,-42.4735959511125,-53.26766209500766,-31.679529807217346,Arithmetic benchmark only;fixed exposure scale;not a causal policy or season forecast
+Defense,observed_bank1_exposure,2257.65571321882,request,-32.700595126695845,-37.38943638507505,-28.011753868316642,Arithmetic benchmark only;fixed exposure scale;not a causal policy or season forecast
+Defense,observed_bank1_exposure,2257.65571321882,yield,-12.213621457564528,-15.317541314531466,-9.109701600597589,Arithmetic benchmark only;fixed exposure scale;not a causal policy or season forecast

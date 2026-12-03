@@ -1,0 +1,84 @@
+STC 220 - EARLY-TO-LATE CALLED-STRIKE FORECAST FEASIBILITY
+November 30, 2026
+
+DECISION: NO-GO for a new umpire-learning final paper. Finalize the existing
+boundary-composition paper. The numerical game-level signal is positive and
+small; absence of umpire IDs prevents the required historical-identity check.
+
+Primary authorized exploration result, innings4-9:
+132,733 calls in1,339 games; training603 games with91,126 calls.
+Log loss A0.1391824853, B0.1389000766; A-minus-B0.0002824087.
+Pointwise conditional paired-game95% interval[0.0001118758,0.0004507661].
+Brier A0.0431056318, B0.0430380262; gain0.0000676056.
+Mean absolute probability change0.3904pp overall,1.6844pp for baseline0.1-0.9.
+All573,061 authorized raw pitch events have NULL umpire IDs. No historical-
+identity-adjusted increment or verified same-umpire continuity is claimed.
+
+One fixed baseline specification and one fixed scalar shrinkage update.
+Five game crossfits +one final fit are six fits of ONE specification, not
+six model candidates. No exploratory specification search or tuning performed.
+First3 history only supplies the frozen game offset;4-9 supplies evaluation.
+Current pitch geometry/context is conditioned on, not predicted at end3.
+The training split spans the season: retrospective game-disjoint evaluation,
+not chronological live deployment. All original human-call reconstruction
+checks agree with the existing validated authorized cache and8,414 reviews.
+No whole-game position-player flag or final ABS ruling is a forecast feature.
+
+Intervals condition on training fits and shrinkage, without training refits,
+unknown repeated-umpire dependence, or topic-selection uncertainty. Spatial
+standardization retains11.1% of later calls and is a restricted target, not
+proof that changing location distribution cannot matter. No baseball action,
+run-value improvement or causal effect is validated by this diagnostic.
+
+Reproduce from the STC220 project root:
+
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=4 OMP_NUM_THREADS=4 analysis/.venv/bin/python analysis/umpire_early_late_2026_11_30/audit.py
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=4 OMP_NUM_THREADS=4 analysis/.venv/bin/python analysis/umpire_early_late_2026_11_30/forecast.py
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=4 OMP_NUM_THREADS=4 analysis/.venv/bin/python analysis/umpire_early_late_2026_11_30/verify_forecast.py
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=4 OMP_NUM_THREADS=4 analysis/.venv/bin/python analysis/umpire_early_late_2026_11_30/report.py
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=4 OMP_NUM_THREADS=4 analysis/.venv/bin/python analysis/umpire_early_late_2026_11_30/finalize.py
+
+Inspect all four final page PNGs and the figure before finalization. The
+finalizer's visual-review statement records human/agent inspection, not an
+automated substitute. Rendering uses PyMuPDF; Poppler is unavailable locally.
+PDF fonts use macOS Arial; adapt only the font path for another OS.
+Package versions and script fingerprints are recorded after final verification.
+A pandas category deprecation warning may appear; unseen categories correctly
+map to missing, and stored predictions independently reproduce from the model.
+
+The fixed prediction_protocol.json predates every predictive fit. Keep this
+protocol and the original preservation_before.json when auditing the run.
+Intentionally rerunning audit.py refreshes its own preservation baseline and
+initial audit statuses; the subsequent forecast step updates final statuses.
+The development_data_gate_only folder preserves the earlier audit-only phase.
+Its no-fit statements are superseded by the final game-level diagnostic.
+
+Main deliverables:
+- feasibility_audit.pdf / .html: complete four-page numerical decision report.
+- forecast_performance.png / .svg / .pdf: one two-panel scientific figure.
+- final_results_table.csv: six rows, full-sample/borderline/spatial LL and Brier.
+- forecast_results_table.csv: full precision, intervals and probability changes.
+- calibration_summary.csv / calibration_bins.csv: game-cluster diagnostics.
+- references.txt / literature_originality_audit.csv: qualified primary review.
+- results_table.csv: source and call-phase COVERAGE, not forecast performance.
+- forecast_decision.json / decision.json: no-go with identity failure explicit.
+- FINAL_VERIFICATION.txt: source, arithmetic, preservation and rendering checks.
+
+Reproducibility detail:
+- source_manifest.json / query_ledger.json / actual_schema.json.
+- umpire_coverage_by_game.csv / identity_schema_audit.csv / required_field_audit.csv.
+- training_game_folds.csv / training_crossfit_predictions.pkl.gz.
+- early_game_signal.csv: frozen residuals/information/shrinkage/offset per game.
+- exploration_early_predictions.pkl.gz / exploration_later_predictions.pkl.gz.
+- game_metric_sums.csv / spatial_common_support_cells.csv /
+  spatial_standardized_game_metrics.csv; the latter target uses equal games.
+- baseline_model.joblib: own fitted model, training category maps and feature list.
+- verification_checks.csv / forecast_verification_checks.csv /
+  package_verification_checks.csv / reproducibility.json / requirements.txt.
+- data_readiness.*: supplemental coverage-only plot from initial audit phase.
+
+No external game-level data or umpire assignment metadata acquired. All SQL
+queries use read-only/query-only access and explicitly whitelist1942 permitted
+IDs. Protected483 IDs are read only as split-exclusion metadata; their games
+or outcomes are never queried. Source SQLite/cache and2621 earlier artifacts
+are unchanged. Existing research/paper files are untouched. Nothing submitted.

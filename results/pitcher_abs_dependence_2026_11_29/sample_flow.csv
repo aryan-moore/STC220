@@ -1,0 +1,5 @@
+stage,takes,games,pitchers,events,pitchers_with_event,pitchers_ge5_events,pitchers_ge10_events,median_takes,median_events,lost_run_stakes,initial_strikes,positive_inventory_takes
+all_authorized,293591,1942,837,1808,549,132,15,249.0,1.0,322.813764660115,90880,272722
+training_matched,73729,603,504,433,237,11,2,110.0,0.0,73.21288764809492,22760,68568
+exploration_matched,165809,1339,520,1070,366,68,5,255.0,2.0,193.7533375913814,51507,154616
+exploration_unmatched,36724,1096,295,224,123,5,0,76.0,0.0,41.52575666218529,11296,33675

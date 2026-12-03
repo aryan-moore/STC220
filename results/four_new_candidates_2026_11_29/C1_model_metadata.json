@@ -1,0 +1,248 @@
+{
+  "results": {
+    "candidate": "C1",
+    "headline": true,
+    "n": 50289,
+    "games": 1339,
+    "player_cluster": "pitcher",
+    "players": 466,
+    "pitchers": 466,
+    "batters": 641,
+    "catchers": 109,
+    "n0": 46638,
+    "n1": 3651,
+    "y0": 25971,
+    "y1": 2026,
+    "rate0": 0.5568635018654317,
+    "rate1": 0.5549164612434949,
+    "effect_pp": -0.2577455868762997,
+    "se_pp": 0.8593003482498754,
+    "lo95_pp": -1.9463384170978224,
+    "hi95_pp": 1.430847243345223,
+    "lo_family_pp": -2.412408250207836,
+    "hi_family_pp": 1.8969170764552363,
+    "pvalue": 0.7643507101552393,
+    "df": 465,
+    "rank_full": 513,
+    "rank_context": 46,
+    "rank_fixed_effects": 466,
+    "absorption_iterations": 1,
+    "variance_game": 6.792826657464558e-05,
+    "variance_player": 7.348283624627729e-05,
+    "variance_two_way": 7.383970885023573e-05,
+    "variance_intersection": 6.757139397068714e-05,
+    "variance_choice": "maximum of game, player, two-way",
+    "treatment_partial_ss": 3262.652397389573,
+    "treatment_total_ss": 3385.93604963312,
+    "fitted_outside_unit_interval": 753,
+    "fixed_effects": [
+      "pitcher"
+    ],
+    "categories": [
+      "resulting_count",
+      "final_human_call",
+      "family",
+      "stand",
+      "bases",
+      "outs_when_up",
+      "score",
+      "month",
+      "inning"
+    ],
+    "numeric": [
+      "release_speed",
+      "x_norm",
+      "z_norm",
+      "x_sq",
+      "z_sq",
+      "distance"
+    ]
+  },
+  "controls": {
+    "resulting_count": {
+      "levels": [
+        "0-1",
+        "0-2",
+        "1-0",
+        "1-1",
+        "1-2",
+        "2-0",
+        "2-1",
+        "2-2",
+        "3-0",
+        "3-1",
+        "3-2",
+        "Unknown"
+      ],
+      "unknown_rows": 0
+    },
+    "final_human_call": {
+      "levels": [
+        "B",
+        "S",
+        "Unknown"
+      ],
+      "unknown_rows": 0
+    },
+    "family": {
+      "levels": [
+        "Breaking",
+        "Fastball",
+        "Offspeed",
+        "Other",
+        "Unknown"
+      ],
+      "unknown_rows": 0
+    },
+    "stand": {
+      "levels": [
+        "L",
+        "R",
+        "Unknown"
+      ],
+      "unknown_rows": 0
+    },
+    "bases": {
+      "levels": [
+        "0.0",
+        "1.0",
+        "2.0",
+        "3.0",
+        "4.0",
+        "5.0",
+        "6.0",
+        "7.0",
+        "Unknown"
+      ],
+      "unknown_rows": 0
+    },
+    "outs_when_up": {
+      "levels": [
+        "0.0",
+        "1.0",
+        "2.0",
+        "Unknown"
+      ],
+      "unknown_rows": 0
+    },
+    "score": {
+      "levels": [
+        "-1.0",
+        "0.0",
+        "1.0",
+        "Unknown"
+      ],
+      "unknown_rows": 0
+    },
+    "month": {
+      "levels": [
+        "3.0",
+        "4.0",
+        "5.0",
+        "6.0",
+        "7.0",
+        "8.0",
+        "9.0",
+        "Unknown"
+      ],
+      "unknown_rows": 0
+    },
+    "inning": {
+      "levels": [
+        "1.0",
+        "2.0",
+        "3.0",
+        "4.0",
+        "5.0",
+        "6.0",
+        "7.0",
+        "8.0",
+        "9.0",
+        "Unknown"
+      ],
+      "unknown_rows": 0
+    },
+    "release_speed": {
+      "imputed": 13,
+      "reference_median": 91.2
+    },
+    "x_norm": {
+      "imputed": 0,
+      "reference_median": -0.04315312376808254
+    },
+    "z_norm": {
+      "imputed": 0,
+      "reference_median": 0.4008162204779508
+    },
+    "x_sq": {
+      "imputed": 0,
+      "reference_median": 0.9571316898600969
+    },
+    "z_sq": {
+      "imputed": 0,
+      "reference_median": 0.16065364259822926
+    },
+    "distance": {
+      "imputed": 0,
+      "reference_median": 0.191270209136918
+    }
+  },
+  "columns": [
+    "resulting_count=0-1",
+    "resulting_count=0-2",
+    "resulting_count=1-0",
+    "resulting_count=1-1",
+    "resulting_count=1-2",
+    "resulting_count=2-0",
+    "resulting_count=2-1",
+    "resulting_count=2-2",
+    "resulting_count=3-0",
+    "resulting_count=3-1",
+    "resulting_count=3-2",
+    "final_human_call=B",
+    "final_human_call=S",
+    "family=Breaking",
+    "family=Fastball",
+    "family=Offspeed",
+    "stand=L",
+    "stand=R",
+    "bases=0.0",
+    "bases=1.0",
+    "bases=2.0",
+    "bases=3.0",
+    "bases=4.0",
+    "bases=5.0",
+    "bases=6.0",
+    "bases=7.0",
+    "outs_when_up=0.0",
+    "outs_when_up=1.0",
+    "outs_when_up=2.0",
+    "score=-1.0",
+    "score=0.0",
+    "score=1.0",
+    "month=3.0",
+    "month=4.0",
+    "month=5.0",
+    "month=6.0",
+    "month=7.0",
+    "month=8.0",
+    "month=9.0",
+    "inning=1.0",
+    "inning=2.0",
+    "inning=3.0",
+    "inning=4.0",
+    "inning=5.0",
+    "inning=6.0",
+    "inning=7.0",
+    "inning=8.0",
+    "inning=9.0",
+    "release_speed",
+    "release_speed_missing",
+    "x_norm",
+    "z_norm",
+    "x_sq",
+    "z_sq",
+    "distance"
+  ],
+  "protocol_sha256": "f90247dfeb290b0360d6d8302cc4598d14de6fdf7ecb8f582c2b2fed2a70c930"
+}

@@ -1,0 +1,5 @@
+comparison,minimum_each_boundary,batters,errors,games,n_high,n_low,corrections
+Lower minus Upper,1,286,1769,935,900,869,393
+Lower minus Upper,3,56,578,435,296,282,130
+Inside minus Outside,1,258,1492,829,463,1029,266
+Inside minus Outside,3,29,276,231,104,172,52

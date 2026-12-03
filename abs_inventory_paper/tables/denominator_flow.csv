@@ -1,0 +1,11 @@
+role,stage,n,games
+Batter,all_raw,395843,1339
+Batter,original_adverse,63638,1339
+Batter,ordinary_regulation,62832,1339
+Batter,geometry_valid,62803,1339
+Batter,positive_bank,58503,1339
+Defense,all_raw,395843,1339
+Defense,original_adverse,141892,1339
+Defense,ordinary_regulation,139804,1339
+Defense,geometry_valid,139730,1339
+Defense,positive_bank,129786,1339

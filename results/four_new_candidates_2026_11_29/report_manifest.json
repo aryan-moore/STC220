@@ -1,0 +1,16 @@
+{
+  "pages": 6,
+  "expected_pages": 6,
+  "page_characters": [
+    1689,
+    3451,
+    4080,
+    4002,
+    4581,
+    4023
+  ],
+  "protected_games_accessed": false,
+  "earlier_files_preserved": 2448,
+  "figure_sha256": "5da974ab9e75321cfbf0de2d738058ea2a64e31af93cba5e1ac9f39ad669aa4e",
+  "pdf_sha256": "71ee1773b9d9125f37eaf8070dac295402aefa3e5773fb87dee7f97d39c25253"
+}

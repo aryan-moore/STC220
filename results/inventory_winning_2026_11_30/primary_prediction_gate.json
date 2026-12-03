@@ -1,0 +1,10 @@
+{
+  "numerical_go": false,
+  "logloss_improvement": -0.0013625273329584153,
+  "fit_aware_lo95": -0.012228839096154668,
+  "fit_aware_hi95": 0.0016863025326114,
+  "brier_improvement": -0.0004107997823650329,
+  "minimum_planning_improvement": 0.001,
+  "selection": "Seventh inning fixed primary; secondary results cannot replace it",
+  "earlier_artifacts_preserved": 2508
+}

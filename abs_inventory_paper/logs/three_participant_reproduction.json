@@ -1,0 +1,6 @@
+{
+  "existing_models_reproduced": 2,
+  "purpose": "Hold the three participant effects fixed while comparing existing context-only success models against the prespecified geometry sensitivity. This reproduces existing robustness,not new hypothesis testing.",
+  "max_estimate_difference": 8.187894806610529e-16,
+  "preserved_files": 3063
+}

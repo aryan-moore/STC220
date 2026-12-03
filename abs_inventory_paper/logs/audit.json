@@ -1,0 +1,25 @@
+{
+  "raw_rows": 573061,
+  "raw_games": 1942,
+  "all_proxy_opportunities": 293591,
+  "exploration_positive_bank": 188289,
+  "role_n": {
+    "Batter": 58503,
+    "Defense": 129786
+  },
+  "replayed_regulation_rows": 566002,
+  "replayed_regulation_reviews": 8246,
+  "inventory_discrepancies": 0,
+  "unique_review_keys": true,
+  "unique_opportunity_keys": true,
+  "history_predecision_verified": true,
+  "bank1_equals_one_prior_failure": true,
+  "screen_tests": 148,
+  "screen_fdr05": 24,
+  "screen_holm05": 19,
+  "next10_anchors_rebuilt": 3300,
+  "known_anomalous_PA_rows": 3,
+  "eligibility": "Proxy:game-level ABS availability and position-player roster proxy; pitch-level technical outages not fully authenticated",
+  "prior_files_preserved": 3063,
+  "protected_outcomes_accessed": false
+}

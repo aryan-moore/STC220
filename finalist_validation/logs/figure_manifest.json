@@ -1,0 +1,42 @@
+{
+  "01_primary_geometry.png": {
+    "bytes": 82431,
+    "sha256": "05aae704cf441a84e1f4838d1b5b831bc0ad3caf0daaf7bccf856fe1609fb7e0"
+  },
+  "01_primary_geometry.svg": {
+    "bytes": 47850,
+    "sha256": "1611ca371983152fe32658bc8bfe4cab85ba070b3e3bd3f81c6f74f8a9b917c7"
+  },
+  "02_corner_robustness.png": {
+    "bytes": 103140,
+    "sha256": "3b6232b493a1ce53d5ec0c3e9594b04ca464dd54b2231afe108fdc6389942eb3"
+  },
+  "02_corner_robustness.svg": {
+    "bytes": 17766,
+    "sha256": "e3794c580eceb7f36b73d78b373d11365d5c190070c2ef49fe12bdf775bb95b3"
+  },
+  "03_sequence_equivalence.png": {
+    "bytes": 91424,
+    "sha256": "f8845ec48982a1736a99164c7a31fcb48e4d4aec4577a86673eecb6cbe3ccb0a"
+  },
+  "03_sequence_equivalence.svg": {
+    "bytes": 22234,
+    "sha256": "4b343a4849060fc4ab0b90e2591af5883716c8b954576335023dec4099038f6b"
+  },
+  "04_paired_role_support.png": {
+    "bytes": 84466,
+    "sha256": "9b1e3d1bacbe9b697c89f6658bba6c423183f4b9e15edd2825276d327bec3bbb"
+  },
+  "04_paired_role_support.svg": {
+    "bytes": 23970,
+    "sha256": "42a408459ea40114d425a0cc7bfa76f0cfbf66459166bd9094e32b20e755b81b"
+  },
+  "05_successful_review_distribution.png": {
+    "bytes": 72841,
+    "sha256": "14bc16c11ceed8d8c60c2f0fe31949ff95690764e8a95f96984a13a94bdfc19f"
+  },
+  "05_successful_review_distribution.svg": {
+    "bytes": 8375,
+    "sha256": "688845523871b6c6248369c112bc5d9bbfe0ff757829b3825e1d6edc9104adf2"
+  }
+}

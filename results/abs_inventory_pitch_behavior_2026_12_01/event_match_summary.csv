@@ -1,0 +1,9 @@
+k,role,control,eligible_exhaustions,eligible_controls,matched_exhaustions,unique_controls
+3,bat,first_loss,197,479,195,274
+3,bat,success_one,197,197,175,173
+3,def,first_loss,191,629,188,366
+3,def,success_one,191,233,186,210
+5,bat,first_loss,109,300,104,146
+5,bat,success_one,109,115,88,88
+5,def,first_loss,118,398,115,215
+5,def,success_one,118,128,110,104

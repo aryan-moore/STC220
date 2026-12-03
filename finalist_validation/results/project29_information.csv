@@ -1,0 +1,11 @@
+model,term,unit,nominal_units,information_effective_units,max_information_share
+primary_Batter,family_switch,game_pk,1339,1167.0738950048867,0.0018490853838678384
+primary_Batter,family_switch,catcher,110,71.70078971294588,0.02497823498630474
+primary_Batter,family_switch,pitcher,774,369.99051129490186,0.00932699047743705
+primary_Batter,family_switch,batter,636,353.84861934655555,0.00703262177283035
+primary_Batter,family_switch,team,30,29.075084888303593,0.04546562602855068
+primary_Defense,family_switch,game_pk,1339,1267.7903418563992,0.001448456082749351
+primary_Defense,family_switch,catcher,110,71.0258021382049,0.02663474932150655
+primary_Defense,family_switch,pitcher,783,398.51993243714185,0.00709887670344165
+primary_Defense,family_switch,batter,643,381.24803054410285,0.005458370384894029
+primary_Defense,family_switch,team,30,29.50714932311672,0.0459476275879728

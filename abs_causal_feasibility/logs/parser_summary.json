@@ -1,0 +1,11 @@
+{
+  "games": 173,
+  "regulation_pitches": 52824,
+  "requests": 820,
+  "corrections": 350,
+  "terminal_play_only": 163,
+  "duplicate_locations": 3,
+  "issues": 73,
+  "legal_denominator_verified": false,
+  "denominator_limit": "No historical outage or legal position-player-pitching exclusion flag; raw called-pitch availability is a proxy."
+}

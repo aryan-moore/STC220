@@ -1,0 +1,3 @@
+split,authorized_games,raw_pitch_events,valid_original_calls_and_geometry,early_called_pitches,later_called_pitches,games_with_early_and_later_calls,nonnull_umpire_pitches,games_with_umpire_id,historical_identity_control_games
+training,603,177218,91126,31613,59513,603,0,0,0
+exploration,1339,395843,202937,70204,132733,1339,0,0,0

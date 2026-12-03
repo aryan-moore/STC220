@@ -1,0 +1,8 @@
+{
+  "existing_extended_models_recovered": 2,
+  "baseline_refits": 0,
+  "retuned": false,
+  "uncertainty": "First-order joint training/target clustered sandwich,features fixed,ridge bias/model-selection uncertainty excluded",
+  "preserved_files": 3015,
+  "protected_outcomes_accessed": false
+}

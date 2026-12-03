@@ -1,0 +1,12 @@
+{
+  "gate": "GO",
+  "analysis_status": "PASS",
+  "paper_sha256": "ada4dcd2eb6f540a5261aeaff1eeee3b6910c626fe3e6146d43c814d365cc99e",
+  "draft_words": 3240,
+  "source_dates": [
+    "2026-03-26",
+    "2026-09-27"
+  ],
+  "paper_written_after_gate": true,
+  "prior_files_preserved": 3063
+}

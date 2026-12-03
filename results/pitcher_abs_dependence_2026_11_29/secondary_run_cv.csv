@@ -1,0 +1,9 @@
+model,penalty,training_cv_logloss
+Simple combined,0.1,0.03608370192969121
+Simple combined,1.0,0.03608332527491694
+Simple combined,10.0,0.03607980943712464
+Simple combined,100.0,0.036059398717776026
+Simple + adjusted,0.1,0.03611468462002092
+Simple + adjusted,1.0,0.036114225422539614
+Simple + adjusted,10.0,0.036109917394614006
+Simple + adjusted,100.0,0.03608361215959294

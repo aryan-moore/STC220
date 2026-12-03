@@ -1,0 +1,19 @@
+{
+  "database": "/Users/aryanmoore/Documents/Classes/STC220/Data/MLB.sqlite",
+  "size": 4124635136,
+  "mtime_ns": 1793888904332896548,
+  "split_sha256": "7f746f81b561b01f72cc0376e262485612f592390aa0ce7a7d72ef8d82d378a9",
+  "authorized_2026_games": 1942,
+  "training": 603,
+  "exploration": 1339,
+  "protected_games_excluded": 483,
+  "protected_records_accessed": false,
+  "raw_authorized_2026_rows": 573061,
+  "authorized_challenges": 8414,
+  "ordinary_tracked_calls": 293591,
+  "historical_years": [
+    2024,
+    2025
+  ],
+  "cache_sha256": "8530e56aa77bb99679d347bd73b977b367e7e5c03fc123d2f3591b300b04fb8b"
+}

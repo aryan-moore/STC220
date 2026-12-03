@@ -1,0 +1,3 @@
+role,known_hitter_fraction,known_pitcher_fraction,known_receiver_fraction,baseline_iterations,extended_iterations
+Batter,0.9387264992452312,0.8995471387402223,0.9293261973377247,802,837
+Defense,0.9478462166946575,0.9014343425173619,0.9284417411828787,1177,1069

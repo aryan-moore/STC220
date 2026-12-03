@@ -1,0 +1,22 @@
+{
+  "database_size": 4124635136,
+  "database_mtime_ns": 1793888904332896548,
+  "split_sha256": "7f746f81b561b01f72cc0376e262485612f592390aa0ce7a7d72ef8d82d378a9",
+  "historical_years": [
+    2024,
+    2025
+  ],
+  "cache_2026": "results/abs_swing_insurance_2026_11_28/analysis_pitches.pkl.gz",
+  "cache_2026_sha256": "bf22f173a6449af103557da86d510bd55bc21831b31e80166d4693669dfa66b6",
+  "authorized_games": 1942,
+  "training_games": 603,
+  "exploration_games": 1339,
+  "reserved_games_excluded": 483,
+  "protected_records_accessed": false,
+  "statcast_live_data_downloaded": false,
+  "run_ruler_source": "results/longitudinal_abs/run_value_table.csv",
+  "run_ruler_sha256": "0e4f8027c2baab62a8c48590485cc46ce3ef1b9afc6c663573e8cfa33252d7eb",
+  "run_ruler_provenance": "analysis/longitudinal/prepare.py: tables() on 603 whitelisted training games; RE288 with 100-pitch base/out shrinkage and nonnegative stakes",
+  "primary_2026_denominator": "Tracked regulation ordinary takes from validated eligible-pitch cache; includes zero batting inventory",
+  "schema": "One union pitches table, not distinct year-specific tables; actual historical nonmissing fields audited by year"
+}

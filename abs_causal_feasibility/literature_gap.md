@@ -1,0 +1,15 @@
+# Literature gap and originality
+
+| Source inspected | Existing contribution relevant here | Distinction and priority limit |
+|---|---|---|
+| [Lee et al., When the Strike Zone Becomes Algorithmic](https://arxiv.org/html/2609.25525v1), RQ1/RQ3 and §§5–6 | Examines umpire responses following overturns and associations in players’ review decisions, including inventory conservation | The proposed RD targets subsequent review behavior after a borderline first review. It overlaps conceptually with feedback research; a new causal design would need validated assignment measurement |
+| [Pipping-Gamón et al., Challenge or Pass?](https://arxiv.org/html/2610.39452), §§2–6 | Models imperfect location impressions, future bank value and dynamic allocation; evaluates correction/run-value tradeoffs along observed play | A historical initial-allowance policy ATT is a different empirical target from simulated policy value or endogenous remaining-bank associations. That difference is useful only if identified |
+| [Technology adoption and bias in officiating: ABS implementation in Korean Baseball](https://doi.org/10.1080/16184742.2026.2681111), abstract/method description | Uses a KBO adoption/status comparison with DiD | Establishes adjacent causal-design prior art. It concerns automation and player status, not Triple-A initial challenge allowances |
+
+The inspected Lee and policy papers do not report this June 25, 2024 IL-versus-PCL allowance DiD. Targeted searches for that exact policy comparison and ABS review-outcome RD did not identify a directly matching study. This is a bounded literature check, not proof that no paper, student project, club analysis or unpublished work exists. **Empirical priority remains unverified.** No claim of being the first causal ABS study is defensible.
+
+The most promising potential contribution is separating an initial resource-allocation rule from the endogenous number of challenges left later in a game. A valid policy effect on corrected calls per game would be baseball-useful and potentially more distinctive than another conservation association. Current results do not yet supply that causal effect. Review-win RD would identify a bundle of inventory, ruling and feedback, so its baseball interpretation is less directly aligned with the resource-allocation question.
+
+Methods are established. [Conley and Taber’s few-policy-change framework](https://www.nber.org/papers/t0312) emphasizes that a small number of policy changes needs special inference; its availability does not turn one control league into a large control pool. [Roth (2022)](https://www.aeaweb.org/articles?id=10.1257/aeri.20210236) explains why weak pre-trend tests and conditioning analysis on their results can mislead. [rdrobust](https://rdpackages.github.io/rdrobust/) supplies established local-polynomial/bias-corrected RD methods, but software cannot verify assignment-variable validity.
+
+No survival-model or MSM technique would itself be a new contribution. The scientific value must come from a defensible question and assumptions, not greater model complexity.

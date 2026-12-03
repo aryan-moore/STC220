@@ -1,0 +1,1 @@
+Superseded implementation outputs only. The past-call counter used a game-wide position-player proxy. Final outputs in the parent directory use strictly past observed calls. No specification or outcome search; both models rerun after correcting information timing.

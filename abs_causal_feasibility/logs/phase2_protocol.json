@@ -1,0 +1,9 @@
+{
+  "reason": "Initial 12-game pilot verified review/outcome fields but required pitch/play deduplication. User explicitly prioritizes actual pre-trend diagnostics.",
+  "sampling": "All completed ordinary nine-inning Friday games, May3-July19; no doubleheaders, resumed or rescheduled games. Fixed before examining expanded outcomes.",
+  "limit_games": 200,
+  "selected_games": 168,
+  "fields": "Pitch/call/review/count and PA metadata only; no trajectories or full-season pitch download",
+  "estimators": "Pretrend and measurement diagnostics; any before-after contrast descriptive until assignment-level inference and parallel-trend assumptions are justified",
+  "protected_outcomes_accessed": false
+}

@@ -1,0 +1,24 @@
+{
+  "python": "3.14.2 (v3.14.2:df793163d58, Dec  5 2025, 12:18:06) [Clang 16.0.0 (clang-1600.0.26.6)]",
+  "platform": "macOS-26.3-arm64-arm-64bit-Mach-O",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "reportlab": "5.1.0",
+    "pymupdf": "2.1"
+  },
+  "script_hashes": {
+    "finalize.py": "3561df430ed3a3513871780be9213b8e1892807d9c42814f1b7faabd343c8aac",
+    "mechanism.py": "c8725095030e559a86c51b25ea31c9f2353002f9be5260b84f47a81250abe417",
+    "common.py": "d0c74968ba8ba01ece6b2cafbe7ce6267c9b9a00952e634452840afa98dea43c",
+    "audit_support.py": "6db23f4ad73f6225102474e90fed468a22f1be56fdd808ce90a8a4eec1af75a6",
+    "protocol.json": "3c122347ab452d5164cbb6d6af6d77e1ee62051fbb40a3f09c0f9979e1a2746c",
+    "verify.py": "8ecadf75eb2e6373c87c225664c4a2505131568f12e66c1046156bb3efaf5f6c",
+    "report.py": "a0e4b7dfff439432a83f2969d9bf6f5f890e9576b4a6c44d21241a29d80904f7",
+    "prepare.py": "22d395bf5537668165061f993216e3fe620c9730812d2afe8b14c7e33ada7f25",
+    "analyze.py": "8e919a21cc55fd0c00443f59fa3feb476e2f710b7832e9b2a38453355a48e1cb"
+  },
+  "authorized_cache_sha256": "a0ff3e35bddbf55127e1afc99ae4f010bb63fbb461c58ba4d5ca028e4778b45d"
+}

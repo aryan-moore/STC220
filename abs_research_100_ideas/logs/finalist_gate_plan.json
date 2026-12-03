@@ -1,0 +1,4 @@
+{
+  "46_repair": "Original other_actor meant pitcher for batters and batter for catchers: it nested role and made role unidentified. Use pitcher identity in both roles, actual initiator FE, identical controls. Retain invalid original fits as diagnostics.",
+  "19_64": "One corner family: request by role and estimated initial error across calls, within 3 inches; cubic location and distance, remove sector dummy that defines corner. Sensitivity excludes <=0.5 inch. No causal or perceptual inference; no additional corner definitions."
+}

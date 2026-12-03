@@ -1,0 +1,17 @@
+{
+  "protocol_sha256": "f5cb98d0681b3e2b95eb3d5999abb8dbf19cb72488ae90566cd67700239af362",
+  "inputs": {
+    "idea29_final_validation/logs/analysis_rows.pkl.gz": "6f88bf3fe8d5c436bfa5f4d544ba289b8bd4339755eb5cd7f2abb432d86f1f83",
+    "idea29_final_validation/logs/evaluation_predictions.pkl.gz": "5273f59de283f37746c96603a4c614d8b31102adfb4dd5db0c348dc12e505380",
+    "idea29_final_validation/logs/prediction_models.json": "303fd620144fd35494090b7c0d380c8a39c9ac0921d821b498771b233a2fdd3c",
+    "idea29_final_validation/results/interaction_tests.csv": "c326d5999748254230f5129ae659c95ba5bc2e3fad0a37d5b864ba6bf27ebf02",
+    "idea29_final_validation/results/prediction_gains.csv": "4d460e8010346ac26b9b6a5f377774b9f5a890a5e45a785d5972d061206d860c",
+    "idea29_final_validation/results/equivalence.csv": "25176dea6998f49a54d71a4d21f7d5471cc75840a37b1e6b6c28b8db7171d3ed",
+    "idea29_final_validation/logs/final_verification.json": "6faf0bb37a724ecafa5e7825eac1615cfdb672cccecda89960ca27b453513ec3",
+    "finalist_validation/scripts/models.py": "69f03390cb28aa50969cbe2067843e2c2a14c30aacdaf4d97d1b7de1b22424c3",
+    "idea29_final_validation/scripts/forecast_methods.py": "b02ebf4c59364c895cddf07a870e67739d2006f14e5318d908396552ba59634d"
+  },
+  "prior_files": 3015,
+  "protected_games": 483,
+  "protected_outcomes_accessed": false
+}

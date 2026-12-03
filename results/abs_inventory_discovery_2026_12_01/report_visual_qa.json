@@ -1,0 +1,42 @@
+{
+  "pdf": "/Users/aryanmoore/Documents/Classes/STC220/reports/pdf/abs_inventory_discovery_2026_12_01.pdf",
+  "pdf_sha256": "d3e72e18b1f09651eeb7bc4d0d4df5d1aeab52a9f03c73c16ae5791a22c21f42",
+  "pages": [
+    {
+      "page": 1,
+      "text_characters": 2385,
+      "image": "results/abs_inventory_discovery_2026_12_01/qa/page_01.png"
+    },
+    {
+      "page": 2,
+      "text_characters": 1844,
+      "image": "results/abs_inventory_discovery_2026_12_01/qa/page_02.png"
+    },
+    {
+      "page": 3,
+      "text_characters": 1828,
+      "image": "results/abs_inventory_discovery_2026_12_01/qa/page_03.png"
+    },
+    {
+      "page": 4,
+      "text_characters": 2144,
+      "image": "results/abs_inventory_discovery_2026_12_01/qa/page_04.png"
+    },
+    {
+      "page": 5,
+      "text_characters": 2541,
+      "image": "results/abs_inventory_discovery_2026_12_01/qa/page_05.png"
+    },
+    {
+      "page": 6,
+      "text_characters": 3169,
+      "image": "results/abs_inventory_discovery_2026_12_01/qa/page_06.png"
+    }
+  ],
+  "page_count": 6,
+  "all_pages_rendered": true,
+  "text_bounds_checked": true,
+  "visual_inspection_required": false,
+  "visual_inspection_completed": true,
+  "visual_inspection_result": "All six pages inspected; opening and tradeoff pages also checked at full size; clear labels and no overlaps or orphan pages"
+}

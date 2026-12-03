@@ -1,0 +1,8 @@
+{
+  "formal_interaction_tests": 5,
+  "primary_holm_family": 5,
+  "leverage_proxy_only": true,
+  "reused_primary_coefficients": true,
+  "protected_outcomes_accessed": false,
+  "prior_files_preserved": 2952
+}

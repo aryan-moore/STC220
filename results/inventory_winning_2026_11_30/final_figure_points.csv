@@ -1,0 +1,22 @@
+landmark,home_inventory,away_inventory,home_margin,training_games,exploration_games,supported,pA,pB,pB_lo95,pB_hi95,reference_context,figure_supported
+7,0,2,-3,2,5,False,0.10196052418705792,0.08194287803063703,0.03756794262408799,0.14647144571279283,"Home, pre2026 strength difference0, prelandmark pitch/opportunity differences0",False
+7,0,2,-2,0,1,False,0.20840371580595646,0.17227802655224742,0.09597498761702992,0.27013395863355066,"Home, pre2026 strength difference0, prelandmark pitch/opportunity differences0",False
+7,0,2,-1,2,7,False,0.3790645902346401,0.3267550977848186,0.21056287496036086,0.4657963305027316,"Home, pre2026 strength difference0, prelandmark pitch/opportunity differences0",False
+7,0,2,0,5,12,True,0.5405594800377101,0.48297146126769697,0.35522333088885266,0.6199720130705196,"Home, pre2026 strength difference0, prelandmark pitch/opportunity differences0",True
+7,0,2,1,4,3,False,0.6939626168638464,0.6425885960500992,0.5011527372273626,0.770049440305179,"Home, pre2026 strength difference0, prelandmark pitch/opportunity differences0",False
+7,0,2,2,3,4,False,0.8402064220776966,0.8074129045223752,0.7071804737595982,0.8901870970454945,"Home, pre2026 strength difference0, prelandmark pitch/opportunity differences0",False
+7,0,2,3,3,2,False,0.9241991928840058,0.9072033597675697,0.8399446109507781,0.9554268016291793,"Home, pre2026 strength difference0, prelandmark pitch/opportunity differences0",False
+7,1,2,-3,6,21,True,0.10196052418705792,0.09795467190992967,0.047687968608496556,0.15851454336172108,"Home, pre2026 strength difference0, prelandmark pitch/opportunity differences0",False
+7,1,2,-2,8,28,True,0.20840371580595646,0.20205650099238207,0.12362054582104262,0.29025569017491265,"Home, pre2026 strength difference0, prelandmark pitch/opportunity differences0",False
+7,1,2,-1,15,25,True,0.3790645902346401,0.3712586628024102,0.26018265975781646,0.4817909127087001,"Home, pre2026 strength difference0, prelandmark pitch/opportunity differences0",True
+7,1,2,0,20,36,True,0.5405594800377101,0.5319406398933898,0.4257236767038218,0.6349155594791144,"Home, pre2026 strength difference0, prelandmark pitch/opportunity differences0",True
+7,1,2,1,14,22,True,0.6939626168638464,0.6862605444664397,0.5841733807475745,0.7799114854099185,"Home, pre2026 strength difference0, prelandmark pitch/opportunity differences0",True
+7,1,2,2,8,22,True,0.8402064220776966,0.8360824920629717,0.7674256600678867,0.8978482891005057,"Home, pre2026 strength difference0, prelandmark pitch/opportunity differences0",False
+7,1,2,3,10,13,True,0.9241991928840058,0.9224445061268886,0.8782455698573662,0.9582538315774507,"Home, pre2026 strength difference0, prelandmark pitch/opportunity differences0",False
+7,2,2,-3,10,32,True,0.10196052418705792,0.10171315112869322,0.05878049673954683,0.15770689201106847,"Home, pre2026 strength difference0, prelandmark pitch/opportunity differences0",False
+7,2,2,-2,18,38,True,0.20840371580595646,0.20888436329411972,0.15019167081428988,0.27364155913886007,"Home, pre2026 strength difference0, prelandmark pitch/opportunity differences0",True
+7,2,2,-1,18,38,True,0.3790645902346401,0.3810736008048517,0.30900423882446915,0.45250176117298285,"Home, pre2026 strength difference0, prelandmark pitch/opportunity differences0",True
+7,2,2,0,22,55,True,0.5405594800377101,0.5423393319888175,0.48893837895635556,0.5994918752363023,"Home, pre2026 strength difference0, prelandmark pitch/opportunity differences0",True
+7,2,2,1,23,56,True,0.6939626168638464,0.6951952994638686,0.6350202201655566,0.7572378672077859,"Home, pre2026 strength difference0, prelandmark pitch/opportunity differences0",True
+7,2,2,2,24,30,True,0.8402064220776966,0.8417345575215276,0.7944898611304272,0.8901917136305262,"Home, pre2026 strength difference0, prelandmark pitch/opportunity differences0",True
+7,2,2,3,11,27,True,0.9241991928840058,0.9253844663559029,0.8908472896771499,0.9576181210090724,"Home, pre2026 strength difference0, prelandmark pitch/opportunity differences0",False

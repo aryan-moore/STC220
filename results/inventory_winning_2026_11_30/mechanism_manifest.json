@@ -1,0 +1,19 @@
+{
+  "landmark": 7,
+  "exploration_games": 1337,
+  "team_games": 2674,
+  "future_regulation_calls": 63968,
+  "estimated_errors": 2711,
+  "official_confirmations_among_estimated_error_reviews": 0,
+  "ruler_source": "/Users/aryanmoore/Documents/Classes/STC220/Research/abs/score_role_phase2/tables/historical_run_values.csv",
+  "ruler_sha256": "c29bc97a4e0259f9365a43cd4cc8e5c206121e0cd262547870bc034c691b3673",
+  "ruler_training_years": [
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "run_units_are_potential_not_realized": true,
+  "protected_outcomes_accessed": false,
+  "earlier_artifacts_preserved": 2508
+}

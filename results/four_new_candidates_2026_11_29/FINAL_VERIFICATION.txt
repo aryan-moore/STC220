@@ -1,0 +1,32 @@
+FINAL FOUR-CANDIDATE FEASIBILITY VERIFICATION
+
+Scientific/source checks: 77/77 passed.
+Package/interval checks: 25/25 passed.
+Visual review: all six final memo pages and the figure inspected; no clipping,
+overlap, missing glyphs or unreadable labels observed. Different figure-panel
+scales are explicit. Memo table and figure agree with the saved numeric results.
+
+Preservation: 2448 pre-existing files unchanged by the preservation snapshot.
+SQLite database size and modification time unchanged. All 2026 SQL queries use
+the explicit 603+1,339 whitelist. Protected 483 outcomes never accessed.
+
+Methodological disposition:
+- One fixed substantive outcome/model per candidate; C4 also fit in 2024.
+- C1 coding correction to exact inning follows the frozen protocol and is logged.
+- Independent full-design coefficients and clustered SE agree within 0.00001 pp.
+- All pointwise and four-headline interval calculations independently checked.
+- C2 poor overlap and near-absorbed exposure are disclosed; no rescue models.
+- C3 is inconclusive; no crowd or causal venue effect claimed.
+- C4 home-run and sacrifice-bunt exclusion is explicit. Recommendation concerns
+  supported non-home-run contact and same-pitcher continuations only.
+- 2025 is a chronological association comparison, not an external confirmation
+  or out-of-sample forecast. All findings remain exploratory.
+- Source geometry changes are respected; no historical common-zone assumption.
+- Recorded exit velocity can contain estimates; no direct-tracking claim made.
+- Literature novelty is bounded and all source access limitations are disclosed.
+
+Decision: proceed with C4 as a concise descriptive null-result paper; C1 is a
+backup; reject C3 and C2 as one-week final-paper choices. No four papers built.
+
+Memo SHA-256: 71ee1773b9d9125f37eaf8070dac295402aefa3e5773fb87dee7f97d39c25253
+Figure SHA-256: 5da974ab9e75321cfbf0de2d738058ea2a64e31af93cba5e1ac9f39ad669aa4e

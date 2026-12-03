@@ -1,0 +1,16 @@
+{
+  "pages": 7,
+  "expected_pages": 7,
+  "page_characters": [
+    1992,
+    2940,
+    3255,
+    3447,
+    3298,
+    2828,
+    3359
+  ],
+  "prior_artifacts_preserved": 2508,
+  "pdf_sha256": "5ad82a17be422bffb53ccb4c6ab79c5dfaf9f07f2c6f72892a1a87f85451d43d",
+  "figure_sha256": "4f457ec2c60a1e5899d3c24785fea6f136a15a079872677a58de9b601ce79ddc"
+}

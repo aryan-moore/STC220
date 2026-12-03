@@ -1,0 +1,35 @@
+[Yi2025] Brandon Yi, Jai Shah, and Greg Morris (2025). The Effect of Missed Calls on Pitching Strategies. Carnegie Mellon 36-460/660 course report, Spring 2025.
+https://www.stat.cmu.edu/capstoneresearch/460files_s25/team10.pdf
+Verification: CMU showcase verifies authors/title; publisher search-index excerpts verify initial call and subsequent five-pitch location analysis. Direct PDF retrieval returned 404. Course report, not peer-reviewed journal evidence.
+
+[Lee2026] Kichang Lee, Gyeongmin Han, Sungmin Lee, and JeongGil Ko (2026). When the Strike Zone Becomes Algorithmic: Umpire Judgment and Player Challenge Decisions under AI Review. arXiv:2609.25525v1, September 22; preprint.
+https://arxiv.org/html/2609.25525v1
+Verification: Primary full HTML read; RQ1 concerns umpire response, RQ3 player challenge decisions. Does not establish our next-pitch fastball contrast.
+
+[Sullivan2014] Jeff Sullivan (2014). Familiarity and Framing, Investigated. FanGraphs, March 3; original public analysis.
+https://blogs.fangraphs.com/familiarity-and-framing-investigated/
+Verification: Primary article read; team changes proxy for new catchers, framing outcomes, little aggregate support for framing loss. Does not study ABS challenges.
+
+[Merry2026] Christopher Merry (2026). The Challenge Threshold: What Makes a Hitter Ask ABS?; accompanying methodology. Pascal Institute, September; original public analysis.
+https://www.pascalinitiative.com/insights/the-challenge-threshold/methodology/
+Verification: Primary article and appendix read. Context block includes half-inning, so a home indicator is not a wholly new predictor. No separate adjusted within-hitter home coefficient located in these sources.
+
+[Hsu2024] Mike Hsu (2024). Umpire Home Bias in Major League Baseball. Journal of Sports Economics 25(4), 423-442; DOI 10.1177/15270025231222631.
+https://journals.sagepub.com/doi/10.1177/15270025231222631
+Verification: Publisher abstract and bibliographic metadata verified; full text restricted. Studies umpire calls in 2010-2019, not ABS challenge choices.
+
+[Steinhardt2025] Charles Steinhardt and Zach Borowiak (2025). Hitter and Catcher Adaptation in Major League Baseball. Baseball Research Journal, Fall 2025; SABR web edition.
+https://sabr.org/journal/article/hitter-and-catcher-adaptation-in-major-league-baseball/
+Verification: Primary text read, particularly sequencing and pitcher learning. Studies within-PA pitch repetition and pitch scores, not the specified next-batter hard-contact contrast.
+
+[JLee2022] Jae Sik Lee (2022). Prediction of pitch type and location in baseball using ensemble model of deep neural networks. Journal of Sports Analytics; DOI 10.3233/JSA-200559.
+https://journals.sagepub.com/doi/10.3233/JSA-200559
+Verification: Primary text read; pitch prediction in one KBO pitcher. Discusses adding previous play outcomes as future input; not evidence of a hard-contact reset effect.
+
+[MLBhard] Major League Baseball (n.d.). Hard-hit Rate. Statcast glossary.
+https://www.mlb.com/glossary/statcast/hard-hit-rate
+Verification: Official threshold is exit velocity at least 95 mph.
+
+[MLBschema] Major League Baseball (n.d.). Statcast Search CSV Documentation. Baseball Savant.
+https://baseballsavant.mlb.com/csv-docs
+Verification: Official coordinate-plane and zone-definition changes, pre-pitch context and catcher ID definitions verified. launch_speed can include estimates for some untracked balls.

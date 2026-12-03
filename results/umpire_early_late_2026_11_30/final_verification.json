@@ -1,0 +1,12 @@
+{
+  "source_checks": 11,
+  "forecast_checks": 29,
+  "package_checks": 23,
+  "all_passed": true,
+  "forecast_model_fits": 6,
+  "model_specifications": 1,
+  "go": false,
+  "earlier_artifacts_preserved": 2621,
+  "protected_games_accessed": false,
+  "visual_review": "All four final report pages and the two-panel performance figure inspected; no clipping, overlap or missing glyphs observed."
+}

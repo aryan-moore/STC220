@@ -1,0 +1,5 @@
+outcome,source,nonextra_team_games,descriptive_did,causal_estimate
+requests,counter,322,-0.9644096086667924,False
+requests,parsed,322,-0.9123473209397424,False
+corrections,counter,322,-0.5965626922871943,False
+corrections,parsed,322,-0.5288461072593109,False

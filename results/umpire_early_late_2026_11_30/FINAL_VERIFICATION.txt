@@ -1,0 +1,39 @@
+FINAL VERIFICATION - EARLY-TO-LATE CALLED-STRIKE FORECAST
+
+Source checks:11/11 passed.
+Forecast checks:29/29 passed.
+Package checks:23/23 passed.
+All four final report pages and the two-panel figure visually inspected.
+
+603 training +1,339 exploration games;573,061 raw pitch events.
+Umpire values:0; games linked to historical identity:0.
+Valid original calls:91,126 training,202,937 exploration.
+Exploration early1-3:70,204; evaluation4-9:132,733.
+Original-call reconstruction matches the cache and8,414 authorized reviews.
+All raw SQL queries explicitly whitelist permitted IDs.
+
+One fixed specification, five out-of-game crossfits +one final baseline fit.
+Shrinkage estimated using training early out-of-game residual summaries only.
+Exploration offsets fixed through3; no later call updates its own offset.
+No whole-game position-player filter, final ruling or game ID is a feature.
+Baseline saved predictions independently reproduced from the fitted model.
+Loss arithmetic, frozen offsets, gains and paired game intervals reproduced.
+
+Log-loss gain0.0002824087, conditional95% CI[0.0001118758,0.0004507661].
+Brier gain0.0000676056; mean absolute prediction change0.3904pp overall,
+1.6844pp on baseline0.1-0.9. Spatial common-support retains11.1% of later calls.
+Game-level positive association, NOT an identity-adjusted umpire-learning result.
+Intervals omit training refits, unknown repeated-umpire clustering and topic
+selection uncertainty. No causal effect or baseball action utility validated.
+
+NO-GO: small full-sample gain, historical identity independence untestable,
+and narrow originality not firmly established beyond close prior work.
+Recommendation: finalize the existing exploratory boundary-composition paper;
+coarse/finer components both reported, finer interval crosses zero.
+
+Preserved:2621 earlier artifacts; source database and cache unchanged.
+Protected483 games not queried. No external umpire-assignment data acquired.
+Initial no-fit audit archived; final report supersedes that phase.
+
+Final report SHA-256:5d2a2330a493085ec4b07d59fda907b34a7e8882a39ded1c26b059507135b270
+Final figure SHA-256:08a47dd79638873baca9d06dce3e461a16c3722d3740669596d81721b1877858
