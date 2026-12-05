@@ -1,0 +1,11 @@
+{
+  "history_rows": 710084,
+  "eligible_before_complete_case": 76380,
+  "eligible_after": 76380,
+  "protected_outcomes_read": false,
+  "forecast": "Daily past-only hierarchical counts, fixed shrinkage30/50, four predeclared families; no current-pitch physical information",
+  "target_days": [
+    "2025-09-06",
+    "2025-09-28"
+  ]
+}

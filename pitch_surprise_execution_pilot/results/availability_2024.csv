@@ -1,0 +1,7 @@
+path,bytes,type
+2024/glove_locations,0,directory
+2024/raw,0,directory
+2024/camera_poses.csv.gz,74284261,file
+2024/command_scores.csv,266171,file
+2024/pbp_info.csv.gz,106232060,file
+2024/targets.csv.gz,63449659,file

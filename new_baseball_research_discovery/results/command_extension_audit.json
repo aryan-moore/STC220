@@ -1,0 +1,24 @@
+{
+  "prefix_target_rows": 89049,
+  "prefix_pbp_rows": 85007,
+  "shared_rows": 78371,
+  "unique_matches": 76524,
+  "join_fraction": 0.9764326090007783,
+  "duplicate_rows": [
+    2,
+    256
+  ],
+  "matched_games": 285,
+  "dates": [
+    "2025-09-06",
+    "2025-09-28"
+  ],
+  "matched_pitchers": 515,
+  "complete_ff_blocks": 1345,
+  "blocks_all10_targets": 812,
+  "eligible_consecutive_block_pairs": 361,
+  "all_exploratory": true,
+  "source": "Public OpenCommand2025 raw glove targets; coordinate-rounded unique match. Inferred targets not used.",
+  "protected_accessed": false,
+  "scope": "Conditional on observed next10 fastballs and all10 targets in both blocks. Coverage-selection diagnostic, not population fatigue effect."
+}

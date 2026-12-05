@@ -1,0 +1,3 @@
+n,games,pitchers,batters,exposure,outcome,estimate,raw_estimate,se,ci_low,ci_high,p_value,nominal_mde80,lsqr_y,lsqr_x,residual_exposure_sd,id,unit
+55927,1590,737,549,prior_length_sd,contact,0.005263528288753038,-0.002828668976311389,0.01152296934746852,-0.01737106760611978,0.027898124183625857,0.6480060469319104,0.032264314172911854,2,2,0.17611995920129175,16,Contact probability on breaking swings /foot prior swing-length residual SD
+35314,1648,747,610,prior_runners,swing_length,-0.0012249498151233897,0.008875033571993209,0.010092508950676189,-0.0210452946987631,0.018595395068516322,0.9034362863038518,0.028259025061893327,2,2,0.4608711652266316,73,Next tracked swing length feet: preceding strikeout with runners minus bases empty

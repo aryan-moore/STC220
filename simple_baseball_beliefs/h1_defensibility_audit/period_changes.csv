@@ -1,0 +1,7 @@
+before,after,model,change,se,ci_low,ci_high,df,note
+development_2021_2024,2025,main,0.016913454514474173,0.007975561346336715,0.001258785814910176,0.03256812321403817,829,"Shared-pitcher covariance retained; exploratory diagnostic, not new independent confirmation"
+development_2021_2024,2025,pitcher_game_FE,0.016495166584974404,0.0219744281814238,-0.02663689373082483,0.05962722690077364,829,"Shared-pitcher covariance retained; exploratory diagnostic, not new independent confirmation"
+development_2021_2024,2026,main,0.022704843384150627,0.009042389056780585,0.004955532008546985,0.040454154759754266,809,"Shared-pitcher covariance retained; exploratory diagnostic, not new independent confirmation"
+development_2021_2024,2026,pitcher_game_FE,0.03549868404577165,0.02598111435262046,-0.015499662257855568,0.08649703034939887,809,"Shared-pitcher covariance retained; exploratory diagnostic, not new independent confirmation"
+2025,2026,main,0.005791388869676455,0.011033068342270727,-0.015865428173429244,0.027448205912782152,809,"Shared-pitcher covariance retained; exploratory diagnostic, not new independent confirmation"
+2025,2026,pitcher_game_FE,0.019003517460797245,0.031070359368200576,-0.04198451120233146,0.07999154612392595,809,"Shared-pitcher covariance retained; exploratory diagnostic, not new independent confirmation"

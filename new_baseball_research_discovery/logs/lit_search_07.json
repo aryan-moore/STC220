@@ -1,0 +1,82 @@
+{
+  "raw_response_sha256": "6ccbe15659472bfd8626aa0c7d0856a1c14f72adac2058986f508b6446472bff",
+  "entries": [
+    {
+      "title": "Statcast Catcher Blocking Leaderboard | baseballsavant.com",
+      "url": "https://baseballsavant.mlb.com/leaderboard/catcher-blocking?year=2026"
+    },
+    {
+      "title": "Fielding Run Value Leaderboard | baseballsavant.com",
+      "url": "https://baseballsavant.mlb.com/leaderboard/fielding-run-value?gameType=Regular&minInnings=q&minResults=1&position=4&seasonEnd=2025&seasonStart=2025&type=fielder"
+    },
+    {
+      "title": "Best of BP 2025: Understanding Swing Processes Through Bat and Pitch Tracking | Baseball Prospectus",
+      "url": "https://www.baseballprospectus.com/news/article/103703/best-of-bp-2025-understanding-swing-processes-through-bat-and-pitch-tracking/"
+    },
+    {
+      "title": "Player Comparison Tool | baseballsavant.com",
+      "url": "https://baseballsavant.mlb.com/comparison-tool?stat=ch_percent_rank_pitch_run_value&stat=cu_percent_rank_pitch_run_value&stat=fc_percent_rank_pitch_run_value&stat=ff_percent_rank_pitch_run_value&stat=ff_percent_rank_pitch_velo&stat=fs_percent_rank_pitch_run_value&stat=percent_rank_barrel_batted_rate&stat=percent_rank_bb_percent&stat=percent_rank_chase_percent&stat=percent_rank_exit_velocity_avg&stat=percent_rank_groundballs_percent&stat=percent_rank_hard_hit_percent&stat=percent_rank_k_percent&stat=percent_rank_pitch_run_value_breaking&stat=percent_rank_pitch_run_value_fastball&stat=percent_rank_pitch_run_value_offspeed&stat=percent_rank_sweet_spot_percent&stat=percent_rank_swing_take_run_value&stat=percent_rank_whiff_percent&stat=percent_rank_xba&stat=percent_rank_xera&stat=percent_rank_xslg&stat=si_percent_rank_pitch_run_value&stat=sl_percent_rank_pitch_run_value&stat=st_percent_rank_pitch_run_value"
+    },
+    {
+      "title": "ABS Metrics Documentation | baseballsavant.com",
+      "url": "https://baseballsavant.mlb.com/abs-metrics-documentation"
+    },
+    {
+      "title": "Bat Tracking Shows That Hitting Is Reacting | FanGraphs Baseball",
+      "url": "https://blogs.fangraphs.com/bat-tracking-shows-that-hitting-is-reacting/"
+    },
+    {
+      "title": "Hitter and Catcher Adaptation in Major League Baseball \u2013 Society for American Baseball Research",
+      "url": "https://sabr.org/journal/article/hitter-and-catcher-adaptation-in-major-league-baseball/"
+    },
+    {
+      "title": "A Way-Too-Early Look at the Importance of Bat Speed",
+      "url": "https://fantasy.fangraphs.com/a-way-too-early-look-at-the-importance-of-bat-speed/"
+    },
+    {
+      "title": "What Statcast\u2019s New Bat Tracking Data Does and Doesn\u2019t Tell Us | FanGraphs Baseball",
+      "url": "https://blogs.fangraphs.com/what-statcasts-new-bat-tracking-data-does-and-doesnt-tell-us/"
+    },
+    {
+      "title": "Getting in the Weeds With Bat Tracking | FanGraphs Baseball",
+      "url": "https://blogs.fangraphs.com/getting-in-the-weeds-with-bat-tracking/"
+    },
+    {
+      "title": "Pitching Around Batters",
+      "url": "https://tht.fangraphs.com/pitching-around-batters/"
+    },
+    {
+      "title": "Should Players Try to Bunt for a Hit More? | Community Blog",
+      "url": "https://community.fangraphs.com/should-players-try-to-bunt-for-a-hit-more/"
+    },
+    {
+      "title": "P",
+      "url": "https://research.sabr.org/journals/files/SABR-Baseball_Research_Journal-27.pdf#page=106"
+    },
+    {
+      "title": "Layout 1",
+      "url": "https://sabr.org/sites/default/files/McCotterBRJ2008.pdf#page=6"
+    },
+    {
+      "title": "The Thing I'm Turning In",
+      "url": "https://sabr.org/sites/default/files/Pollis-Lewis-If_You_Build_It-2014-04.pdf#page=66"
+    },
+    {
+      "title": "Swinging, Fast and Slow: Interpreting variation in baseball swing tracking metrics",
+      "url": "https://arxiv.org/abs/2507.01238"
+    },
+    {
+      "title": "P",
+      "url": "https://research.sabr.org/journals/files/SABR-Baseball_Research_Journal-27.pdf#page=108"
+    },
+    {
+      "title": "Baseball Prospectus",
+      "url": "https://legacy.baseballprospectus.com/bp2012_clutchperformer_v1_0.pdf#page=11"
+    },
+    {
+      "title": "Herm Kr",
+      "url": "https://research.sabr.org/journals/files/SABR-Baseball_Research_Journal-33.pdf#page=94"
+    }
+  ],
+  "scope": "Search/open provenance only. Article text and unrelated search hits are not evidence unless included in the canonical source catalog. Full source prose not redistributed."
+}

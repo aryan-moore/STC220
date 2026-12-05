@@ -1,0 +1,4 @@
+{'n': 76380, 'train_n': 27983, 'evaluation_n': 48397, 'games': 285, 'pitchers': 515, 'residual_interaction_information': 8073.0775090802, 'reference_iid_se': 0.003338886788140487, 'reference_mde80_pp': 0.9348883006793364, 'reference_mde80_deff2_pp': np.float64(1.3221317141246536), 'gate': 'Proceed within existing bounded sample', 'note': 'Design calculation uses no whiff outcomes; .1 Bernoulli risk and design effect2 are reference assumptions, not measured power. No equivalence claim follows.'}
+Primary and secondary associations complete
+{'prior_files_preserved': 4012, 'poster_hashes_verified': 81, 'protected_games': 483, 'protected_outcomes_read': False}
+Models complete

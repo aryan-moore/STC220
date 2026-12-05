@@ -1,0 +1,49 @@
+{
+  "winner": 29,
+  "alternatives": [
+    73,
+    3
+  ],
+  "top5": [
+    29,
+    73,
+    3,
+    17,
+    32
+  ],
+  "top15": [
+    29,
+    73,
+    3,
+    17,
+    32,
+    16,
+    19,
+    79,
+    1,
+    4,
+    6,
+    8,
+    9,
+    18,
+    31
+  ],
+  "unconditional_go": false,
+  "poster_switch": false,
+  "novelty_priority_verified": false,
+  "deadline": "2026-12-06",
+  "all_scalar_coefficients": 48,
+  "ideas_with_empirical_fit": 41,
+  "feasibility_counts": {
+    "GREEN": 49,
+    "YELLOW": 46,
+    "RED": 5
+  },
+  "weights": {
+    "originality": 0.25,
+    "contribution": 0.25,
+    "data": 0.2,
+    "credibility": 0.15,
+    "scope": 0.15
+  }
+}

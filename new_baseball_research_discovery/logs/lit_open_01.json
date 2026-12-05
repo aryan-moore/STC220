@@ -1,0 +1,30 @@
+{
+  "raw_response_sha256": "6ed558a61914f470fe39ddb1494d2ab2cf94bb02b6b92581ff1f8e6d3305695f",
+  "entries": [
+    {
+      "title": "Swinging, Fast and Slow:Interpreting variation in baseball swing tracking metrics",
+      "url": "https://arxiv.org/html/2507.01238v1"
+    },
+    {
+      "title": "Strategic Pitch Location: The Role of Two-Pitch Sequences in Pitching Success \u2013 Society for American Baseball Research",
+      "url": "https://sabr.org/journal/article/strategic-pitch-location-the-role-of-two-pitch-sequences-in-pitching-success/"
+    },
+    {
+      "title": "Studying Release Point Standard Deviation From Center | Community Blog",
+      "url": "https://community.fangraphs.com/studying-release-point-standard-deviation-from-center/"
+    },
+    {
+      "title": "Behavioral Baseball: Identifying Cognitive Biases in Player Swing Decisions",
+      "url": "https://ecommons.cornell.edu/entities/publication/6c575940-d78e-4b57-9c82-4c823982f814"
+    },
+    {
+      "title": "[2601.15608] Strategies under a pickoff limit in baseball: A zero-sum sequential game with multilevel models",
+      "url": "https://arxiv.org/abs/2601.15608"
+    },
+    {
+      "title": "Statcast Search CSV Documentation | baseballsavant.com",
+      "url": "https://baseballsavant.mlb.com/csv-docs"
+    }
+  ],
+  "scope": "Search/open provenance only. Article text and unrelated search hits are not evidence unless included in the canonical source catalog. Full source prose not redistributed."
+}

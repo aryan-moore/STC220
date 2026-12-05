@@ -1,0 +1,6 @@
+{
+  "join_audit": "Initial strict pitch-number agreement check stopped; seven differences were independently traced to automatic timer awards. UUID, plate appearance and tracked locations agreed. No pitches were reassigned to force numbering agreement.",
+  "numerical_correction": "Corrected a pandas groupby column-access collision in paired-loss bootstrap code. Fixed statistical specifications and all results were retained; no threshold or predictor was tuned.",
+  "calibration_comparison": "Added a raw-target fit on the calibrated sensitivity sample to separate target-definition changes from unsupported-cell selection. This is an aligned-sample diagnostic, not another promoted hypothesis.",
+  "stopping": "No further data expansion or model search after negligible interaction-only predictive value."
+}

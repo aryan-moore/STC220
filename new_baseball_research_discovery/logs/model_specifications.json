@@ -1,0 +1,1067 @@
+[
+  {
+    "id": 1,
+    "outcome": "swing",
+    "exposure": "previous_high",
+    "n": 224081,
+    "numeric": [
+      "x",
+      "z",
+      "release_speed",
+      "pfx_x",
+      "pfx_z",
+      "inning",
+      "outs_when_up",
+      "score",
+      "prev_x",
+      "prev_release_speed"
+    ],
+    "categorical": [
+      "pitch_type",
+      "stand",
+      "p_throws",
+      "month",
+      "batter",
+      "pitcher",
+      "venue_id",
+      "count_cat"
+    ],
+    "extra_basis": [
+      "x^2",
+      "z^2",
+      "x*z"
+    ],
+    "method": "Unpenalized sparse FWL linear conditional association; game/batter/pitcher multiway CR1 working sandwich, scalar floor at each one-way variance",
+    "note": ""
+  },
+  {
+    "id": 2,
+    "outcome": "swing",
+    "exposure": "prev_called_strike",
+    "n": 355740,
+    "numeric": [
+      "x",
+      "z",
+      "release_speed",
+      "pfx_x",
+      "pfx_z",
+      "inning",
+      "outs_when_up",
+      "score",
+      "prev_x",
+      "prev_z",
+      "prev_release_speed"
+    ],
+    "categorical": [
+      "pitch_type",
+      "stand",
+      "p_throws",
+      "month",
+      "batter",
+      "pitcher",
+      "venue_id",
+      "count_cat"
+    ],
+    "extra_basis": [
+      "x^2",
+      "z^2",
+      "x*z"
+    ],
+    "method": "Unpenalized sparse FWL linear conditional association; game/batter/pitcher multiway CR1 working sandwich, scalar floor at each one-way variance",
+    "note": ""
+  },
+  {
+    "id": 3,
+    "outcome": "swing",
+    "exposure": "prev_z3",
+    "n": 98446,
+    "numeric": [
+      "x",
+      "z",
+      "release_speed",
+      "pfx_x",
+      "pfx_z",
+      "inning",
+      "outs_when_up",
+      "score",
+      "prev_x",
+      "prev_z",
+      "prev_release_speed"
+    ],
+    "categorical": [
+      "pitch_type",
+      "stand",
+      "p_throws",
+      "month",
+      "batter",
+      "pitcher",
+      "venue_id",
+      "count_cat"
+    ],
+    "extra_basis": [
+      "x^2",
+      "z^2",
+      "x*z"
+    ],
+    "method": "Unpenalized sparse FWL linear conditional association; game/batter/pitcher multiway CR1 working sandwich, scalar floor at each one-way variance",
+    "note": ""
+  },
+  {
+    "id": 5,
+    "outcome": "swing",
+    "exposure": "velocity_contrast5",
+    "n": 224081,
+    "numeric": [
+      "x",
+      "z",
+      "release_speed",
+      "pfx_x",
+      "pfx_z",
+      "inning",
+      "outs_when_up",
+      "score"
+    ],
+    "categorical": [
+      "pitch_type",
+      "stand",
+      "p_throws",
+      "month",
+      "batter",
+      "pitcher",
+      "venue_id",
+      "count_cat"
+    ],
+    "extra_basis": [
+      "x^2",
+      "z^2",
+      "x*z"
+    ],
+    "method": "Unpenalized sparse FWL linear conditional association; game/batter/pitcher multiway CR1 working sandwich, scalar floor at each one-way variance",
+    "note": ""
+  },
+  {
+    "id": 6,
+    "outcome": "swing",
+    "exposure": "prev_whiff",
+    "n": 119277,
+    "numeric": [
+      "x",
+      "z",
+      "release_speed",
+      "pfx_x",
+      "pfx_z",
+      "inning",
+      "outs_when_up",
+      "score",
+      "prev_x",
+      "prev_z",
+      "prev_release_speed"
+    ],
+    "categorical": [
+      "pitch_type",
+      "stand",
+      "p_throws",
+      "month",
+      "batter",
+      "pitcher",
+      "venue_id",
+      "count_cat"
+    ],
+    "extra_basis": [
+      "x^2",
+      "z^2",
+      "x*z"
+    ],
+    "method": "Unpenalized sparse FWL linear conditional association; game/batter/pitcher multiway CR1 working sandwich, scalar floor at each one-way variance",
+    "note": ""
+  },
+  {
+    "id": 9,
+    "outcome": "swing",
+    "exposure": "pa_pitch5",
+    "n": 224081,
+    "numeric": [
+      "x",
+      "z",
+      "release_speed",
+      "pfx_x",
+      "pfx_z",
+      "inning",
+      "outs_when_up",
+      "score",
+      "prev_x",
+      "prev_z",
+      "prev_release_speed"
+    ],
+    "categorical": [
+      "pitch_type",
+      "stand",
+      "p_throws",
+      "month",
+      "batter",
+      "pitcher",
+      "venue_id",
+      "count_cat"
+    ],
+    "extra_basis": [
+      "x^2",
+      "z^2",
+      "x*z"
+    ],
+    "method": "Unpenalized sparse FWL linear conditional association; game/batter/pitcher multiway CR1 working sandwich, scalar floor at each one-way variance",
+    "note": ""
+  },
+  {
+    "id": 11,
+    "outcome": "swing_length",
+    "exposure": "two_strikes",
+    "n": 220246,
+    "numeric": [
+      "x",
+      "z",
+      "release_speed",
+      "pfx_x",
+      "pfx_z",
+      "inning",
+      "outs_when_up",
+      "score"
+    ],
+    "categorical": [
+      "pitch_type",
+      "stand",
+      "p_throws",
+      "month",
+      "batter",
+      "pitcher",
+      "venue_id",
+      "balls"
+    ],
+    "extra_basis": [
+      "x^2",
+      "z^2",
+      "x*z"
+    ],
+    "method": "Unpenalized sparse FWL linear conditional association; game/batter/pitcher multiway CR1 working sandwich, scalar floor at each one-way variance",
+    "note": ""
+  },
+  {
+    "id": 12,
+    "outcome": "contact",
+    "exposure": "bat_speed5",
+    "n": 220246,
+    "numeric": [
+      "x",
+      "z",
+      "release_speed",
+      "pfx_x",
+      "pfx_z",
+      "inning",
+      "outs_when_up",
+      "score"
+    ],
+    "categorical": [
+      "pitch_type",
+      "stand",
+      "p_throws",
+      "month",
+      "batter",
+      "pitcher",
+      "venue_id",
+      "count_cat"
+    ],
+    "extra_basis": [
+      "x^2",
+      "z^2",
+      "x*z"
+    ],
+    "method": "Unpenalized sparse FWL linear conditional association; game/batter/pitcher multiway CR1 working sandwich, scalar floor at each one-way variance",
+    "note": ""
+  },
+  {
+    "id": 12,
+    "outcome": "launch_speed",
+    "exposure": "bat_speed5",
+    "n": 79205,
+    "numeric": [
+      "x",
+      "z",
+      "release_speed",
+      "pfx_x",
+      "pfx_z",
+      "inning",
+      "outs_when_up",
+      "score"
+    ],
+    "categorical": [
+      "pitch_type",
+      "stand",
+      "p_throws",
+      "month",
+      "batter",
+      "pitcher",
+      "venue_id",
+      "count_cat"
+    ],
+    "extra_basis": [
+      "x^2",
+      "z^2",
+      "x*z"
+    ],
+    "method": "Unpenalized sparse FWL linear conditional association; game/batter/pitcher multiway CR1 working sandwich, scalar floor at each one-way variance",
+    "note": ""
+  },
+  {
+    "id": 13,
+    "outcome": "swing_length",
+    "exposure": "two_strikes",
+    "n": 48996,
+    "numeric": [
+      "x",
+      "z",
+      "release_speed",
+      "pfx_x",
+      "pfx_z",
+      "inning",
+      "outs_when_up",
+      "score"
+    ],
+    "categorical": [
+      "pitch_type",
+      "stand",
+      "p_throws",
+      "month",
+      "batter",
+      "pitcher",
+      "venue_id",
+      "balls"
+    ],
+    "extra_basis": [
+      "x^2",
+      "z^2",
+      "x*z"
+    ],
+    "method": "Unpenalized sparse FWL linear conditional association; game/batter/pitcher multiway CR1 working sandwich, scalar floor at each one-way variance",
+    "note": ""
+  },
+  {
+    "id": 14,
+    "outcome": "swing_length",
+    "exposure": "prev_whiff",
+    "n": 55583,
+    "numeric": [
+      "x",
+      "z",
+      "release_speed",
+      "pfx_x",
+      "pfx_z",
+      "inning",
+      "outs_when_up",
+      "score",
+      "prev_x",
+      "prev_z",
+      "prev_release_speed"
+    ],
+    "categorical": [
+      "pitch_type",
+      "stand",
+      "p_throws",
+      "month",
+      "batter",
+      "pitcher",
+      "venue_id",
+      "count_cat"
+    ],
+    "extra_basis": [
+      "x^2",
+      "z^2",
+      "x*z"
+    ],
+    "method": "Unpenalized sparse FWL linear conditional association; game/batter/pitcher multiway CR1 working sandwich, scalar floor at each one-way variance",
+    "note": ""
+  },
+  {
+    "id": 15,
+    "outcome": "launch_speed",
+    "exposure": "alignment10",
+    "n": 79205,
+    "numeric": [
+      "x",
+      "z",
+      "release_speed",
+      "pfx_x",
+      "pfx_z",
+      "inning",
+      "outs_when_up",
+      "score"
+    ],
+    "categorical": [
+      "pitch_type",
+      "stand",
+      "p_throws",
+      "month",
+      "batter",
+      "pitcher",
+      "venue_id",
+      "count_cat"
+    ],
+    "extra_basis": [
+      "x^2",
+      "z^2",
+      "x*z"
+    ],
+    "method": "Unpenalized sparse FWL linear conditional association; game/batter/pitcher multiway CR1 working sandwich, scalar floor at each one-way variance",
+    "note": ""
+  },
+  {
+    "id": 18,
+    "outcome": "swing_length",
+    "exposure": "prev_whiff",
+    "n": 64520,
+    "numeric": [
+      "x",
+      "z",
+      "release_speed",
+      "pfx_x",
+      "pfx_z",
+      "inning",
+      "outs_when_up",
+      "score",
+      "prev_x",
+      "prev_z",
+      "prev_release_speed"
+    ],
+    "categorical": [
+      "pitch_type",
+      "stand",
+      "p_throws",
+      "month",
+      "batter",
+      "pitcher",
+      "venue_id",
+      "count_cat"
+    ],
+    "extra_basis": [
+      "x^2",
+      "z^2",
+      "x*z"
+    ],
+    "method": "Unpenalized sparse FWL linear conditional association; game/batter/pitcher multiway CR1 working sandwich, scalar floor at each one-way variance",
+    "note": ""
+  },
+  {
+    "id": 19,
+    "outcome": "swing_length",
+    "exposure": "previous_high",
+    "n": 183018,
+    "numeric": [
+      "x",
+      "z",
+      "release_speed",
+      "pfx_x",
+      "pfx_z",
+      "inning",
+      "outs_when_up",
+      "score",
+      "prev_x",
+      "prev_release_speed"
+    ],
+    "categorical": [
+      "pitch_type",
+      "stand",
+      "p_throws",
+      "month",
+      "batter",
+      "pitcher",
+      "venue_id",
+      "count_cat"
+    ],
+    "extra_basis": [
+      "x^2",
+      "z^2",
+      "x*z"
+    ],
+    "method": "Unpenalized sparse FWL linear conditional association; game/batter/pitcher multiway CR1 working sandwich, scalar floor at each one-way variance",
+    "note": ""
+  },
+  {
+    "id": 24,
+    "outcome": "whiff",
+    "exposure": "location_change",
+    "n": 188006,
+    "numeric": [
+      "x",
+      "z",
+      "release_speed",
+      "pfx_x",
+      "pfx_z",
+      "inning",
+      "outs_when_up",
+      "score",
+      "prev_x",
+      "prev_z",
+      "prev_release_speed",
+      "type_change"
+    ],
+    "categorical": [
+      "pitch_type",
+      "stand",
+      "p_throws",
+      "month",
+      "batter",
+      "pitcher",
+      "venue_id",
+      "count_cat"
+    ],
+    "extra_basis": [
+      "x^2",
+      "z^2",
+      "x*z"
+    ],
+    "method": "Unpenalized sparse FWL linear conditional association; game/batter/pitcher multiway CR1 working sandwich, scalar floor at each one-way variance",
+    "note": ""
+  },
+  {
+    "id": 26,
+    "outcome": "launch_speed",
+    "exposure": "shape_change",
+    "n": 69105,
+    "numeric": [
+      "x",
+      "z",
+      "release_speed",
+      "pfx_x",
+      "pfx_z",
+      "inning",
+      "outs_when_up",
+      "score",
+      "prev_x",
+      "prev_z",
+      "prev_release_speed"
+    ],
+    "categorical": [
+      "pitch_type",
+      "stand",
+      "p_throws",
+      "month",
+      "batter",
+      "pitcher",
+      "venue_id",
+      "count_cat"
+    ],
+    "extra_basis": [
+      "x^2",
+      "z^2",
+      "x*z"
+    ],
+    "method": "Unpenalized sparse FWL linear conditional association; game/batter/pitcher multiway CR1 working sandwich, scalar floor at each one-way variance",
+    "note": ""
+  },
+  {
+    "id": 27,
+    "outcome": "whiff",
+    "exposure": "velocity_contrast5",
+    "n": 11599,
+    "numeric": [
+      "x",
+      "z",
+      "release_speed",
+      "pfx_x",
+      "pfx_z",
+      "inning",
+      "outs_when_up",
+      "score"
+    ],
+    "categorical": [
+      "pitch_type",
+      "stand",
+      "p_throws",
+      "month",
+      "batter",
+      "pitcher",
+      "venue_id",
+      "count_cat"
+    ],
+    "extra_basis": [
+      "x^2",
+      "z^2",
+      "x*z"
+    ],
+    "method": "Unpenalized sparse FWL linear conditional association; game/batter/pitcher multiway CR1 working sandwich, scalar floor at each one-way variance",
+    "note": ""
+  },
+  {
+    "id": 28,
+    "outcome": "whiff",
+    "exposure": "repeat",
+    "n": 188006,
+    "numeric": [
+      "x",
+      "z",
+      "release_speed",
+      "pfx_x",
+      "pfx_z",
+      "inning",
+      "outs_when_up",
+      "score",
+      "prev_x",
+      "prev_z",
+      "prev_release_speed"
+    ],
+    "categorical": [
+      "pitch_type",
+      "stand",
+      "p_throws",
+      "month",
+      "batter",
+      "pitcher",
+      "venue_id",
+      "count_cat"
+    ],
+    "extra_basis": [
+      "x^2",
+      "z^2",
+      "x*z"
+    ],
+    "method": "Unpenalized sparse FWL linear conditional association; game/batter/pitcher multiway CR1 working sandwich, scalar floor at each one-way variance",
+    "note": ""
+  },
+  {
+    "id": 37,
+    "outcome": "whiff",
+    "exposure": "prior_pa_length10",
+    "n": 201800,
+    "numeric": [
+      "x",
+      "z",
+      "release_speed",
+      "pfx_x",
+      "pfx_z",
+      "inning",
+      "outs_when_up",
+      "score"
+    ],
+    "categorical": [
+      "pitch_type",
+      "stand",
+      "p_throws",
+      "month",
+      "batter",
+      "pitcher",
+      "venue_id",
+      "count_cat"
+    ],
+    "extra_basis": [
+      "x^2",
+      "z^2",
+      "x*z"
+    ],
+    "method": "Unpenalized sparse FWL linear conditional association; game/batter/pitcher multiway CR1 working sandwich, scalar floor at each one-way variance",
+    "note": ""
+  },
+  {
+    "id": 38,
+    "outcome": "whiff",
+    "exposure": "previous_fast5",
+    "n": 188006,
+    "numeric": [
+      "x",
+      "z",
+      "release_speed",
+      "pfx_x",
+      "pfx_z",
+      "inning",
+      "outs_when_up",
+      "score"
+    ],
+    "categorical": [
+      "pitch_type",
+      "stand",
+      "p_throws",
+      "month",
+      "batter",
+      "pitcher",
+      "venue_id",
+      "count_cat"
+    ],
+    "extra_basis": [
+      "x^2",
+      "z^2",
+      "x*z"
+    ],
+    "method": "Unpenalized sparse FWL linear conditional association; game/batter/pitcher multiway CR1 working sandwich, scalar floor at each one-way variance",
+    "note": ""
+  },
+  {
+    "id": 42,
+    "outcome": "release_speed",
+    "exposure": "first_after_break",
+    "n": 478660,
+    "numeric": [
+      "x",
+      "z",
+      "pfx_x",
+      "pfx_z",
+      "inning",
+      "outs_when_up",
+      "score"
+    ],
+    "categorical": [
+      "pitch_type",
+      "stand",
+      "p_throws",
+      "month",
+      "batter",
+      "pitcher",
+      "venue_id",
+      "count_cat"
+    ],
+    "extra_basis": [
+      "x^2",
+      "z^2",
+      "x*z"
+    ],
+    "method": "Unpenalized sparse FWL linear conditional association; game/batter/pitcher multiway CR1 working sandwich, scalar floor at each one-way variance",
+    "note": ""
+  },
+  {
+    "id": 57,
+    "outcome": "original_strike",
+    "exposure": "shape_change",
+    "n": 166175,
+    "numeric": [
+      "x",
+      "z",
+      "release_speed",
+      "pfx_x",
+      "pfx_z",
+      "inning",
+      "outs_when_up",
+      "score",
+      "prev_x",
+      "prev_z",
+      "prev_release_speed"
+    ],
+    "categorical": [
+      "pitch_type",
+      "stand",
+      "p_throws",
+      "month",
+      "batter",
+      "pitcher",
+      "venue_id",
+      "count_cat"
+    ],
+    "extra_basis": [
+      "x^2",
+      "z^2",
+      "x*z"
+    ],
+    "method": "Unpenalized sparse FWL linear conditional association; game/batter/pitcher multiway CR1 working sandwich, scalar floor at each one-way variance",
+    "note": ""
+  },
+  {
+    "id": 61,
+    "outcome": "pfx_z",
+    "exposure": "roof_closed",
+    "n": 478660,
+    "numeric": [
+      "x",
+      "z",
+      "release_speed",
+      "pfx_x",
+      "inning",
+      "outs_when_up",
+      "score"
+    ],
+    "categorical": [
+      "pitch_type",
+      "stand",
+      "p_throws",
+      "month",
+      "batter",
+      "pitcher",
+      "venue_id",
+      "count_cat"
+    ],
+    "extra_basis": [
+      "x^2",
+      "z^2",
+      "x*z"
+    ],
+    "method": "Unpenalized sparse FWL linear conditional association; game/batter/pitcher multiway CR1 working sandwich, scalar floor at each one-way variance",
+    "note": ""
+  },
+  {
+    "id": 65,
+    "outcome": "swing",
+    "exposure": "night",
+    "n": 294841,
+    "numeric": [
+      "x",
+      "z",
+      "release_speed",
+      "pfx_x",
+      "pfx_z",
+      "inning",
+      "outs_when_up",
+      "score"
+    ],
+    "categorical": [
+      "pitch_type",
+      "stand",
+      "p_throws",
+      "month",
+      "batter",
+      "pitcher",
+      "venue_id",
+      "count_cat"
+    ],
+    "extra_basis": [
+      "x^2",
+      "z^2",
+      "x*z"
+    ],
+    "method": "Unpenalized sparse FWL linear conditional association; game/batter/pitcher multiway CR1 working sandwich, scalar floor at each one-way variance",
+    "note": ""
+  },
+  {
+    "id": 69,
+    "outcome": "launch_speed",
+    "exposure": "temperature10",
+    "n": 82784,
+    "numeric": [
+      "x",
+      "z",
+      "release_speed",
+      "pfx_x",
+      "pfx_z",
+      "inning",
+      "outs_when_up",
+      "score"
+    ],
+    "categorical": [
+      "pitch_type",
+      "stand",
+      "p_throws",
+      "month",
+      "batter",
+      "pitcher",
+      "venue_id",
+      "count_cat"
+    ],
+    "extra_basis": [
+      "x^2",
+      "z^2",
+      "x*z"
+    ],
+    "method": "Unpenalized sparse FWL linear conditional association; game/batter/pitcher multiway CR1 working sandwich, scalar floor at each one-way variance",
+    "note": ""
+  },
+  {
+    "id": 72,
+    "outcome": "swing",
+    "exposure": "prior_walk",
+    "n": 346416,
+    "numeric": [
+      "x",
+      "z",
+      "release_speed",
+      "pfx_x",
+      "pfx_z",
+      "inning",
+      "outs_when_up",
+      "score"
+    ],
+    "categorical": [
+      "pitch_type",
+      "stand",
+      "p_throws",
+      "month",
+      "batter",
+      "pitcher",
+      "venue_id",
+      "count_cat"
+    ],
+    "extra_basis": [
+      "x^2",
+      "z^2",
+      "x*z"
+    ],
+    "method": "Unpenalized sparse FWL linear conditional association; game/batter/pitcher multiway CR1 working sandwich, scalar floor at each one-way variance",
+    "note": ""
+  },
+  {
+    "id": 79,
+    "outcome": "swing",
+    "exposure": "prior_long_k",
+    "n": 346416,
+    "numeric": [
+      "x",
+      "z",
+      "release_speed",
+      "pfx_x",
+      "pfx_z",
+      "inning",
+      "outs_when_up",
+      "score"
+    ],
+    "categorical": [
+      "pitch_type",
+      "stand",
+      "p_throws",
+      "month",
+      "batter",
+      "pitcher",
+      "venue_id",
+      "count_cat"
+    ],
+    "extra_basis": [
+      "x^2",
+      "z^2",
+      "x*z"
+    ],
+    "method": "Unpenalized sparse FWL linear conditional association; game/batter/pitcher multiway CR1 working sandwich, scalar floor at each one-way variance",
+    "note": ""
+  },
+  {
+    "id": 4,
+    "outcome": "swing",
+    "exposure": "previous_inside",
+    "n": 106139,
+    "numeric": [
+      "x",
+      "z",
+      "release_speed",
+      "pfx_x",
+      "pfx_z",
+      "inning",
+      "outs_when_up",
+      "score",
+      "prev_x",
+      "prev_z",
+      "prev_release_speed"
+    ],
+    "categorical": [
+      "pitch_type",
+      "stand",
+      "p_throws",
+      "month",
+      "batter",
+      "pitcher",
+      "venue_id",
+      "count_cat"
+    ],
+    "extra_basis": [
+      "x^2",
+      "z^2",
+      "x*z"
+    ],
+    "method": "Unpenalized sparse FWL linear conditional association; game/batter/pitcher multiway CR1 working sandwich, scalar floor at each one-way variance",
+    "note": ""
+  },
+  {
+    "id": 8,
+    "outcome": "swing",
+    "exposure": "favorable_ball",
+    "n": 161045,
+    "numeric": [
+      "x",
+      "z",
+      "release_speed",
+      "pfx_x",
+      "pfx_z",
+      "inning",
+      "outs_when_up",
+      "score"
+    ],
+    "categorical": [
+      "pitch_type",
+      "stand",
+      "p_throws",
+      "month",
+      "batter",
+      "pitcher",
+      "venue_id",
+      "count_cat"
+    ],
+    "extra_basis": [
+      "x^2",
+      "z^2",
+      "x*z"
+    ],
+    "method": "Unpenalized sparse FWL linear conditional association; game/batter/pitcher multiway CR1 working sandwich, scalar floor at each one-way variance",
+    "note": ""
+  },
+  {
+    "id": 75,
+    "outcome": "swing",
+    "exposure": "repeat_fouls",
+    "n": 355740,
+    "numeric": [
+      "x",
+      "z",
+      "release_speed",
+      "pfx_x",
+      "pfx_z",
+      "inning",
+      "outs_when_up",
+      "score",
+      "prev_x",
+      "prev_z",
+      "prev_release_speed"
+    ],
+    "categorical": [
+      "pitch_type",
+      "stand",
+      "p_throws",
+      "month",
+      "batter",
+      "pitcher",
+      "venue_id",
+      "count_cat"
+    ],
+    "extra_basis": [
+      "x^2",
+      "z^2",
+      "x*z"
+    ],
+    "method": "Unpenalized sparse FWL linear conditional association; game/batter/pitcher multiway CR1 working sandwich, scalar floor at each one-way variance",
+    "note": ""
+  },
+  {
+    "id": 76,
+    "outcome": "swing",
+    "exposure": "inside2",
+    "n": 355740,
+    "numeric": [
+      "x",
+      "z",
+      "release_speed",
+      "pfx_x",
+      "pfx_z",
+      "inning",
+      "outs_when_up",
+      "score",
+      "prev_x",
+      "prev_z",
+      "prev_release_speed"
+    ],
+    "categorical": [
+      "pitch_type",
+      "stand",
+      "p_throws",
+      "month",
+      "batter",
+      "pitcher",
+      "venue_id",
+      "count_cat"
+    ],
+    "extra_basis": [
+      "x^2",
+      "z^2",
+      "x*z"
+    ],
+    "method": "Unpenalized sparse FWL linear conditional association; game/batter/pitcher multiway CR1 working sandwich, scalar floor at each one-way variance",
+    "note": ""
+  }
+]

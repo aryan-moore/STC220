@@ -1,0 +1,7 @@
+path,bytes,type
+2026/glove_locations,0,directory
+2026/raw,0,directory
+2026/camera_poses.csv.gz,55516827,file
+2026/command_scores.csv,259175,file
+2026/pbp_info.csv.gz,78283063,file
+2026/targets.csv.gz,47016632,file

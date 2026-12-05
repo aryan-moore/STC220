@@ -1,0 +1,18 @@
+{
+  "figures": [
+    {
+      "file": "figures/01_data_and_targets.png",
+      "sha256": "438516abfd82294dc318be0a3b3dfc79ccec1732ff4f3e3e5f80f6b79de41201"
+    },
+    {
+      "file": "figures/02_surprise_execution.png",
+      "sha256": "eaf24800e02c3270881d1a381e1d7d3472f2219b16f0d1f462cddfefe6681bb8"
+    },
+    {
+      "file": "figures/03_heldout_performance.png",
+      "sha256": "e9455f26f887cd00a968df605fb9f48074f3c531af9fb21314c9944f5293ad2a"
+    }
+  ],
+  "review": "All three figures inspected; labels and intervals readable; no overlap or clipping in final export.",
+  "poster_changed": false
+}

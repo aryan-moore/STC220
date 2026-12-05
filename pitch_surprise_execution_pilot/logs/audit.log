@@ -1,0 +1,49 @@
+{
+  "target_rows": 89049,
+  "pbp_rows": 85007,
+  "shared_uuid_rows": 79454,
+  "unique_matches": 77577,
+  "usable": 76524,
+  "games": 285,
+  "dates": [
+    "2025-09-06",
+    "2025-09-28"
+  ],
+  "join_per_shared_uuid": 0.9763762680293,
+  "duplicate_source_rows": 2,
+  "duplicate_local_rows": 264,
+  "id_validation_games": [
+    776424,
+    776375,
+    776340,
+    776302,
+    776265,
+    776209,
+    776166,
+    776151
+  ],
+  "id_validation_rows": 2185,
+  "id_found": 2185,
+  "id_agreement": 2178,
+  "uuid_coordinate_agreement": 2185,
+  "pitch_number_offsets_due_to_timer": 7,
+  "coordinate_max_ft": {
+    "plate_x": 0.004999987687945295,
+    "plate_z": 0.0049999732803205355,
+    "vx0": 1.7763568394002505e-15,
+    "vy0": 7.105427357601002e-15,
+    "vz0": 1.7763568394002505e-15,
+    "ax": 1.0658141036401503e-14,
+    "ay": 1.4210854715202004e-14,
+    "az": 1.4210854715202004e-14
+  },
+  "median_raw_miss": 10.966116599235669,
+  "median_exported_inferred_miss": 9.682103071680181,
+  "raw_target_missing_fraction": 0.013573610735140518,
+  "sample_scope": "Bounded sorted September 2025 prefix, not representative of a season. Eight-game UUID validation stratified across its date range.",
+  "new_pitch_dataset_download_bytes": 0,
+  "exported_inference_uses_future_and_current_locations": true,
+  "primary_target": "Pre-release naive glove location proxy",
+  "protected_outcomes_read": false
+}
+{'prior_files_preserved': 4012, 'poster_hashes_verified': 81, 'protected_games': 483, 'protected_outcomes_read': False}

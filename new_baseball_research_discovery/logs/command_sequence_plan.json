@@ -1,0 +1,18 @@
+{
+  "ids": [
+    22,
+    28,
+    29
+  ],
+  "promotion": "Idea29 promoted to test whether sequence associations survive an independently available execution proxy; existing 2026 repetition result motivates explicit2025 exploratory audit, not confirmation.",
+  "sample": "2025 public command prefix, Sept15\u201328 response rows; sequence probabilities estimated only beforeSep15. Ordinary swung pitches following same batter/pitcher PA pitch.",
+  "exposures": [
+    "One bit type surprise",
+    "Repeated pitch type"
+  ],
+  "models": [
+    "Current location/velocity/movement/count and pitcher-type, batter FE",
+    "Same plus naive glove miss and square"
+  ],
+  "limits": "Naive glove is not certified target; compare statistical associations, not causal mediation or optimal sequence. Four coefficients registered, no subgroup search."
+}

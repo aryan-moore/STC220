@@ -1,0 +1,23 @@
+{
+  "pbp_prefix_rows": 1763,
+  "targets_prefix_rows": 2775,
+  "shared_play_ids": 1708,
+  "shared_games": 6,
+  "dates": [
+    "2025-09-28",
+    "2025-09-28"
+  ],
+  "complete_naive_targets": 1685,
+  "median_naive_miss_inches": 10.743671523188983,
+  "median_inferred_miss_inches": 9.624388366397913,
+  "source_coordinate_match_max": 0.0,
+  "unique_local_coordinate_matches": 1682,
+  "join_fraction": 0.9540555870674986,
+  "duplicate_key_rows": [
+    0,
+    4
+  ],
+  "join_max_coordinate_discrepancy_ft": 0.004999683344078187,
+  "same_data_inference_export": true,
+  "warning": "Target prefix is a sorted nonrepresentative2025 sample. Exported inferred targets use all-season same-data fitting. Use raw pre-pitch glove target for bounded forecast pilot; not gold-standard intent. Coordinate join is independent of outcome and ambiguous keys are dropped."
+}

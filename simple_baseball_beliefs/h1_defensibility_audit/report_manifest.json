@@ -1,0 +1,10 @@
+{
+  "locked_estimator_audit.csv": "37f527254e086607d771425b93fa8c14870d6c4602464f16918b7e8fbd6a0fdf",
+  "period_changes.csv": "2c7bc6d2b885d10efe6f78c718d80bced59634316756e4c0b6644c1f19bc2d2c",
+  "reproduction_errors.csv": "207f74a9525fdd879ddf45dbcd77c1f7c5c50844b28cd12ea455a066c20fe53c",
+  "audit.py": "b207e7481aca754b9b587cad94cecb588ce0505d910e26996a1d0ac2c6f39c2e",
+  "H1_defensibility.pdf": "3120fa7f34f9a31d2debb1b0e733820afa5893bcf9c9ea7463f5ca2a37f69047",
+  "H1_defensibility.png": "a5381f3460d780bc8cac060f12ca59396db469c27b1db99abe7c5a7485debb20",
+  "report.py": "d6e9fcbe583ba14a9add1ee5a17d232424fcd0e090e46e97bd5638a32dafa58d",
+  "H1_audit_report.md": "c7ac77e23dbbe906dbf12c83dd792ca9b9a5d324a959649e19103e95659ef2e0"
+}

@@ -1,0 +1,19 @@
+{
+  "abs_inventory_paper/logs/analysis_rows.pkl.gz": "6cc520a60c0e5ae38be38383fb6b24b88d39232c44b376c77d9fecc62ce3a608",
+  "results/abs_inventory_pitch_behavior_2026_12_01/authorized_events.pkl.gz": "5d1f2db742abf5f6332caf15db59e13964089dfee5a468cdd70110f42faf7d2c",
+  "results/exploratory_directions/game_split.csv": "7f746f81b561b01f72cc0376e262485612f592390aa0ce7a7d72ef8d82d378a9",
+  "abs_inventory_paper/logs/model_overlap_geometry_Batter.json": "94bb7819ac842281b0640b97d34c7f4c0367bfff632cbc4273d540fcc4ccd853",
+  "abs_inventory_paper/logs/weights_overlap_geometry_Batter.pkl.gz": "cc3ac5c04569b584f1f9f04f344ccd88dbcd8a21c79c8a57d4306a6d7cf06402",
+  "abs_poster_final/logs/audited_rows_Batter.pkl.gz": "d0c879010d72833617a6a77834092d94cd693e75cef0b13a0fe7c57fe79bfde9",
+  "abs_poster_final/logs/bridge_influence_matched_refit_overlap_Batter.pkl.gz": "b082c662f5688e5d30c5e8e1800d76f02f5971741d49ea42ce064a5a53fc0893",
+  "abs_inventory_paper/logs/model_overlap_geometry_Defense.json": "e45b0469bbe2cbec161bfa3c59f79e0fb4cc131497e7cff9292d2b0d148000b7",
+  "abs_inventory_paper/logs/weights_overlap_geometry_Defense.pkl.gz": "670844578461e21e7755dbffa1c3061ef90b4e60d7b1e170c3f244384a97670b",
+  "abs_poster_final/logs/audited_rows_Defense.pkl.gz": "a9053501f5c6c44fe442e1e0640f770b8aec3760842d9ab7a2073f9728171168",
+  "abs_poster_final/logs/bridge_influence_matched_refit_overlap_Defense.pkl.gz": "bc943e40f4c7bb01e5851d2c1fa44ac63a09f379b2722082115d3d89b9317dd7",
+  "abs_poster_final/tables/bridge_base_probabilities.csv": "8d362d69c480a4c563f2dbdbff80e4815527bc7925e75cf55736fa7d998b57a6",
+  "abs_poster_final/tables/bridge_results.csv": "44fa3d72343cdfc21e298c35f7d2884ac1736cdf959a4e2eabafa69e6b578089",
+  "abs_inventory_paper/scripts/methods.py": "bb086c2542e7929431147fa758ba1a7997c4aa4df550273c8ef8edec83e89242",
+  "analysis/abs_inventory_discovery_2026_12_01/methods.py": "e2264ad94fea9373d5d4e1f5a6dcd3a9fc4d86deb99cf0c7ebab5a27fde69a01",
+  "analysis/abs_inventory_pitch_behavior_2026_12_01/methods.py": "f9dd4c3d8c0211a2014c680689d7f6c667c0f87203f1f7455a04eb334e6313c3",
+  "finalist_validation/scripts/models.py": "69f03390cb28aa50969cbe2067843e2c2a14c30aacdaf4d97d1b7de1b22424c3"
+}

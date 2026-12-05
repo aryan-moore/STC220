@@ -1,0 +1,30 @@
+{
+  "reviewed": [
+    {
+      "file": "figures/01_estimator_comparison.png",
+      "sha256": "9e946dd22538551bb90769353be872ca96991c0ae85dfce827d85a188ea5a338"
+    },
+    {
+      "file": "figures/02_balance.png",
+      "sha256": "1385421a3645b1e7680f179f08cf1b434da0700979f86b78247909c554dd1b05"
+    },
+    {
+      "file": "figures/03_retention.png",
+      "sha256": "f82127d0d248061e30dd0cb428d96ed97627a1169c96f6674b594c871aee6e41"
+    },
+    {
+      "file": "figures/04_survival.png",
+      "sha256": "75314391c1ed29eb8384c1d81dd338d058d104233c384209f98b80137d09899e"
+    },
+    {
+      "file": "figures/05_frequency_accuracy.png",
+      "sha256": "c72962db39c0b091faae54fc5306297fa556520eb8fcff461c8224c464e449e2"
+    },
+    {
+      "file": "figures/06_hazard_calibration.png",
+      "sha256": "a7cb1e2ebc14140103fefbbd3a64acf7e25a6c6e1bfae05d0fbf09b4ca592d98"
+    }
+  ],
+  "outcome": "All six figures visually inspected. Final calibration panels have readable labels and common per-role y limits; no clipping.",
+  "poster_changed": false
+}

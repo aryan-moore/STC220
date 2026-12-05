@@ -1,0 +1,21 @@
+{
+  "primary": "Whiff per eligible pitch; surprise \u00d7 raw glove miss",
+  "scale": "Surprise natural log; error per10in; contrast surprise slope at5in minus15in = minus interaction coefficient",
+  "sample": "Bounded Sep6\u201328 2025 public prefix; no 2026 outcomes; no season-wide downloads",
+  "split": "Effectiveness models train through Sep14; evaluate Sep15\u201328. Already explored dates, not independent confirmation.",
+  "family": "Daily out-of-sample hierarchical count probabilities using prior-day pitcher usage, count, handedness, previous2 families, previous outcome, inning phase and score sign; smoothing30/50; no tuning.",
+  "association": "Linear probability, actual pitch type, velocity and movement quadratic, location cubic basis, count/hand/inning/outs/bases/score; pitcher+batter fixed effects; game/pitcher/batter clustered working uncertainty",
+  "prediction": "Fixed C1 ridge logistic, train-only transforms and player indicators. Four requested models and additive ablation needed to isolate interaction.",
+  "secondary": [
+    "Swing per pitch",
+    "Whiff conditional on swing; selected sample"
+  ],
+  "sensitivity": [
+    "Miss x/z directional interaction",
+    "Independent deterministic2in and4in target perturbations",
+    "Training-only target calibration; exported full-season inferred targets never primary",
+    "Pitcher-cluster bootstrap and largest pitcher-cluster influence removals"
+  ],
+  "practical_gate": "Operational threshold: 1 percentage point stronger +1nat surprise association at5in vs15in and >=0.1% relative held-out logloss improvement from interaction over additive; robust sign/magnitude and clean measurement required. Threshold is an analyst decision rule, not a validated coaching utility.",
+  "stop": "No new poster; no pitch-type searches; no expansion if feasibility/precision fails or interaction negligible/unstable/poor prediction."
+}

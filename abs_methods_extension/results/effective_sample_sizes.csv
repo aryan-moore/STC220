@@ -1,0 +1,13 @@
+role,method,bank,n,ess,max_weight,note
+Batter,doubly_robust_full,1,16567,4323.2377618565415,223.2910960338199,inverse residual-weight diagnostic only
+Batter,doubly_robust_full,2,41936,35418.94102593161,14.439401887973835,inverse residual-weight diagnostic only
+Batter,overlap_full,1,16567,14298.266232179023,0.9955215410835345,outcome weights
+Batter,overlap_full,2,41936,23443.987600207784,0.9307450538631471,outcome weights
+Batter,strict_cells,1,12711,12018.27428137252,0.000127722816827765,outcome weights
+Batter,strict_cells,2,28901,21005.13937905961,9.923822063906086e-05,outcome weights
+Defense,doubly_robust_full,1,37321,12258.15341989986,161.64789395863946,inverse residual-weight diagnostic only
+Defense,doubly_robust_full,2,92465,78138.00609350656,19.969058494401907,inverse residual-weight diagnostic only
+Defense,overlap_full,1,37321,32082.11145406805,0.993813714639203,outcome weights
+Defense,overlap_full,2,92465,52720.579084487814,0.9499225263784801,outcome weights
+Defense,strict_cells,1,33973,32226.76323314282,4.7207272178504565e-05,outcome weights
+Defense,strict_cells,2,80935,58162.485431882684,3.7304834571399165e-05,outcome weights

@@ -1,0 +1,14 @@
+{
+  "prior_files_unchanged": 3761,
+  "poster_files_hash_verified": 81,
+  "protected_games": 483,
+  "protected_outcomes_read": false,
+  "original_estimates_reproduced": true,
+  "compatible_decomposition_verified": true,
+  "AJ_equals_empirical_incidence": true,
+  "survival_replay_disagreements": 0,
+  "analysis_rows": 188289,
+  "analysis_games": 1339,
+  "survival_spells": 11946,
+  "all_results_exploratory": true
+}

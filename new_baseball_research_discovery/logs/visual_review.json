@@ -1,0 +1,11 @@
+{
+  "inspection": "All six final plots inspected. No clipped labels, title/legend collisions or missing intervals. Figures reflect final retained results.",
+  "sha256": {
+    "figures/01_top15_ranking.png": "bf0b1a009ad2946dea90ddeb72d28321040c99e69b53993b94adfb8d4769913f",
+    "figures/02_surprise_and_execution.png": "8de68013fabab847d1e34113f44ea208fbd0b728eafb70de9f1bb7a767dc4d81",
+    "figures/03_surprise_forward_test.png": "69b9ea139dd07405dbd7ad0ef503288b9bd59b2a5d9477d429360fae8a3df287",
+    "figures/04_location_vs_target_proxy.png": "7cb3efb7232ecb83ea2e6f029efb14b1f33d1fc577b5e812f596cf8dd3819b63",
+    "figures/05_early_warning_forecasts.png": "41dbaa3354cbc6404dad155f1a1dbda9dec12f2240804b1798ee778c9f2f0d2b",
+    "figures/06_strikeout_followup_mechanics.png": "68ce51a40d24cfab65320f7ebcefca1a6b5fd8f62e186111db5e87d158354b98"
+  }
+}

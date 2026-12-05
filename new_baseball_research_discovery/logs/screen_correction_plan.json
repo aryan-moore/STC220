@@ -1,0 +1,39 @@
+{
+  "ids": [
+    4,
+    8,
+    75,
+    76
+  ],
+  "reasons": "Correct catcher-perspective inside orientation (RHB inside has negative plate_x); correct immediate foul-run count capped2; execute registered idea8 instead of leaving an untested top15 row. No exposure-cutpoint search or selected subgroup.",
+  "new_primary": [
+    [
+      4,
+      "swing",
+      "previous_inside",
+      "Outside chase / foot of previous inside location",
+      "outside_away"
+    ],
+    [
+      8,
+      "swing",
+      "favorable_ball",
+      "Next swing: prior original ball in-zone minus outside-zone ball",
+      "prior_ball"
+    ],
+    [
+      75,
+      "swing",
+      "repeat_fouls",
+      "Swing probability / immediately preceding foul in last2",
+      "pair"
+    ],
+    [
+      76,
+      "swing",
+      "inside2",
+      "Swing probability after two inside pitches",
+      "pair"
+    ]
+  ]
+}

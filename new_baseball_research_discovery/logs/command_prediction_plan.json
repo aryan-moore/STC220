@@ -1,0 +1,7 @@
+{
+  "question": "Exploratory chronological increment from type surprise after pitch quality and naive glove-miss proxy; neither a real-time pitching policy nor independent confirmation",
+  "training": "2025 prefix beforeSep15, excluding all hash-held batters and pitchers",
+  "evaluation": "Sep15\u201328, main both batter and pitcher held; secondary known players. Player histories may supply past pitch-type probabilities but no held-player response enters classifier fitting.",
+  "models": "L2 logistic C1 fixed; train-only numeric scaling and categories; baseline location basis/velocity/movement/count/type/hand/glove miss vs plus1 surprise bit; no tuning",
+  "uncertainty": "Paired Brier loss improvement, player cluster bootstrap, fixed training fits"
+}

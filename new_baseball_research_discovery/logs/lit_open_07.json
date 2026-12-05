@@ -1,0 +1,22 @@
+{
+  "raw_response_sha256": "ce164c4beacfbd13522f1faff107569a26ddef13692c1581f3cf05eb29d7efbc",
+  "entries": [
+    {
+      "title": "Retrosheet Event Files",
+      "url": "https://www.retrosheet.org/eventfile.htm"
+    },
+    {
+      "title": "Statcast Swing Path/Attack Angle | baseballsavant.com",
+      "url": "https://baseballsavant.mlb.com/leaderboard/bat-tracking/swing-path-attack-angle"
+    },
+    {
+      "title": "[2411.15075] The Effects of Major League Baseball's Ban on Infield Shifts: A Quasi-Experimental Analysis",
+      "url": "https://arxiv.org/abs/2411.15075"
+    },
+    {
+      "title": "[2305.05752] Evaluating plate discipline in Major League Baseball with Bayesian Additive Regression Trees",
+      "url": "https://arxiv.org/abs/2305.05752"
+    }
+  ],
+  "scope": "Search/open provenance only. Article text and unrelated search hits are not evidence unless included in the canonical source catalog. Full source prose not redistributed."
+}

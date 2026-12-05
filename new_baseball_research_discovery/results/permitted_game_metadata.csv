@@ -1,0 +1,1943 @@
+game_pk,game_date,game_year,game_type,home_team,away_team,venue_id,venue_name,temperature,condition,wind,wind_speed,wind_direction,day_night,is_dome_closed
+822678,2026-09-26,2026,R,WSH,NYM,3309,Nationals Park,67,Overcast,"16 mph, In From LF",16,In From LF,day,0
+822679,2026-09-27,2026,R,WSH,NYM,3309,Nationals Park,62,Rain,"14 mph, L To R",14,L To R,day,0
+822680,2026-09-16,2026,R,WSH,PHI,3309,Nationals Park,84,Clear,"6 mph, R To L",6,R To L,night,0
+822681,2026-09-25,2026,R,WSH,NYM,3309,Nationals Park,73,Partly Cloudy,"5 mph, In From CF",5,In From CF,night,0
+822683,2026-09-15,2026,R,WSH,PHI,3309,Nationals Park,78,Clear,"5 mph, R To L",5,R To L,night,0
+822684,2026-09-11,2026,R,WSH,LAA,3309,Nationals Park,81,Partly Cloudy,"3 mph, In From RF",3,In From RF,night,0
+822685,2026-09-12,2026,R,WSH,LAA,3309,Nationals Park,79,Overcast,"7 mph, R To L",7,R To L,day,0
+822687,2026-09-01,2026,R,WSH,ATL,3309,Nationals Park,95,Clear,"7 mph, Out To RF",7,Out To RF,night,0
+822688,2026-08-30,2026,R,WSH,MIA,3309,Nationals Park,80,Partly Cloudy,"10 mph, Out To RF",10,Out To RF,day,0
+822689,2026-08-31,2026,R,WSH,MIA,3309,Nationals Park,83,Cloudy,"3 mph, R To L",3,R To L,night,0
+822690,2026-08-29,2026,R,WSH,MIA,3309,Nationals Park,84,Partly Cloudy,"5 mph, R To L",5,R To L,day,0
+822691,2026-08-28,2026,R,WSH,MIA,3309,Nationals Park,84,Partly Cloudy,"8 mph, In From RF",8,In From RF,night,0
+822692,2026-08-26,2026,R,WSH,COL,3309,Nationals Park,84,Partly Cloudy,"9 mph, Out To LF",9,Out To LF,night,0
+822695,2026-08-24,2026,R,WSH,COL,3309,Nationals Park,81,Partly Cloudy,"3 mph, L To R",3,L To R,night,0
+822696,2026-08-13,2026,R,WSH,CHC,3309,Nationals Park,89,Partly Cloudy,"8 mph, In From LF",8,In From LF,day,0
+822699,2026-08-07,2026,R,WSH,CIN,3309,Nationals Park,86,Cloudy,"7 mph, Out To RF",7,Out To RF,night,0
+822701,2026-08-08,2026,R,WSH,CIN,3309,Nationals Park,90,Partly Cloudy,"6 mph, Out To CF",6,Out To CF,night,0
+822702,2026-07-29,2026,R,WSH,TOR,3309,Nationals Park,81,Partly Cloudy,"4 mph, In From LF",4,In From LF,day,0
+822703,2026-07-28,2026,R,WSH,TOR,3309,Nationals Park,69,Overcast,"5 mph, Out To LF",5,Out To LF,night,0
+822705,2026-07-27,2026,R,WSH,TOR,3309,Nationals Park,91,Partly Cloudy,"2 mph, Out To LF",2,Out To LF,night,0
+822707,2026-07-24,2026,R,WSH,AZ,3309,Nationals Park,79,Cloudy,"7 mph, In From RF",7,In From RF,night,0
+822708,2026-07-12,2026,R,WSH,NYY,3309,Nationals Park,83,Partly Cloudy,"7 mph, In From RF",7,In From RF,day,0
+822709,2026-07-10,2026,R,WSH,NYY,3309,Nationals Park,79,Partly Cloudy,"5 mph, Out To CF",5,Out To CF,night,0
+822710,2026-07-08,2026,R,WSH,HOU,3309,Nationals Park,84,Partly Cloudy,"5 mph, R To L",5,R To L,night,0
+822712,2026-07-06,2026,R,WSH,HOU,3309,Nationals Park,80,Overcast,"2 mph, Out To LF",2,Out To LF,night,0
+822714,2026-07-03,2026,R,WSH,PIT,3309,Nationals Park,100,Clear,"5 mph, In From LF",5,In From LF,night,0
+822715,2026-07-05,2026,R,WSH,PIT,3309,Nationals Park,92,Partly Cloudy,"2 mph, Out To LF",2,Out To LF,day,0
+822716,2026-07-04,2026,R,WSH,PIT,3309,Nationals Park,93,Sunny,"5 mph, In From LF",5,In From LF,day,0
+822717,2026-06-25,2026,R,WSH,PHI,3309,Nationals Park,86,Partly Cloudy,"6 mph, Out To CF",6,Out To CF,night,0
+822718,2026-06-23,2026,R,WSH,PHI,3309,Nationals Park,74,Partly Cloudy,"10 mph, L To R",10,L To R,night,0
+822719,2026-06-24,2026,R,WSH,PHI,3309,Nationals Park,83,Clear,"4 mph, In From LF",4,In From LF,night,0
+822720,2026-06-22,2026,R,WSH,PHI,3309,Nationals Park,73,Cloudy,"2 mph, Out To RF",2,Out To RF,night,0
+822721,2026-06-17,2026,R,WSH,KC,3309,Nationals Park,84,Partly Cloudy,"6 mph, Out To CF",6,Out To CF,day,0
+822722,2026-06-14,2026,R,WSH,SEA,3309,Nationals Park,90,Partly Cloudy,"10 mph, R To L",10,R To L,day,0
+822723,2026-06-16,2026,R,WSH,KC,3309,Nationals Park,78,Clear,"7 mph, Out To RF",7,Out To RF,night,0
+822724,2026-06-15,2026,R,WSH,KC,3309,Nationals Park,76,Partly Cloudy,"11 mph, In From LF",11,In From LF,night,0
+822726,2026-06-12,2026,R,WSH,SEA,3309,Nationals Park,81,Cloudy,"6 mph, Out To CF",6,Out To CF,night,0
+822728,2026-06-02,2026,R,WSH,MIA,3309,Nationals Park,75,Partly Cloudy,"6 mph, In From LF",6,In From LF,night,0
+822729,2026-05-31,2026,R,WSH,SD,3309,Nationals Park,71,Sunny,"4 mph, L To R",4,L To R,day,0
+822731,2026-05-30,2026,R,WSH,SD,3309,Nationals Park,71,Sunny,"10 mph, In From LF",10,In From LF,day,0
+822732,2026-05-29,2026,R,WSH,SD,3309,Nationals Park,78,Clear,"11 mph, Out To RF",11,Out To RF,night,0
+822733,2026-05-21,2026,R,WSH,NYM,3309,Nationals Park,61,Cloudy,"10 mph, In From CF",10,In From CF,day,0
+822734,2026-05-18,2026,R,WSH,NYM,3309,Nationals Park,94,Clear,"8 mph, Out To CF",8,Out To CF,night,0
+822735,2026-05-20,2026,R,WSH,NYM,3309,Nationals Park,79,Cloudy,"3 mph, Out To LF",3,Out To LF,night,0
+822736,2026-05-19,2026,R,WSH,NYM,3309,Nationals Park,81,Partly Cloudy,"9 mph, Out To CF",9,Out To CF,night,0
+822737,2026-05-16,2026,R,WSH,BAL,3309,Nationals Park,83,Sunny,"7 mph, Out To RF",7,Out To RF,day,0
+822738,2026-05-17,2026,R,WSH,BAL,3309,Nationals Park,81,Partly Cloudy,"5 mph, L To R",5,L To R,day,0
+822740,2026-05-06,2026,R,WSH,MIN,3309,Nationals Park,72,Cloudy,"10 mph, Out To RF",10,Out To RF,night,0
+822741,2026-05-07,2026,R,WSH,MIN,3309,Nationals Park,59,Cloudy,"6 mph, In From CF",6,In From CF,day,0
+822742,2026-05-03,2026,R,WSH,MIL,3309,Nationals Park,55,Partly Cloudy,"13 mph, L To R",13,L To R,day,0
+822743,2026-05-05,2026,R,WSH,MIN,3309,Nationals Park,82,Partly Cloudy,"16 mph, Out To RF",16,Out To RF,night,0
+822744,2026-05-01,2026,R,WSH,MIL,3309,Nationals Park,66,Clear,"9 mph, Out To LF",9,Out To LF,night,0
+822745,2026-04-23,2026,R,WSH,ATL,3309,Nationals Park,78,Partly Cloudy,"4 mph, In From LF",4,In From LF,day,0
+822746,2026-05-02,2026,R,WSH,MIL,3309,Nationals Park,58,Partly Cloudy,"7 mph, In From LF",7,In From LF,day,0
+822747,2026-04-21,2026,R,WSH,ATL,3309,Nationals Park,62,Clear,"9 mph, Out To CF",9,Out To CF,night,0
+822749,2026-04-20,2026,R,WSH,ATL,3309,Nationals Park,53,Partly Cloudy,"13 mph, In From LF",13,In From LF,night,0
+822750,2026-04-19,2026,R,WSH,SF,3309,Nationals Park,51,Cloudy,"8 mph, L To R",8,L To R,day,0
+822751,2026-04-18,2026,R,WSH,SF,3309,Nationals Park,76,Cloudy,"4 mph, R To L",4,R To L,day,0
+822752,2026-04-17,2026,R,WSH,SF,3309,Nationals Park,80,Clear,"6 mph, In From LF",6,In From LF,night,0
+822753,2026-04-08,2026,R,WSH,STL,3309,Nationals Park,52,Sunny,"6 mph, Out To LF",6,Out To LF,day,0
+822754,2026-04-07,2026,R,WSH,STL,3309,Nationals Park,51,Clear,"14 mph, In From LF",14,In From LF,night,0
+822755,2026-04-06,2026,R,WSH,STL,3309,Nationals Park,61,Partly Cloudy,"7 mph, In From CF",7,In From CF,night,0
+822757,2026-04-04,2026,R,WSH,LAD,3309,Nationals Park,87,Partly Cloudy,"5 mph, Out To LF",5,Out To LF,day,0
+822758,2026-04-03,2026,R,WSH,LAD,3309,Nationals Park,62,Partly Cloudy,"4 mph, Out To RF",4,Out To RF,day,0
+822759,2026-09-26,2026,R,TOR,CIN,14,Rogers Centre,71,Sunny,"5 mph, Out To CF",5,Out To CF,day,0
+822760,2026-09-25,2026,R,TOR,CIN,14,Rogers Centre,61,Clear,"6 mph, Out To RF",6,Out To RF,night,0
+822761,2026-09-27,2026,R,TOR,CIN,14,Rogers Centre,76,Sunny,"15 mph, In From CF",15,In From CF,day,0
+822762,2026-09-15,2026,R,TOR,DET,14,Rogers Centre,68,Roof Closed,"0 mph, None",0,None,night,1
+822763,2026-09-16,2026,R,TOR,DET,14,Rogers Centre,74,Partly Cloudy,"5 mph, Out To LF",5,Out To LF,day,0
+822765,2026-09-14,2026,R,TOR,DET,14,Rogers Centre,67,Clear,"6 mph, Out To CF",6,Out To CF,night,0
+822766,2026-08-30,2026,R,TOR,SEA,14,Rogers Centre,65,Cloudy,"2 mph, Out To LF",2,Out To LF,day,0
+822767,2026-09-11,2026,R,TOR,BAL,14,Rogers Centre,68,Clear,"6 mph, Out To LF",6,Out To LF,night,0
+822768,2026-09-12,2026,R,TOR,BAL,14,Rogers Centre,74,Partly Cloudy,"7 mph, R To L",7,R To L,day,0
+822769,2026-08-28,2026,R,TOR,SEA,14,Rogers Centre,69,Clear,"3 mph, Out To LF",3,Out To LF,night,0
+822770,2026-08-29,2026,R,TOR,SEA,14,Rogers Centre,75,Partly Cloudy,"9 mph, Out To CF",9,Out To CF,day,0
+822771,2026-08-27,2026,R,TOR,KC,14,Rogers Centre,77,Clear,"19 mph, R To L",19,R To L,night,0
+822772,2026-08-26,2026,R,TOR,KC,14,Rogers Centre,69,Clear,"11 mph, R To L",11,R To L,night,0
+822773,2026-08-25,2026,R,TOR,KC,14,Rogers Centre,72,Clear,"3 mph, R To L",3,R To L,night,0
+822775,2026-08-15,2026,R,TOR,NYY,14,Rogers Centre,73,Sunny,"14 mph, R To L",14,R To L,day,0
+822776,2026-08-13,2026,R,TOR,BOS,14,Rogers Centre,83,Partly Cloudy,"13 mph, L To R",13,L To R,day,0
+822778,2026-08-11,2026,R,TOR,BOS,14,Rogers Centre,76,Overcast,"3 mph, Out To LF",3,Out To LF,night,0
+822779,2026-08-12,2026,R,TOR,BOS,14,Rogers Centre,68,Roof Closed,"0 mph, None",0,None,night,1
+822780,2026-08-10,2026,R,TOR,BOS,14,Rogers Centre,82,Cloudy,"17 mph, Out To RF",17,Out To RF,night,0
+822781,2026-08-01,2026,R,TOR,STL,14,Rogers Centre,77,Partly Cloudy,"6 mph, R To L",6,R To L,day,0
+822782,2026-07-31,2026,R,TOR,STL,14,Rogers Centre,77,Clear,"2 mph, R To L",2,R To L,night,0
+822783,2026-08-02,2026,R,TOR,STL,14,Rogers Centre,68,Roof Closed,"0 mph, None",0,None,day,1
+822784,2026-07-22,2026,R,TOR,TB,14,Rogers Centre,70,Partly Cloudy,"10 mph, L To R",10,L To R,night,0
+822785,2026-07-23,2026,R,TOR,TB,14,Rogers Centre,68,Sunny,"13 mph, Out To CF",13,Out To CF,day,0
+822786,2026-07-19,2026,R,TOR,CWS,14,Rogers Centre,68,Sunny,"3 mph, Out To CF",3,Out To CF,day,0
+822787,2026-07-21,2026,R,TOR,TB,14,Rogers Centre,68,Roof Closed,"0 mph, None",0,None,night,1
+822788,2026-07-20,2026,R,TOR,TB,14,Rogers Centre,72,Clear,"15 mph, Out To CF",15,Out To CF,night,0
+822789,2026-07-17,2026,R,TOR,CWS,14,Rogers Centre,68,Roof Closed,"0 mph, None",0,None,night,1
+822790,2026-07-18,2026,R,TOR,CWS,14,Rogers Centre,68,Roof Closed,"0 mph, None",0,None,day,1
+822791,2026-07-01,2026,R,TOR,NYM,14,Rogers Centre,86,Partly Cloudy,"10 mph, Out To RF",10,Out To RF,day,0
+822792,2026-06-29,2026,R,TOR,NYM,14,Rogers Centre,73,Clear,"11 mph, R To L",11,R To L,night,0
+822793,2026-06-30,2026,R,TOR,NYM,14,Rogers Centre,77,Clear,"15 mph, Out To CF",15,Out To CF,night,0
+822794,2026-06-27,2026,R,TOR,TEX,14,Rogers Centre,73,Sunny,"7 mph, R To L",7,R To L,day,0
+822795,2026-06-28,2026,R,TOR,TEX,14,Rogers Centre,74,Sunny,"7 mph, L To R",7,L To R,day,0
+822796,2026-06-26,2026,R,TOR,TEX,14,Rogers Centre,68,Partly Cloudy,"5 mph, Out To RF",5,Out To RF,night,0
+822797,2026-06-25,2026,R,TOR,TEX,14,Rogers Centre,62,Cloudy,"11 mph, L To R",11,L To R,night,0
+822798,2026-06-24,2026,R,TOR,HOU,14,Rogers Centre,60,Cloudy,"6 mph, Out To RF",6,Out To RF,night,0
+822799,2026-06-23,2026,R,TOR,HOU,14,Rogers Centre,76,Partly Cloudy,"14 mph, R To L",14,R To L,day,0
+822800,2026-06-22,2026,R,TOR,HOU,14,Rogers Centre,61,Partly Cloudy,"10 mph, R To L",10,R To L,night,0
+822802,2026-06-13,2026,R,TOR,NYY,14,Rogers Centre,71,Sunny,"11 mph, Out To CF",11,Out To CF,day,0
+822804,2026-06-10,2026,R,TOR,PHI,14,Rogers Centre,81,Partly Cloudy,"9 mph, R To L",9,R To L,night,0
+822805,2026-06-09,2026,R,TOR,PHI,14,Rogers Centre,68,Roof Closed,"0 mph, None",0,None,night,1
+822806,2026-06-08,2026,R,TOR,PHI,14,Rogers Centre,68,Clear,"12 mph, R To L",12,R To L,night,0
+822807,2026-06-07,2026,R,TOR,BAL,14,Rogers Centre,72,Cloudy,"7 mph, In From LF",7,In From LF,day,0
+822808,2026-06-06,2026,R,TOR,BAL,14,Rogers Centre,77,Sunny,"22 mph, L To R",22,L To R,day,0
+822810,2026-06-05,2026,R,TOR,BAL,14,Rogers Centre,72,Cloudy,"11 mph, Out To RF",11,Out To RF,night,0
+822811,2026-05-26,2026,R,TOR,MIA,14,Rogers Centre,60,Partly Cloudy,"8 mph, R To L",8,R To L,night,0
+822812,2026-05-25,2026,R,TOR,MIA,14,Rogers Centre,62,Clear,"5 mph, Out To RF",5,Out To RF,night,0
+822814,2026-05-23,2026,R,TOR,PIT,14,Rogers Centre,68,Roof Closed,"0 mph, None",0,None,day,1
+822815,2026-05-13,2026,R,TOR,TB,14,Rogers Centre,68,Roof Closed,"0 mph, None",0,None,night,1
+822816,2026-05-22,2026,R,TOR,PIT,14,Rogers Centre,68,Roof Closed,"0 mph, None",0,None,night,1
+822817,2026-05-12,2026,R,TOR,TB,14,Rogers Centre,68,Roof Closed,"0 mph, None",0,None,night,1
+822818,2026-05-11,2026,R,TOR,TB,14,Rogers Centre,68,Roof Closed,"0 mph, None",0,None,night,1
+822819,2026-05-10,2026,R,TOR,LAA,14,Rogers Centre,68,Roof Closed,"0 mph, None",0,None,day,1
+822820,2026-05-09,2026,R,TOR,LAA,14,Rogers Centre,68,Roof Closed,"0 mph, None",0,None,day,1
+822821,2026-04-29,2026,R,TOR,BOS,14,Rogers Centre,68,Roof Closed,"0 mph, None",0,None,day,1
+822823,2026-04-28,2026,R,TOR,BOS,14,Rogers Centre,68,Roof Closed,"0 mph, None",0,None,night,1
+822824,2026-04-26,2026,R,TOR,CLE,14,Rogers Centre,72,Roof Closed,"0 mph, None",0,None,day,1
+822825,2026-04-27,2026,R,TOR,BOS,14,Rogers Centre,68,Roof Closed,"0 mph, None",0,None,night,1
+822826,2026-04-25,2026,R,TOR,CLE,14,Rogers Centre,68,Roof Closed,"0 mph, None",0,None,day,1
+822827,2026-04-24,2026,R,TOR,CLE,14,Rogers Centre,68,Roof Closed,"0 mph, None",0,None,night,1
+822828,2026-04-12,2026,R,TOR,MIN,14,Rogers Centre,68,Roof Closed,"0 mph, None",0,None,day,1
+822829,2026-04-10,2026,R,TOR,MIN,14,Rogers Centre,68,Roof Closed,"0 mph, None",0,None,night,1
+822831,2026-04-07,2026,R,TOR,LAD,14,Rogers Centre,68,Roof Closed,"0 mph, None",0,None,night,1
+822832,2026-04-06,2026,R,TOR,LAD,14,Rogers Centre,68,Roof Closed,"0 mph, None",0,None,night,1
+822835,2026-04-01,2026,R,TOR,COL,14,Rogers Centre,68,Roof Closed,"0 mph, None",0,None,day,1
+822836,2026-03-31,2026,R,TOR,COL,14,Rogers Centre,68,Roof Closed,"0 mph, None",0,None,night,1
+822838,2026-03-28,2026,R,TOR,ATH,14,Rogers Centre,68,Roof Closed,"0 mph, None",0,None,day,1
+822839,2026-03-27,2026,R,TOR,ATH,14,Rogers Centre,68,Roof Closed,"0 mph, None",0,None,night,1
+822840,2026-09-22,2026,R,TEX,NYM,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822841,2026-09-23,2026,R,TEX,NYM,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822842,2026-09-24,2026,R,TEX,NYM,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,day,1
+822845,2026-09-17,2026,R,TEX,BOS,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822847,2026-09-18,2026,R,TEX,TOR,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822848,2026-09-06,2026,R,TEX,TB,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,day,1
+822849,2026-09-15,2026,R,TEX,BOS,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822850,2026-09-05,2026,R,TEX,TB,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822851,2026-09-02,2026,R,TEX,ATH,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,day,1
+822852,2026-09-04,2026,R,TEX,TB,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822853,2026-09-03,2026,R,TEX,TB,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822854,2026-09-01,2026,R,TEX,ATH,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822855,2026-08-31,2026,R,TEX,ATH,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822856,2026-08-23,2026,R,TEX,LAA,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,day,1
+822857,2026-08-21,2026,R,TEX,LAA,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822858,2026-08-22,2026,R,TEX,LAA,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822859,2026-08-18,2026,R,TEX,WSH,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822861,2026-08-20,2026,R,TEX,WSH,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822862,2026-08-09,2026,R,TEX,BAL,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,day,1
+822863,2026-08-07,2026,R,TEX,BAL,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822864,2026-08-08,2026,R,TEX,BAL,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822866,2026-08-05,2026,R,TEX,SF,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,day,1
+822867,2026-08-03,2026,R,TEX,SF,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822868,2026-07-27,2026,R,TEX,SEA,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,day,1
+822869,2026-07-25,2026,R,TEX,SEA,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822870,2026-07-26,2026,R,TEX,SEA,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,day,1
+822871,2026-07-21,2026,R,TEX,CWS,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822874,2026-07-20,2026,R,TEX,CWS,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822875,2026-07-11,2026,R,TEX,HOU,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822876,2026-07-12,2026,R,TEX,HOU,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,day,1
+822878,2026-07-10,2026,R,TEX,HOU,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822879,2026-07-05,2026,R,TEX,DET,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,day,1
+822882,2026-07-04,2026,R,TEX,DET,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,day,1
+822883,2026-06-21,2026,R,TEX,SD,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,day,1
+822884,2026-07-02,2026,R,TEX,DET,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822885,2026-06-20,2026,R,TEX,SD,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,day,1
+822887,2026-06-15,2026,R,TEX,MIN,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822888,2026-06-16,2026,R,TEX,MIN,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822889,2026-06-18,2026,R,TEX,MIN,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,day,1
+822890,2026-06-07,2026,R,TEX,CLE,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,day,1
+822891,2026-06-06,2026,R,TEX,CLE,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822893,2026-05-30,2026,R,TEX,KC,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,day,1
+822894,2026-05-29,2026,R,TEX,KC,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822895,2026-05-31,2026,R,TEX,KC,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,day,1
+822896,2026-05-28,2026,R,TEX,HOU,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822899,2026-05-25,2026,R,TEX,HOU,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822901,2026-05-11,2026,R,TEX,AZ,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822902,2026-05-10,2026,R,TEX,CHC,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,day,1
+822903,2026-05-12,2026,R,TEX,AZ,5325,Globe Life Field,84,Clear,"8 mph, Out To LF",8,Out To LF,night,0
+822904,2026-05-08,2026,R,TEX,CHC,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822905,2026-05-09,2026,R,TEX,CHC,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822906,2026-04-27,2026,R,TEX,NYY,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822907,2026-04-29,2026,R,TEX,NYY,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,day,1
+822908,2026-04-28,2026,R,TEX,NYY,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822909,2026-04-24,2026,R,TEX,ATH,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822910,2026-04-25,2026,R,TEX,ATH,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822911,2026-04-26,2026,R,TEX,ATH,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,day,1
+822915,2026-04-08,2026,R,TEX,SEA,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,day,1
+822916,2026-04-07,2026,R,TEX,SEA,5325,Globe Life Field,71,Overcast,"8 mph, Varies",8,Varies,night,0
+822917,2026-04-05,2026,R,TEX,CIN,5325,Globe Life Field,68,Partly Cloudy,"12 mph, Varies",12,Varies,day,0
+822918,2026-04-06,2026,R,TEX,SEA,5325,Globe Life Field,70,Partly Cloudy,"6 mph, Varies",6,Varies,night,0
+822919,2026-04-03,2026,R,TEX,CIN,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,day,1
+822920,2026-04-04,2026,R,TEX,CIN,5325,Globe Life Field,74,Roof Closed,"0 mph, None",0,None,night,1
+822921,2026-09-19,2026,R,TB,BOS,12,Tropicana Field,72,Dome,"0 mph, None",0,None,day,1
+822922,2026-09-20,2026,R,TB,BOS,12,Tropicana Field,72,Dome,"0 mph, None",0,None,day,1
+822923,2026-09-18,2026,R,TB,BOS,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822924,2026-09-17,2026,R,TB,ATH,12,Tropicana Field,72,Dome,"0 mph, None",0,None,day,1
+822926,2026-09-16,2026,R,TB,ATH,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822927,2026-09-12,2026,R,TB,HOU,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822928,2026-09-13,2026,R,TB,HOU,12,Tropicana Field,72,Dome,"0 mph, None",0,None,day,1
+822929,2026-09-01,2026,R,TB,NYM,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822930,2026-09-11,2026,R,TB,HOU,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822931,2026-09-02,2026,R,TB,NYM,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822932,2026-08-31,2026,R,TB,NYM,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822933,2026-08-30,2026,R,TB,SD,12,Tropicana Field,72,Dome,"0 mph, None",0,None,day,1
+822934,2026-08-20,2026,R,TB,TOR,12,Tropicana Field,72,Dome,"0 mph, None",0,None,day,1
+822936,2026-08-29,2026,R,TB,SD,12,Tropicana Field,72,Dome,"0 mph, None",0,None,day,1
+822938,2026-08-18,2026,R,TB,TOR,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822940,2026-08-16,2026,R,TB,BAL,12,Tropicana Field,72,Dome,"0 mph, None",0,None,day,1
+822941,2026-08-15,2026,R,TB,BAL,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822942,2026-08-14,2026,R,TB,BAL,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822943,2026-08-02,2026,R,TB,CWS,12,Tropicana Field,72,Dome,"0 mph, None",0,None,day,1
+822944,2026-08-01,2026,R,TB,CWS,12,Tropicana Field,72,Dome,"0 mph, None",0,None,day,1
+822945,2026-07-31,2026,R,TB,CWS,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822946,2026-07-30,2026,R,TB,TEX,12,Tropicana Field,72,Dome,"0 mph, None",0,None,day,1
+822947,2026-07-29,2026,R,TB,TEX,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822948,2026-07-25,2026,R,TB,CLE,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822949,2026-07-28,2026,R,TB,TEX,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822950,2026-07-26,2026,R,TB,CLE,12,Tropicana Field,72,Dome,"0 mph, None",0,None,day,1
+822951,2026-07-12,2026,R,TB,SEA,12,Tropicana Field,72,Dome,"0 mph, None",0,None,day,1
+822952,2026-07-24,2026,R,TB,CLE,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822953,2026-07-11,2026,R,TB,SEA,12,Tropicana Field,72,Dome,"0 mph, None",0,None,day,1
+822954,2026-07-09,2026,R,TB,NYY,12,Tropicana Field,72,Dome,"0 mph, None",0,None,day,1
+822955,2026-07-10,2026,R,TB,SEA,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822956,2026-07-07,2026,R,TB,NYY,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822957,2026-07-08,2026,R,TB,NYY,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822958,2026-07-06,2026,R,TB,NYY,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822959,2026-06-28,2026,R,TB,AZ,12,Tropicana Field,72,Dome,"0 mph, None",0,None,day,1
+822960,2026-06-27,2026,R,TB,AZ,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822961,2026-06-25,2026,R,TB,KC,12,Tropicana Field,72,Dome,"0 mph, None",0,None,day,1
+822962,2026-06-26,2026,R,TB,AZ,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822963,2026-06-23,2026,R,TB,KC,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822964,2026-06-22,2026,R,TB,KC,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822965,2026-06-24,2026,R,TB,KC,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822966,2026-06-19,2026,R,TB,WSH,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822967,2026-06-20,2026,R,TB,WSH,12,Tropicana Field,72,Dome,"0 mph, None",0,None,day,1
+822968,2026-06-21,2026,R,TB,WSH,12,Tropicana Field,72,Dome,"0 mph, None",0,None,day,1
+822969,2026-06-09,2026,R,TB,BOS,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822970,2026-06-10,2026,R,TB,BOS,12,Tropicana Field,72,Dome,"0 mph, None",0,None,day,1
+822971,2026-06-02,2026,R,TB,DET,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822972,2026-06-08,2026,R,TB,BOS,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822974,2026-06-01,2026,R,TB,DET,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822976,2026-05-31,2026,R,TB,LAA,12,Tropicana Field,72,Dome,"0 mph, None",0,None,day,1
+822977,2026-05-20,2026,R,TB,BAL,12,Tropicana Field,72,Dome,"0 mph, None",0,None,day,1
+822978,2026-05-29,2026,R,TB,LAA,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822979,2026-05-19,2026,R,TB,BAL,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822980,2026-05-18,2026,R,TB,BAL,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822982,2026-05-17,2026,R,TB,MIA,12,Tropicana Field,72,Dome,"0 mph, None",0,None,day,1
+822983,2026-05-15,2026,R,TB,MIA,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822985,2026-05-06,2026,R,TB,TOR,12,Tropicana Field,72,Dome,"0 mph, None",0,None,day,1
+822986,2026-05-05,2026,R,TB,TOR,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822987,2026-05-03,2026,R,TB,SF,12,Tropicana Field,72,Dome,"0 mph, None",0,None,day,1
+822988,2026-05-02,2026,R,TB,SF,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822989,2026-04-25,2026,R,TB,MIN,12,Tropicana Field,72,Dome,"0 mph, None",0,None,day,1
+822990,2026-05-01,2026,R,TB,SF,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822992,2026-04-24,2026,R,TB,MIN,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822993,2026-04-22,2026,R,TB,CIN,12,Tropicana Field,72,Roof Closed,"0 mph, None",0,None,day,1
+822997,2026-04-10,2026,R,TB,NYY,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+822999,2026-04-07,2026,R,TB,CHC,12,Tropicana Field,69,Dome,"0 mph, None",0,None,night,1
+823000,2026-04-08,2026,R,TB,CHC,12,Tropicana Field,72,Dome,"0 mph, None",0,None,night,1
+823001,2026-09-20,2026,R,STL,WSH,2889,Busch Stadium,81,Partly Cloudy,"1 mph, Out To LF",1,Out To LF,day,0
+823002,2026-04-06,2026,R,TB,CHC,12,Tropicana Field,72,Dome,"0 mph, None",0,None,day,1
+823003,2026-09-19,2026,R,STL,WSH,2889,Busch Stadium,95,Partly Cloudy,"5 mph, R To L",5,R To L,night,0
+823004,2026-09-16,2026,R,STL,SF,2889,Busch Stadium,91,Cloudy,"4 mph, In From RF",4,In From RF,day,0
+823005,2026-09-18,2026,R,STL,WSH,2889,Busch Stadium,89,Clear,"2 mph, R To L",2,R To L,night,0
+823006,2026-09-14,2026,R,STL,SF,2889,Busch Stadium,85,Clear,"9 mph, R To L",9,R To L,night,0
+823007,2026-09-15,2026,R,STL,SF,2889,Busch Stadium,90,Partly Cloudy,"7 mph, Out To LF",7,Out To LF,night,0
+823008,2026-09-13,2026,R,STL,CWS,2889,Busch Stadium,85,Partly Cloudy,"6 mph, Out To RF",6,Out To RF,day,0
+823010,2026-08-30,2026,R,STL,PIT,2889,Busch Stadium,92,Sunny,"9 mph, Out To LF",9,Out To LF,day,0
+823011,2026-08-29,2026,R,STL,PIT,2889,Busch Stadium,87,Cloudy,"7 mph, In From RF",7,In From RF,day,0
+823013,2026-08-28,2026,R,STL,PIT,2889,Busch Stadium,82,Clear,"4 mph, In From RF",4,In From RF,night,0
+823014,2026-08-27,2026,R,STL,BAL,2889,Busch Stadium,83,Partly Cloudy,"6 mph, Out To RF",6,Out To RF,day,0
+823016,2026-08-25,2026,R,STL,BAL,2889,Busch Stadium,84,Partly Cloudy,"5 mph, R To L",5,R To L,night,0
+823018,2026-08-10,2026,R,STL,PHI,2889,Busch Stadium,91,Clear,"6 mph, R To L",6,R To L,night,0
+823019,2026-08-11,2026,R,STL,PHI,2889,Busch Stadium,91,Partly Cloudy,"10 mph, Out To LF",10,Out To LF,night,0
+823020,2026-08-09,2026,R,STL,COL,2889,Busch Stadium,90,Partly Cloudy,"10 mph, Out To LF",10,Out To LF,day,0
+823021,2026-08-08,2026,R,STL,COL,2889,Busch Stadium,87,Clear,"3 mph, R To L",3,R To L,night,0
+823022,2026-07-29,2026,R,STL,CHC,2889,Busch Stadium,84,Partly Cloudy,"7 mph, In From RF",7,In From RF,night,0
+823023,2026-07-30,2026,R,STL,CHC,2889,Busch Stadium,85,Partly Cloudy,"4 mph, In From CF",4,In From CF,day,0
+823024,2026-08-07,2026,R,STL,COL,2889,Busch Stadium,85,Cloudy,"7 mph, R To L",7,R To L,night,0
+823025,2026-07-27,2026,R,STL,CHC,2889,Busch Stadium,90,Partly Cloudy,"11 mph, Out To CF",11,Out To CF,night,0
+823027,2026-07-25,2026,R,STL,CIN,2889,Busch Stadium,90,Clear,"2 mph, In From RF",2,In From RF,night,0
+823028,2026-07-26,2026,R,STL,CIN,2889,Busch Stadium,94,Partly Cloudy,"5 mph, Out To RF",5,Out To RF,day,0
+823030,2026-07-11,2026,R,STL,ATL,2889,Busch Stadium,79,Partly Cloudy,"11 mph, In From LF",11,In From LF,night,0
+823031,2026-07-24,2026,R,STL,CIN,2889,Busch Stadium,74,Cloudy,"7 mph, R To L",7,R To L,night,0
+823033,2026-07-10,2026,R,STL,ATL,2889,Busch Stadium,85,Cloudy,"1 mph, In From RF",1,In From RF,night,0
+823034,2026-07-09,2026,R,STL,MIL,2889,Busch Stadium,82,Overcast,"9 mph, Out To RF",9,Out To RF,night,0
+823035,2026-07-07,2026,R,STL,MIL,2889,Busch Stadium,84,Partly Cloudy,"7 mph, In From LF",7,In From LF,night,0
+823036,2026-07-06,2026,R,STL,MIL,2889,Busch Stadium,83,Partly Cloudy,"9 mph, In From LF",9,In From LF,night,0
+823037,2026-06-28,2026,R,STL,MIA,2889,Busch Stadium,92,Sunny,"7 mph, Out To LF",7,Out To LF,day,0
+823038,2026-06-27,2026,R,STL,MIA,2889,Busch Stadium,83,Cloudy,"7 mph, R To L",7,R To L,night,0
+823039,2026-06-26,2026,R,STL,MIA,2889,Busch Stadium,77,Overcast,"6 mph, Out To LF",6,Out To LF,night,0
+823040,2026-06-22,2026,R,STL,AZ,2889,Busch Stadium,71,Cloudy,"6 mph, In From LF",6,In From LF,night,0
+823041,2026-06-24,2026,R,STL,AZ,2889,Busch Stadium,80,Cloudy,"6 mph, Out To CF",6,Out To CF,night,0
+823043,2026-06-23,2026,R,STL,AZ,2889,Busch Stadium,79,Partly Cloudy,"6 mph, In From LF",6,In From LF,night,0
+823045,2026-06-16,2026,R,STL,SD,2889,Busch Stadium,77,Partly Cloudy,"10 mph, Out To RF",10,Out To RF,night,0
+823046,2026-06-15,2026,R,STL,SD,2889,Busch Stadium,76,Clear,"5 mph, L To R",5,L To R,night,0
+823047,2026-06-07,2026,R,STL,CIN,2889,Busch Stadium,85,Partly Cloudy,"12 mph, R To L",12,R To L,day,0
+823048,2026-06-06,2026,R,STL,CIN,2889,Busch Stadium,85,Partly Cloudy,"9 mph, R To L",9,R To L,day,0
+823049,2026-06-05,2026,R,STL,CIN,2889,Busch Stadium,83,Partly Cloudy,"11 mph, Out To LF",11,Out To LF,night,0
+823050,2026-06-01,2026,R,STL,TEX,2889,Busch Stadium,81,Partly Cloudy,"4 mph, L To R",4,L To R,night,0
+823051,2026-06-03,2026,R,STL,TEX,2889,Busch Stadium,79,Clear,"6 mph, In From RF",6,In From RF,night,0
+823052,2026-06-02,2026,R,STL,TEX,2889,Busch Stadium,77,Clear,"8 mph, In From RF",8,In From RF,night,0
+823053,2026-05-31,2026,R,STL,CHC,2889,Busch Stadium,79,Cloudy,"5 mph, R To L",5,R To L,night,0
+823054,2026-05-30,2026,R,STL,CHC,2889,Busch Stadium,78,Cloudy,"5 mph, Out To LF",5,Out To LF,night,0
+823055,2026-05-29,2026,R,STL,CHC,2889,Busch Stadium,79,Cloudy,"7 mph, Out To LF",7,Out To LF,night,0
+823056,2026-05-21,2026,R,STL,PIT,2889,Busch Stadium,67,Partly Cloudy,"8 mph, L To R",8,L To R,day,0
+823057,2026-05-20,2026,R,STL,PIT,2889,Busch Stadium,66,Cloudy,"9 mph, In From LF",9,In From LF,night,0
+823058,2026-05-17,2026,R,STL,KC,2889,Busch Stadium,82,Partly Cloudy,"17 mph, Out To LF",17,Out To LF,day,0
+823059,2026-05-19,2026,R,STL,PIT,2889,Busch Stadium,73,Cloudy,"8 mph, L To R",8,L To R,night,0
+823061,2026-05-15,2026,R,STL,KC,2889,Busch Stadium,79,Cloudy,"11 mph, R To L",11,R To L,night,0
+823062,2026-07-07,2026,R,STL,MIL,2889,Busch Stadium,84,Cloudy,"8 mph, L To R",8,L To R,night,0
+823064,2026-05-04,2026,R,STL,MIL,2889,Busch Stadium,72,Cloudy,"11 mph, R To L",11,R To L,night,0
+823065,2026-05-03,2026,R,STL,LAD,2889,Busch Stadium,68,Sunny,"16 mph, Out To LF",16,Out To LF,day,0
+823066,2026-05-01,2026,R,STL,LAD,2889,Busch Stadium,60,Clear,"5 mph, L To R",5,L To R,night,0
+823067,2026-05-02,2026,R,STL,LAD,2889,Busch Stadium,60,Partly Cloudy,"7 mph, In From LF",7,In From LF,night,0
+823070,2026-04-25,2026,R,STL,SEA,2889,Busch Stadium,73,Sunny,"6 mph, In From LF",6,In From LF,day,0
+823071,2026-04-15,2026,R,STL,CLE,2889,Busch Stadium,72,Overcast,"10 mph, R To L",10,R To L,day,0
+823073,2026-04-13,2026,R,STL,CLE,2889,Busch Stadium,80,Partly Cloudy,"15 mph, Out To LF",15,Out To LF,night,0
+823074,2026-04-11,2026,R,STL,BOS,2889,Busch Stadium,73,Cloudy,"9 mph, In From RF",9,In From RF,night,0
+823075,2026-04-12,2026,R,STL,BOS,2889,Busch Stadium,78,Cloudy,"18 mph, Out To LF",18,Out To LF,day,0
+823076,2026-04-10,2026,R,STL,BOS,2889,Busch Stadium,63,Cloudy,"11 mph, In From RF",11,In From RF,night,0
+823077,2026-03-31,2026,R,STL,NYM,2889,Busch Stadium,80,Partly Cloudy,"10 mph, Out To LF",10,Out To LF,night,0
+823078,2026-04-01,2026,R,STL,NYM,2889,Busch Stadium,58,Overcast,"7 mph, L To R",7,L To R,day,0
+823079,2026-03-29,2026,R,STL,TB,2889,Busch Stadium,65,Partly Cloudy,"11 mph, Out To LF",11,Out To LF,day,0
+823080,2026-03-30,2026,R,STL,NYM,2889,Busch Stadium,84,Clear,"14 mph, Out To LF",14,Out To LF,night,0
+823081,2026-03-26,2026,R,STL,TB,2889,Busch Stadium,91,Partly Cloudy,"16 mph, Out To LF",16,Out To LF,day,0
+823082,2026-03-28,2026,R,STL,TB,2889,Busch Stadium,51,Sunny,"5 mph, Out To CF",5,Out To CF,day,0
+823083,2026-09-26,2026,R,SEA,LAA,680,T-Mobile Park,58,Partly Cloudy,"7 mph, In From LF",7,In From LF,night,0
+823084,2026-09-27,2026,R,SEA,LAA,680,T-Mobile Park,59,Sunny,"11 mph, In From LF",11,In From LF,day,0
+823085,2026-09-25,2026,R,SEA,LAA,680,T-Mobile Park,57,Partly Cloudy,"5 mph, In From CF",5,In From CF,night,0
+823086,2026-09-23,2026,R,SEA,HOU,680,T-Mobile Park,62,Partly Cloudy,"6 mph, In From LF",6,In From LF,night,0
+823087,2026-09-24,2026,R,SEA,LAA,680,T-Mobile Park,57,Roof Closed,"0 mph, None",0,None,night,1
+823089,2026-09-22,2026,R,SEA,HOU,680,T-Mobile Park,68,Clear,"4 mph, Out To CF",4,Out To CF,night,0
+823091,2026-09-06,2026,R,SEA,ATH,680,T-Mobile Park,69,Sunny,"7 mph, In From LF",7,In From LF,day,0
+823092,2026-09-08,2026,R,SEA,TEX,680,T-Mobile Park,71,Clear,"10 mph, L To R",10,L To R,night,0
+823093,2026-09-04,2026,R,SEA,ATH,680,T-Mobile Park,67,Roof Closed,"8 mph, In From CF",8,In From CF,night,1
+823094,2026-09-05,2026,R,SEA,ATH,680,T-Mobile Park,69,Partly Cloudy,"3 mph, In From CF",3,In From CF,night,0
+823095,2026-09-03,2026,R,SEA,ATH,680,T-Mobile Park,64,Roof Closed,"0 mph, None",0,None,night,1
+823096,2026-08-26,2026,R,SEA,PHI,680,T-Mobile Park,69,Partly Cloudy,"5 mph, Out To CF",5,Out To CF,day,0
+823097,2026-08-24,2026,R,SEA,PHI,680,T-Mobile Park,75,Clear,"9 mph, L To R",9,L To R,night,0
+823098,2026-08-25,2026,R,SEA,PHI,680,T-Mobile Park,78,Clear,"8 mph, Out To CF",8,Out To CF,night,0
+823100,2026-08-22,2026,R,SEA,CHC,680,T-Mobile Park,77,Sunny,"8 mph, Out To CF",8,Out To CF,day,0
+823102,2026-08-08,2026,R,SEA,TB,680,T-Mobile Park,80,Clear,"6 mph, L To R",6,L To R,night,0
+823103,2026-08-07,2026,R,SEA,TB,680,T-Mobile Park,81,Clear,"6 mph, L To R",6,L To R,night,0
+823105,2026-08-06,2026,R,SEA,DET,680,T-Mobile Park,77,Sunny,"6 mph, L To R",6,L To R,day,0
+823107,2026-08-02,2026,R,SEA,MIN,680,T-Mobile Park,67,Cloudy,"4 mph, L To R",4,L To R,day,0
+823109,2026-08-01,2026,R,SEA,MIN,680,T-Mobile Park,73,Partly Cloudy,"8 mph, Out To LF",8,Out To LF,day,0
+823110,2026-07-22,2026,R,SEA,CIN,680,T-Mobile Park,84,Sunny,"8 mph, L To R",8,L To R,day,0
+823112,2026-07-20,2026,R,SEA,CIN,680,T-Mobile Park,80,Partly Cloudy,"4 mph, L To R",4,L To R,night,0
+823113,2026-07-19,2026,R,SEA,SF,680,T-Mobile Park,71,Sunny,"8 mph, L To R",8,L To R,day,0
+823114,2026-07-21,2026,R,SEA,CIN,680,T-Mobile Park,88,Clear,"3 mph, L To R",3,L To R,night,0
+823115,2026-07-17,2026,R,SEA,SF,680,T-Mobile Park,72,Clear,"6 mph, Out To CF",6,Out To CF,night,0
+823116,2026-07-18,2026,R,SEA,SF,680,T-Mobile Park,74,Clear,"8 mph, L To R",8,L To R,night,0
+823117,2026-07-05,2026,R,SEA,TOR,680,T-Mobile Park,70,Sunny,"9 mph, L To R",9,L To R,day,0
+823118,2026-07-04,2026,R,SEA,TOR,680,T-Mobile Park,66,Partly Cloudy,"7 mph, Out To LF",7,Out To LF,day,0
+823119,2026-07-02,2026,R,SEA,LAA,680,T-Mobile Park,64,Cloudy,"8 mph, Out To LF",8,Out To LF,night,0
+823121,2026-06-29,2026,R,SEA,LAA,680,T-Mobile Park,64,Cloudy,"6 mph, Out To CF",6,Out To CF,night,0
+823122,2026-06-30,2026,R,SEA,LAA,680,T-Mobile Park,63,Cloudy,"8 mph, Out To LF",8,Out To LF,night,0
+823123,2026-06-21,2026,R,SEA,BOS,680,T-Mobile Park,70,Sunny,"5 mph, Out To RF",5,Out To RF,day,0
+823125,2026-06-18,2026,R,SEA,BAL,680,T-Mobile Park,72,Sunny,"11 mph, L To R",11,L To R,day,0
+823126,2026-06-20,2026,R,SEA,BOS,680,T-Mobile Park,70,Clear,"8 mph, Out To CF",8,Out To CF,night,0
+823127,2026-06-17,2026,R,SEA,BAL,680,T-Mobile Park,73,Clear,"5 mph, L To R",5,L To R,night,0
+823128,2026-06-16,2026,R,SEA,BAL,680,T-Mobile Park,71,Partly Cloudy,"11 mph, In From LF",11,In From LF,night,0
+823129,2026-06-02,2026,R,SEA,NYM,680,T-Mobile Park,81,Clear,"0 mph, Calm",0,Calm,night,0
+823131,2026-06-01,2026,R,SEA,NYM,680,T-Mobile Park,74,Partly Cloudy,"7 mph, L To R",7,L To R,night,0
+823132,2026-05-30,2026,R,SEA,AZ,680,T-Mobile Park,62,Clear,"6 mph, In From LF",6,In From LF,night,0
+823134,2026-05-20,2026,R,SEA,CWS,680,T-Mobile Park,61,Partly Cloudy,"10 mph, In From LF",10,In From LF,day,0
+823135,2026-05-29,2026,R,SEA,AZ,680,T-Mobile Park,58,Roof Closed,"5 mph, In From LF",5,In From LF,night,1
+823137,2026-05-18,2026,R,SEA,CWS,680,T-Mobile Park,64,Partly Cloudy,"4 mph, In From LF",4,In From LF,night,0
+823138,2026-05-17,2026,R,SEA,SD,680,T-Mobile Park,61,Partly Cloudy,"5 mph, In From LF",5,In From LF,day,0
+823142,2026-05-05,2026,R,SEA,ATL,680,T-Mobile Park,64,Clear,"5 mph, In From LF",5,In From LF,night,0
+823143,2026-05-04,2026,R,SEA,ATL,680,T-Mobile Park,76,Partly Cloudy,"6 mph, Out To RF",6,Out To RF,night,0
+823144,2026-05-02,2026,R,SEA,KC,680,T-Mobile Park,70,Clear,"0 mph, Calm",0,Calm,night,0
+823145,2026-05-03,2026,R,SEA,KC,680,T-Mobile Park,75,Sunny,"10 mph, L To R",10,L To R,day,0
+823146,2026-05-01,2026,R,SEA,KC,680,T-Mobile Park,68,Partly Cloudy,"8 mph, L To R",8,L To R,night,0
+823147,2026-04-22,2026,R,SEA,ATH,680,T-Mobile Park,52,Roof Closed,"0 mph, None",0,None,day,1
+823148,2026-04-21,2026,R,SEA,ATH,680,T-Mobile Park,58,Roof Closed,"6 mph, Out To LF",6,Out To LF,night,1
+823151,2026-04-18,2026,R,SEA,TEX,680,T-Mobile Park,70,Partly Cloudy,"6 mph, Out To RF",6,Out To RF,day,0
+823152,2026-04-17,2026,R,SEA,TEX,680,T-Mobile Park,55,Partly Cloudy,"7 mph, L To R",7,L To R,night,0
+823154,2026-04-12,2026,R,SEA,HOU,680,T-Mobile Park,56,Cloudy,"4 mph, L To R",4,L To R,day,0
+823155,2026-04-11,2026,R,SEA,HOU,680,T-Mobile Park,55,Roof Closed,"0 mph, Calm",0,Calm,night,1
+823157,2026-04-01,2026,R,SEA,NYY,680,T-Mobile Park,47,Roof Closed,"0 mph, None",0,None,day,1
+823158,2026-03-31,2026,R,SEA,NYY,680,T-Mobile Park,53,Partly Cloudy,"0 mph, None",0,None,night,0
+823159,2026-03-30,2026,R,SEA,NYY,680,T-Mobile Park,48,Clear,"12 mph, L To R",12,L To R,night,0
+823160,2026-03-29,2026,R,SEA,CLE,680,T-Mobile Park,43,Roof Closed,"0 mph, None",0,None,day,1
+823161,2026-03-28,2026,R,SEA,CLE,680,T-Mobile Park,53,Partly Cloudy,"6 mph, In From LF",6,In From LF,night,0
+823163,2026-03-26,2026,R,SEA,CLE,680,T-Mobile Park,52,Clear,"5 mph, Out To CF",5,Out To CF,night,0
+823164,2026-09-27,2026,R,SF,LAD,2395,Oracle Park,61,Partly Cloudy,"8 mph, Out To CF",8,Out To CF,day,0
+823165,2026-09-26,2026,R,SF,LAD,2395,Oracle Park,63,Sunny,"7 mph, Out To CF",7,Out To CF,day,0
+823166,2026-09-22,2026,R,SF,MIN,2395,Oracle Park,61,Partly Cloudy,"8 mph, Out To CF",8,Out To CF,night,0
+823167,2026-09-25,2026,R,SF,LAD,2395,Oracle Park,63,Clear,"11 mph, Out To CF",11,Out To CF,night,0
+823168,2026-09-23,2026,R,SF,MIN,2395,Oracle Park,68,Sunny,"7 mph, Varies",7,Varies,day,0
+823170,2026-09-12,2026,R,SF,SD,2395,Oracle Park,67,Sunny,"15 mph, Varies",15,Varies,day,0
+823171,2026-09-13,2026,R,SF,SD,2395,Oracle Park,68,Sunny,"19 mph, Out To CF",19,Out To CF,day,0
+823173,2026-09-11,2026,R,SF,SD,2395,Oracle Park,63,Clear,"14 mph, Out To CF",14,Out To CF,night,0
+823174,2026-09-08,2026,R,SF,STL,2395,Oracle Park,72,Partly Cloudy,"10 mph, Varies",10,Varies,night,0
+823177,2026-08-29,2026,R,SF,AZ,2395,Oracle Park,65,Sunny,"13 mph, Out To CF",13,Out To CF,day,0
+823178,2026-08-28,2026,R,SF,AZ,2395,Oracle Park,63,Partly Cloudy,"13 mph, Varies",13,Varies,night,0
+823181,2026-08-25,2026,R,SF,CIN,2395,Oracle Park,66,Partly Cloudy,"8 mph, Out To CF",8,Out To CF,night,0
+823183,2026-08-24,2026,R,SF,CIN,2395,Oracle Park,62,Partly Cloudy,"15 mph, Out To CF",15,Out To CF,night,0
+823184,2026-08-15,2026,R,SF,COL,2395,Oracle Park,65,Cloudy,"8 mph, Out To CF",8,Out To CF,day,0
+823186,2026-08-11,2026,R,SF,HOU,2395,Oracle Park,62,Clear,"13 mph, Out To CF",13,Out To CF,night,0
+823188,2026-08-08,2026,R,SF,DET,2395,Oracle Park,68,Partly Cloudy,"16 mph, Varies",16,Varies,day,0
+823189,2026-08-10,2026,R,SF,HOU,2395,Oracle Park,65,Clear,"13 mph, Varies",13,Varies,night,0
+823190,2026-08-09,2026,R,SF,DET,2395,Oracle Park,70,Sunny,"7 mph, Out To CF",7,Out To CF,day,0
+823191,2026-08-07,2026,R,SF,DET,2395,Oracle Park,60,Cloudy,"14 mph, Varies",14,Varies,night,0
+823192,2026-07-29,2026,R,SF,MIL,2395,Oracle Park,67,Sunny,"9 mph, Out To CF",9,Out To CF,day,0
+823193,2026-07-28,2026,R,SF,MIL,2395,Oracle Park,65,Clear,"11 mph, Varies",11,Varies,night,0
+823194,2026-07-26,2026,R,SF,LAA,2395,Oracle Park,68,Partly Cloudy,"12 mph, Out To CF",12,Out To CF,day,0
+823195,2026-07-27,2026,R,SF,MIL,2395,Oracle Park,63,Clear,"13 mph, Varies",13,Varies,night,0
+823197,2026-07-25,2026,R,SF,LAA,2395,Oracle Park,68,Sunny,"13 mph, Varies",13,Varies,day,0
+823199,2026-07-12,2026,R,SF,COL,2395,Oracle Park,67,Cloudy,"6 mph, Out To RF",6,Out To RF,day,0
+823200,2026-07-10,2026,R,SF,COL,2395,Oracle Park,58,Clear,"13 mph, Varies",13,Varies,night,0
+823201,2026-07-09,2026,R,SF,COL,2395,Oracle Park,59,Clear,"13 mph, Varies",13,Varies,night,0
+823202,2026-07-08,2026,R,SF,TOR,2395,Oracle Park,62,Overcast,"11 mph, Out To CF",11,Out To CF,day,0
+823206,2026-06-26,2026,R,SF,ATL,2395,Oracle Park,62,Overcast,"15 mph, Out To CF",15,Out To CF,night,0
+823207,2026-06-27,2026,R,SF,ATL,2395,Oracle Park,63,Clear,"19 mph, Out To CF",19,Out To CF,night,0
+823209,2026-06-25,2026,R,SF,ATH,2395,Oracle Park,64,Partly Cloudy,"12 mph, Varies",12,Varies,day,0
+823210,2026-06-23,2026,R,SF,ATH,2395,Oracle Park,60,Clear,"9 mph, Out To CF",9,Out To CF,night,0
+823211,2026-06-12,2026,R,SF,CHC,2395,Oracle Park,62,Clear,"14 mph, Out To CF",14,Out To CF,night,0
+823212,2026-06-14,2026,R,SF,CHC,2395,Oracle Park,67,Sunny,"9 mph, Varies",9,Varies,day,0
+823214,2026-06-09,2026,R,SF,WSH,2395,Oracle Park,64,Clear,"14 mph, Out To CF",14,Out To CF,night,0
+823217,2026-05-27,2026,R,SF,AZ,2395,Oracle Park,63,Partly Cloudy,"7 mph, Varies",7,Varies,day,0
+823218,2026-06-08,2026,R,SF,WSH,2395,Oracle Park,59,Partly Cloudy,"13 mph, Out To CF",13,Out To CF,night,0
+823219,2026-05-25,2026,R,SF,AZ,2395,Oracle Park,60,Partly Cloudy,"12 mph, Out To LF",12,Out To LF,day,0
+823220,2026-05-24,2026,R,SF,CWS,2395,Oracle Park,60,Partly Cloudy,"11 mph, Out To CF",11,Out To CF,day,0
+823221,2026-05-10,2026,R,SF,PIT,2395,Oracle Park,59,Partly Cloudy,"9 mph, Out To LF",9,Out To LF,day,0
+823222,2026-05-23,2026,R,SF,CWS,2395,Oracle Park,61,Sunny,"10 mph, Out To RF",10,Out To RF,day,0
+823224,2026-05-09,2026,R,SF,PIT,2395,Oracle Park,59,Clear,"13 mph, Varies",13,Varies,night,0
+823225,2026-05-08,2026,R,SF,PIT,2395,Oracle Park,58,Clear,"13 mph, Out To CF",13,Out To CF,night,0
+823226,2026-05-06,2026,R,SF,SD,2395,Oracle Park,67,Partly Cloudy,"8 mph, Varies",8,Varies,day,0
+823227,2026-05-05,2026,R,SF,SD,2395,Oracle Park,59,Partly Cloudy,"11 mph, Out To CF",11,Out To CF,night,0
+823228,2026-05-04,2026,R,SF,SD,2395,Oracle Park,58,Cloudy,"13 mph, Varies",13,Varies,night,0
+823229,2026-04-25,2026,R,SF,MIA,2395,Oracle Park,56,Overcast,"10 mph, Out To CF",10,Out To CF,day,0
+823230,2026-04-26,2026,R,SF,MIA,2395,Oracle Park,57,Partly Cloudy,"13 mph, Varies",13,Varies,day,0
+823231,2026-04-22,2026,R,SF,LAD,2395,Oracle Park,61,Partly Cloudy,"12 mph, Out To CF",12,Out To CF,night,0
+823232,2026-04-24,2026,R,SF,MIA,2395,Oracle Park,56,Partly Cloudy,"12 mph, Out To CF",12,Out To CF,night,0
+823233,2026-04-23,2026,R,SF,LAD,2395,Oracle Park,60,Partly Cloudy,"8 mph, Out To CF",8,Out To CF,day,0
+823234,2026-04-08,2026,R,SF,PHI,2395,Oracle Park,63,Partly Cloudy,"11 mph, Varies",11,Varies,day,0
+823235,2026-04-07,2026,R,SF,PHI,2395,Oracle Park,59,Partly Cloudy,"12 mph, Out To CF",12,Out To CF,night,0
+823236,2026-04-21,2026,R,SF,LAD,2395,Oracle Park,57,Cloudy,"14 mph, Out To CF",14,Out To CF,night,0
+823237,2026-04-06,2026,R,SF,PHI,2395,Oracle Park,55,Partly Cloudy,"14 mph, Out To CF",14,Out To CF,night,0
+823238,2026-04-05,2026,R,SF,NYM,2395,Oracle Park,74,Sunny,"11 mph, Varies",11,Varies,day,0
+823239,2026-04-04,2026,R,SF,NYM,2395,Oracle Park,67,Partly Cloudy,"10 mph, Out To CF",10,Out To CF,night,0
+823241,2026-03-28,2026,R,SF,NYY,2395,Oracle Park,61,Sunny,"13 mph, Varies",13,Varies,day,0
+823242,2026-04-02,2026,R,SF,NYM,2395,Oracle Park,56,Clear,"12 mph, Out To CF",12,Out To CF,night,0
+823243,2026-03-27,2026,R,SF,NYY,2395,Oracle Park,64,Partly Cloudy,"6 mph, Out To CF",6,Out To CF,day,0
+823245,2026-09-26,2026,R,SD,AZ,2680,Petco Park,76,Partly Cloudy,"9 mph, L To R",9,L To R,night,0
+823247,2026-09-20,2026,R,SD,MIA,2680,Petco Park,76,Partly Cloudy,"9 mph, L To R",9,L To R,day,0
+823249,2026-09-19,2026,R,SD,MIA,2680,Petco Park,74,Clear,"9 mph, L To R",9,L To R,night,0
+823250,2026-09-08,2026,R,SD,WSH,2680,Petco Park,88,Partly Cloudy,"12 mph, In From LF",12,In From LF,night,0
+823251,2026-09-09,2026,R,SD,WSH,2680,Petco Park,95,Partly Cloudy,"5 mph, L To R",5,L To R,day,0
+823252,2026-09-18,2026,R,SD,MIA,2680,Petco Park,73,Clear,"9 mph, L To R",9,L To R,night,0
+823253,2026-09-06,2026,R,SD,NYY,2680,Petco Park,81,Cloudy,"11 mph, L To R",11,L To R,day,0
+823255,2026-08-26,2026,R,SD,PIT,2680,Petco Park,82,Partly Cloudy,"9 mph, L To R",9,L To R,day,0
+823256,2026-09-04,2026,R,SD,NYY,2680,Petco Park,72,Clear,"6 mph, L To R",6,L To R,night,0
+823257,2026-09-05,2026,R,SD,NYY,2680,Petco Park,80,Partly Cloudy,"8 mph, L To R",8,L To R,day,0
+823258,2026-08-23,2026,R,SD,MIN,2680,Petco Park,81,Partly Cloudy,"9 mph, L To R",9,L To R,day,0
+823259,2026-08-25,2026,R,SD,PIT,2680,Petco Park,83,Clear,"5 mph, L To R",5,L To R,night,0
+823260,2026-08-24,2026,R,SD,PIT,2680,Petco Park,78,Partly Cloudy,"8 mph, L To R",8,L To R,night,0
+823261,2026-08-22,2026,R,SD,MIN,2680,Petco Park,79,Clear,"7 mph, L To R",7,L To R,night,0
+823262,2026-08-21,2026,R,SD,MIN,2680,Petco Park,79,Partly Cloudy,"6 mph, L To R",6,L To R,night,0
+823263,2026-08-12,2026,R,SD,MIL,2680,Petco Park,79,Partly Cloudy,"8 mph, L To R",8,L To R,day,0
+823264,2026-08-11,2026,R,SD,MIL,2680,Petco Park,77,Partly Cloudy,"9 mph, L To R",9,L To R,night,0
+823265,2026-08-10,2026,R,SD,MIL,2680,Petco Park,75,Cloudy,"6 mph, L To R",6,L To R,night,0
+823266,2026-08-07,2026,R,SD,HOU,2680,Petco Park,77,Clear,"8 mph, L To R",8,L To R,night,0
+823267,2026-08-08,2026,R,SD,HOU,2680,Petco Park,82,Sunny,"9 mph, L To R",9,L To R,day,0
+823269,2026-08-01,2026,R,SD,SF,2680,Petco Park,79,Clear,"7 mph, L To R",7,L To R,night,0
+823270,2026-08-02,2026,R,SD,SF,2680,Petco Park,82,Sunny,"9 mph, L To R",9,L To R,day,0
+823274,2026-07-12,2026,R,SD,TOR,2680,Petco Park,73,Partly Cloudy,"6 mph, L To R",6,L To R,day,0
+823275,2026-07-28,2026,R,SD,COL,2680,Petco Park,74,Clear,"7 mph, L To R",7,L To R,night,0
+823276,2026-07-11,2026,R,SD,TOR,2680,Petco Park,71,Cloudy,"8 mph, L To R",8,L To R,night,0
+823278,2026-07-10,2026,R,SD,TOR,2680,Petco Park,70,Partly Cloudy,"6 mph, L To R",6,L To R,night,0
+823279,2026-07-08,2026,R,SD,AZ,2680,Petco Park,72,Clear,"8 mph, L To R",8,L To R,night,0
+823281,2026-06-28,2026,R,SD,LAD,2680,Petco Park,70,Partly Cloudy,"10 mph, L To R",10,L To R,day,0
+823282,2026-07-06,2026,R,SD,AZ,2680,Petco Park,72,Clear,"11 mph, L To R",11,L To R,night,0
+823284,2026-06-24,2026,R,SD,ATL,2680,Petco Park,71,Partly Cloudy,"10 mph, L To R",10,L To R,night,0
+823285,2026-06-26,2026,R,SD,LAD,2680,Petco Park,70,Partly Cloudy,"9 mph, L To R",9,L To R,night,0
+823286,2026-06-23,2026,R,SD,ATL,2680,Petco Park,70,Partly Cloudy,"7 mph, L To R",7,L To R,night,0
+823288,2026-06-22,2026,R,SD,ATL,2680,Petco Park,69,Clear,"8 mph, L To R",8,L To R,night,0
+823290,2026-06-09,2026,R,SD,CIN,2680,Petco Park,70,Clear,"7 mph, Varies",7,Varies,night,0
+823291,2026-06-07,2026,R,SD,NYM,2680,Petco Park,70,Partly Cloudy,"9 mph, L To R",9,L To R,day,0
+823292,2026-06-06,2026,R,SD,NYM,2680,Petco Park,68,Cloudy,"6 mph, L To R",6,L To R,night,0
+823293,2026-06-05,2026,R,SD,NYM,2680,Petco Park,67,Cloudy,"7 mph, L To R",7,L To R,night,0
+823294,2026-05-26,2026,R,SD,PHI,2680,Petco Park,64,Partly Cloudy,"9 mph, L To R",9,L To R,night,0
+823295,2026-05-27,2026,R,SD,PHI,2680,Petco Park,67,Partly Cloudy,"10 mph, L To R",10,L To R,day,0
+823296,2026-05-25,2026,R,SD,PHI,2680,Petco Park,67,Partly Cloudy,"14 mph, L To R",14,L To R,day,0
+823297,2026-05-24,2026,R,SD,ATH,2680,Petco Park,66,Partly Cloudy,"9 mph, L To R",9,L To R,day,0
+823298,2026-05-22,2026,R,SD,ATH,2680,Petco Park,66,Clear,"7 mph, L To R",7,L To R,night,0
+823299,2026-05-20,2026,R,SD,LAD,2680,Petco Park,74,Clear,"8 mph, L To R",8,L To R,night,0
+823300,2026-05-23,2026,R,SD,ATH,2680,Petco Park,66,Partly Cloudy,"8 mph, L To R",8,L To R,night,0
+823302,2026-05-19,2026,R,SD,LAD,2680,Petco Park,71,Partly Cloudy,"8 mph, L To R",8,L To R,night,0
+823304,2026-05-09,2026,R,SD,STL,2680,Petco Park,68,Sunny,"7 mph, L To R",7,L To R,day,0
+823305,2026-05-10,2026,R,SD,STL,2680,Petco Park,68,Sunny,"8 mph, L To R",8,L To R,day,0
+823306,2026-05-07,2026,R,SD,STL,2680,Petco Park,64,Partly Cloudy,"7 mph, L To R",7,L To R,night,0
+823307,2026-05-03,2026,R,SD,CWS,2680,Petco Park,66,Cloudy,"8 mph, L To R",8,L To R,day,0
+823308,2026-05-02,2026,R,SD,CWS,2680,Petco Park,66,Partly Cloudy,"9 mph, L To R",9,L To R,night,0
+823311,2026-04-27,2026,R,SD,CHC,2680,Petco Park,64,Clear,"13 mph, L To R",13,L To R,night,0
+823312,2026-04-29,2026,R,SD,CHC,2680,Petco Park,70,Sunny,"13 mph, L To R",13,L To R,day,0
+823313,2026-04-16,2026,R,SD,SEA,2680,Petco Park,66,Partly Cloudy,"9 mph, Out To RF",9,Out To RF,night,0
+823314,2026-04-15,2026,R,SD,SEA,2680,Petco Park,64,Clear,"9 mph, L To R",9,L To R,night,0
+823315,2026-04-14,2026,R,SD,SEA,2680,Petco Park,66,Clear,"11 mph, L To R",11,L To R,night,0
+823316,2026-04-11,2026,R,SD,COL,2680,Petco Park,68,Clear,"11 mph, L To R",11,L To R,night,0
+823317,2026-04-12,2026,R,SD,COL,2680,Petco Park,67,Cloudy,"14 mph, L To R",14,L To R,day,0
+823318,2026-04-10,2026,R,SD,COL,2680,Petco Park,64,Partly Cloudy,"8 mph, L To R",8,L To R,night,0
+823319,2026-04-09,2026,R,SD,COL,2680,Petco Park,69,Cloudy,"7 mph, L To R",7,L To R,night,0
+823320,2026-03-30,2026,R,SD,SF,2680,Petco Park,68,Cloudy,"6 mph, Out To RF",6,Out To RF,night,0
+823321,2026-04-01,2026,R,SD,SF,2680,Petco Park,70,Partly Cloudy,"10 mph, L To R",10,L To R,day,0
+823322,2026-03-31,2026,R,SD,SF,2680,Petco Park,67,Overcast,"5 mph, L To R",5,L To R,night,0
+823323,2026-03-28,2026,R,SD,DET,2680,Petco Park,71,Partly Cloudy,"11 mph, L To R",11,L To R,night,0
+823324,2026-03-27,2026,R,SD,DET,2680,Petco Park,66,Partly Cloudy,"7 mph, L To R",7,L To R,night,0
+823325,2026-03-26,2026,R,SD,DET,2680,Petco Park,74,Sunny,"7 mph, L To R",7,L To R,day,0
+823326,2026-09-24,2026,R,PIT,STL,31,PNC Park,61,Sunny,"7 mph, In From RF",7,In From RF,day,0
+823327,2026-09-23,2026,R,PIT,STL,31,PNC Park,63,Partly Cloudy,"12 mph, In From CF",12,In From CF,night,0
+823328,2026-09-22,2026,R,PIT,STL,31,PNC Park,60,Overcast,"11 mph, In From CF",11,In From CF,night,0
+823329,2026-09-20,2026,R,PIT,KC,31,PNC Park,72,Partly Cloudy,"7 mph, Out To CF",7,Out To CF,day,0
+823330,2026-09-19,2026,R,PIT,KC,31,PNC Park,70,Partly Cloudy,"6 mph, In From CF",6,In From CF,night,0
+823331,2026-09-18,2026,R,PIT,KC,31,PNC Park,75,Clear,"8 mph, Calm",8,Calm,night,0
+823332,2026-09-16,2026,R,PIT,MIL,31,PNC Park,83,Partly Cloudy,"4 mph, Calm",4,Calm,night,0
+823333,2026-09-15,2026,R,PIT,MIL,31,PNC Park,79,Clear,"7 mph, Out To LF",7,Out To LF,night,0
+823334,2026-09-17,2026,R,PIT,MIL,31,PNC Park,77,Partly Cloudy,"5 mph, Out To LF",5,Out To LF,day,0
+823335,2026-09-05,2026,R,PIT,LAA,31,PNC Park,77,Cloudy,"7 mph, Out To CF",7,Out To CF,night,0
+823336,2026-09-06,2026,R,PIT,LAA,31,PNC Park,75,Sunny,"8 mph, In From LF",8,In From LF,day,0
+823337,2026-09-03,2026,R,PIT,SF,31,PNC Park,77,Cloudy,"7 mph, In From CF",7,In From CF,day,0
+823338,2026-09-04,2026,R,PIT,LAA,31,PNC Park,78,Partly Cloudy,"4 mph, Out To CF",4,Out To CF,night,0
+823339,2026-09-02,2026,R,PIT,SF,31,PNC Park,90,Partly Cloudy,"10 mph, Out To LF",10,Out To LF,night,0
+823341,2026-08-18,2026,R,PIT,DET,31,PNC Park,79,Clear,"5 mph, Out To LF",5,Out To LF,night,0
+823342,2026-08-19,2026,R,PIT,DET,31,PNC Park,75,Partly Cloudy,"10 mph, Out To LF",10,Out To LF,day,0
+823343,2026-08-17,2026,R,PIT,DET,31,PNC Park,79,Overcast,"6 mph, Out To RF",6,Out To RF,night,0
+823344,2026-08-16,2026,R,PIT,BOS,31,PNC Park,81,Overcast,"10 mph, Out To CF",10,Out To CF,day,0
+823345,2026-08-09,2026,R,PIT,NYM,31,PNC Park,81,Sunny,"7 mph, Calm",7,Calm,day,0
+823346,2026-08-14,2026,R,PIT,BOS,31,PNC Park,77,Partly Cloudy,"1 mph, R To L",1,R To L,night,0
+823347,2026-08-15,2026,R,PIT,BOS,31,PNC Park,79,Cloudy,"2 mph, R To L",2,R To L,night,0
+823348,2026-08-08,2026,R,PIT,NYM,31,PNC Park,84,Partly Cloudy,"11 mph, Out To LF",11,Out To LF,night,0
+823349,2026-08-07,2026,R,PIT,NYM,31,PNC Park,80,Partly Cloudy,"7 mph, Out To LF",7,Out To LF,night,0
+823350,2026-07-28,2026,R,PIT,AZ,31,PNC Park,79,Partly Cloudy,"9 mph, Out To CF",9,Out To CF,night,0
+823351,2026-07-29,2026,R,PIT,AZ,31,PNC Park,73,Cloudy,"10 mph, Out To RF",10,Out To RF,day,0
+823352,2026-07-24,2026,R,PIT,CHC,31,PNC Park,78,Cloudy,"7 mph, In From LF",7,In From LF,night,0
+823354,2026-07-26,2026,R,PIT,CHC,31,PNC Park,79,Partly Cloudy,"3 mph, Out To LF",3,Out To LF,day,0
+823356,2026-07-11,2026,R,PIT,MIL,31,PNC Park,82,Partly Cloudy,"5 mph, R To L",5,R To L,day,0
+823357,2026-07-11,2026,R,PIT,MIL,31,PNC Park,73,Overcast,"1 mph, Out To CF",1,Out To CF,night,0
+823358,2026-07-12,2026,R,PIT,MIL,31,PNC Park,81,Sunny,"5 mph, L To R",5,L To R,day,0
+823359,2026-07-09,2026,R,PIT,ATL,31,PNC Park,82,Partly Cloudy,"7 mph, Out To LF",7,Out To LF,day,0
+823360,2026-07-08,2026,R,PIT,ATL,31,PNC Park,84,Partly Cloudy,"7 mph, Out To CF",7,Out To CF,night,0
+823361,2026-07-07,2026,R,PIT,ATL,31,PNC Park,86,Partly Cloudy,"5 mph, Out To RF",5,Out To RF,night,0
+823362,2026-06-28,2026,R,PIT,CIN,31,PNC Park,77,Partly Cloudy,"3 mph, In From CF",3,In From CF,day,0
+823363,2026-06-26,2026,R,PIT,CIN,31,PNC Park,73,Partly Cloudy,"6 mph, Out To LF",6,Out To LF,night,0
+823365,2026-06-23,2026,R,PIT,SEA,31,PNC Park,73,Clear,"11 mph, Calm",11,Calm,night,0
+823367,2026-06-24,2026,R,PIT,SEA,31,PNC Park,78,Clear,"7 mph, Out To LF",7,Out To LF,night,0
+823368,2026-06-14,2026,R,PIT,MIA,31,PNC Park,75,Overcast,"13 mph, Out To LF",13,Out To LF,day,0
+823369,2026-06-13,2026,R,PIT,MIA,31,PNC Park,86,Sunny,"9 mph, L To R",9,L To R,day,0
+823370,2026-06-12,2026,R,PIT,MIA,31,PNC Park,81,Partly Cloudy,"8 mph, Out To LF",8,Out To LF,night,0
+823371,2026-06-11,2026,R,PIT,LAD,31,PNC Park,72,Overcast,"11 mph, Out To LF",11,Out To LF,night,0
+823372,2026-06-10,2026,R,PIT,LAD,31,PNC Park,87,Partly Cloudy,"11 mph, Out To LF",11,Out To LF,night,0
+823373,2026-05-31,2026,R,PIT,MIN,31,PNC Park,68,Sunny,"3 mph, In From CF",3,In From CF,day,0
+823374,2026-06-09,2026,R,PIT,LAD,31,PNC Park,81,Partly Cloudy,"8 mph, R To L",8,R To L,night,0
+823377,2026-05-29,2026,R,PIT,MIN,31,PNC Park,79,Clear,"11 mph, Out To LF",11,Out To LF,night,0
+823378,2026-05-28,2026,R,PIT,CHC,31,PNC Park,73,Clear,"10 mph, L To R",10,L To R,night,0
+823380,2026-05-25,2026,R,PIT,CHC,31,PNC Park,73,Cloudy,"5 mph, Out To CF",5,Out To CF,day,0
+823383,2026-05-14,2026,R,PIT,COL,31,PNC Park,49,Partly Cloudy,"12 mph, Out To CF",12,Out To CF,day,0
+823384,2026-05-15,2026,R,PIT,PHI,31,PNC Park,66,Partly Cloudy,"6 mph, Out To CF",6,Out To CF,night,0
+823385,2026-05-12,2026,R,PIT,COL,31,PNC Park,66,Partly Cloudy,"9 mph, Out To LF",9,Out To LF,night,0
+823387,2026-05-03,2026,R,PIT,CIN,31,PNC Park,56,Partly Cloudy,"13 mph, Out To LF",13,Out To LF,day,0
+823388,2026-05-02,2026,R,PIT,CIN,31,PNC Park,43,Overcast,"10 mph, Out To RF",10,Out To RF,day,0
+823389,2026-05-01,2026,R,PIT,CIN,31,PNC Park,47,Cloudy,"11 mph, Out To CF",11,Out To CF,night,0
+823390,2026-04-28,2026,R,PIT,STL,31,PNC Park,71,Partly Cloudy,"7 mph, Out To LF",7,Out To LF,night,0
+823393,2026-04-19,2026,R,PIT,TB,31,PNC Park,50,Partly Cloudy,"15 mph, Out To CF",15,Out To CF,day,0
+823394,2026-04-18,2026,R,PIT,TB,31,PNC Park,81,Cloudy,"17 mph, Out To LF",17,Out To LF,day,0
+823395,2026-04-27,2026,R,PIT,STL,31,PNC Park,72,Partly Cloudy,"10 mph, In From CF",10,In From CF,night,0
+823396,2026-04-16,2026,R,PIT,WSH,31,PNC Park,75,Partly Cloudy,"13 mph, Out To LF",13,Out To LF,day,0
+823397,2026-04-17,2026,R,PIT,TB,31,PNC Park,77,Clear,"2 mph, Out To CF",2,Out To CF,night,0
+823398,2026-04-14,2026,R,PIT,WSH,31,PNC Park,68,Cloudy,"10 mph, Varies",10,Varies,night,0
+823401,2026-04-06,2026,R,PIT,SD,31,PNC Park,52,Drizzle,"12 mph, Out To CF",12,Out To CF,night,0
+823402,2026-04-07,2026,R,PIT,SD,31,PNC Park,41,Clear,"9 mph, Out To RF",9,Out To RF,night,0
+823403,2026-04-08,2026,R,PIT,SD,31,PNC Park,46,Sunny,"8 mph, In From CF",8,In From CF,day,0
+823404,2026-04-04,2026,R,PIT,BAL,31,PNC Park,82,Partly Cloudy,"15 mph, Out To LF",15,Out To LF,day,0
+823405,2026-04-05,2026,R,PIT,BAL,31,PNC Park,45,Partly Cloudy,"16 mph, Out To LF",16,Out To LF,day,0
+823406,2026-04-03,2026,R,PIT,BAL,31,PNC Park,75,Cloudy,"16 mph, Out To LF",16,Out To LF,day,0
+823408,2026-09-27,2026,R,PHI,TB,2681,Citizens Bank Park,65,Overcast,"19 mph, In From RF",19,In From RF,day,0
+823409,2026-09-25,2026,R,PHI,TB,2681,Citizens Bank Park,71,Partly Cloudy,"17 mph, In From CF",17,In From CF,night,0
+823410,2026-09-23,2026,R,PHI,MIL,2681,Citizens Bank Park,65,Partly Cloudy,"14 mph, R To L",14,R To L,night,0
+823411,2026-09-24,2026,R,PHI,MIL,2681,Citizens Bank Park,66,Overcast,"11 mph, In From RF",11,In From RF,night,0
+823412,2026-09-22,2026,R,PHI,MIL,2681,Citizens Bank Park,63,Overcast,"9 mph, In From RF",9,In From RF,night,0
+823414,2026-09-08,2026,R,PHI,HOU,2681,Citizens Bank Park,84,Partly Cloudy,"6 mph, Out To RF",6,Out To RF,night,0
+823415,2026-09-07,2026,R,PHI,ATL,2681,Citizens Bank Park,77,Partly Cloudy,"8 mph, In From LF",8,In From LF,day,0
+823416,2026-09-09,2026,R,PHI,HOU,2681,Citizens Bank Park,82,Partly Cloudy,"13 mph, Out To CF",13,Out To CF,night,0
+823418,2026-09-04,2026,R,PHI,ATL,2681,Citizens Bank Park,85,Partly Cloudy,"8 mph, Out To CF",8,Out To CF,night,0
+823419,2026-09-05,2026,R,PHI,ATL,2681,Citizens Bank Park,83,Partly Cloudy,"10 mph, In From CF",10,In From CF,night,0
+823420,2026-08-21,2026,R,PHI,STL,2681,Citizens Bank Park,82,Partly Cloudy,"4 mph, Varies",4,Varies,night,0
+823421,2026-08-23,2026,R,PHI,STL,2681,Citizens Bank Park,79,Partly Cloudy,"11 mph, L To R",11,L To R,day,0
+823422,2026-08-22,2026,R,PHI,STL,2681,Citizens Bank Park,77,Cloudy,"4 mph, Out To CF",4,Out To CF,night,0
+823423,2026-08-18,2026,R,PHI,MIA,2681,Citizens Bank Park,85,Partly Cloudy,"9 mph, In From LF",9,In From LF,night,0
+823424,2026-08-19,2026,R,PHI,MIA,2681,Citizens Bank Park,85,Partly Cloudy,"9 mph, L To R",9,L To R,night,0
+823425,2026-08-09,2026,R,PHI,TOR,2681,Citizens Bank Park,90,Partly Cloudy,"7 mph, L To R",7,L To R,day,0
+823427,2026-08-17,2026,R,PHI,MIA,2681,Citizens Bank Park,86,Cloudy,"5 mph, Out To CF",5,Out To CF,night,0
+823429,2026-08-05,2026,R,PHI,WSH,2681,Citizens Bank Park,81,Overcast,"7 mph, Out To LF",7,Out To LF,night,0
+823430,2026-08-06,2026,R,PHI,WSH,2681,Citizens Bank Park,90,Partly Cloudy,"9 mph, Out To CF",9,Out To CF,night,0
+823431,2026-08-03,2026,R,PHI,WSH,2681,Citizens Bank Park,89,Partly Cloudy,"7 mph, L To R",7,L To R,night,0
+823432,2026-08-04,2026,R,PHI,WSH,2681,Citizens Bank Park,84,Partly Cloudy,"4 mph, Out To CF",4,Out To CF,night,0
+823433,2026-07-26,2026,R,PHI,NYY,2681,Citizens Bank Park,81,Partly Cloudy,"7 mph, Out To LF",7,Out To LF,night,0
+823434,2026-07-24,2026,R,PHI,NYY,2681,Citizens Bank Park,80,Partly Cloudy,"9 mph, Out To CF",9,Out To CF,night,0
+823437,2026-07-21,2026,R,PHI,LAD,2681,Citizens Bank Park,73,Cloudy,"11 mph, Out To CF",11,Out To CF,night,0
+823438,2026-07-22,2026,R,PHI,LAD,2681,Citizens Bank Park,89,Partly Cloudy,"12 mph, L To R",12,L To R,night,0
+823440,2026-07-16,2026,R,PHI,NYM,2681,Citizens Bank Park,94,Cloudy,"2 mph, Out To CF",2,Out To CF,night,0
+823441,2026-07-18,2026,R,PHI,NYM,2681,Citizens Bank Park,87,Overcast,"8 mph, Out To RF",8,Out To RF,day,0
+823442,2026-07-02,2026,R,PHI,PIT,2681,Citizens Bank Park,98,Partly Cloudy,"8 mph, Out To RF",8,Out To RF,day,0
+823445,2026-06-30,2026,R,PHI,PIT,2681,Citizens Bank Park,91,Partly Cloudy,"15 mph, Out To CF",15,Out To CF,night,0
+823446,2026-07-01,2026,R,PHI,PIT,2681,Citizens Bank Park,96,Partly Cloudy,"10 mph, Out To CF",10,Out To CF,night,0
+823447,2026-06-20,2026,R,PHI,NYM,2681,Citizens Bank Park,80,Partly Cloudy,"13 mph, Out To RF",13,Out To RF,night,0
+823448,2026-06-18,2026,R,PHI,NYM,2681,Citizens Bank Park,89,Partly Cloudy,"21 mph, Out To RF",21,Out To RF,night,0
+823449,2026-06-21,2026,R,PHI,NYM,2681,Citizens Bank Park,83,Partly Cloudy,"10 mph, Out To RF",10,Out To RF,night,0
+823450,2026-06-17,2026,R,PHI,MIA,2681,Citizens Bank Park,81,Partly Cloudy,"10 mph, Out To CF",10,Out To CF,day,0
+823451,2026-06-16,2026,R,PHI,MIA,2681,Citizens Bank Park,78,Clear,"8 mph, Out To CF",8,Out To CF,night,0
+823453,2026-06-07,2026,R,PHI,CWS,2681,Citizens Bank Park,85,Partly Cloudy,"15 mph, Out To RF",15,Out To RF,day,0
+823454,2026-06-06,2026,R,PHI,CWS,2681,Citizens Bank Park,91,Partly Cloudy,"16 mph, Out To RF",16,Out To RF,day,0
+823455,2026-06-05,2026,R,PHI,CWS,2681,Citizens Bank Park,90,Clear,"10 mph, L To R",10,L To R,night,0
+823456,2026-06-03,2026,R,PHI,SD,2681,Citizens Bank Park,83,Clear,"6 mph, L To R",6,L To R,night,0
+823457,2026-06-04,2026,R,PHI,SD,2681,Citizens Bank Park,87,Sunny,"7 mph, L To R",7,L To R,day,0
+823459,2026-05-24,2026,R,PHI,CLE,2681,Citizens Bank Park,62,Overcast,"9 mph, In From RF",9,In From RF,day,0
+823460,2026-06-02,2026,R,PHI,SD,2681,Citizens Bank Park,75,Partly Cloudy,"8 mph, In From CF",8,In From CF,night,0
+823462,2026-05-20,2026,R,PHI,CIN,2681,Citizens Bank Park,92,Sunny,"11 mph, Out To RF",11,Out To RF,day,0
+823463,2026-05-10,2026,R,PHI,COL,2681,Citizens Bank Park,73,Partly Cloudy,"6 mph, Out To RF",6,Out To RF,day,0
+823464,2026-05-19,2026,R,PHI,CIN,2681,Citizens Bank Park,95,Partly Cloudy,"15 mph, Out To RF",15,Out To RF,night,0
+823465,2026-05-18,2026,R,PHI,CIN,2681,Citizens Bank Park,93,Clear,"13 mph, Out To CF",13,Out To CF,night,0
+823467,2026-05-07,2026,R,PHI,ATH,2681,Citizens Bank Park,65,Clear,"7 mph, L To R",7,L To R,night,0
+823468,2026-05-09,2026,R,PHI,COL,2681,Citizens Bank Park,61,Cloudy,"7 mph, In From RF",7,In From RF,night,0
+823469,2026-05-05,2026,R,PHI,ATH,2681,Citizens Bank Park,79,Partly Cloudy,"20 mph, Out To LF",20,Out To LF,night,0
+823470,2026-05-06,2026,R,PHI,ATH,2681,Citizens Bank Park,69,Cloudy,"12 mph, Out To RF",12,Out To RF,night,0
+823471,2026-04-30,2026,R,PHI,SF,2681,Citizens Bank Park,63,Partly Cloudy,"9 mph, L To R",9,L To R,night,0
+823472,2026-04-30,2026,R,PHI,SF,2681,Citizens Bank Park,59,Cloudy,"10 mph, In From LF",10,In From LF,day,0
+823473,2026-04-28,2026,R,PHI,SF,2681,Citizens Bank Park,60,Partly Cloudy,"6 mph, Out To LF",6,Out To LF,night,0
+823474,2026-04-18,2026,R,PHI,ATL,2681,Citizens Bank Park,67,Partly Cloudy,"13 mph, Out To RF",13,Out To RF,night,0
+823476,2026-04-17,2026,R,PHI,ATL,2681,Citizens Bank Park,78,Partly Cloudy,"11 mph, In From LF",11,In From LF,night,0
+823477,2026-04-15,2026,R,PHI,CHC,2681,Citizens Bank Park,86,Partly Cloudy,"14 mph, Out To RF",14,Out To RF,night,0
+823478,2026-04-14,2026,R,PHI,CHC,2681,Citizens Bank Park,85,Partly Cloudy,"15 mph, Out To CF",15,Out To CF,night,0
+823479,2026-04-12,2026,R,PHI,AZ,2681,Citizens Bank Park,65,Sunny,"9 mph, Out To CF",9,Out To CF,day,0
+823480,2026-04-11,2026,R,PHI,AZ,2681,Citizens Bank Park,62,Sunny,"14 mph, In From LF",14,In From LF,day,0
+823481,2026-04-13,2026,R,PHI,CHC,2681,Citizens Bank Park,78,Clear,"16 mph, Out To RF",16,Out To RF,night,0
+823482,2026-04-10,2026,R,PHI,AZ,2681,Citizens Bank Park,68,Clear,"12 mph, Out To CF",12,Out To CF,night,0
+823484,2026-03-30,2026,R,PHI,WSH,2681,Citizens Bank Park,67,Cloudy,"16 mph, Out To CF",16,Out To CF,night,0
+823485,2026-03-31,2026,R,PHI,WSH,2681,Citizens Bank Park,78,Partly Cloudy,"16 mph, Out To CF",16,Out To CF,night,0
+823486,2026-03-26,2026,R,PHI,TEX,2681,Citizens Bank Park,76,Partly Cloudy,"16 mph, Out To CF",16,Out To CF,day,0
+823488,2026-03-28,2026,R,PHI,TEX,2681,Citizens Bank Park,45,Sunny,"18 mph, In From LF",18,In From LF,day,0
+823491,2026-09-25,2026,R,NYY,BAL,3313,Yankee Stadium,69,Cloudy,"17 mph, In From LF",17,In From LF,night,0
+823492,2026-09-23,2026,R,NYY,TB,3313,Yankee Stadium,64,Partly Cloudy,"13 mph, In From LF",13,In From LF,night,0
+823493,2026-09-24,2026,R,NYY,TB,3313,Yankee Stadium,64,Partly Cloudy,"13 mph, In From LF",13,In From LF,night,0
+823494,2026-09-22,2026,R,NYY,TB,3313,Yankee Stadium,65,Cloudy,"13 mph, L To R",13,L To R,night,0
+823495,2026-09-13,2026,R,NYY,NYM,3313,Yankee Stadium,72,Rain,"5 mph, In From LF",5,In From LF,day,0
+823496,2026-09-12,2026,R,NYY,NYM,3313,Yankee Stadium,78,Cloudy,"10 mph, Out To LF",10,Out To LF,day,0
+823498,2026-09-11,2026,R,NYY,NYM,3313,Yankee Stadium,74,Clear,"7 mph, L To R",7,L To R,night,0
+823500,2026-09-08,2026,R,NYY,COL,3313,Yankee Stadium,76,Partly Cloudy,"3 mph, Out To RF",3,Out To RF,night,0
+823501,2026-08-29,2026,R,NYY,BOS,3313,Yankee Stadium,75,Clear,"4 mph, In From LF",4,In From LF,night,0
+823502,2026-08-30,2026,R,NYY,BOS,3313,Yankee Stadium,77,Cloudy,"10 mph, Out To LF",10,Out To LF,day,0
+823505,2026-08-25,2026,R,NYY,HOU,3313,Yankee Stadium,77,Partly Cloudy,"9 mph, Out To CF",9,Out To CF,night,0
+823507,2026-08-23,2026,R,NYY,TOR,3313,Yankee Stadium,79,Partly Cloudy,"11 mph, Calm",11,Calm,day,0
+823508,2026-08-13,2026,R,NYY,SEA,3313,Yankee Stadium,85,Partly Cloudy,"9 mph, Out To RF",9,Out To RF,day,0
+823509,2026-08-22,2026,R,NYY,TOR,3313,Yankee Stadium,74,Cloudy,"6 mph, In From LF",6,In From LF,day,0
+823510,2026-08-21,2026,R,NYY,TOR,3313,Yankee Stadium,75,Partly Cloudy,"8 mph, In From LF",8,In From LF,night,0
+823513,2026-08-09,2026,R,NYY,ATL,3313,Yankee Stadium,90,Partly Cloudy,"8 mph, Out To RF",8,Out To RF,day,0
+823514,2026-08-08,2026,R,NYY,ATL,3313,Yankee Stadium,89,Partly Cloudy,"9 mph, Out To RF",9,Out To RF,day,0
+823515,2026-08-07,2026,R,NYY,ATL,3313,Yankee Stadium,76,Cloudy,"2 mph, Out To RF",2,Out To RF,night,0
+823516,2026-08-05,2026,R,NYY,STL,3313,Yankee Stadium,77,Cloudy,"8 mph, R To L",8,R To L,night,0
+823517,2026-08-04,2026,R,NYY,STL,3313,Yankee Stadium,80,Partly Cloudy,"6 mph, R To L",6,R To L,night,0
+823519,2026-07-22,2026,R,NYY,PIT,3313,Yankee Stadium,82,Partly Cloudy,"15 mph, Out To RF",15,Out To RF,night,0
+823520,2026-08-03,2026,R,NYY,STL,3313,Yankee Stadium,80,Clear,"13 mph, L To R",13,L To R,night,0
+823521,2026-07-19,2026,R,NYY,LAD,3313,Yankee Stadium,76,Partly Cloudy,"10 mph, Varies",10,Varies,night,0
+823522,2026-07-20,2026,R,NYY,PIT,3313,Yankee Stadium,79,Clear,"11 mph, R To L",11,R To L,night,0
+823523,2026-07-19,2026,R,NYY,LAD,3313,Yankee Stadium,76,Sunny,"15 mph, Out To RF",15,Out To RF,night,0
+823524,2026-07-17,2026,R,NYY,LAD,3313,Yankee Stadium,81,Partly Cloudy,"7 mph, Out To CF",7,Out To CF,night,0
+823525,2026-07-05,2026,R,NYY,MIN,3313,Yankee Stadium,77,Overcast,"6 mph, In From LF",6,In From LF,day,0
+823526,2026-07-04,2026,R,NYY,MIN,3313,Yankee Stadium,95,Sunny,"10 mph, Out To RF",10,Out To RF,day,0
+823527,2026-07-03,2026,R,NYY,MIN,3313,Yankee Stadium,92,Partly Cloudy,"11 mph, Out To CF",11,Out To CF,night,0
+823528,2026-06-30,2026,R,NYY,DET,3313,Yankee Stadium,86,Partly Cloudy,"9 mph, R To L",9,R To L,night,0
+823529,2026-06-29,2026,R,NYY,DET,3313,Yankee Stadium,83,Clear,"12 mph, R To L",12,R To L,night,0
+823530,2026-07-01,2026,R,NYY,DET,3313,Yankee Stadium,95,Sunny,"2 mph, Out To LF",2,Out To LF,day,0
+823531,2026-06-21,2026,R,NYY,CIN,3313,Yankee Stadium,79,Partly Cloudy,"6 mph, In From LF",6,In From LF,day,0
+823532,2026-06-20,2026,R,NYY,CIN,3313,Yankee Stadium,79,Partly Cloudy,"16 mph, Out To RF",16,Out To RF,day,0
+823533,2026-06-18,2026,R,NYY,CWS,3313,Yankee Stadium,86,Partly Cloudy,"6 mph, Varies",6,Varies,night,0
+823534,2026-06-19,2026,R,NYY,CIN,3313,Yankee Stadium,77,Partly Cloudy,"15 mph, Out To RF",15,Out To RF,night,0
+823535,2026-06-16,2026,R,NYY,CWS,3313,Yankee Stadium,72,Clear,"8 mph, Out To LF",8,Out To LF,night,0
+823536,2026-06-17,2026,R,NYY,CWS,3313,Yankee Stadium,72,Partly Cloudy,"12 mph, R To L",12,R To L,night,0
+823537,2026-06-07,2026,R,NYY,BOS,3313,Yankee Stadium,81,Partly Cloudy,"14 mph, Out To RF",14,Out To RF,day,0
+823538,2026-06-05,2026,R,NYY,BOS,3313,Yankee Stadium,85,Partly Cloudy,"9 mph, R To L",9,R To L,night,0
+823540,2026-06-03,2026,R,NYY,CLE,3313,Yankee Stadium,76,Clear,"11 mph, Out To LF",11,Out To LF,night,0
+823541,2026-06-02,2026,R,NYY,CLE,3313,Yankee Stadium,75,Partly Cloudy,"10 mph, L To R",10,L To R,night,0
+823542,2026-06-04,2026,R,NYY,CLE,3313,Yankee Stadium,87,Sunny,"3 mph, Out To LF",3,Out To LF,day,0
+823543,2026-09-22,2026,R,NYY,TB,3313,Yankee Stadium,69,Cloudy,"15 mph, L To R",15,L To R,day,0
+823545,2026-05-21,2026,R,NYY,TOR,3313,Yankee Stadium,64,Cloudy,"2 mph, Calm",2,Calm,night,0
+823546,2026-05-22,2026,R,NYY,TB,3313,Yankee Stadium,66,Partly Cloudy,"10 mph, Out To LF",10,Out To LF,night,0
+823548,2026-05-19,2026,R,NYY,TOR,3313,Yankee Stadium,90,Partly Cloudy,"16 mph, Out To CF",16,Out To CF,night,0
+823549,2026-05-18,2026,R,NYY,TOR,3313,Yankee Stadium,80,Clear,"10 mph, In From RF",10,In From RF,night,0
+823550,2026-05-06,2026,R,NYY,TEX,3313,Yankee Stadium,67,Overcast,"11 mph, Out To LF",11,Out To LF,night,0
+823551,2026-05-07,2026,R,NYY,TEX,3313,Yankee Stadium,60,Sunny,"9 mph, Out To RF",9,Out To RF,day,0
+823552,2026-05-04,2026,R,NYY,BAL,3313,Yankee Stadium,70,Clear,"13 mph, Out To LF",13,Out To LF,night,0
+823555,2026-05-03,2026,R,NYY,BAL,3313,Yankee Stadium,60,Partly Cloudy,"18 mph, Varies",18,Varies,day,0
+823556,2026-04-19,2026,R,NYY,KC,3313,Yankee Stadium,42,Rain,"14 mph, Out To RF",14,Out To RF,day,0
+823557,2026-05-01,2026,R,NYY,BAL,3313,Yankee Stadium,63,Clear,"15 mph, R To L",15,R To L,night,0
+823558,2026-04-18,2026,R,NYY,KC,3313,Yankee Stadium,66,Partly Cloudy,"8 mph, L To R",8,L To R,day,0
+823559,2026-04-17,2026,R,NYY,KC,3313,Yankee Stadium,74,Partly Cloudy,"8 mph, L To R",8,L To R,night,0
+823560,2026-04-16,2026,R,NYY,LAA,3313,Yankee Stadium,87,Cloudy,"10 mph, Out To LF",10,Out To LF,day,0
+823562,2026-04-14,2026,R,NYY,LAA,3313,Yankee Stadium,81,Clear,"16 mph, R To L",16,R To L,night,0
+823563,2026-04-13,2026,R,NYY,LAA,3313,Yankee Stadium,77,Partly Cloudy,"15 mph, Out To CF",15,Out To CF,night,0
+823564,2026-04-08,2026,R,NYY,ATH,3313,Yankee Stadium,44,Clear,"8 mph, R To L",8,R To L,night,0
+823567,2026-04-07,2026,R,NYY,ATH,3313,Yankee Stadium,43,Clear,"16 mph, Out To RF",16,Out To RF,night,0
+823568,2026-04-03,2026,R,NYY,MIA,3313,Yankee Stadium,58,Partly Cloudy,"8 mph, Out To LF",8,Out To LF,day,0
+823569,2026-04-04,2026,R,NYY,MIA,3313,Yankee Stadium,52,Partly Cloudy,"14 mph, L To R",14,L To R,night,0
+823570,2026-09-20,2026,R,NYM,PHI,3289,Citi Field,68,Drizzle,"8 mph, Out To LF",8,Out To LF,day,0
+823571,2026-09-19,2026,R,NYM,PHI,3289,Citi Field,68,Cloudy,"6 mph, In From RF",6,In From RF,day,0
+823572,2026-09-18,2026,R,NYM,PHI,3289,Citi Field,76,Partly Cloudy,"6 mph, In From CF",6,In From CF,night,0
+823573,2026-09-17,2026,R,NYM,PHI,3289,Citi Field,76,Cloudy,"6 mph, Out To LF",6,Out To LF,night,0
+823574,2026-09-15,2026,R,NYM,BAL,3289,Citi Field,68,Clear,"7 mph, Out To LF",7,Out To LF,night,0
+823575,2026-09-14,2026,R,NYM,BAL,3289,Citi Field,70,Clear,"15 mph, In From LF",15,In From LF,night,0
+823579,2026-09-04,2026,R,NYM,SF,3289,Citi Field,81,Clear,"7 mph, L To R",7,L To R,night,0
+823580,2026-08-30,2026,R,NYM,HOU,3289,Citi Field,81,Cloudy,"9 mph, Out To CF",9,Out To CF,day,0
+823581,2026-08-27,2026,R,NYM,MIL,3289,Citi Field,74,Overcast,"10 mph, Out To LF",10,Out To LF,night,0
+823582,2026-08-29,2026,R,NYM,HOU,3289,Citi Field,79,Sunny,"4 mph, In From LF",4,In From LF,day,0
+823583,2026-08-28,2026,R,NYM,HOU,3289,Citi Field,79,Partly Cloudy,"5 mph, In From LF",5,In From LF,night,0
+823585,2026-08-25,2026,R,NYM,MIL,3289,Citi Field,77,Partly Cloudy,"6 mph, Out To RF",6,Out To RF,night,0
+823586,2026-08-18,2026,R,NYM,SD,3289,Citi Field,80,Partly Cloudy,"6 mph, Out To LF",6,Out To LF,night,0
+823588,2026-08-15,2026,R,NYM,WSH,3289,Citi Field,83,Sunny,"4 mph, Out To LF",4,Out To LF,day,0
+823589,2026-08-17,2026,R,NYM,SD,3289,Citi Field,77,Cloudy,"6 mph, In From RF",6,In From RF,night,0
+823590,2026-08-16,2026,R,NYM,WSH,3289,Citi Field,79,Cloudy,"13 mph, Out To LF",13,Out To LF,day,0
+823592,2026-08-02,2026,R,NYM,MIA,3289,Citi Field,82,Partly Cloudy,"13 mph, Out To LF",13,Out To LF,day,0
+823593,2026-07-31,2026,R,NYM,MIA,3289,Citi Field,79,Partly Cloudy,"7 mph, Out To LF",7,Out To LF,night,0
+823594,2026-08-01,2026,R,NYM,MIA,3289,Citi Field,87,Sunny,"4 mph, Out To LF",4,Out To LF,day,0
+823595,2026-07-30,2026,R,NYM,MIA,3289,Citi Field,72,Cloudy,"2 mph, R To L",2,R To L,night,0
+823596,2026-07-29,2026,R,NYM,ATL,3289,Citi Field,78,Cloudy,"7 mph, L To R",7,L To R,day,0
+823597,2026-07-27,2026,R,NYM,ATL,3289,Citi Field,79,Cloudy,"9 mph, Out To LF",9,Out To LF,night,0
+823598,2026-07-29,2026,R,NYM,ATL,3289,Citi Field,77,Cloudy,"6 mph, Out To RF",6,Out To RF,night,0
+823599,2026-07-26,2026,R,NYM,LAD,3289,Citi Field,79,Sunny,"5 mph, In From CF",5,In From CF,day,0
+823600,2026-07-25,2026,R,NYM,LAD,3289,Citi Field,77,Clear,"12 mph, R To L",12,R To L,night,0
+823601,2026-07-24,2026,R,NYM,LAD,3289,Citi Field,77,Cloudy,"7 mph, Out To LF",7,Out To LF,night,0
+823602,2026-07-12,2026,R,NYM,BOS,3289,Citi Field,83,Sunny,"2 mph, In From RF",2,In From RF,day,0
+823603,2026-07-11,2026,R,NYM,BOS,3289,Citi Field,82,Cloudy,"7 mph, In From RF",7,In From RF,day,0
+823604,2026-07-10,2026,R,NYM,BOS,3289,Citi Field,82,Cloudy,"6 mph, Out To RF",6,Out To RF,night,0
+823605,2026-07-08,2026,R,NYM,KC,3289,Citi Field,79,Clear,"10 mph, Out To LF",10,Out To LF,night,0
+823606,2026-07-09,2026,R,NYM,KC,3289,Citi Field,83,Cloudy,"11 mph, In From CF",11,In From CF,day,0
+823607,2026-07-07,2026,R,NYM,KC,3289,Citi Field,69,Cloudy,"3 mph, In From LF",3,In From LF,night,0
+823608,2026-06-28,2026,R,NYM,PHI,3289,Citi Field,82,Partly Cloudy,"4 mph, In From RF",4,In From RF,day,0
+823609,2026-06-27,2026,R,NYM,PHI,3289,Citi Field,73,Drizzle,"4 mph, In From LF",4,In From LF,day,0
+823611,2026-06-24,2026,R,NYM,CHC,3289,Citi Field,81,Clear,"6 mph, L To R",6,L To R,night,0
+823613,2026-06-24,2026,R,NYM,CHC,3289,Citi Field,81,Sunny,"9 mph, L To R",9,L To R,night,0
+823614,2026-06-23,2026,R,NYM,CHC,3289,Citi Field,68,Cloudy,"4 mph, In From LF",4,In From LF,night,0
+823615,2026-06-14,2026,R,NYM,ATL,3289,Citi Field,87,Partly Cloudy,"12 mph, Out To LF",12,Out To LF,day,0
+823616,2026-06-13,2026,R,NYM,ATL,3289,Citi Field,88,Sunny,"8 mph, Out To RF",8,Out To RF,day,0
+823617,2026-06-12,2026,R,NYM,ATL,3289,Citi Field,76,Partly Cloudy,"5 mph, Out To RF",5,Out To RF,night,0
+823618,2026-06-10,2026,R,NYM,STL,3289,Citi Field,79,Cloudy,"9 mph, Out To LF",9,Out To LF,night,0
+823619,2026-06-11,2026,R,NYM,STL,3289,Citi Field,91,Partly Cloudy,"8 mph, Out To RF",8,Out To RF,day,0
+823620,2026-06-09,2026,R,NYM,STL,3289,Citi Field,72,Clear,"10 mph, Out To LF",10,Out To LF,night,0
+823621,2026-05-31,2026,R,NYM,MIA,3289,Citi Field,75,Partly Cloudy,"9 mph, L To R",9,L To R,day,0
+823623,2026-05-29,2026,R,NYM,MIA,3289,Citi Field,74,Partly Cloudy,"7 mph, Out To CF",7,Out To CF,night,0
+823624,2026-05-26,2026,R,NYM,CIN,3289,Citi Field,72,Cloudy,"8 mph, Out To LF",8,Out To LF,night,0
+823625,2026-05-25,2026,R,NYM,CIN,3289,Citi Field,71,Partly Cloudy,"4 mph, Out To CF",4,Out To CF,day,0
+823628,2026-05-17,2026,R,NYM,NYY,3289,Citi Field,85,Sunny,"2 mph, Out To CF",2,Out To CF,day,0
+823629,2026-05-15,2026,R,NYM,NYY,3289,Citi Field,66,Partly Cloudy,"8 mph, L To R",8,L To R,night,0
+823630,2026-05-14,2026,R,NYM,DET,3289,Citi Field,62,Cloudy,"2 mph, In From LF",2,In From LF,day,0
+823632,2026-05-12,2026,R,NYM,DET,3289,Citi Field,59,Clear,"12 mph, Out To LF",12,Out To LF,night,0
+823633,2026-04-29,2026,R,NYM,WSH,3289,Citi Field,53,Cloudy,"8 mph, Out To LF",8,Out To LF,night,0
+823634,2026-04-30,2026,R,NYM,WSH,3289,Citi Field,54,Cloudy,"4 mph, Out To RF",4,Out To RF,day,0
+823636,2026-04-28,2026,R,NYM,WSH,3289,Citi Field,57,Cloudy,"7 mph, Out To LF",7,Out To LF,night,0
+823637,2026-04-26,2026,R,NYM,COL,3289,Citi Field,57,Clear,"8 mph, In From RF",8,In From RF,day,0
+823639,2026-04-23,2026,R,NYM,MIN,3289,Citi Field,69,Partly Cloudy,"8 mph, L To R",8,L To R,night,0
+823640,2026-04-21,2026,R,NYM,MIN,3289,Citi Field,46,Partly Cloudy,"11 mph, Out To LF",11,Out To LF,night,0
+823641,2026-04-22,2026,R,NYM,MIN,3289,Citi Field,53,Clear,"3 mph, In From RF",3,In From RF,night,0
+823642,2026-04-12,2026,R,NYM,ATH,3289,Citi Field,55,Sunny,"6 mph, Out To LF",6,Out To LF,day,0
+823644,2026-04-11,2026,R,NYM,ATH,3289,Citi Field,62,Sunny,"12 mph, L To R",12,L To R,day,0
+823645,2026-04-09,2026,R,NYM,AZ,3289,Citi Field,45,Clear,"9 mph, Out To LF",9,Out To LF,night,0
+823646,2026-04-08,2026,R,NYM,AZ,3289,Citi Field,48,Sunny,"6 mph, Out To LF",6,Out To LF,day,0
+823647,2026-03-29,2026,R,NYM,PIT,3289,Citi Field,49,Sunny,"4 mph, Out To LF",4,Out To LF,day,0
+823648,2026-04-07,2026,R,NYM,AZ,3289,Citi Field,50,Sunny,"17 mph, L To R",17,L To R,day,0
+823649,2026-03-26,2026,R,NYM,PIT,3289,Citi Field,67,Sunny,"4 mph, Out To CF",4,Out To CF,day,0
+823652,2026-09-25,2026,R,MIN,TEX,3312,Target Field,68,Cloudy,"9 mph, In From RF",9,In From RF,night,0
+823653,2026-09-26,2026,R,MIN,TEX,3312,Target Field,62,Drizzle,"10 mph, In From CF",10,In From CF,day,0
+823654,2026-09-15,2026,R,MIN,NYY,3312,Target Field,69,Clear,"9 mph, Out To RF",9,Out To RF,night,0
+823655,2026-09-16,2026,R,MIN,NYY,3312,Target Field,71,Partly Cloudy,"10 mph, In From RF",10,In From RF,day,0
+823656,2026-09-14,2026,R,MIN,NYY,3312,Target Field,59,Cloudy,"12 mph, R To L",12,R To L,night,0
+823657,2026-09-12,2026,R,MIN,CLE,3312,Target Field,72,Sunny,"12 mph, Out To CF",12,Out To CF,day,0
+823658,2026-09-13,2026,R,MIN,CLE,3312,Target Field,69,Partly Cloudy,"7 mph, Out To RF",7,Out To RF,day,0
+823659,2026-09-11,2026,R,MIN,CLE,3312,Target Field,80,Partly Cloudy,"15 mph, R To L",15,R To L,night,0
+823660,2026-09-02,2026,R,MIN,DET,3312,Target Field,89,Clear,"2 mph, In From LF",2,In From LF,night,0
+823661,2026-09-01,2026,R,MIN,DET,3312,Target Field,85,Overcast,"3 mph, Out To CF",3,Out To CF,night,0
+823662,2026-08-30,2026,R,MIN,CWS,3312,Target Field,85,Overcast,"8 mph, In From CF",8,In From CF,day,0
+823664,2026-08-19,2026,R,MIN,ATL,3312,Target Field,77,Partly Cloudy,"3 mph, In From CF",3,In From CF,day,0
+823665,2026-08-29,2026,R,MIN,CWS,3312,Target Field,75,Cloudy,"10 mph, In From LF",10,In From LF,day,0
+823666,2026-08-28,2026,R,MIN,CWS,3312,Target Field,78,Partly Cloudy,"6 mph, Out To LF",6,Out To LF,night,0
+823668,2026-08-17,2026,R,MIN,ATL,3312,Target Field,79,Partly Cloudy,"10 mph, Out To CF",10,Out To CF,night,0
+823671,2026-08-15,2026,R,MIN,PHI,3312,Target Field,80,Overcast,"4 mph, R To L",4,R To L,night,0
+823672,2026-08-12,2026,R,MIN,BAL,3312,Target Field,86,Sunny,"7 mph, In From CF",7,In From CF,day,0
+823673,2026-08-11,2026,R,MIN,BAL,3312,Target Field,86,Clear,"5 mph, L To R",5,L To R,night,0
+823674,2026-07-30,2026,R,MIN,KC,3312,Target Field,84,Partly Cloudy,"10 mph, Out To LF",10,Out To LF,day,0
+823675,2026-08-10,2026,R,MIN,BAL,3312,Target Field,86,Clear,"3 mph, L To R",3,L To R,night,0
+823678,2026-07-26,2026,R,MIN,ATH,3312,Target Field,92,Partly Cloudy,"7 mph, Out To LF",7,Out To LF,day,0
+823680,2026-07-24,2026,R,MIN,ATH,3312,Target Field,79,Cloudy,"12 mph, Out To LF",12,Out To LF,night,0
+823681,2026-07-12,2026,R,MIN,LAA,3312,Target Field,90,Sunny,"11 mph, Out To LF",11,Out To LF,day,0
+823682,2026-07-11,2026,R,MIN,LAA,3312,Target Field,86,Partly Cloudy,"7 mph, Out To LF",7,Out To LF,day,0
+823683,2026-07-09,2026,R,MIN,CLE,3312,Target Field,79,Sunny,"6 mph, In From LF",6,In From LF,day,0
+823684,2026-07-08,2026,R,MIN,CLE,3312,Target Field,77,Partly Cloudy,"6 mph, Out To RF",6,Out To RF,night,0
+823686,2026-06-28,2026,R,MIN,COL,3312,Target Field,74,Overcast,"17 mph, In From RF",17,In From RF,day,0
+823687,2026-07-07,2026,R,MIN,CLE,3312,Target Field,82,Cloudy,"5 mph, R To L",5,R To L,night,0
+823688,2026-06-26,2026,R,MIN,COL,3312,Target Field,78,Partly Cloudy,"7 mph, R To L",7,R To L,night,0
+823689,2026-06-27,2026,R,MIN,COL,3312,Target Field,83,Partly Cloudy,"12 mph, In From LF",12,In From LF,night,0
+823693,2026-06-14,2026,R,MIN,STL,3312,Target Field,67,Partly Cloudy,"16 mph, Out To RF",16,Out To RF,day,0
+823694,2026-06-13,2026,R,MIN,STL,3312,Target Field,71,Sunny,"13 mph, Out To LF",13,Out To LF,day,0
+823695,2026-06-12,2026,R,MIN,STL,3312,Target Field,79,Partly Cloudy,"12 mph, Out To CF",12,Out To CF,night,0
+823698,2026-06-04,2026,R,MIN,KC,3312,Target Field,83,Cloudy,"9 mph, Out To LF",9,Out To LF,night,0
+823699,2026-06-05,2026,R,MIN,KC,3312,Target Field,75,Partly Cloudy,"6 mph, Out To RF",6,Out To RF,night,0
+823700,2026-06-02,2026,R,MIN,CWS,3312,Target Field,81,Partly Cloudy,"6 mph, R To L",6,R To L,night,0
+823701,2026-06-03,2026,R,MIN,CWS,3312,Target Field,81,Partly Cloudy,"9 mph, Out To LF",9,Out To LF,day,0
+823703,2026-05-20,2026,R,MIN,HOU,3312,Target Field,57,Partly Cloudy,"4 mph, L To R",4,L To R,day,0
+823704,2026-05-19,2026,R,MIN,HOU,3312,Target Field,55,Overcast,"10 mph, Out To RF",10,Out To RF,night,0
+823705,2026-05-18,2026,R,MIN,HOU,3312,Target Field,61,Overcast,"2 mph, Calm",2,Calm,night,0
+823706,2026-05-16,2026,R,MIN,MIL,3312,Target Field,81,Clear,"9 mph, Out To RF",9,Out To RF,night,0
+823707,2026-05-15,2026,R,MIN,MIL,3312,Target Field,85,Partly Cloudy,"7 mph, Out To CF",7,Out To CF,night,0
+823708,2026-05-17,2026,R,MIN,MIL,3312,Target Field,62,Cloudy,"13 mph, In From CF",13,In From CF,day,0
+823709,2026-05-14,2026,R,MIN,MIA,3312,Target Field,75,Partly Cloudy,"9 mph, R To L",9,R To L,day,0
+823713,2026-05-01,2026,R,MIN,TOR,3312,Target Field,53,Partly Cloudy,"7 mph, Out To RF",7,Out To RF,night,0
+823714,2026-04-30,2026,R,MIN,TOR,3312,Target Field,50,Partly Cloudy,"11 mph, R To L",11,R To L,night,0
+823715,2026-05-02,2026,R,MIN,TOR,3312,Target Field,60,Partly Cloudy,"8 mph, Out To LF",8,Out To LF,day,0
+823716,2026-04-28,2026,R,MIN,SEA,3312,Target Field,55,Clear,"11 mph, Out To LF",11,Out To LF,night,0
+823717,2026-04-29,2026,R,MIN,SEA,3312,Target Field,51,Partly Cloudy,"12 mph, R To L",12,R To L,day,0
+823718,2026-04-19,2026,R,MIN,CIN,3312,Target Field,42,Partly Cloudy,"12 mph, Out To RF",12,Out To RF,day,0
+823719,2026-04-27,2026,R,MIN,SEA,3312,Target Field,51,Overcast,"13 mph, Out To RF",13,Out To RF,night,0
+823720,2026-04-17,2026,R,MIN,CIN,3312,Target Field,43,Cloudy,"14 mph, Out To RF",14,Out To RF,night,0
+823722,2026-04-15,2026,R,MIN,BOS,3312,Target Field,59,Partly Cloudy,"3 mph, In From LF",3,In From LF,day,0
+823724,2026-04-09,2026,R,MIN,DET,3312,Target Field,45,Partly Cloudy,"6 mph, Out To RF",6,Out To RF,day,0
+823725,2026-04-13,2026,R,MIN,BOS,3312,Target Field,63,Overcast,"14 mph, Out To LF",14,Out To LF,night,0
+823726,2026-04-08,2026,R,MIN,DET,3312,Target Field,51,Partly Cloudy,"15 mph, Out To CF",15,Out To CF,night,0
+823727,2026-04-07,2026,R,MIN,DET,3312,Target Field,44,Partly Cloudy,"11 mph, R To L",11,R To L,night,0
+823728,2026-04-06,2026,R,MIN,DET,3312,Target Field,37,Clear,"6 mph, R To L",6,R To L,night,0
+823729,2026-04-05,2026,R,MIN,TB,3312,Target Field,50,Partly Cloudy,"13 mph, R To L",13,R To L,day,0
+823730,2026-04-04,2026,R,MIN,TB,3312,Target Field,39,Cloudy,"14 mph, Out To RF",14,Out To RF,night,0
+823731,2026-09-27,2026,R,MIL,STL,32,American Family Field,70,Partly Cloudy,"5 mph, L To R",5,L To R,day,0
+823732,2026-04-03,2026,R,MIN,TB,3312,Target Field,38,Overcast,"9 mph, In From LF",9,In From LF,day,0
+823733,2026-09-26,2026,R,MIL,STL,32,American Family Field,70,Roof Closed,"0 mph, None",0,None,night,1
+823734,2026-09-13,2026,R,MIL,CIN,32,American Family Field,72,Roof Closed,"0 mph, None",0,None,day,1
+823735,2026-09-25,2026,R,MIL,STL,32,American Family Field,69,Roof Closed,"0 mph, None",0,None,night,1
+823736,2026-09-11,2026,R,MIL,CIN,32,American Family Field,73,Clear,"8 mph, In From CF",8,In From CF,night,0
+823737,2026-09-12,2026,R,MIL,CIN,32,American Family Field,78,Partly Cloudy,"10 mph, Out To CF",10,Out To CF,night,0
+823738,2026-09-08,2026,R,MIL,CHC,32,American Family Field,75,Roof Closed,"0 mph, None",0,None,night,1
+823739,2026-09-09,2026,R,MIL,CHC,32,American Family Field,81,Partly Cloudy,"7 mph, Out To LF",7,Out To LF,night,0
+823741,2026-08-29,2026,R,MIL,TEX,32,American Family Field,77,Roof Closed,"0 mph, None",0,None,night,1
+823742,2026-09-07,2026,R,MIL,CHC,32,American Family Field,78,Partly Cloudy,"10 mph, In From CF",10,In From CF,day,0
+823743,2026-08-22,2026,R,MIL,ATL,32,American Family Field,78,Partly Cloudy,"10 mph, Out To CF",10,Out To CF,day,0
+823746,2026-08-21,2026,R,MIL,ATL,32,American Family Field,75,Roof Closed,"0 mph, None",0,None,day,1
+823747,2026-08-20,2026,R,MIL,SEA,32,American Family Field,78,Sunny,"7 mph, In From CF",7,In From CF,day,0
+823748,2026-08-19,2026,R,MIL,SEA,32,American Family Field,72,Partly Cloudy,"6 mph, In From LF",6,In From LF,night,0
+823749,2026-08-18,2026,R,MIL,SEA,32,American Family Field,80,Roof Closed,"0 mph, None",0,None,night,1
+823750,2026-08-07,2026,R,MIL,MIN,32,American Family Field,83,Partly Cloudy,"6 mph, In From RF",6,In From RF,night,0
+823751,2026-08-09,2026,R,MIL,MIN,32,American Family Field,78,Roof Closed,"4 mph, In From LF",4,In From LF,day,1
+823752,2026-08-08,2026,R,MIL,MIN,32,American Family Field,82,Clear,"2 mph, In From RF",2,In From RF,night,0
+823754,2026-08-06,2026,R,MIL,PIT,32,American Family Field,76,Cloudy,"7 mph, In From LF",7,In From LF,day,0
+823756,2026-08-04,2026,R,MIL,PIT,32,American Family Field,82,Cloudy,"8 mph, In From RF",8,In From RF,night,0
+823757,2026-08-03,2026,R,MIL,PIT,32,American Family Field,76,Clear,"10 mph, In From RF",10,In From RF,night,0
+823758,2026-07-25,2026,R,MIL,COL,32,American Family Field,79,Cloudy,"5 mph, R To L",5,R To L,night,0
+823759,2026-07-24,2026,R,MIL,COL,32,American Family Field,79,Partly Cloudy,"9 mph, In From CF",9,In From CF,day,0
+823760,2026-07-21,2026,R,MIL,NYM,32,American Family Field,81,Roof Closed,"0 mph, Calm",0,Calm,night,1
+823761,2026-07-22,2026,R,MIL,NYM,32,American Family Field,72,Partly Cloudy,"2 mph, In From RF",2,In From RF,day,0
+823762,2026-07-20,2026,R,MIL,NYM,32,American Family Field,82,Cloudy,"14 mph, R To L",14,R To L,night,0
+823763,2026-07-18,2026,R,MIL,MIA,32,American Family Field,86,Sunny,"7 mph, In From CF",7,In From CF,day,0
+823764,2026-07-19,2026,R,MIL,MIA,32,American Family Field,77,Sunny,"6 mph, In From LF",6,In From LF,day,0
+823765,2026-07-02,2026,R,MIL,CIN,32,American Family Field,88,Sunny,"9 mph, In From RF",9,In From RF,day,0
+823766,2026-07-17,2026,R,MIL,MIA,32,American Family Field,92,Partly Cloudy,"5 mph, R To L",5,R To L,night,0
+823768,2026-06-30,2026,R,MIL,CIN,32,American Family Field,92,Partly Cloudy,"14 mph, R To L",14,R To L,night,0
+823770,2026-06-27,2026,R,MIL,CHC,32,American Family Field,72,Clear,"7 mph, L To R",7,L To R,night,0
+823771,2026-06-29,2026,R,MIL,CIN,32,American Family Field,91,Clear,"14 mph, In From RF",14,In From RF,night,0
+823772,2026-06-18,2026,R,MIL,CLE,32,American Family Field,70,Partly Cloudy,"11 mph, In From RF",11,In From RF,day,0
+823774,2026-06-17,2026,R,MIL,CLE,32,American Family Field,69,Roof Closed,"0 mph, None",0,None,night,1
+823775,2026-06-16,2026,R,MIL,CLE,32,American Family Field,74,Roof Closed,"0 mph, None",0,None,night,1
+823776,2026-06-13,2026,R,MIL,PHI,32,American Family Field,82,Partly Cloudy,"14 mph, R To L",14,R To L,night,0
+823777,2026-06-14,2026,R,MIL,PHI,32,American Family Field,64,Overcast,"14 mph, In From RF",14,In From RF,day,0
+823778,2026-06-12,2026,R,MIL,PHI,32,American Family Field,79,Partly Cloudy,"4 mph, In From RF",4,In From RF,night,0
+823779,2026-06-04,2026,R,MIL,SF,32,American Family Field,83,Partly Cloudy,"15 mph, R To L",15,R To L,day,0
+823780,2026-06-03,2026,R,MIL,SF,32,American Family Field,77,Partly Cloudy,"6 mph, In From RF",6,In From RF,night,0
+823783,2026-05-27,2026,R,MIL,STL,32,American Family Field,74,Partly Cloudy,"7 mph, L To R",7,L To R,day,0
+823784,2026-05-25,2026,R,MIL,STL,32,American Family Field,80,Partly Cloudy,"8 mph, In From RF",8,In From RF,day,0
+823785,2026-05-26,2026,R,MIL,STL,32,American Family Field,81,Partly Cloudy,"7 mph, R To L",7,R To L,night,0
+823787,2026-05-23,2026,R,MIL,LAD,32,American Family Field,65,Roof Closed,"0 mph, None",0,None,night,1
+823788,2026-05-22,2026,R,MIL,LAD,32,American Family Field,57,Roof Closed,"0 mph, None",0,None,night,1
+823789,2026-05-14,2026,R,MIL,SD,32,American Family Field,63,Sunny,"8 mph, In From LF",8,In From LF,day,0
+823790,2026-05-12,2026,R,MIL,SD,32,American Family Field,66,Roof Closed,"0 mph, None",0,None,night,1
+823791,2026-05-13,2026,R,MIL,SD,32,American Family Field,65,Roof Closed,"0 mph, None",0,None,night,1
+823792,2026-05-09,2026,R,MIL,NYY,32,American Family Field,69,Roof Closed,"0 mph, None",0,None,night,1
+823793,2026-05-10,2026,R,MIL,NYY,32,American Family Field,64,Roof Closed,"12 mph, Calm",12,Calm,day,1
+823795,2026-04-30,2026,R,MIL,AZ,32,American Family Field,64,Roof Closed,"0 mph, None",0,None,day,1
+823797,2026-04-26,2026,R,MIL,PIT,32,American Family Field,62,Roof Closed,"0 mph, None",0,None,day,1
+823798,2026-04-28,2026,R,MIL,AZ,32,American Family Field,67,Roof Closed,"0 mph, None",0,None,night,1
+823801,2026-04-16,2026,R,MIL,TOR,32,American Family Field,71,Roof Closed,"8 mph, In From LF",8,In From LF,day,1
+823802,2026-04-14,2026,R,MIL,TOR,32,American Family Field,76,Roof Closed,"0 mph, None",0,None,night,1
+823803,2026-04-15,2026,R,MIL,TOR,32,American Family Field,73,Roof Closed,"0 mph, None",0,None,night,1
+823804,2026-04-12,2026,R,MIL,WSH,32,American Family Field,68,Roof Closed,"0 mph, None",0,None,day,1
+823806,2026-04-01,2026,R,MIL,TB,32,American Family Field,62,Roof Closed,"0 mph, None",0,None,day,1
+823807,2026-03-31,2026,R,MIL,TB,32,American Family Field,65,Roof Closed,"0 mph, None",0,None,night,1
+823808,2026-04-10,2026,R,MIL,WSH,32,American Family Field,65,Roof Closed,"0 mph, None",0,None,night,1
+823810,2026-03-29,2026,R,MIL,CWS,32,American Family Field,62,Roof Closed,"0 mph, None",0,None,day,1
+823812,2026-03-26,2026,R,MIL,CWS,32,American Family Field,65,Roof Closed,"0 mph, None",0,None,day,1
+823813,2026-09-26,2026,R,MIA,ATL,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,day,1
+823814,2026-09-27,2026,R,MIA,ATL,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,day,1
+823816,2026-09-25,2026,R,MIA,ATL,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,night,1
+823817,2026-09-11,2026,R,MIA,LAD,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,night,1
+823819,2026-09-12,2026,R,MIA,LAD,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,day,1
+823820,2026-09-07,2026,R,MIA,NYM,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,day,1
+823821,2026-09-08,2026,R,MIA,NYM,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,night,1
+823822,2026-09-06,2026,R,MIA,CHC,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,day,1
+823823,2026-09-05,2026,R,MIA,CHC,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,day,1
+823824,2026-09-04,2026,R,MIA,CHC,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,night,1
+823825,2026-08-26,2026,R,MIA,BOS,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,night,1
+823826,2026-08-25,2026,R,MIA,BOS,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,night,1
+823827,2026-08-23,2026,R,MIA,WSH,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,day,1
+823828,2026-08-24,2026,R,MIA,BOS,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,night,1
+823829,2026-08-13,2026,R,MIA,PIT,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,day,1
+823832,2026-08-11,2026,R,MIA,PIT,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,night,1
+823834,2026-08-08,2026,R,MIA,LAA,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,day,1
+823835,2026-08-09,2026,R,MIA,LAA,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,day,1
+823836,2026-08-07,2026,R,MIA,LAA,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,night,1
+823837,2026-07-29,2026,R,MIA,PHI,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,day,1
+823839,2026-07-27,2026,R,MIA,PHI,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,night,1
+823841,2026-07-25,2026,R,MIA,SD,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,day,1
+823842,2026-07-12,2026,R,MIA,CLE,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,day,1
+823843,2026-07-24,2026,R,MIA,SD,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,night,1
+823844,2026-07-11,2026,R,MIA,CLE,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,day,1
+823845,2026-07-10,2026,R,MIA,CLE,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,night,1
+823846,2026-07-09,2026,R,MIA,SEA,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,night,1
+823847,2026-07-07,2026,R,MIA,SEA,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,night,1
+823849,2026-06-23,2026,R,MIA,TEX,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,night,1
+823850,2026-06-24,2026,R,MIA,TEX,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,day,1
+823851,2026-06-22,2026,R,MIA,TEX,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,night,1
+823852,2026-06-21,2026,R,MIA,SF,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,day,1
+823854,2026-06-20,2026,R,MIA,SF,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,day,1
+823855,2026-06-11,2026,R,MIA,AZ,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,day,1
+823856,2026-06-10,2026,R,MIA,AZ,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,night,1
+823857,2026-06-07,2026,R,MIA,TB,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,day,1
+823858,2026-06-09,2026,R,MIA,AZ,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,night,1
+823859,2026-06-06,2026,R,MIA,TB,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,day,1
+823860,2026-06-05,2026,R,MIA,TB,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,night,1
+823861,2026-05-24,2026,R,MIA,NYM,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,day,1
+823862,2026-05-23,2026,R,MIA,NYM,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,day,1
+823865,2026-05-19,2026,R,MIA,ATL,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,day,1
+823866,2026-05-20,2026,R,MIA,ATL,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,night,1
+823868,2026-05-10,2026,R,MIA,WSH,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,day,1
+823869,2026-05-09,2026,R,MIA,WSH,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,day,1
+823870,2026-05-07,2026,R,MIA,BAL,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,night,1
+823871,2026-05-08,2026,R,MIA,WSH,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,night,1
+823872,2026-05-06,2026,R,MIA,BAL,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,night,1
+823874,2026-05-04,2026,R,MIA,PHI,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,night,1
+823875,2026-05-03,2026,R,MIA,PHI,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,day,1
+823876,2026-05-02,2026,R,MIA,PHI,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,day,1
+823877,2026-05-01,2026,R,MIA,PHI,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,night,1
+823878,2026-04-22,2026,R,MIA,STL,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,day,1
+823880,2026-04-21,2026,R,MIA,STL,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,night,1
+823881,2026-04-19,2026,R,MIA,MIL,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,day,1
+823882,2026-04-18,2026,R,MIA,MIL,4169,loanDepot park,83,Sunny,"10 mph, In From RF",10,In From RF,day,0
+823883,2026-04-17,2026,R,MIA,MIL,4169,loanDepot park,79,Partly Cloudy,"10 mph, In From LF",10,In From LF,night,0
+823884,2026-04-09,2026,R,MIA,CIN,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,day,1
+823886,2026-04-06,2026,R,MIA,CIN,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,night,1
+823887,2026-04-07,2026,R,MIA,CIN,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,night,1
+823888,2026-03-31,2026,R,MIA,CWS,4169,loanDepot park,77,Partly Cloudy,"13 mph, In From LF",13,In From LF,night,0
+823889,2026-04-01,2026,R,MIA,CWS,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,day,1
+823890,2026-03-30,2026,R,MIA,CWS,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,night,1
+823892,2026-03-28,2026,R,MIA,COL,4169,loanDepot park,72,Roof Closed,"0 mph, None",0,None,day,1
+823893,2026-03-27,2026,R,MIA,COL,4169,loanDepot park,79,Partly Cloudy,"2 mph, In From LF",2,In From LF,night,0
+823894,2026-09-23,2026,R,LAD,SD,22,UNIQLO Field at Dodger Stadium,74,Clear,"4 mph, Out To CF",4,Out To CF,night,0
+823895,2026-09-24,2026,R,LAD,SD,22,UNIQLO Field at Dodger Stadium,74,Clear,"4 mph, Out To RF",4,Out To RF,night,0
+823896,2026-09-20,2026,R,LAD,SF,22,UNIQLO Field at Dodger Stadium,79,Partly Cloudy,"5 mph, Out To CF",5,Out To CF,day,0
+823897,2026-09-22,2026,R,LAD,SD,22,UNIQLO Field at Dodger Stadium,73,Clear,"7 mph, Out To CF",7,Out To CF,night,0
+823898,2026-09-18,2026,R,LAD,SF,22,UNIQLO Field at Dodger Stadium,72,Clear,"6 mph, Out To RF",6,Out To RF,night,0
+823899,2026-09-19,2026,R,LAD,SF,22,UNIQLO Field at Dodger Stadium,77,Clear,"7 mph, Out To RF",7,Out To RF,night,0
+823900,2026-09-09,2026,R,LAD,CIN,22,UNIQLO Field at Dodger Stadium,91,Clear,"9 mph, Out To RF",9,Out To RF,night,0
+823901,2026-09-08,2026,R,LAD,CIN,22,UNIQLO Field at Dodger Stadium,89,Partly Cloudy,"5 mph, In From LF",5,In From LF,night,0
+823902,2026-09-07,2026,R,LAD,CIN,22,UNIQLO Field at Dodger Stadium,85,Partly Cloudy,"3 mph, L To R",3,L To R,night,0
+823904,2026-09-05,2026,R,LAD,WSH,22,UNIQLO Field at Dodger Stadium,85,Cloudy,"7 mph, L To R",7,L To R,night,0
+823905,2026-09-04,2026,R,LAD,WSH,22,UNIQLO Field at Dodger Stadium,75,Clear,"7 mph, Out To RF",7,Out To RF,night,0
+823906,2026-09-02,2026,R,LAD,STL,22,UNIQLO Field at Dodger Stadium,75,Clear,"6 mph, Out To RF",6,Out To RF,night,0
+823907,2026-09-03,2026,R,LAD,STL,22,UNIQLO Field at Dodger Stadium,73,Clear,"3 mph, L To R",3,L To R,night,0
+823908,2026-09-01,2026,R,LAD,STL,22,UNIQLO Field at Dodger Stadium,73,Clear,"9 mph, Out To CF",9,Out To CF,night,0
+823909,2026-08-23,2026,R,LAD,PIT,22,UNIQLO Field at Dodger Stadium,97,Sunny,"2 mph, Out To CF",2,Out To CF,day,0
+823910,2026-08-22,2026,R,LAD,PIT,22,UNIQLO Field at Dodger Stadium,90,Sunny,"9 mph, Out To RF",9,Out To RF,day,0
+823911,2026-08-21,2026,R,LAD,PIT,22,UNIQLO Field at Dodger Stadium,83,Clear,"2 mph, L To R",2,L To R,night,0
+823912,2026-08-16,2026,R,LAD,MIL,22,UNIQLO Field at Dodger Stadium,83,Sunny,"7 mph, Out To CF",7,Out To CF,day,0
+823913,2026-08-14,2026,R,LAD,MIL,22,UNIQLO Field at Dodger Stadium,74,Clear,"3 mph, L To R",3,L To R,night,0
+823916,2026-08-12,2026,R,LAD,KC,22,UNIQLO Field at Dodger Stadium,75,Cloudy,"7 mph, Out To CF",7,Out To CF,night,0
+823917,2026-08-11,2026,R,LAD,KC,22,UNIQLO Field at Dodger Stadium,78,Clear,"2 mph, Calm",2,Calm,night,0
+823918,2026-08-10,2026,R,LAD,KC,22,UNIQLO Field at Dodger Stadium,77,Partly Cloudy,"4 mph, Out To RF",4,Out To RF,night,0
+823919,2026-08-02,2026,R,LAD,BOS,22,UNIQLO Field at Dodger Stadium,87,Sunny,"2 mph, Calm",2,Calm,day,0
+823920,2026-08-01,2026,R,LAD,BOS,22,UNIQLO Field at Dodger Stadium,85,Clear,"7 mph, Out To CF",7,Out To CF,night,0
+823923,2026-07-28,2026,R,LAD,SEA,22,UNIQLO Field at Dodger Stadium,77,Clear,"6 mph, Out To CF",6,Out To CF,night,0
+823924,2026-07-29,2026,R,LAD,SEA,22,UNIQLO Field at Dodger Stadium,77,Clear,"6 mph, Out To RF",6,Out To RF,night,0
+823925,2026-07-12,2026,R,LAD,AZ,22,UNIQLO Field at Dodger Stadium,83,Cloudy,"4 mph, Out To CF",4,Out To CF,day,0
+823926,2026-07-11,2026,R,LAD,AZ,22,UNIQLO Field at Dodger Stadium,81,Cloudy,"4 mph, In From CF",4,In From CF,night,0
+823927,2026-07-10,2026,R,LAD,AZ,22,UNIQLO Field at Dodger Stadium,77,Partly Cloudy,"8 mph, Out To CF",8,Out To CF,night,0
+823928,2026-07-08,2026,R,LAD,COL,22,UNIQLO Field at Dodger Stadium,77,Clear,"7 mph, Out To RF",7,Out To RF,night,0
+823929,2026-07-07,2026,R,LAD,COL,22,UNIQLO Field at Dodger Stadium,76,Clear,"4 mph, Varies",4,Varies,night,0
+823930,2026-07-06,2026,R,LAD,COL,22,UNIQLO Field at Dodger Stadium,74,Clear,"4 mph, Out To CF",4,Out To CF,night,0
+823931,2026-07-05,2026,R,LAD,SD,22,UNIQLO Field at Dodger Stadium,81,Sunny,"3 mph, L To R",3,L To R,day,0
+823933,2026-07-03,2026,R,LAD,SD,22,UNIQLO Field at Dodger Stadium,73,Partly Cloudy,"4 mph, Out To CF",4,Out To CF,night,0
+823936,2026-06-19,2026,R,LAD,BAL,22,UNIQLO Field at Dodger Stadium,69,Clear,"5 mph, Out To CF",5,Out To CF,night,0
+823937,2026-06-20,2026,R,LAD,BAL,22,UNIQLO Field at Dodger Stadium,67,Clear,"7 mph, L To R",7,L To R,night,0
+823940,2026-06-17,2026,R,LAD,TB,22,UNIQLO Field at Dodger Stadium,78,Sunny,"4 mph, Out To CF",4,Out To CF,day,0
+823941,2026-06-07,2026,R,LAD,LAA,22,UNIQLO Field at Dodger Stadium,75,Sunny,"7 mph, Out To CF",7,Out To CF,day,0
+823942,2026-06-06,2026,R,LAD,LAA,22,UNIQLO Field at Dodger Stadium,70,Clear,"4 mph, Out To RF",4,Out To RF,night,0
+823943,2026-06-05,2026,R,LAD,LAA,22,UNIQLO Field at Dodger Stadium,70,Clear,"7 mph, Out To RF",7,Out To RF,night,0
+823944,2026-05-31,2026,R,LAD,PHI,22,UNIQLO Field at Dodger Stadium,82,Sunny,"6 mph, Out To RF",6,Out To RF,day,0
+823945,2026-05-30,2026,R,LAD,PHI,22,UNIQLO Field at Dodger Stadium,68,Clear,"3 mph, L To R",3,L To R,night,0
+823946,2026-05-29,2026,R,LAD,PHI,22,UNIQLO Field at Dodger Stadium,66,Clear,"8 mph, L To R",8,L To R,night,0
+823947,2026-05-27,2026,R,LAD,COL,22,UNIQLO Field at Dodger Stadium,61,Partly Cloudy,"8 mph, Out To CF",8,Out To CF,night,0
+823948,2026-05-25,2026,R,LAD,COL,22,UNIQLO Field at Dodger Stadium,69,Clear,"3 mph, Out To RF",3,Out To RF,night,0
+823949,2026-05-26,2026,R,LAD,COL,22,UNIQLO Field at Dodger Stadium,63,Cloudy,"8 mph, L To R",8,L To R,night,0
+823950,2026-05-14,2026,R,LAD,SF,22,UNIQLO Field at Dodger Stadium,66,Clear,"2 mph, Calm",2,Calm,night,0
+823952,2026-05-13,2026,R,LAD,SF,22,UNIQLO Field at Dodger Stadium,65,Clear,"6 mph, L To R",6,L To R,night,0
+823953,2026-05-11,2026,R,LAD,SF,22,UNIQLO Field at Dodger Stadium,72,Clear,"4 mph, Out To RF",4,Out To RF,night,0
+823954,2026-05-10,2026,R,LAD,ATL,22,UNIQLO Field at Dodger Stadium,79,Sunny,"6 mph, Varies",6,Varies,day,0
+823955,2026-05-09,2026,R,LAD,ATL,22,UNIQLO Field at Dodger Stadium,70,Clear,"8 mph, Out To RF",8,Out To RF,night,0
+823956,2026-04-28,2026,R,LAD,MIA,22,UNIQLO Field at Dodger Stadium,66,Clear,"9 mph, Out To RF",9,Out To RF,night,0
+823958,2026-04-29,2026,R,LAD,MIA,22,UNIQLO Field at Dodger Stadium,74,Sunny,"2 mph, Calm",2,Calm,day,0
+823959,2026-04-26,2026,R,LAD,CHC,22,UNIQLO Field at Dodger Stadium,66,Partly Cloudy,"12 mph, Out To RF",12,Out To RF,day,0
+823960,2026-04-25,2026,R,LAD,CHC,22,UNIQLO Field at Dodger Stadium,63,Cloudy,"11 mph, Out To CF",11,Out To CF,day,0
+823961,2026-04-27,2026,R,LAD,MIA,22,UNIQLO Field at Dodger Stadium,62,Clear,"2 mph, Calm",2,Calm,night,0
+823962,2026-04-24,2026,R,LAD,CHC,22,UNIQLO Field at Dodger Stadium,66,Partly Cloudy,"3 mph, L To R",3,L To R,night,0
+823963,2026-04-15,2026,R,LAD,NYM,22,UNIQLO Field at Dodger Stadium,66,Partly Cloudy,"7 mph, Out To RF",7,Out To RF,night,0
+823964,2026-04-13,2026,R,LAD,NYM,22,UNIQLO Field at Dodger Stadium,62,Partly Cloudy,"2 mph, Out To RF",2,Out To RF,night,0
+823965,2026-04-14,2026,R,LAD,NYM,22,UNIQLO Field at Dodger Stadium,65,Clear,"8 mph, Out To RF",8,Out To RF,night,0
+823966,2026-04-12,2026,R,LAD,TEX,22,UNIQLO Field at Dodger Stadium,65,Overcast,"7 mph, Out To CF",7,Out To CF,day,0
+823967,2026-04-11,2026,R,LAD,TEX,22,UNIQLO Field at Dodger Stadium,67,Partly Cloudy,"10 mph, Out To RF",10,Out To RF,night,0
+823969,2026-03-31,2026,R,LAD,CLE,22,UNIQLO Field at Dodger Stadium,66,Overcast,"4 mph, L To R",4,L To R,night,0
+823971,2026-03-27,2026,R,LAD,AZ,22,UNIQLO Field at Dodger Stadium,67,Partly Cloudy,"2 mph, Out To RF",2,Out To RF,night,0
+823972,2026-03-30,2026,R,LAD,CLE,22,UNIQLO Field at Dodger Stadium,68,Partly Cloudy,"1 mph, Calm",1,Calm,night,0
+823973,2026-03-28,2026,R,LAD,AZ,22,UNIQLO Field at Dodger Stadium,76,Partly Cloudy,"6 mph, L To R",6,L To R,night,0
+823974,2026-03-26,2026,R,LAD,AZ,22,UNIQLO FIELD AT DODGER STADIUM,76,Clear,"7 mph, Out To RF",7,Out To RF,night,0
+823975,2026-09-20,2026,R,LAA,MIN,1,Angel Stadium,80,Sunny,"4 mph, R To L",4,R To L,day,0
+823977,2026-09-18,2026,R,LAA,MIN,1,Angel Stadium,75,Clear,"8 mph, Out To CF",8,Out To CF,night,0
+823978,2026-09-17,2026,R,LAA,MIN,1,Angel Stadium,75,Clear,"9 mph, Varies",9,Varies,night,0
+823979,2026-09-16,2026,R,LAA,SEA,1,Angel Stadium,74,Clear,"8 mph, Out To LF",8,Out To LF,night,0
+823980,2026-09-15,2026,R,LAA,SEA,1,Angel Stadium,75,Clear,"10 mph, Out To CF",10,Out To CF,night,0
+823981,2026-09-14,2026,R,LAA,SEA,1,Angel Stadium,75,Clear,"4 mph, Out To CF",4,Out To CF,night,0
+823982,2026-08-31,2026,R,LAA,NYY,1,Angel Stadium,79,Clear,"8 mph, Out To LF",8,Out To LF,night,0
+823984,2026-09-01,2026,R,LAA,NYY,1,Angel Stadium,78,Clear,"6 mph, R To L",6,R To L,night,0
+823985,2026-08-28,2026,R,LAA,PHI,1,Angel Stadium,89,Clear,"5 mph, R To L",5,R To L,night,0
+823986,2026-08-29,2026,R,LAA,PHI,1,Angel Stadium,84,Clear,"6 mph, R To L",6,R To L,night,0
+823987,2026-08-30,2026,R,LAA,PHI,1,Angel Stadium,90,Sunny,"8 mph, R To L",8,R To L,day,0
+823988,2026-08-26,2026,R,LAA,CLE,1,Angel Stadium,92,Sunny,"4 mph, Out To CF",4,Out To CF,day,0
+823989,2026-08-25,2026,R,LAA,CLE,1,Angel Stadium,87,Clear,"9 mph, Out To LF",9,Out To LF,night,0
+823990,2026-08-15,2026,R,LAA,KC,1,Angel Stadium,78,Clear,"7 mph, R To L",7,R To L,night,0
+823991,2026-08-16,2026,R,LAA,KC,1,Angel Stadium,84,Sunny,"8 mph, R To L",8,R To L,day,0
+823992,2026-08-24,2026,R,LAA,CLE,1,Angel Stadium,88,Clear,"7 mph, R To L",7,R To L,night,0
+823993,2026-08-14,2026,R,LAA,KC,1,Angel Stadium,78,Clear,"8 mph, Out To LF",8,Out To LF,night,0
+823995,2026-08-13,2026,R,LAA,TEX,1,Angel Stadium,75,Partly Cloudy,"7 mph, Out To CF",7,Out To CF,night,0
+823997,2026-08-11,2026,R,LAA,TEX,1,Angel Stadium,83,Clear,"7 mph, R To L",7,R To L,night,0
+823998,2026-08-10,2026,R,LAA,TEX,1,Angel Stadium,81,Partly Cloudy,"7 mph, R To L",7,R To L,night,0
+823999,2026-07-31,2026,R,LAA,MIL,1,Angel Stadium,84,Clear,"8 mph, Out To CF",8,Out To CF,night,0
+824000,2026-08-01,2026,R,LAA,MIL,1,Angel Stadium,84,Clear,"8 mph, Out To CF",8,Out To CF,night,0
+824001,2026-07-27,2026,R,LAA,HOU,1,Angel Stadium,82,Clear,"9 mph, Out To RF",9,Out To RF,night,0
+824002,2026-07-29,2026,R,LAA,HOU,1,Angel Stadium,81,Partly Cloudy,"8 mph, R To L",8,R To L,night,0
+824003,2026-07-28,2026,R,LAA,HOU,1,Angel Stadium,81,Clear,"6 mph, R To L",6,R To L,night,0
+824004,2026-07-22,2026,R,LAA,STL,1,Angel Stadium,84,Sunny,"8 mph, Out To RF",8,Out To RF,day,0
+824005,2026-07-21,2026,R,LAA,STL,1,Angel Stadium,83,Clear,"9 mph, Out To CF",9,Out To CF,night,0
+824006,2026-07-20,2026,R,LAA,STL,1,Angel Stadium,79,Partly Cloudy,"8 mph, Out To RF",8,Out To RF,night,0
+824007,2026-07-19,2026,R,LAA,DET,1,Angel Stadium,84,Sunny,"9 mph, Out To CF",9,Out To CF,day,0
+824008,2026-07-18,2026,R,LAA,DET,1,Angel Stadium,79,Clear,"6 mph, R To L",6,R To L,night,0
+824009,2026-07-17,2026,R,LAA,DET,1,Angel Stadium,80,Clear,"9 mph, Out To RF",9,Out To RF,night,0
+824010,2026-07-05,2026,R,LAA,BOS,1,Angel Stadium,79,Clear,"8 mph, Out To RF",8,Out To RF,night,0
+824011,2026-06-28,2026,R,LAA,ATH,1,Angel Stadium,72,Partly Cloudy,"10 mph, Out To CF",10,Out To CF,day,0
+824012,2026-07-04,2026,R,LAA,BOS,1,Angel Stadium,78,Partly Cloudy,"8 mph, Out To CF",8,Out To CF,night,0
+824013,2026-07-03,2026,R,LAA,BOS,1,Angel Stadium,77,Partly Cloudy,"8 mph, Out To CF",8,Out To CF,night,0
+824014,2026-06-26,2026,R,LAA,ATH,1,Angel Stadium,72,Clear,"4 mph, R To L",4,R To L,night,0
+824015,2026-06-27,2026,R,LAA,ATH,1,Angel Stadium,73,Clear,"10 mph, Varies",10,Varies,night,0
+824016,2026-06-22,2026,R,LAA,BAL,1,Angel Stadium,74,Clear,"10 mph, Out To CF",10,Out To CF,night,0
+824017,2026-06-23,2026,R,LAA,BAL,1,Angel Stadium,73,Partly Cloudy,"8 mph, Out To CF",8,Out To CF,night,0
+824018,2026-06-24,2026,R,LAA,BAL,1,Angel Stadium,81,Sunny,"9 mph, Out To CF",9,Out To CF,day,0
+824019,2026-06-13,2026,R,LAA,TB,1,Angel Stadium,76,Clear,"8 mph, Out To RF",8,Out To RF,night,0
+824021,2026-06-14,2026,R,LAA,TB,1,Angel Stadium,81,Sunny,"8 mph, R To L",8,R To L,day,0
+824022,2026-06-10,2026,R,LAA,HOU,1,Angel Stadium,75,Clear,"9 mph, Out To LF",9,Out To LF,night,0
+824024,2026-06-03,2026,R,LAA,COL,1,Angel Stadium,72,Clear,"7 mph, R To L",7,R To L,night,0
+824025,2026-06-08,2026,R,LAA,HOU,1,Angel Stadium,72,Partly Cloudy,"9 mph, Out To LF",9,Out To LF,night,0
+824026,2026-06-02,2026,R,LAA,COL,1,Angel Stadium,76,Partly Cloudy,"9 mph, Out To CF",9,Out To CF,night,0
+824028,2026-05-24,2026,R,LAA,TEX,1,Angel Stadium,73,Sunny,"6 mph, Out To CF",6,Out To CF,day,0
+824029,2026-05-22,2026,R,LAA,TEX,1,Angel Stadium,69,Partly Cloudy,"9 mph, Out To CF",9,Out To CF,night,0
+824030,2026-05-23,2026,R,LAA,TEX,1,Angel Stadium,68,Clear,"7 mph, R To L",7,R To L,night,0
+824031,2026-05-21,2026,R,LAA,ATH,1,Angel Stadium,71,Clear,"9 mph, L To R",9,L To R,night,0
+824032,2026-05-20,2026,R,LAA,ATH,1,Angel Stadium,83,Clear,"9 mph, Out To RF",9,Out To RF,night,0
+824033,2026-05-19,2026,R,LAA,ATH,1,Angel Stadium,80,Clear,"7 mph, R To L",7,R To L,night,0
+824034,2026-05-17,2026,R,LAA,LAD,1,Angel Stadium,70,Partly Cloudy,"8 mph, R To L",8,R To L,day,0
+824035,2026-05-18,2026,R,LAA,ATH,1,Angel Stadium,71,Clear,"8 mph, Out To CF",8,Out To CF,night,0
+824037,2026-05-15,2026,R,LAA,LAD,1,Angel Stadium,68,Clear,"7 mph, R To L",7,R To L,night,0
+824038,2026-05-16,2026,R,LAA,LAD,1,Angel Stadium,68,Partly Cloudy,"8 mph, Out To RF",8,Out To RF,night,0
+824039,2026-05-04,2026,R,LAA,CWS,1,Angel Stadium,64,Cloudy,"9 mph, Out To CF",9,Out To CF,night,0
+824041,2026-05-01,2026,R,LAA,NYM,1,Angel Stadium,73,Clear,"8 mph, Out To RF",8,Out To RF,night,0
+824042,2026-05-02,2026,R,LAA,NYM,1,Angel Stadium,70,Clear,"6 mph, R To L",6,R To L,night,0
+824043,2026-05-03,2026,R,LAA,NYM,1,Angel Stadium,69,Cloudy,"8 mph, Out To CF",8,Out To CF,day,0
+824045,2026-04-21,2026,R,LAA,TOR,1,Angel Stadium,67,Partly Cloudy,"9 mph, Out To CF",9,Out To CF,night,0
+824046,2026-04-20,2026,R,LAA,TOR,1,Angel Stadium,67,Partly Cloudy,"9 mph, Out To CF",9,Out To CF,night,0
+824047,2026-04-19,2026,R,LAA,SD,1,Angel Stadium,78,Cloudy,"8 mph, R To L",8,R To L,day,0
+824048,2026-04-17,2026,R,LAA,SD,1,Angel Stadium,74,Clear,"9 mph, Out To RF",9,Out To RF,night,0
+824049,2026-04-18,2026,R,LAA,SD,1,Angel Stadium,75,Partly Cloudy,"8 mph, R To L",8,R To L,night,0
+824050,2026-04-08,2026,R,LAA,ATL,1,Angel Stadium,74,Sunny,"4 mph, Out To CF",4,Out To CF,day,0
+824051,2026-04-07,2026,R,LAA,ATL,1,Angel Stadium,72,Clear,"9 mph, Out To LF",9,Out To LF,night,0
+824052,2026-04-06,2026,R,LAA,ATL,1,Angel Stadium,72,Clear,"8 mph, Out To CF",8,Out To CF,night,0
+824053,2026-04-05,2026,R,LAA,SEA,1,Angel Stadium,83,Sunny,"2 mph, Calm",2,Calm,day,0
+824054,2026-04-04,2026,R,LAA,SEA,1,Angel Stadium,82,Partly Cloudy,"8 mph, Out To LF",8,Out To LF,night,0
+824055,2026-09-27,2026,R,KC,CLE,7,Kauffman Stadium,72,Cloudy,"4 mph, R To L",4,R To L,day,0
+824056,2026-04-03,2026,R,LAA,SEA,1,Angel Stadium,77,Partly Cloudy,"12 mph, Out To LF",12,Out To LF,night,0
+824057,2026-09-26,2026,R,KC,CLE,7,Kauffman Stadium,74,Partly Cloudy,"5 mph, R To L",5,R To L,night,0
+824058,2026-09-25,2026,R,KC,CLE,7,Kauffman Stadium,65,Rain,"4 mph, R To L",4,R To L,night,0
+824059,2026-09-24,2026,R,KC,CWS,7,Kauffman Stadium,72,Partly Cloudy,"4 mph, In From RF",4,In From RF,day,0
+824060,2026-09-23,2026,R,KC,CWS,7,Kauffman Stadium,74,Partly Cloudy,"6 mph, In From RF",6,In From RF,night,0
+824061,2026-09-22,2026,R,KC,CWS,7,Kauffman Stadium,73,Partly Cloudy,"5 mph, In From RF",5,In From RF,night,0
+824062,2026-09-07,2026,R,KC,AZ,7,Kauffman Stadium,84,Partly Cloudy,"6 mph, R To L",6,R To L,day,0
+824063,2026-09-08,2026,R,KC,AZ,7,Kauffman Stadium,99,Clear,"6 mph, R To L",6,R To L,night,0
+824064,2026-09-09,2026,R,KC,AZ,7,Kauffman Stadium,77,Cloudy,"5 mph, R To L",5,R To L,night,0
+824067,2026-09-04,2026,R,KC,TOR,7,Kauffman Stadium,97,Clear,"5 mph, R To L",5,R To L,night,0
+824068,2026-09-02,2026,R,KC,MIA,7,Kauffman Stadium,98,Clear,"8 mph, R To L",8,R To L,night,0
+824069,2026-09-03,2026,R,KC,MIA,7,Kauffman Stadium,97,Clear,"9 mph, R To L",9,R To L,night,0
+824070,2026-09-01,2026,R,KC,MIA,7,Kauffman Stadium,97,Clear,"7 mph, R To L",7,R To L,night,0
+824072,2026-08-21,2026,R,KC,DET,7,Kauffman Stadium,81,Partly Cloudy,"2 mph, R To L",2,R To L,night,0
+824073,2026-08-22,2026,R,KC,DET,7,Kauffman Stadium,83,Clear,"7 mph, L To R",7,L To R,night,0
+824074,2026-08-20,2026,R,KC,ATH,7,Kauffman Stadium,80,Sunny,"3 mph, In From RF",3,In From RF,day,0
+824075,2026-08-18,2026,R,KC,ATH,7,Kauffman Stadium,86,Partly Cloudy,"4 mph, R To L",4,R To L,night,0
+824077,2026-08-17,2026,R,KC,ATH,7,Kauffman Stadium,85,Clear,"4 mph, L To R",4,L To R,night,0
+824078,2026-08-09,2026,R,KC,CHC,7,Kauffman Stadium,90,Partly Cloudy,"15 mph, R To L",15,R To L,day,0
+824080,2026-08-06,2026,R,KC,MIN,7,Kauffman Stadium,82,Cloudy,"5 mph, R To L",5,R To L,night,0
+824081,2026-08-07,2026,R,KC,CHC,7,Kauffman Stadium,85,Clear,"5 mph, R To L",5,R To L,night,0
+824082,2026-08-05,2026,R,KC,MIN,7,Kauffman Stadium,81,Cloudy,"4 mph, R To L",4,R To L,night,0
+824083,2026-07-22,2026,R,KC,SF,7,Kauffman Stadium,79,Sunny,"9 mph, L To R",9,L To R,day,0
+824085,2026-07-21,2026,R,KC,SF,7,Kauffman Stadium,87,Partly Cloudy,"6 mph, L To R",6,L To R,night,0
+824086,2026-07-19,2026,R,KC,SD,7,Kauffman Stadium,90,Partly Cloudy,"2 mph, R To L",2,R To L,day,0
+824089,2026-07-06,2026,R,KC,PHI,7,Kauffman Stadium,85,Sunny,"4 mph, L To R",4,L To R,day,0
+824090,2026-07-17,2026,R,KC,SD,7,Kauffman Stadium,86,Clear,"10 mph, Out To CF",10,Out To CF,night,0
+824091,2026-07-05,2026,R,KC,PHI,7,Kauffman Stadium,87,Partly Cloudy,"7 mph, R To L",7,R To L,day,0
+824092,2026-07-04,2026,R,KC,PHI,7,Kauffman Stadium,82,Partly Cloudy,"4 mph, L To R",4,L To R,night,0
+824094,2026-07-01,2026,R,KC,TB,7,Kauffman Stadium,92,Partly Cloudy,"9 mph, R To L",9,R To L,night,0
+824095,2026-06-21,2026,R,KC,STL,7,Kauffman Stadium,77,Partly Cloudy,"12 mph, L To R",12,L To R,day,0
+824096,2026-06-30,2026,R,KC,TB,7,Kauffman Stadium,93,Clear,"12 mph, R To L",12,R To L,night,0
+824099,2026-06-14,2026,R,KC,HOU,7,Kauffman Stadium,74,Sunny,"13 mph, L To R",13,L To R,day,0
+824101,2026-06-11,2026,R,KC,TEX,7,Kauffman Stadium,84,Partly Cloudy,"10 mph, L To R",10,L To R,day,0
+824102,2026-06-12,2026,R,KC,HOU,7,Kauffman Stadium,83,Partly Cloudy,"6 mph, R To L",6,R To L,night,0
+824103,2026-06-10,2026,R,KC,TEX,7,Kauffman Stadium,88,Partly Cloudy,"12 mph, Out To LF",12,Out To LF,night,0
+824104,2026-05-27,2026,R,KC,NYY,7,Kauffman Stadium,84,Partly Cloudy,"4 mph, R To L",4,R To L,night,0
+824106,2026-05-26,2026,R,KC,NYY,7,Kauffman Stadium,82,Partly Cloudy,"4 mph, R To L",4,R To L,night,0
+824107,2026-05-25,2026,R,KC,NYY,7,Kauffman Stadium,83,Sunny,"4 mph, R To L",4,R To L,day,0
+824108,2026-05-24,2026,R,KC,SEA,7,Kauffman Stadium,78,Sunny,"4 mph, In From RF",4,In From RF,day,0
+824109,2026-05-23,2026,R,KC,SEA,7,Kauffman Stadium,77,Partly Cloudy,"8 mph, L To R",8,L To R,day,0
+824110,2026-05-22,2026,R,KC,SEA,7,Kauffman Stadium,70,Cloudy,"5 mph, In From RF",5,In From RF,night,0
+824111,2026-05-20,2026,R,KC,BOS,7,Kauffman Stadium,65,Partly Cloudy,"4 mph, In From RF",4,In From RF,night,0
+824112,2026-05-19,2026,R,KC,BOS,7,Kauffman Stadium,58,Overcast,"6 mph, L To R",6,L To R,night,0
+824113,2026-05-10,2026,R,KC,DET,7,Kauffman Stadium,69,Clear,"7 mph, L To R",7,L To R,night,0
+824114,2026-05-18,2026,R,KC,BOS,7,Kauffman Stadium,82,Partly Cloudy,"10 mph, R To L",10,R To L,night,0
+824116,2026-05-08,2026,R,KC,DET,7,Kauffman Stadium,64,Partly Cloudy,"0 mph, Calm",0,Calm,night,0
+824117,2026-05-07,2026,R,KC,CLE,7,Kauffman Stadium,63,Partly Cloudy,"10 mph, Out To RF",10,Out To RF,day,0
+824118,2026-05-06,2026,R,KC,CLE,7,Kauffman Stadium,61,Clear,"3 mph, L To R",3,L To R,night,0
+824119,2026-05-05,2026,R,KC,CLE,7,Kauffman Stadium,53,Cloudy,"0 mph, Calm",0,Calm,night,0
+824120,2026-05-04,2026,R,KC,CLE,7,Kauffman Stadium,80,Partly Cloudy,"8 mph, Out To RF",8,Out To RF,night,0
+824121,2026-04-25,2026,R,KC,LAA,7,Kauffman Stadium,74,Cloudy,"7 mph, In From RF",7,In From RF,night,0
+824122,2026-04-26,2026,R,KC,LAA,7,Kauffman Stadium,76,Cloudy,"15 mph, R To L",15,R To L,day,0
+824123,2026-04-22,2026,R,KC,BAL,7,Kauffman Stadium,66,Partly Cloudy,"8 mph, R To L",8,R To L,day,0
+824124,2026-04-24,2026,R,KC,LAA,7,Kauffman Stadium,69,Clear,"8 mph, L To R",8,L To R,night,0
+824126,2026-04-12,2026,R,KC,CWS,7,Kauffman Stadium,68,Cloudy,"12 mph, In From RF",12,In From RF,day,0
+824127,2026-04-21,2026,R,KC,BAL,7,Kauffman Stadium,78,Partly Cloudy,"14 mph, R To L",14,R To L,night,0
+824128,2026-04-10,2026,R,KC,CWS,7,Kauffman Stadium,57,Cloudy,"8 mph, In From RF",8,In From RF,night,0
+824129,2026-04-11,2026,R,KC,CWS,7,Kauffman Stadium,75,Cloudy,"11 mph, In From RF",11,In From RF,day,0
+824130,2026-04-09,2026,R,KC,CWS,7,Kauffman Stadium,78,Partly Cloudy,"9 mph, Out To LF",9,Out To LF,night,0
+824131,2026-04-05,2026,R,KC,MIL,7,Kauffman Stadium,56,Sunny,"10 mph, L To R",10,L To R,day,0
+824132,2026-04-04,2026,R,KC,MIL,7,Kauffman Stadium,47,Partly Cloudy,"15 mph, L To R",15,L To R,day,0
+824133,2026-04-02,2026,R,KC,MIN,7,Kauffman Stadium,72,Partly Cloudy,"14 mph, R To L",14,R To L,day,0
+824134,2026-04-04,2026,R,KC,MIL,7,Kauffman Stadium,55,Partly Cloudy,"15 mph, L To R",15,L To R,night,0
+824135,2026-03-30,2026,R,KC,MIN,7,Kauffman Stadium,85,Sunny,"18 mph, R To L",18,R To L,day,0
+824137,2026-09-19,2026,R,HOU,ATL,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824140,2026-09-16,2026,R,HOU,KC,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824141,2026-09-17,2026,R,HOU,KC,2392,Daikin Park,72,Roof Closed,"0 mph, None",0,None,night,1
+824145,2026-09-05,2026,R,HOU,AZ,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824146,2026-09-04,2026,R,HOU,AZ,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824148,2026-09-01,2026,R,HOU,CWS,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824150,2026-08-23,2026,R,HOU,ATH,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,day,1
+824152,2026-08-21,2026,R,HOU,ATH,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824154,2026-08-18,2026,R,HOU,LAA,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824157,2026-08-15,2026,R,HOU,SEA,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824158,2026-08-05,2026,R,HOU,TOR,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,day,1
+824159,2026-08-14,2026,R,HOU,SEA,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824161,2026-08-04,2026,R,HOU,TOR,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824162,2026-08-01,2026,R,HOU,TEX,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824163,2026-08-02,2026,R,HOU,TEX,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,day,1
+824164,2026-07-31,2026,R,HOU,TEX,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824165,2026-07-21,2026,R,HOU,MIA,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824168,2026-07-19,2026,R,HOU,BAL,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,day,1
+824169,2026-07-18,2026,R,HOU,BAL,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,day,1
+824170,2026-07-17,2026,R,HOU,BAL,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824171,2026-07-04,2026,R,HOU,TB,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824172,2026-07-05,2026,R,HOU,TB,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,day,1
+824173,2026-07-03,2026,R,HOU,TB,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824174,2026-07-01,2026,R,HOU,MIN,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824175,2026-06-30,2026,R,HOU,MIN,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824176,2026-06-29,2026,R,HOU,MIN,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824178,2026-06-17,2026,R,HOU,DET,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,day,1
+824179,2026-06-19,2026,R,HOU,CLE,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824180,2026-06-20,2026,R,HOU,CLE,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824181,2026-06-15,2026,R,HOU,DET,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824183,2026-06-07,2026,R,HOU,ATH,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,day,1
+824184,2026-06-06,2026,R,HOU,ATH,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,day,1
+824185,2026-06-04,2026,R,HOU,PIT,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824187,2026-05-31,2026,R,HOU,MIL,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,day,1
+824188,2026-06-03,2026,R,HOU,PIT,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824189,2026-06-02,2026,R,HOU,PIT,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824190,2026-05-30,2026,R,HOU,MIL,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,day,1
+824191,2026-05-29,2026,R,HOU,MIL,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824192,2026-05-17,2026,R,HOU,TEX,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,day,1
+824193,2026-05-16,2026,R,HOU,TEX,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824194,2026-05-15,2026,R,HOU,TEX,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824195,2026-05-13,2026,R,HOU,SEA,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824196,2026-05-14,2026,R,HOU,SEA,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,day,1
+824197,2026-05-12,2026,R,HOU,SEA,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824198,2026-05-06,2026,R,HOU,LAD,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,day,1
+824199,2026-05-11,2026,R,HOU,SEA,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824200,2026-05-05,2026,R,HOU,LAD,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824201,2026-05-04,2026,R,HOU,LAD,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824202,2026-04-26,2026,R,HOU,NYY,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,day,1
+824203,2026-04-25,2026,R,HOU,NYY,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824205,2026-04-19,2026,R,HOU,STL,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,day,1
+824206,2026-04-18,2026,R,HOU,STL,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824208,2026-04-16,2026,R,HOU,COL,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824209,2026-04-15,2026,R,HOU,COL,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824210,2026-04-14,2026,R,HOU,COL,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824211,2026-04-01,2026,R,HOU,BOS,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,day,1
+824212,2026-03-31,2026,R,HOU,BOS,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824213,2026-03-28,2026,R,HOU,LAA,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824214,2026-03-30,2026,R,HOU,BOS,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824215,2026-03-29,2026,R,HOU,LAA,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,day,1
+824216,2026-03-27,2026,R,HOU,LAA,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,night,1
+824217,2026-09-27,2026,R,DET,PIT,2394,Comerica Park,76,Sunny,"8 mph, Out To RF",8,Out To RF,day,0
+824218,2026-03-26,2026,R,HOU,LAA,2392,Daikin Park,73,Roof Closed,"0 mph, None",0,None,day,1
+824219,2026-09-26,2026,R,DET,PIT,2394,Comerica Park,70,Sunny,"8 mph, Out To RF",8,Out To RF,day,0
+824221,2026-09-21,2026,R,DET,WSH,2394,Comerica Park,60,Partly Cloudy,"11 mph, L To R",11,L To R,night,0
+824223,2026-09-23,2026,R,DET,WSH,2394,Comerica Park,65,Sunny,"14 mph, In From LF",14,In From LF,day,0
+824225,2026-09-13,2026,R,DET,COL,2394,Comerica Park,78,Partly Cloudy,"9 mph, Out To CF",9,Out To CF,day,0
+824227,2026-09-11,2026,R,DET,COL,2394,Comerica Park,72,Clear,"6 mph, In From CF",6,In From CF,night,0
+824228,2026-09-08,2026,R,DET,MIN,2394,Comerica Park,78,Partly Cloudy,"7 mph, In From RF",7,In From RF,night,0
+824229,2026-09-07,2026,R,DET,MIN,2394,Comerica Park,78,Partly Cloudy,"7 mph, In From LF",7,In From LF,day,0
+824230,2026-08-29,2026,R,DET,LAD,2394,Comerica Park,80,Partly Cloudy,"10 mph, R To L",10,R To L,day,0
+824231,2026-08-28,2026,R,DET,LAD,2394,Comerica Park,76,Partly Cloudy,"5 mph, In From LF",5,In From LF,night,0
+824232,2026-08-30,2026,R,DET,LAD,2394,Comerica Park,76,Cloudy,"5 mph, R To L",5,R To L,day,0
+824234,2026-08-26,2026,R,DET,TB,2394,Comerica Park,78,Partly Cloudy,"9 mph, R To L",9,R To L,day,0
+824235,2026-08-24,2026,R,DET,TB,2394,Comerica Park,74,Cloudy,"8 mph, Out To CF",8,Out To CF,night,0
+824236,2026-08-16,2026,R,DET,CWS,2394,Comerica Park,80,Overcast,"5 mph, R To L",5,R To L,day,0
+824237,2026-08-14,2026,R,DET,CWS,2394,Comerica Park,81,Partly Cloudy,"5 mph, In From LF",5,In From LF,night,0
+824239,2026-08-15,2026,R,DET,CWS,2394,Comerica Park,76,Cloudy,"7 mph, In From CF",7,In From CF,day,0
+824240,2026-08-11,2026,R,DET,CLE,2394,Comerica Park,78,Partly Cloudy,"1 mph, In From RF",1,In From RF,night,0
+824241,2026-08-12,2026,R,DET,CLE,2394,Comerica Park,78,Overcast,"7 mph, R To L",7,R To L,night,0
+824244,2026-07-25,2026,R,DET,KC,2394,Comerica Park,78,Partly Cloudy,"5 mph, R To L",5,R To L,day,0
+824245,2026-07-27,2026,R,DET,BAL,2394,Comerica Park,84,Partly Cloudy,"6 mph, Out To LF",6,Out To LF,night,0
+824247,2026-07-23,2026,R,DET,KC,2394,Comerica Park,76,Clear,"7 mph, In From LF",7,In From LF,night,0
+824248,2026-07-24,2026,R,DET,KC,2394,Comerica Park,78,Partly Cloudy,"8 mph, In From CF",8,In From CF,night,0
+824249,2026-07-11,2026,R,DET,PHI,2394,Comerica Park,83,Partly Cloudy,"11 mph, In From CF",11,In From CF,night,0
+824250,2026-07-12,2026,R,DET,PHI,2394,Comerica Park,83,Sunny,"8 mph, In From RF",8,In From RF,day,0
+824251,2026-07-09,2026,R,DET,ATH,2394,Comerica Park,80,Partly Cloudy,"7 mph, Out To LF",7,Out To LF,night,0
+824253,2026-07-08,2026,R,DET,ATH,2394,Comerica Park,87,Partly Cloudy,"7 mph, In From CF",7,In From CF,night,0
+824254,2026-07-07,2026,R,DET,ATH,2394,Comerica Park,85,Clear,"5 mph, In From LF",5,In From LF,night,0
+824258,2026-06-25,2026,R,DET,HOU,2394,Comerica Park,77,Partly Cloudy,"9 mph, Out To LF",9,Out To LF,night,0
+824260,2026-06-21,2026,R,DET,CWS,2394,Comerica Park,74,Cloudy,"4 mph, In From LF",4,In From LF,day,0
+824262,2026-06-23,2026,R,DET,NYY,2394,Comerica Park,74,Partly Cloudy,"10 mph, L To R",10,L To R,night,0
+824263,2026-06-20,2026,R,DET,CWS,2394,Comerica Park,74,Partly Cloudy,"13 mph, Out To LF",13,Out To LF,day,0
+824264,2026-06-19,2026,R,DET,CWS,2394,Comerica Park,75,Clear,"10 mph, R To L",10,R To L,night,0
+824265,2026-06-11,2026,R,DET,MIN,2394,Comerica Park,82,Partly Cloudy,"8 mph, L To R",8,L To R,day,0
+824266,2026-06-10,2026,R,DET,MIN,2394,Comerica Park,87,Partly Cloudy,"13 mph, R To L",13,R To L,night,0
+824267,2026-06-09,2026,R,DET,MIN,2394,Comerica Park,78,Partly Cloudy,"12 mph, In From RF",12,In From RF,night,0
+824270,2026-05-27,2026,R,DET,LAA,2394,Comerica Park,76,Clear,"9 mph, L To R",9,L To R,night,0
+824272,2026-05-28,2026,R,DET,LAA,2394,Comerica Park,70,Sunny,"7 mph, Out To RF",7,Out To RF,day,0
+824274,2026-05-21,2026,R,DET,CLE,2394,Comerica Park,60,Sunny,"9 mph, In From LF",9,In From LF,day,0
+824275,2026-05-26,2026,R,DET,LAA,2394,Comerica Park,79,Cloudy,"3 mph, In From RF",3,In From RF,night,0
+824276,2026-05-19,2026,R,DET,CLE,2394,Comerica Park,76,Partly Cloudy,"8 mph, Out To LF",8,Out To LF,night,0
+824277,2026-05-18,2026,R,DET,CLE,2394,Comerica Park,75,Partly Cloudy,"12 mph, Out To LF",12,Out To LF,night,0
+824279,2026-05-17,2026,R,DET,TOR,2394,Comerica Park,83,Sunny,"8 mph, In From RF",8,In From RF,day,0
+824281,2026-05-05,2026,R,DET,BOS,2394,Comerica Park,54,Partly Cloudy,"9 mph, Out To LF",9,Out To LF,night,0
+824282,2026-05-06,2026,R,DET,BOS,2394,Comerica Park,54,Partly Cloudy,"8 mph, Out To LF",8,Out To LF,night,0
+824283,2026-05-04,2026,R,DET,BOS,2394,Comerica Park,72,Partly Cloudy,"18 mph, R To L",18,R To L,night,0
+824284,2026-05-02,2026,R,DET,TEX,2394,Comerica Park,48,Partly Cloudy,"8 mph, Out To LF",8,Out To LF,night,0
+824285,2026-05-03,2026,R,DET,TEX,2394,Comerica Park,60,Partly Cloudy,"12 mph, Out To LF",12,Out To LF,night,0
+824286,2026-04-22,2026,R,DET,MIL,2394,Comerica Park,73,Clear,"7 mph, In From LF",7,In From LF,night,0
+824287,2026-05-01,2026,R,DET,TEX,2394,Comerica Park,48,Partly Cloudy,"5 mph, Out To CF",5,Out To CF,night,0
+824288,2026-04-23,2026,R,DET,MIL,2394,Comerica Park,73,Sunny,"7 mph, In From RF",7,In From RF,day,0
+824289,2026-04-16,2026,R,DET,KC,2394,Comerica Park,67,Cloudy,"8 mph, Out To LF",8,Out To LF,day,0
+824291,2026-04-15,2026,R,DET,KC,2394,Comerica Park,70,Partly Cloudy,"7 mph, R To L",7,R To L,night,0
+824292,2026-04-14,2026,R,DET,KC,2394,Comerica Park,77,Partly Cloudy,"10 mph, Out To LF",10,Out To LF,night,0
+824293,2026-04-12,2026,R,DET,MIA,2394,Comerica Park,62,Partly Cloudy,"13 mph, In From RF",13,In From RF,day,0
+824295,2026-04-04,2026,R,DET,STL,2394,Comerica Park,56,Partly Cloudy,"15 mph, In From RF",15,In From RF,day,0
+824296,2026-04-05,2026,R,DET,STL,2394,Comerica Park,44,Cloudy,"15 mph, Out To LF",15,Out To LF,night,0
+824297,2026-04-10,2026,R,DET,MIA,2394,Comerica Park,52,Cloudy,"7 mph, In From LF",7,In From LF,night,0
+824298,2026-09-24,2026,R,COL,AZ,19,Coors Field,70,Cloudy,"8 mph, In From RF",8,In From RF,day,0
+824299,2026-04-03,2026,R,DET,STL,2394,Comerica Park,73,Partly Cloudy,"18 mph, Out To LF",18,Out To LF,day,0
+824300,2026-09-20,2026,R,COL,SEA,19,Coors Field,71,Sunny,"9 mph, In From CF",9,In From CF,day,0
+824301,2026-09-23,2026,R,COL,AZ,19,Coors Field,72,Cloudy,"10 mph, L To R",10,L To R,night,0
+824302,2026-09-22,2026,R,COL,AZ,19,Coors Field,76,Partly Cloudy,"5 mph, R To L",5,R To L,night,0
+824303,2026-09-18,2026,R,COL,SEA,19,Coors Field,74,Cloudy,"11 mph, In From LF",11,In From LF,night,0
+824304,2026-09-19,2026,R,COL,SEA,19,Coors Field,74,Cloudy,"5 mph, R To L",5,R To L,night,0
+824305,2026-09-17,2026,R,COL,SD,19,Coors Field,74,Cloudy,"2 mph, In From LF",2,In From LF,day,0
+824306,2026-09-16,2026,R,COL,SD,19,Coors Field,74,Cloudy,"13 mph, In From LF",13,In From LF,night,0
+824307,2026-09-15,2026,R,COL,SD,19,Coors Field,72,Partly Cloudy,"4 mph, R To L",4,R To L,night,0
+824308,2026-09-14,2026,R,COL,SD,19,Coors Field,84,Partly Cloudy,"19 mph, In From LF",19,In From LF,night,0
+824309,2026-09-06,2026,R,COL,STL,19,Coors Field,84,Sunny,"7 mph, R To L",7,R To L,day,0
+824313,2026-09-01,2026,R,COL,BAL,19,Coors Field,84,Partly Cloudy,"4 mph, R To L",4,R To L,night,0
+824314,2026-08-31,2026,R,COL,BAL,19,Coors Field,85,Cloudy,"10 mph, R To L",10,R To L,night,0
+824315,2026-08-23,2026,R,COL,CLE,19,Coors Field,91,Partly Cloudy,"7 mph, In From CF",7,In From CF,day,0
+824316,2026-08-22,2026,R,COL,CLE,19,Coors Field,81,Cloudy,"4 mph, Out To CF",4,Out To CF,night,0
+824317,2026-08-21,2026,R,COL,CLE,19,Coors Field,88,Partly Cloudy,"5 mph, R To L",5,R To L,night,0
+824318,2026-08-19,2026,R,COL,LAD,19,Coors Field,89,Cloudy,"7 mph, In From CF",7,In From CF,night,0
+824319,2026-08-18,2026,R,COL,LAD,19,Coors Field,86,Cloudy,"3 mph, R To L",3,R To L,night,0
+824320,2026-08-17,2026,R,COL,LAD,19,Coors Field,92,Partly Cloudy,"5 mph, R To L",5,R To L,night,0
+824321,2026-08-04,2026,R,COL,TB,19,Coors Field,76,Partly Cloudy,"9 mph, In From LF",9,In From LF,night,0
+824322,2026-08-05,2026,R,COL,TB,19,Coors Field,69,Partly Cloudy,"10 mph, In From CF",10,In From CF,day,0
+824323,2026-08-02,2026,R,COL,KC,19,Coors Field,99,Sunny,"11 mph, R To L",11,R To L,day,0
+824324,2026-08-03,2026,R,COL,TB,19,Coors Field,89,Cloudy,"6 mph, R To L",6,R To L,night,0
+824327,2026-07-22,2026,R,COL,WSH,19,Coors Field,89,Sunny,"10 mph, In From LF",10,In From LF,day,0
+824328,2026-07-20,2026,R,COL,WSH,19,Coors Field,90,Partly Cloudy,"7 mph, R To L",7,R To L,night,0
+824329,2026-07-21,2026,R,COL,WSH,19,Coors Field,94,Partly Cloudy,"11 mph, Out To LF",11,Out To LF,night,0
+824330,2026-07-19,2026,R,COL,CIN,19,Coors Field,92,Sunny,"4 mph, Out To LF",4,Out To LF,day,0
+824331,2026-07-18,2026,R,COL,CIN,19,Coors Field,89,Sunny,"3 mph, R To L",3,R To L,day,0
+824332,2026-07-17,2026,R,COL,CIN,19,Coors Field,90,Partly Cloudy,"5 mph, Out To CF",5,Out To CF,night,0
+824334,2026-07-04,2026,R,COL,SF,19,Coors Field,83,Partly Cloudy,"4 mph, Out To LF",4,Out To LF,night,0
+824335,2026-07-02,2026,R,COL,MIA,19,Coors Field,86,Partly Cloudy,"4 mph, Out To LF",4,Out To LF,day,0
+824336,2026-07-03,2026,R,COL,SF,19,Coors Field,88,Cloudy,"5 mph, R To L",5,R To L,night,0
+824337,2026-07-01,2026,R,COL,MIA,19,Coors Field,86,Partly Cloudy,"13 mph, In From RF",13,In From RF,night,0
+824338,2026-06-30,2026,R,COL,MIA,19,Coors Field,83,Cloudy,"6 mph, In From CF",6,In From CF,night,0
+824339,2026-06-29,2026,R,COL,MIA,19,Coors Field,88,Partly Cloudy,"6 mph, R To L",6,R To L,night,0
+824342,2026-06-20,2026,R,COL,PIT,19,Coors Field,85,Clear,"4 mph, In From CF",4,In From CF,night,0
+824343,2026-06-21,2026,R,COL,PIT,19,Coors Field,88,Partly Cloudy,"17 mph, In From LF",17,In From LF,day,0
+824344,2026-06-22,2026,R,COL,BOS,19,Coors Field,89,Partly Cloudy,"3 mph, Out To CF",3,Out To CF,night,0
+824345,2026-06-19,2026,R,COL,PIT,19,Coors Field,81,Partly Cloudy,"8 mph, In From LF",8,In From LF,night,0
+824346,2026-06-11,2026,R,COL,CHC,19,Coors Field,73,Sunny,"15 mph, In From CF",15,In From CF,day,0
+824348,2026-06-10,2026,R,COL,CHC,19,Coors Field,88,Partly Cloudy,"6 mph, R To L",6,R To L,night,0
+824349,2026-06-07,2026,R,COL,MIL,19,Coors Field,91,Sunny,"9 mph, In From CF",9,In From CF,day,0
+824350,2026-06-05,2026,R,COL,MIL,19,Coors Field,87,Partly Cloudy,"5 mph, R To L",5,R To L,night,0
+824351,2026-06-06,2026,R,COL,MIL,19,Coors Field,87,Partly Cloudy,"10 mph, Out To CF",10,Out To CF,night,0
+824352,2026-05-30,2026,R,COL,SF,19,Coors Field,76,Partly Cloudy,"4 mph, Out To CF",4,Out To CF,night,0
+824354,2026-05-31,2026,R,COL,SF,19,Coors Field,76,Partly Cloudy,"6 mph, In From LF",6,In From LF,day,0
+824355,2026-05-20,2026,R,COL,TEX,19,Coors Field,55,Overcast,"9 mph, In From LF",9,In From LF,day,0
+824356,2026-05-19,2026,R,COL,TEX,19,Coors Field,51,Cloudy,"6 mph, R To L",6,R To L,night,0
+824357,2026-05-18,2026,R,COL,TEX,19,Coors Field,44,Overcast,"7 mph, In From LF",7,In From LF,night,0
+824359,2026-05-16,2026,R,COL,AZ,19,Coors Field,76,Cloudy,"9 mph, In From LF",9,In From LF,day,0
+824360,2026-05-15,2026,R,COL,AZ,19,Coors Field,80,Cloudy,"4 mph, In From CF",4,In From CF,night,0
+824361,2026-05-06,2026,R,COL,NYM,19,Coors Field,41,Clear,"8 mph, Out To LF",8,Out To LF,night,0
+824362,2026-05-07,2026,R,COL,NYM,19,Coors Field,64,Cloudy,"7 mph, Out To CF",7,Out To CF,night,0
+824363,2026-05-04,2026,R,COL,NYM,19,Coors Field,68,Cloudy,"13 mph, In From CF",13,In From CF,day,0
+824364,2026-05-03,2026,R,COL,ATL,19,Coors Field,73,Cloudy,"8 mph, In From RF",8,In From RF,day,0
+824366,2026-05-01,2026,R,COL,ATL,19,Coors Field,62,Partly Cloudy,"10 mph, In From LF",10,In From LF,night,0
+824369,2026-04-21,2026,R,COL,SD,19,Coors Field,82,Cloudy,"8 mph, Out To LF",8,Out To LF,night,0
+824370,2026-04-20,2026,R,COL,LAD,19,Coors Field,78,Clear,"7 mph, In From LF",7,In From LF,night,0
+824372,2026-04-18,2026,R,COL,LAD,19,Coors Field,59,Partly Cloudy,"6 mph, Out To CF",6,Out To CF,night,0
+824374,2026-04-08,2026,R,COL,HOU,19,Coors Field,71,Partly Cloudy,"13 mph, In From LF",13,In From LF,day,0
+824375,2026-04-07,2026,R,COL,HOU,19,Coors Field,71,Partly Cloudy,"6 mph, In From CF",6,In From CF,night,0
+824376,2026-04-06,2026,R,COL,HOU,19,Coors Field,65,Cloudy,"12 mph, In From LF",12,In From LF,night,0
+824377,2026-04-03,2026,R,COL,PHI,19,Coors Field,51,Sunny,"19 mph, In From LF",19,In From LF,day,0
+824378,2026-04-04,2026,R,COL,PHI,19,Coors Field,60,Clear,"7 mph, R To L",7,R To L,night,0
+824379,2026-04-05,2026,R,COL,PHI,19,Coors Field,60,Sunny,"9 mph, In From CF",9,In From CF,day,0
+824380,2026-09-19,2026,R,CLE,ATH,5,Progressive Field,71,Cloudy,"11 mph, R To L",11,R To L,night,0
+824381,2026-09-20,2026,R,CLE,ATH,5,Progressive Field,68,Cloudy,"12 mph, In From CF",12,In From CF,day,0
+824382,2026-09-16,2026,R,CLE,CWS,5,Progressive Field,79,Cloudy,"7 mph, In From LF",7,In From LF,day,0
+824384,2026-09-15,2026,R,CLE,CWS,5,Progressive Field,81,Partly Cloudy,"14 mph, Out To CF",14,Out To CF,night,0
+824385,2026-09-06,2026,R,CLE,DET,5,Progressive Field,75,Sunny,"14 mph, In From RF",14,In From RF,day,0
+824388,2026-09-03,2026,R,CLE,TOR,5,Progressive Field,88,Partly Cloudy,"10 mph, L To R",10,L To R,day,0
+824389,2026-09-05,2026,R,CLE,DET,5,Progressive Field,73,Clear,"14 mph, In From RF",14,In From RF,night,0
+824390,2026-09-02,2026,R,CLE,TOR,5,Progressive Field,89,Partly Cloudy,"14 mph, Out To RF",14,Out To RF,night,0
+824391,2026-09-01,2026,R,CLE,TOR,5,Progressive Field,86,Partly Cloudy,"9 mph, L To R",9,L To R,night,0
+824393,2026-08-30,2026,R,CLE,KC,5,Progressive Field,78,Cloudy,"10 mph, L To R",10,L To R,day,0
+824395,2026-08-20,2026,R,CLE,SF,5,Progressive Field,76,Partly Cloudy,"7 mph, In From RF",7,In From RF,day,0
+824396,2026-08-28,2026,R,CLE,KC,5,Progressive Field,73,Clear,"7 mph, In From RF",7,In From RF,night,0
+824397,2026-08-16,2026,R,CLE,SD,5,Progressive Field,78,Overcast,"9 mph, Out To RF",9,Out To RF,day,0
+824398,2026-08-18,2026,R,CLE,SF,5,Progressive Field,77,Partly Cloudy,"6 mph, In From LF",6,In From LF,night,0
+824402,2026-08-05,2026,R,CLE,NYM,5,Progressive Field,81,Partly Cloudy,"5 mph, In From RF",5,In From RF,night,0
+824403,2026-08-04,2026,R,CLE,NYM,5,Progressive Field,78,Clear,"6 mph, In From CF",6,In From CF,night,0
+824404,2026-08-02,2026,R,CLE,AZ,5,Progressive Field,81,Overcast,"5 mph, In From RF",5,In From RF,day,0
+824405,2026-08-01,2026,R,CLE,AZ,5,Progressive Field,80,Partly Cloudy,"6 mph, R To L",6,R To L,night,0
+824407,2026-07-31,2026,R,CLE,AZ,5,Progressive Field,79,Partly Cloudy,"2 mph, In From CF",2,In From CF,night,0
+824408,2026-07-22,2026,R,CLE,MIN,5,Progressive Field,70,Partly Cloudy,"6 mph, L To R",6,L To R,night,0
+824409,2026-07-21,2026,R,CLE,MIN,5,Progressive Field,83,Partly Cloudy,"13 mph, L To R",13,L To R,night,0
+824410,2026-07-20,2026,R,CLE,MIN,5,Progressive Field,78,Partly Cloudy,"3 mph, In From CF",3,In From CF,night,0
+824411,2026-07-19,2026,R,CLE,PIT,5,Progressive Field,76,Sunny,"10 mph, In From CF",10,In From CF,day,0
+824414,2026-07-18,2026,R,CLE,PIT,5,Progressive Field,89,Partly Cloudy,"14 mph, Out To RF",14,Out To RF,night,0
+824415,2026-07-04,2026,R,CLE,CWS,5,Progressive Field,82,Clear,"5 mph, In From CF",5,In From CF,night,0
+824416,2026-07-02,2026,R,CLE,CWS,5,Progressive Field,91,Clear,"8 mph, L To R",8,L To R,night,0
+824417,2026-07-03,2026,R,CLE,CWS,5,Progressive Field,89,Partly Cloudy,"7 mph, L To R",7,L To R,night,0
+824418,2026-06-30,2026,R,CLE,TEX,5,Progressive Field,90,Partly Cloudy,"10 mph, Out To RF",10,Out To RF,night,0
+824419,2026-07-01,2026,R,CLE,TEX,5,Progressive Field,90,Sunny,"8 mph, In From LF",8,In From LF,day,0
+824420,2026-06-29,2026,R,CLE,TEX,5,Progressive Field,88,Partly Cloudy,"3 mph, In From RF",3,In From RF,night,0
+824421,2026-06-27,2026,R,CLE,SEA,5,Progressive Field,75,Cloudy,"7 mph, In From RF",7,In From RF,night,0
+824422,2026-06-28,2026,R,CLE,SEA,5,Progressive Field,79,Partly Cloudy,"6 mph, Varies",6,Varies,day,0
+824423,2026-06-26,2026,R,CLE,SEA,5,Progressive Field,70,Partly Cloudy,"3 mph, In From CF",3,In From CF,night,0
+824424,2026-09-04,2026,R,CLE,DET,5,Progressive Field,80,Cloudy,"6 mph, L To R",6,L To R,day,0
+824425,2026-06-12,2026,R,CLE,DET,5,Progressive Field,76,Clear,"7 mph, L To R",7,L To R,night,0
+824426,2026-06-13,2026,R,CLE,DET,5,Progressive Field,82,Partly Cloudy,"8 mph, L To R",8,L To R,day,0
+824427,2026-06-08,2026,R,CLE,NYY,5,Progressive Field,81,Partly Cloudy,"10 mph, Varies",10,Varies,night,0
+824429,2026-06-09,2026,R,CLE,NYY,5,Progressive Field,86,Cloudy,"10 mph, Out To CF",10,Out To CF,night,0
+824432,2026-05-27,2026,R,CLE,WSH,5,Progressive Field,70,Partly Cloudy,"5 mph, In From CF",5,In From CF,day,0
+824433,2026-05-29,2026,R,CLE,BOS,5,Progressive Field,70,Clear,"2 mph, Varies",2,Varies,night,0
+824434,2026-05-26,2026,R,CLE,WSH,5,Progressive Field,70,Cloudy,"4 mph, In From CF",4,In From CF,night,0
+824435,2026-05-16,2026,R,CLE,CIN,5,Progressive Field,72,Partly Cloudy,"11 mph, Out To RF",11,Out To RF,night,0
+824436,2026-05-17,2026,R,CLE,CIN,5,Progressive Field,79,Partly Cloudy,"7 mph, Out To RF",7,Out To RF,day,0
+824437,2026-05-25,2026,R,CLE,WSH,5,Progressive Field,64,Clear,"5 mph, In From CF",5,In From CF,night,0
+824438,2026-05-13,2026,R,CLE,LAA,5,Progressive Field,55,Partly Cloudy,"18 mph, L To R",18,L To R,day,0
+824439,2026-05-15,2026,R,CLE,CIN,5,Progressive Field,64,Partly Cloudy,"4 mph, In From CF",4,In From CF,night,0
+824440,2026-05-10,2026,R,CLE,MIN,5,Progressive Field,56,Sunny,"5 mph, In From CF",5,In From CF,day,0
+824441,2026-05-11,2026,R,CLE,LAA,5,Progressive Field,53,Clear,"7 mph, In From RF",7,In From RF,night,0
+824442,2026-05-12,2026,R,CLE,LAA,5,Progressive Field,63,Cloudy,"6 mph, Calm",6,Calm,night,0
+824443,2026-05-08,2026,R,CLE,MIN,5,Progressive Field,55,Drizzle,"13 mph, Out To RF",13,Out To RF,night,0
+824444,2026-05-09,2026,R,CLE,MIN,5,Progressive Field,60,Partly Cloudy,"11 mph, Out To RF",11,Out To RF,night,0
+824445,2026-04-29,2026,R,CLE,TB,5,Progressive Field,49,Overcast,"11 mph, In From CF",11,In From CF,day,0
+824446,2026-04-27,2026,R,CLE,TB,5,Progressive Field,71,Cloudy,"13 mph, Out To LF",13,Out To LF,night,0
+824447,2026-04-28,2026,R,CLE,TB,5,Progressive Field,61,Partly Cloudy,"8 mph, L To R",8,L To R,night,0
+824448,2026-04-21,2026,R,CLE,HOU,5,Progressive Field,69,Cloudy,"11 mph, Out To RF",11,Out To RF,night,0
+824450,2026-04-20,2026,R,CLE,HOU,5,Progressive Field,39,Clear,"3 mph, In From LF",3,In From LF,night,0
+824451,2026-04-18,2026,R,CLE,BAL,5,Progressive Field,53,Overcast,"15 mph, L To R",15,L To R,night,0
+824453,2026-04-16,2026,R,CLE,BAL,5,Progressive Field,65,Partly Cloudy,"9 mph, L To R",9,L To R,night,0
+824454,2026-04-17,2026,R,CLE,BAL,5,Progressive Field,64,Partly Cloudy,"3 mph, In From RF",3,In From RF,night,0
+824455,2026-04-08,2026,R,CLE,KC,5,Progressive Field,50,Sunny,"8 mph, Out To LF",8,Out To LF,day,0
+824456,2026-04-06,2026,R,CLE,KC,5,Progressive Field,47,Partly Cloudy,"5 mph, L To R",5,L To R,night,0
+824457,2026-04-07,2026,R,CLE,KC,5,Progressive Field,33,Sunny,"10 mph, L To R",10,L To R,day,0
+824458,2026-04-03,2026,R,CLE,CHC,5,Progressive Field,70,Cloudy,"10 mph, L To R",10,L To R,day,0
+824460,2026-04-05,2026,R,CLE,CHC,5,Progressive Field,44,Partly Cloudy,"16 mph, L To R",16,L To R,night,0
+824461,2026-09-19,2026,R,CIN,CHC,2602,Great American Ball Park,85,Overcast,"6 mph, Out To LF",6,Out To LF,night,0
+824463,2026-09-18,2026,R,CIN,CHC,2602,Great American Ball Park,76,Partly Cloudy,"10 mph, L To R",10,L To R,night,0
+824464,2026-09-17,2026,R,CIN,LAD,2602,Great American Ball Park,90,Partly Cloudy,"7 mph, Out To LF",7,Out To LF,day,0
+824465,2026-09-14,2026,R,CIN,LAD,2602,Great American Ball Park,77,Clear,"6 mph, In From LF",6,In From LF,night,0
+824466,2026-09-15,2026,R,CIN,LAD,2602,Great American Ball Park,89,Clear,"6 mph, In From RF",6,In From RF,night,0
+824467,2026-09-16,2026,R,CIN,LAD,2602,Great American Ball Park,91,Partly Cloudy,"7 mph, In From LF",7,In From LF,night,0
+824468,2026-09-05,2026,R,CIN,MIL,2602,Great American Ball Park,87,Partly Cloudy,"9 mph, Out To RF",9,Out To RF,night,0
+824469,2026-09-06,2026,R,CIN,MIL,2602,Great American Ball Park,77,Sunny,"10 mph, L To R",10,L To R,day,0
+824470,2026-09-02,2026,R,CIN,SD,2602,Great American Ball Park,94,Sunny,"6 mph, Out To LF",6,Out To LF,day,0
+824471,2026-09-04,2026,R,CIN,MIL,2602,Great American Ball Park,88,Partly Cloudy,"4 mph, Out To LF",4,Out To LF,night,0
+824472,2026-09-01,2026,R,CIN,SD,2602,Great American Ball Park,92,Clear,"5 mph, R To L",5,R To L,night,0
+824473,2026-08-31,2026,R,CIN,SD,2602,Great American Ball Park,90,Partly Cloudy,"7 mph, R To L",7,R To L,night,0
+824474,2026-08-20,2026,R,CIN,STL,2602,Great American Ball Park,75,Partly Cloudy,"3 mph, Out To CF",3,Out To CF,day,0
+824476,2026-08-19,2026,R,CIN,STL,2602,Great American Ball Park,79,Partly Cloudy,"3 mph, R To L",3,R To L,night,0
+824478,2026-08-17,2026,R,CIN,STL,2602,Great American Ball Park,81,Cloudy,"8 mph, Out To CF",8,Out To CF,night,0
+824479,2026-08-14,2026,R,CIN,MIA,2602,Great American Ball Park,84,Partly Cloudy,"3 mph, Out To CF",3,Out To CF,night,0
+824480,2026-08-15,2026,R,CIN,MIA,2602,Great American Ball Park,84,Partly Cloudy,"5 mph, R To L",5,R To L,night,0
+824481,2026-08-06,2026,R,CIN,ATH,2602,Great American Ball Park,84,Partly Cloudy,"5 mph, R To L",5,R To L,day,0
+824482,2026-08-05,2026,R,CIN,ATH,2602,Great American Ball Park,85,Partly Cloudy,"3 mph, R To L",3,R To L,night,0
+824483,2026-08-02,2026,R,CIN,PIT,2602,Great American Ball Park,74,Partly Cloudy,"5 mph, In From RF",5,In From RF,day,0
+824484,2026-08-04,2026,R,CIN,ATH,2602,Great American Ball Park,86,Clear,"3 mph, L To R",3,L To R,night,0
+824485,2026-08-01,2026,R,CIN,PIT,2602,Great American Ball Park,76,Overcast,"10 mph, In From CF",10,In From CF,night,0
+824486,2026-07-31,2026,R,CIN,PIT,2602,Great American Ball Park,84,Clear,"1 mph, Calm",1,Calm,night,0
+824487,2026-07-29,2026,R,CIN,CLE,2602,Great American Ball Park,82,Clear,"8 mph, Out To RF",8,Out To RF,night,0
+824489,2026-07-28,2026,R,CIN,CLE,2602,Great American Ball Park,84,Partly Cloudy,"9 mph, Out To RF",9,Out To RF,night,0
+824491,2026-07-12,2026,R,CIN,CHC,2602,Great American Ball Park,81,Partly Cloudy,"6 mph, In From RF",6,In From RF,day,0
+824493,2026-07-10,2026,R,CIN,CHC,2602,Great American Ball Park,84,Partly Cloudy,"6 mph, Out To LF",6,Out To LF,night,0
+824494,2026-07-09,2026,R,CIN,PHI,2602,Great American Ball Park,86,Partly Cloudy,"6 mph, Out To LF",6,Out To LF,night,0
+824495,2026-07-07,2026,R,CIN,PHI,2602,Great American Ball Park,85,Partly Cloudy,"5 mph, Out To RF",5,Out To RF,night,0
+824496,2026-07-08,2026,R,CIN,PHI,2602,Great American Ball Park,84,Cloudy,"2 mph, In From RF",2,In From RF,night,0
+824497,2026-07-05,2026,R,CIN,BAL,2602,Great American Ball Park,83,Partly Cloudy,"5 mph, Out To LF",5,Out To LF,day,0
+824498,2026-07-03,2026,R,CIN,BAL,2602,Great American Ball Park,93,Clear,"2 mph, Out To LF",2,Out To LF,night,0
+824499,2026-07-04,2026,R,CIN,BAL,2602,Great American Ball Park,89,Partly Cloudy,"5 mph, R To L",5,R To L,night,0
+824500,2026-06-24,2026,R,CIN,MIL,2602,Great American Ball Park,79,Partly Cloudy,"3 mph, Out To LF",3,Out To LF,night,0
+824501,2026-06-23,2026,R,CIN,MIL,2602,Great American Ball Park,77,Partly Cloudy,"6 mph, Out To RF",6,Out To RF,night,0
+824502,2026-06-22,2026,R,CIN,MIL,2602,Great American Ball Park,70,Partly Cloudy,"11 mph, Out To RF",11,Out To RF,night,0
+824503,2026-06-17,2026,R,CIN,NYM,2602,Great American Ball Park,78,Partly Cloudy,"7 mph, R To L",7,R To L,day,0
+824504,2026-06-16,2026,R,CIN,NYM,2602,Great American Ball Park,74,Cloudy,"9 mph, R To L",9,R To L,night,0
+824505,2026-06-15,2026,R,CIN,NYM,2602,Great American Ball Park,74,Partly Cloudy,"3 mph, Out To LF",3,Out To LF,night,0
+824506,2026-06-14,2026,R,CIN,AZ,2602,Great American Ball Park,79,Cloudy,"11 mph, Out To LF",11,Out To LF,day,0
+824507,2026-06-12,2026,R,CIN,AZ,2602,Great American Ball Park,80,Clear,"8 mph, Out To CF",8,Out To CF,night,0
+824508,2026-06-13,2026,R,CIN,AZ,2602,Great American Ball Park,85,Partly Cloudy,"4 mph, L To R",4,L To R,day,0
+824509,2026-06-03,2026,R,CIN,KC,2602,Great American Ball Park,79,Clear,"3 mph, In From LF",3,In From LF,night,0
+824510,2026-06-01,2026,R,CIN,KC,2602,Great American Ball Park,74,Partly Cloudy,"6 mph, L To R",6,L To R,night,0
+824511,2026-06-02,2026,R,CIN,KC,2602,Great American Ball Park,74,Partly Cloudy,"9 mph, L To R",9,L To R,night,0
+824512,2026-05-31,2026,R,CIN,ATL,2602,Great American Ball Park,73,Partly Cloudy,"3 mph, In From LF",3,In From LF,day,0
+824514,2026-08-17,2026,R,CIN,STL,2602,Great American Ball Park,83,Overcast,"5 mph, Out To LF",5,Out To LF,day,0
+824515,2026-05-29,2026,R,CIN,ATL,2602,Great American Ball Park,79,Partly Cloudy,"2 mph, In From LF",2,In From LF,night,0
+824518,2026-05-23,2026,R,CIN,STL,2602,Great American Ball Park,71,Cloudy,"10 mph, R To L",10,R To L,night,0
+824519,2026-05-13,2026,R,CIN,WSH,2602,Great American Ball Park,61,Partly Cloudy,"12 mph, Out To CF",12,Out To CF,night,0
+824520,2026-05-10,2026,R,CIN,HOU,2602,Great American Ball Park,68,Partly Cloudy,"3 mph, Out To RF",3,Out To RF,day,0
+824521,2026-05-12,2026,R,CIN,WSH,2602,Great American Ball Park,76,Clear,"7 mph, R To L",7,R To L,night,0
+824522,2026-05-08,2026,R,CIN,HOU,2602,Great American Ball Park,67,Partly Cloudy,"10 mph, R To L",10,R To L,night,0
+824523,2026-05-09,2026,R,CIN,HOU,2602,Great American Ball Park,72,Sunny,"9 mph, Out To LF",9,Out To LF,day,0
+824525,2026-04-29,2026,R,CIN,COL,2602,Great American Ball Park,63,Partly Cloudy,"11 mph, Out To CF",11,Out To CF,night,0
+824526,2026-04-28,2026,R,CIN,COL,2602,Great American Ball Park,72,Partly Cloudy,"7 mph, Out To LF",7,Out To LF,night,0
+824527,2026-04-25,2026,R,CIN,DET,2602,Great American Ball Park,72,Partly Cloudy,"7 mph, Out To RF",7,Out To RF,night,0
+824528,2026-04-26,2026,R,CIN,DET,2602,Great American Ball Park,64,Partly Cloudy,"6 mph, In From LF",6,In From LF,day,0
+824529,2026-04-24,2026,R,CIN,DET,2602,Great American Ball Park,74,Overcast,"10 mph, R To L",10,R To L,night,0
+824530,2026-04-16,2026,R,CIN,SF,2602,Great American Ball Park,74,Partly Cloudy,"11 mph, R To L",11,R To L,day,0
+824531,2026-04-14,2026,R,CIN,SF,2602,Great American Ball Park,81,Partly Cloudy,"13 mph, In From LF",13,In From LF,night,0
+824532,2026-04-15,2026,R,CIN,SF,2602,Great American Ball Park,80,Partly Cloudy,"13 mph, In From RF",13,In From RF,night,0
+824533,2026-04-12,2026,R,CIN,LAA,2602,Great American Ball Park,79,Partly Cloudy,"13 mph, In From RF",13,In From RF,day,0
+824534,2026-04-10,2026,R,CIN,LAA,2602,Great American Ball Park,70,Overcast,"12 mph, R To L",12,R To L,night,0
+824535,2026-04-11,2026,R,CIN,LAA,2602,Great American Ball Park,68,Partly Cloudy,"6 mph, L To R",6,L To R,day,0
+824536,2026-04-01,2026,R,CIN,PIT,2602,Great American Ball Park,73,Partly Cloudy,"8 mph, R To L",8,R To L,day,0
+824537,2026-03-31,2026,R,CIN,PIT,2602,Great American Ball Park,78,Partly Cloudy,"16 mph, R To L",16,R To L,night,0
+824539,2026-03-30,2026,R,CIN,PIT,2602,Great American Ball Park,74,Partly Cloudy,"14 mph, In From RF",14,In From RF,night,0
+824540,2026-03-28,2026,R,CIN,BOS,2602,Great American Ball Park,49,Sunny,"2 mph, L To R",2,L To R,day,0
+824541,2026-03-26,2026,R,CIN,BOS,2602,Great American Ball Park,81,Sunny,"15 mph, R To L",15,R To L,day,0
+824542,2026-09-27,2026,R,CWS,COL,4,Rate Field,70,Partly Cloudy,"6 mph, L To R",6,L To R,day,0
+824543,2026-09-26,2026,R,CWS,COL,4,Rate Field,64,Partly Cloudy,"8 mph, L To R",8,L To R,night,0
+824545,2026-09-19,2026,R,CWS,DET,4,Rate Field,69,Overcast,"5 mph, Varies",5,Varies,day,0
+824546,2026-09-20,2026,R,CWS,DET,4,Rate Field,65,Rain,"10 mph, L To R",10,L To R,day,0
+824547,2026-09-18,2026,R,CWS,DET,4,Rate Field,71,Partly Cloudy,"9 mph, In From LF",9,In From LF,night,0
+824548,2026-09-17,2026,R,CWS,DET,4,Rate Field,70,Drizzle,"11 mph, L To R",11,L To R,night,0
+824549,2026-09-09,2026,R,CWS,PIT,4,Rate Field,79,Cloudy,"9 mph, Out To LF",9,Out To LF,night,0
+824550,2026-09-10,2026,R,CWS,PIT,4,Rate Field,74,Clear,"8 mph, L To R",8,L To R,night,0
+824551,2026-09-08,2026,R,CWS,PIT,4,Rate Field,83,Clear,"13 mph, In From RF",13,In From RF,night,0
+824552,2026-09-06,2026,R,CWS,MIN,4,Rate Field,74,Partly Cloudy,"5 mph, L To R",5,L To R,night,0
+824553,2026-09-05,2026,R,CWS,MIN,4,Rate Field,76,Cloudy,"15 mph, L To R",15,L To R,night,0
+824554,2026-09-04,2026,R,CWS,MIN,4,Rate Field,89,Partly Cloudy,"7 mph, Out To LF",7,Out To LF,night,0
+824556,2026-08-25,2026,R,CWS,TEX,4,Rate Field,78,Partly Cloudy,"7 mph, In From CF",7,In From CF,night,0
+824557,2026-08-24,2026,R,CWS,TEX,4,Rate Field,72,Partly Cloudy,"8 mph, In From LF",8,In From LF,night,0
+824558,2026-08-23,2026,R,CWS,NYM,4,Rate Field,75,Partly Cloudy,"5 mph, Out To RF",5,Out To RF,day,0
+824559,2026-08-21,2026,R,CWS,NYM,4,Rate Field,77,Cloudy,"6 mph, R To L",6,R To L,night,0
+824560,2026-08-22,2026,R,CWS,NYM,4,Rate Field,81,Partly Cloudy,"12 mph, Out To CF",12,Out To CF,night,0
+824561,2026-08-13,2026,R,CWS,CIN,4,Rate Field,78,Cloudy,"5 mph, In From LF",5,In From LF,day,0
+824562,2026-08-12,2026,R,CWS,CIN,4,Rate Field,80,Cloudy,"3 mph, Out To RF",3,Out To RF,night,0
+824563,2026-08-11,2026,R,CWS,CIN,4,Rate Field,79,Partly Cloudy,"6 mph, In From CF",6,In From CF,night,0
+824564,2026-08-09,2026,R,CWS,CLE,4,Rate Field,86,Cloudy,"9 mph, R To L",9,R To L,day,0
+824565,2026-08-08,2026,R,CWS,CLE,4,Rate Field,82,Clear,"8 mph, In From LF",8,In From LF,night,0
+824568,2026-07-30,2026,R,CWS,NYY,4,Rate Field,84,Partly Cloudy,"4 mph, L To R",4,L To R,day,0
+824569,2026-07-28,2026,R,CWS,NYY,4,Rate Field,73,Partly Cloudy,"15 mph, Out To RF",15,Out To RF,night,0
+824570,2026-07-27,2026,R,CWS,NYY,4,Rate Field,74,Clear,"12 mph, R To L",12,R To L,night,0
+824571,2026-07-25,2026,R,CWS,HOU,4,Rate Field,78,Cloudy,"9 mph, R To L",9,R To L,night,0
+824572,2026-07-26,2026,R,CWS,HOU,4,Rate Field,90,Partly Cloudy,"4 mph, In From RF",4,In From RF,day,0
+824573,2026-07-24,2026,R,CWS,HOU,4,Rate Field,76,Partly Cloudy,"8 mph, In From RF",8,In From RF,night,0
+824574,2026-07-12,2026,R,CWS,ATH,4,Rate Field,83,Sunny,"9 mph, In From LF",9,In From LF,day,0
+824575,2026-07-10,2026,R,CWS,ATH,4,Rate Field,77,Cloudy,"12 mph, Out To RF",12,Out To RF,night,0
+824577,2026-07-09,2026,R,CWS,BOS,4,Rate Field,80,Partly Cloudy,"8 mph, Out To LF",8,Out To LF,day,0
+824578,2026-07-08,2026,R,CWS,BOS,4,Rate Field,83,Clear,"8 mph, Out To LF",8,Out To LF,night,0
+824579,2026-07-07,2026,R,CWS,BOS,4,Rate Field,80,Clear,"8 mph, In From LF",8,In From LF,night,0
+824580,2026-06-28,2026,R,CWS,KC,4,Rate Field,79,Partly Cloudy,"7 mph, In From LF",7,In From LF,day,0
+824582,2026-06-26,2026,R,CWS,KC,4,Rate Field,66,Cloudy,"8 mph, L To R",8,L To R,night,0
+824583,2026-06-24,2026,R,CWS,CLE,4,Rate Field,65,Overcast,"5 mph, In From CF",5,In From CF,day,0
+824584,2026-06-23,2026,R,CWS,CLE,4,Rate Field,72,Clear,"6 mph, In From LF",6,In From LF,night,0
+824585,2026-06-22,2026,R,CWS,CLE,4,Rate Field,68,Clear,"15 mph, Out To RF",15,Out To RF,night,0
+824588,2026-06-12,2026,R,CWS,LAD,4,Rate Field,79,Partly Cloudy,"14 mph, Out To LF",14,Out To LF,night,0
+824589,2026-08-20,2026,R,CWS,ATL,4,Rate Field,76,Sunny,"13 mph, L To R",13,L To R,night,0
+824590,2026-06-10,2026,R,CWS,ATL,4,Rate Field,71,Cloudy,"11 mph, In From RF",11,In From RF,night,0
+824591,2026-06-09,2026,R,CWS,ATL,4,Rate Field,88,Partly Cloudy,"5 mph, Out To RF",5,Out To RF,night,0
+824592,2026-05-31,2026,R,CWS,DET,4,Rate Field,66,Partly Cloudy,"7 mph, In From LF",7,In From LF,day,0
+824593,2026-05-30,2026,R,CWS,DET,4,Rate Field,68,Partly Cloudy,"13 mph, L To R",13,L To R,day,0
+824594,2026-05-29,2026,R,CWS,DET,4,Rate Field,75,Partly Cloudy,"8 mph, In From LF",8,In From LF,night,0
+824596,2026-05-27,2026,R,CWS,MIN,4,Rate Field,72,Clear,"8 mph, L To R",8,L To R,night,0
+824597,2026-05-26,2026,R,CWS,MIN,4,Rate Field,77,Partly Cloudy,"7 mph, In From CF",7,In From CF,night,0
+824599,2026-05-17,2026,R,CWS,CHC,4,Rate Field,75,Partly Cloudy,"2 mph, Out To RF",2,Out To RF,day,0
+824600,2026-05-16,2026,R,CWS,CHC,4,Rate Field,81,Cloudy,"10 mph, R To L",10,R To L,night,0
+824601,2026-05-15,2026,R,CWS,CHC,4,Rate Field,74,Clear,"14 mph, R To L",14,R To L,night,0
+824602,2026-05-14,2026,R,CWS,KC,4,Rate Field,62,Clear,"11 mph, In From CF",11,In From CF,night,0
+824604,2026-05-12,2026,R,CWS,KC,4,Rate Field,68,Cloudy,"13 mph, Out To LF",13,Out To LF,night,0
+824606,2026-05-09,2026,R,CWS,SEA,4,Rate Field,74,Partly Cloudy,"16 mph, Out To RF",16,Out To RF,night,0
+824607,2026-05-08,2026,R,CWS,SEA,4,Rate Field,58,Partly Cloudy,"10 mph, L To R",10,L To R,night,0
+824608,2026-04-29,2026,R,CWS,LAA,4,Rate Field,51,Partly Cloudy,"12 mph, Out To RF",12,Out To RF,day,0
+824610,2026-04-28,2026,R,CWS,LAA,4,Rate Field,64,Partly Cloudy,"2 mph, Out To RF",2,Out To RF,night,0
+824611,2026-04-24,2026,R,CWS,WSH,4,Rate Field,72,Partly Cloudy,"9 mph, Out To CF",9,Out To CF,night,0
+824612,2026-04-26,2026,R,CWS,WSH,4,Rate Field,55,Partly Cloudy,"3 mph, L To R",3,L To R,day,0
+824613,2026-04-25,2026,R,CWS,WSH,4,Rate Field,49,Sunny,"13 mph, Out To RF",13,Out To RF,day,0
+824614,2026-04-16,2026,R,CWS,TB,4,Rate Field,66,Partly Cloudy,"15 mph, Out To LF",15,Out To LF,day,0
+824615,2026-04-15,2026,R,CWS,TB,4,Rate Field,73,Partly Cloudy,"14 mph, In From RF",14,In From RF,night,0
+824616,2026-04-14,2026,R,CWS,TB,4,Rate Field,77,Partly Cloudy,"21 mph, In From RF",21,In From RF,night,0
+824618,2026-04-07,2026,R,CWS,BAL,4,Rate Field,36,Sunny,"9 mph, In From LF",9,In From LF,day,0
+824619,2026-04-06,2026,R,CWS,BAL,4,Rate Field,48,Cloudy,"3 mph, Out To CF",3,Out To CF,night,0
+824620,2026-04-05,2026,R,CWS,TOR,4,Rate Field,50,Partly Cloudy,"4 mph, Out To LF",4,Out To LF,day,0
+824621,2026-04-03,2026,R,CWS,TOR,4,Rate Field,53,Partly Cloudy,"6 mph, L To R",6,L To R,day,0
+824622,2026-04-04,2026,R,CWS,TOR,4,Rate Field,50,Cloudy,"16 mph, Out To LF",16,Out To LF,day,0
+824623,2026-09-24,2026,R,CHC,MIA,17,Wrigley Field,65,Partly Cloudy,"9 mph, In From CF",9,In From CF,day,0
+824624,2026-09-22,2026,R,CHC,MIA,17,Wrigley Field,62,Partly Cloudy,"13 mph, In From CF",13,In From CF,night,0
+824625,2026-09-23,2026,R,CHC,MIA,17,Wrigley Field,63,Partly Cloudy,"13 mph, In From RF",13,In From RF,night,0
+824626,2026-09-16,2026,R,CHC,ATL,17,Wrigley Field,69,Cloudy,"10 mph, In From LF",10,In From LF,night,0
+824628,2026-09-13,2026,R,CHC,PIT,17,Wrigley Field,71,Cloudy,"10 mph, In From LF",10,In From LF,day,0
+824631,2026-09-11,2026,R,CHC,PIT,17,Wrigley Field,74,Sunny,"9 mph, R To L",9,R To L,day,0
+824632,2026-09-03,2026,R,CHC,MIL,17,Wrigley Field,81,Partly Cloudy,"7 mph, In From RF",7,In From RF,night,0
+824633,2026-09-01,2026,R,CHC,MIL,17,Wrigley Field,91,Partly Cloudy,"7 mph, Out To CF",7,Out To CF,night,0
+824634,2026-09-02,2026,R,CHC,MIL,17,Wrigley Field,92,Partly Cloudy,"9 mph, Out To CF",9,Out To CF,night,0
+824635,2026-08-31,2026,R,CHC,MIL,17,Wrigley Field,81,Partly Cloudy,"2 mph, Out To CF",2,Out To CF,night,0
+824636,2026-08-30,2026,R,CHC,CIN,17,Wrigley Field,77,Drizzle,"6 mph, Out To CF",6,Out To CF,night,0
+824637,2026-08-29,2026,R,CHC,CIN,17,Wrigley Field,81,Partly Cloudy,"10 mph, Out To CF",10,Out To CF,day,0
+824638,2026-08-28,2026,R,CHC,CIN,17,Wrigley Field,77,Sunny,"6 mph, R To L",6,R To L,day,0
+824639,2026-08-18,2026,R,CHC,CWS,17,Wrigley Field,77,Partly Cloudy,"9 mph, Out To CF",9,Out To CF,night,0
+824640,2026-08-19,2026,R,CHC,CWS,17,Wrigley Field,75,Partly Cloudy,"8 mph, In From CF",8,In From CF,day,0
+824641,2026-08-17,2026,R,CHC,CWS,17,Wrigley Field,76,Clear,"6 mph, In From RF",6,In From RF,night,0
+824643,2026-08-14,2026,R,CHC,STL,17,Wrigley Field,76,Partly Cloudy,"9 mph, In From CF",9,In From CF,day,0
+824645,2026-08-04,2026,R,CHC,LAD,17,Wrigley Field,83,Partly Cloudy,"8 mph, Out To CF",8,Out To CF,night,0
+824646,2026-08-05,2026,R,CHC,LAD,17,Wrigley Field,80,Overcast,"9 mph, Out To CF",9,Out To CF,day,0
+824647,2026-08-03,2026,R,CHC,LAD,17,Wrigley Field,76,Clear,"10 mph, In From RF",10,In From RF,night,0
+824648,2026-08-02,2026,R,CHC,NYY,17,Wrigley Field,71,Overcast,"13 mph, In From LF",13,In From LF,day,0
+824649,2026-08-01,2026,R,CHC,NYY,17,Wrigley Field,71,Overcast,"21 mph, In From CF",21,In From CF,night,0
+824652,2026-07-21,2026,R,CHC,DET,17,Wrigley Field,82,Cloudy,"14 mph, In From LF",14,In From LF,night,0
+824653,2026-07-19,2026,R,CHC,MIN,17,Wrigley Field,78,Sunny,"7 mph, In From CF",7,In From CF,day,0
+824654,2026-07-20,2026,R,CHC,DET,17,Wrigley Field,79,Partly Cloudy,"7 mph, Out To CF",7,Out To CF,night,0
+824655,2026-07-17,2026,R,CHC,MIN,17,Wrigley Field,87,Cloudy,"7 mph, Out To LF",7,Out To LF,night,0
+824656,2026-07-05,2026,R,CHC,STL,17,Wrigley Field,70,Partly Cloudy,"8 mph, L To R",8,L To R,day,0
+824657,2026-07-18,2026,R,CHC,MIN,17,Wrigley Field,81,Partly Cloudy,"12 mph, L To R",12,L To R,day,0
+824658,2026-07-04,2026,R,CHC,STL,17,Wrigley Field,70,Cloudy,"6 mph, In From CF",6,In From CF,night,0
+824659,2026-07-03,2026,R,CHC,STL,17,Wrigley Field,77,Cloudy,"7 mph, Out To LF",7,Out To LF,day,0
+824660,2026-07-01,2026,R,CHC,SD,17,Wrigley Field,92,Sunny,"12 mph, Out To CF",12,Out To CF,day,0
+824661,2026-06-30,2026,R,CHC,SD,17,Wrigley Field,92,Clear,"19 mph, Out To CF",19,Out To CF,night,0
+824662,2026-06-29,2026,R,CHC,SD,17,Wrigley Field,91,Partly Cloudy,"15 mph, Out To CF",15,Out To CF,night,0
+824663,2026-06-19,2026,R,CHC,TOR,17,Wrigley Field,71,Sunny,"6 mph, L To R",6,L To R,day,0
+824664,2026-08-06,2026,R,CHC,TOR,17,Wrigley Field,76,Cloudy,"5 mph, Out To LF",5,Out To LF,day,0
+824665,2026-06-20,2026,R,CHC,TOR,17,Wrigley Field,71,Partly Cloudy,"6 mph, In From RF",6,In From RF,day,0
+824666,2026-06-15,2026,R,CHC,COL,17,Wrigley Field,76,Partly Cloudy,"10 mph, Out To RF",10,Out To RF,night,0
+824667,2026-06-16,2026,R,CHC,COL,17,Wrigley Field,71,Partly Cloudy,"15 mph, Out To RF",15,Out To RF,night,0
+824669,2026-06-06,2026,R,CHC,SF,17,Wrigley Field,76,Partly Cloudy,"7 mph, In From RF",7,In From RF,day,0
+824670,2026-06-07,2026,R,CHC,SF,17,Wrigley Field,70,Partly Cloudy,"5 mph, In From CF",5,In From CF,night,0
+824672,2026-06-04,2026,R,CHC,ATH,17,Wrigley Field,83,Partly Cloudy,"12 mph, Out To CF",12,Out To CF,night,0
+824673,2026-06-05,2026,R,CHC,SF,17,Wrigley Field,78,Overcast,"4 mph, Out To LF",4,Out To LF,day,0
+824674,2026-05-23,2026,R,CHC,HOU,17,Wrigley Field,60,Partly Cloudy,"7 mph, In From CF",7,In From CF,day,0
+824676,2026-05-24,2026,R,CHC,HOU,17,Wrigley Field,64,Partly Cloudy,"3 mph, In From LF",3,In From LF,day,0
+824677,2026-05-19,2026,R,CHC,MIL,17,Wrigley Field,72,Cloudy,"15 mph, Out To RF",15,Out To RF,night,0
+824678,2026-05-20,2026,R,CHC,MIL,17,Wrigley Field,56,Clear,"15 mph, In From RF",15,In From RF,night,0
+824679,2026-05-22,2026,R,CHC,HOU,17,Wrigley Field,60,Sunny,"12 mph, In From CF",12,In From CF,day,0
+824680,2026-05-18,2026,R,CHC,MIL,17,Wrigley Field,77,Partly Cloudy,"15 mph, Out To CF",15,Out To CF,night,0
+824681,2026-05-07,2026,R,CHC,CIN,17,Wrigley Field,54,Partly Cloudy,"8 mph, R To L",8,R To L,day,0
+824682,2026-05-05,2026,R,CHC,CIN,17,Wrigley Field,57,Cloudy,"8 mph, L To R",8,L To R,night,0
+824683,2026-05-06,2026,R,CHC,CIN,17,Wrigley Field,56,Partly Cloudy,"14 mph, In From LF",14,In From LF,night,0
+824684,2026-05-04,2026,R,CHC,CIN,17,Wrigley Field,65,Partly Cloudy,"4 mph, Out To CF",4,Out To CF,night,0
+824685,2026-05-02,2026,R,CHC,AZ,17,Wrigley Field,50,Partly Cloudy,"5 mph, In From CF",5,In From CF,day,0
+824686,2026-05-01,2026,R,CHC,AZ,17,Wrigley Field,44,Partly Cloudy,"13 mph, In From CF",13,In From CF,day,0
+824687,2026-05-03,2026,R,CHC,AZ,17,Wrigley Field,58,Partly Cloudy,"5 mph, Out To LF",5,Out To LF,day,0
+824688,2026-04-22,2026,R,CHC,PHI,17,Wrigley Field,56,Clear,"9 mph, In From CF",9,In From CF,night,0
+824690,2026-04-21,2026,R,CHC,PHI,17,Wrigley Field,72,Partly Cloudy,"3 mph, Out To RF",3,Out To RF,night,0
+824691,2026-04-19,2026,R,CHC,NYM,17,Wrigley Field,48,Partly Cloudy,"4 mph, L To R",4,L To R,day,0
+824692,2026-04-20,2026,R,CHC,PHI,17,Wrigley Field,50,Partly Cloudy,"11 mph, R To L",11,R To L,night,0
+824693,2026-04-17,2026,R,CHC,NYM,17,Wrigley Field,68,Partly Cloudy,"15 mph, Out To LF",15,Out To LF,day,0
+824694,2026-04-18,2026,R,CHC,NYM,17,Wrigley Field,51,Partly Cloudy,"16 mph, L To R",16,L To R,day,0
+824695,2026-04-10,2026,R,CHC,PIT,17,Wrigley Field,49,Sunny,"10 mph, In From LF",10,In From LF,day,0
+824696,2026-04-12,2026,R,CHC,PIT,17,Wrigley Field,80,Partly Cloudy,"6 mph, Out To CF",6,Out To CF,day,0
+824698,2026-04-01,2026,R,CHC,LAA,17,Wrigley Field,39,Cloudy,"21 mph, In From LF",21,In From LF,day,0
+824701,2026-03-28,2026,R,CHC,WSH,17,Wrigley Field,41,Sunny,"9 mph, Out To CF",9,Out To CF,day,0
+824703,2026-09-25,2026,R,BOS,CHC,3,Fenway Park,65,Cloudy,"14 mph, In From RF",14,In From RF,day,0
+824704,2026-03-26,2026,R,CHC,WSH,17,Wrigley Field,49,Cloudy,"22 mph, In From LF",22,In From LF,day,0
+824706,2026-09-25,2026,R,BOS,CHC,3,Fenway Park,66,Cloudy,"20 mph, In From CF",20,In From CF,night,0
+824707,2026-09-24,2026,R,BOS,CLE,3,Fenway Park,58,Partly Cloudy,"6 mph, In From CF",6,In From CF,night,0
+824708,2026-09-13,2026,R,BOS,KC,3,Fenway Park,67,Cloudy,"2 mph, In From RF",2,In From RF,day,0
+824709,2026-09-22,2026,R,BOS,CLE,3,Fenway Park,62,Partly Cloudy,"5 mph, Varies",5,Varies,night,0
+824710,2026-09-23,2026,R,BOS,CLE,3,Fenway Park,57,Clear,"9 mph, In From CF",9,In From CF,night,0
+824712,2026-09-12,2026,R,BOS,KC,3,Fenway Park,72,Partly Cloudy,"8 mph, In From RF",8,In From RF,day,0
+824713,2026-09-09,2026,R,BOS,LAA,3,Fenway Park,75,Overcast,"5 mph, Out To CF",5,Out To CF,night,0
+824714,2026-09-08,2026,R,BOS,LAA,3,Fenway Park,74,Partly Cloudy,"4 mph, Out To LF",4,Out To LF,night,0
+824716,2026-09-01,2026,R,BOS,SEA,3,Fenway Park,66,Cloudy,"4 mph, Out To LF",4,Out To LF,night,0
+824717,2026-09-02,2026,R,BOS,SEA,3,Fenway Park,71,Partly Cloudy,"5 mph, In From RF",5,In From RF,day,0
+824718,2026-08-22,2026,R,BOS,SF,3,Fenway Park,72,Overcast,"4 mph, In From CF",4,In From CF,night,0
+824719,2026-08-31,2026,R,BOS,SEA,3,Fenway Park,75,Cloudy,"5 mph, R To L",5,R To L,night,0
+824720,2026-08-23,2026,R,BOS,SF,3,Fenway Park,70,Overcast,"1 mph, Out To RF",1,Out To RF,day,0
+824721,2026-08-21,2026,R,BOS,SF,3,Fenway Park,69,Overcast,"5 mph, In From CF",5,In From CF,night,0
+824722,2026-08-19,2026,R,BOS,AZ,3,Fenway Park,85,Partly Cloudy,"4 mph, Out To RF",4,Out To RF,day,0
+824723,2026-08-18,2026,R,BOS,AZ,3,Fenway Park,76,Partly Cloudy,"5 mph, In From RF",5,In From RF,night,0
+824726,2026-08-08,2026,R,BOS,ATH,3,Fenway Park,91,Partly Cloudy,"5 mph, Out To RF",5,Out To RF,day,0
+824727,2026-08-07,2026,R,BOS,ATH,3,Fenway Park,92,Clear,"5 mph, L To R",5,L To R,night,0
+824729,2026-08-06,2026,R,BOS,CWS,3,Fenway Park,89,Partly Cloudy,"7 mph, Out To CF",7,Out To CF,night,0
+824730,2026-07-26,2026,R,BOS,TOR,3,Fenway Park,75,Sunny,"9 mph, In From RF",9,In From RF,day,0
+824731,2026-08-04,2026,R,BOS,CWS,3,Fenway Park,82,Clear,"2 mph, Out To CF",2,Out To CF,night,0
+824732,2026-07-22,2026,R,BOS,BAL,3,Fenway Park,77,Overcast,"2 mph, Out To RF",2,Out To RF,night,0
+824733,2026-07-24,2026,R,BOS,TOR,3,Fenway Park,76,Clear,"3 mph, R To L",3,R To L,night,0
+824735,2026-07-22,2026,R,BOS,BAL,3,Fenway Park,82,Partly Cloudy,"11 mph, Out To CF",11,Out To CF,night,0
+824738,2026-07-18,2026,R,BOS,TB,3,Fenway Park,71,Cloudy,"10 mph, Out To LF",10,Out To LF,day,0
+824739,2026-07-19,2026,R,BOS,TB,3,Fenway Park,76,Sunny,"5 mph, L To R",5,L To R,day,0
+824740,2026-07-01,2026,R,BOS,WSH,3,Fenway Park,95,Partly Cloudy,"2 mph, Out To RF",2,Out To RF,day,0
+824741,2026-06-29,2026,R,BOS,WSH,3,Fenway Park,79,Clear,"5 mph, R To L",5,R To L,night,0
+824742,2026-06-30,2026,R,BOS,WSH,3,Fenway Park,78,Overcast,"6 mph, Out To LF",6,Out To LF,night,0
+824743,2026-06-26,2026,R,BOS,NYY,3,Fenway Park,78,Partly Cloudy,"5 mph, Out To LF",5,Out To LF,night,0
+824744,2026-06-28,2026,R,BOS,NYY,3,Fenway Park,72,Clear,"5 mph, In From RF",5,In From RF,night,0
+824745,2026-06-27,2026,R,BOS,NYY,3,Fenway Park,75,Sunny,"9 mph, In From RF",9,In From RF,day,0
+824746,2026-06-17,2026,R,BOS,TOR,3,Fenway Park,76,Clear,"12 mph, Out To CF",12,Out To CF,night,0
+824747,2026-06-25,2026,R,BOS,NYY,3,Fenway Park,85,Partly Cloudy,"3 mph, Out To LF",3,Out To LF,night,0
+824749,2026-06-13,2026,R,BOS,TEX,3,Fenway Park,87,Partly Cloudy,"5 mph, L To R",5,L To R,day,0
+824750,2026-06-16,2026,R,BOS,TOR,3,Fenway Park,77,Partly Cloudy,"3 mph, Out To RF",3,Out To RF,night,0
+824751,2026-06-14,2026,R,BOS,TEX,3,Fenway Park,81,Overcast,"12 mph, Out To LF",12,Out To LF,night,0
+824752,2026-06-12,2026,R,BOS,TEX,3,Fenway Park,82,Partly Cloudy,"2 mph, L To R",2,L To R,night,0
+824753,2026-06-04,2026,R,BOS,BAL,3,Fenway Park,87,Sunny,"10 mph, Out To LF",10,Out To LF,day,0
+824754,2026-06-02,2026,R,BOS,BAL,3,Fenway Park,73,Partly Cloudy,"2 mph, L To R",2,L To R,night,0
+824756,2026-05-27,2026,R,BOS,ATL,3,Fenway Park,87,Clear,"8 mph, L To R",8,L To R,night,0
+824757,2026-05-28,2026,R,BOS,ATL,3,Fenway Park,68,Partly Cloudy,"4 mph, In From CF",4,In From CF,day,0
+824759,2026-05-24,2026,R,BOS,MIN,3,Fenway Park,57,Overcast,"7 mph, In From RF",7,In From RF,day,0
+824760,2026-05-23,2026,R,BOS,MIN,3,Fenway Park,61,Cloudy,"8 mph, In From RF",8,In From RF,day,0
+824762,2026-05-14,2026,R,BOS,PHI,3,Fenway Park,54,Rain,"2 mph, Varies",2,Varies,night,0
+824763,2026-05-13,2026,R,BOS,PHI,3,Fenway Park,62,Overcast,"6 mph, R To L",6,R To L,night,0
+824764,2026-05-12,2026,R,BOS,PHI,3,Fenway Park,62,Partly Cloudy,"3 mph, L To R",3,L To R,night,0
+824765,2026-05-10,2026,R,BOS,TB,3,Fenway Park,69,Partly Cloudy,"4 mph, Out To CF",4,Out To CF,day,0
+824767,2026-05-07,2026,R,BOS,TB,3,Fenway Park,62,Clear,"16 mph, Out To RF",16,Out To RF,night,0
+824769,2026-05-03,2026,R,BOS,HOU,3,Fenway Park,50,Cloudy,"6 mph, In From LF",6,In From LF,day,0
+824770,2026-04-23,2026,R,BOS,NYY,3,Fenway Park,59,Clear,"14 mph, R To L",14,R To L,night,0
+824771,2026-05-02,2026,R,BOS,HOU,3,Fenway Park,57,Overcast,"6 mph, Out To LF",6,Out To LF,day,0
+824772,2026-05-01,2026,R,BOS,HOU,3,Fenway Park,59,Clear,"3 mph, Out To RF",3,Out To RF,night,0
+824773,2026-04-21,2026,R,BOS,NYY,3,Fenway Park,47,Clear,"9 mph, Out To LF",9,Out To LF,night,0
+824774,2026-04-22,2026,R,BOS,NYY,3,Fenway Park,47,Cloudy,"12 mph, Out To LF",12,Out To LF,night,0
+824775,2026-04-18,2026,R,BOS,DET,3,Fenway Park,50,Cloudy,"9 mph, R To L",9,R To L,day,0
+824776,2026-04-20,2026,R,BOS,DET,3,Fenway Park,47,Partly Cloudy,"9 mph, Out To RF",9,Out To RF,day,0
+824777,2026-04-19,2026,R,BOS,DET,3,Fenway Park,45,Overcast,"10 mph, Out To RF",10,Out To RF,day,0
+824779,2026-04-08,2026,R,BOS,MIL,3,Fenway Park,43,Sunny,"8 mph, In From RF",8,In From RF,day,0
+824780,2026-04-07,2026,R,BOS,MIL,3,Fenway Park,42,Clear,"12 mph, L To R",12,L To R,night,0
+824781,2026-04-05,2026,R,BOS,SD,3,Fenway Park,47,Overcast,"2 mph, Out To RF",2,Out To RF,day,0
+824782,2026-04-04,2026,R,BOS,SD,3,Fenway Park,43,Cloudy,"13 mph, In From RF",13,In From RF,day,0
+824783,2026-04-06,2026,R,BOS,MIL,3,Fenway Park,46,Partly Cloudy,"9 mph, Out To RF",9,Out To RF,night,0
+824784,2026-09-23,2026,R,BAL,TOR,2,Oriole Park at Camden Yards,65,Partly Cloudy,"15 mph, In From CF",15,In From CF,night,0
+824787,2026-09-21,2026,R,BAL,TOR,2,Oriole Park at Camden Yards,65,Overcast,"3 mph, In From RF",3,In From RF,night,0
+824790,2026-09-18,2026,R,BAL,MIL,2,Oriole Park at Camden Yards,80,Partly Cloudy,"9 mph, In From LF",9,In From LF,night,0
+824791,2026-09-09,2026,R,BAL,CLE,2,Oriole Park at Camden Yards,85,Partly Cloudy,"11 mph, Out To LF",11,Out To LF,night,0
+824794,2026-09-06,2026,R,BAL,BOS,2,Oriole Park at Camden Yards,78,Partly Cloudy,"4 mph, In From CF",4,In From CF,day,0
+824795,2026-09-05,2026,R,BAL,BOS,2,Oriole Park at Camden Yards,80,Partly Cloudy,"8 mph, In From LF",8,In From LF,night,0
+824796,2026-09-03,2026,R,BAL,BOS,2,Oriole Park at Camden Yards,89,Partly Cloudy,"5 mph, Out To RF",5,Out To RF,night,0
+824797,2026-09-04,2026,R,BAL,BOS,2,Oriole Park at Camden Yards,85,Overcast,"6 mph, L To R",6,L To R,night,0
+824798,2026-08-22,2026,R,BAL,TB,2,Oriole Park at Camden Yards,74,Partly Cloudy,"8 mph, R To L",8,R To L,night,0
+824799,2026-08-23,2026,R,BAL,TB,2,Oriole Park at Camden Yards,80,Partly Cloudy,"12 mph, Out To RF",12,Out To RF,day,0
+824800,2026-08-21,2026,R,BAL,TB,2,Oriole Park at Camden Yards,77,Partly Cloudy,"3 mph, In From RF",3,In From RF,night,0
+824801,2026-08-19,2026,R,BAL,NYY,2,Oriole Park at Camden Yards,86,Partly Cloudy,"5 mph, Out To RF",5,Out To RF,night,0
+824802,2026-08-20,2026,R,BAL,NYY,2,Oriole Park at Camden Yards,74,Cloudy,"8 mph, In From LF",8,In From LF,night,0
+824803,2026-08-18,2026,R,BAL,NYY,2,Oriole Park at Camden Yards,84,Partly Cloudy,"3 mph, In From LF",3,In From LF,night,0
+824804,2026-08-06,2026,R,BAL,LAA,2,Oriole Park at Camden Yards,89,Partly Cloudy,"5 mph, Out To CF",5,Out To CF,day,0
+824805,2026-08-04,2026,R,BAL,LAA,2,Oriole Park at Camden Yards,88,Partly Cloudy,"7 mph, In From CF",7,In From CF,night,0
+824806,2026-08-05,2026,R,BAL,LAA,2,Oriole Park at Camden Yards,83,Partly Cloudy,"7 mph, R To L",7,R To L,night,0
+824807,2026-08-02,2026,R,BAL,PHI,2,Oriole Park at Camden Yards,82,Cloudy,"11 mph, R To L",11,R To L,day,0
+824808,2026-08-01,2026,R,BAL,PHI,2,Oriole Park at Camden Yards,82,Cloudy,"13 mph, Out To LF",13,Out To LF,night,0
+824809,2026-07-31,2026,R,BAL,PHI,2,Oriole Park at Camden Yards,82,Partly Cloudy,"6 mph, R To L",6,R To L,night,0
+824810,2026-07-26,2026,R,BAL,ATL,2,Oriole Park at Camden Yards,80,Partly Cloudy,"5 mph, L To R",5,L To R,day,0
+824811,2026-07-25,2026,R,BAL,ATL,2,Oriole Park at Camden Yards,80,Clear,"3 mph, In From RF",3,In From RF,night,0
+824812,2026-07-24,2026,R,BAL,ATL,2,Oriole Park at Camden Yards,77,Partly Cloudy,"8 mph, Out To LF",8,Out To LF,night,0
+824813,2026-07-11,2026,R,BAL,KC,2,Oriole Park at Camden Yards,81,Cloudy,"8 mph, Out To LF",8,Out To LF,night,0
+824814,2026-07-12,2026,R,BAL,KC,2,Oriole Park at Camden Yards,81,Cloudy,"7 mph, R To L",7,R To L,day,0
+824815,2026-07-08,2026,R,BAL,CHC,2,Oriole Park at Camden Yards,82,Partly Cloudy,"6 mph, Out To LF",6,Out To LF,night,0
+824816,2026-07-09,2026,R,BAL,CHC,2,Oriole Park at Camden Yards,83,Partly Cloudy,"4 mph, In From CF",4,In From CF,day,0
+824817,2026-07-10,2026,R,BAL,KC,2,Oriole Park at Camden Yards,84,Partly Cloudy,"5 mph, Out To RF",5,Out To RF,night,0
+824818,2026-07-01,2026,R,BAL,CWS,2,Oriole Park at Camden Yards,91,Partly Cloudy,"5 mph, Out To LF",5,Out To LF,day,0
+824819,2026-06-30,2026,R,BAL,CWS,2,Oriole Park at Camden Yards,86,Partly Cloudy,"13 mph, Out To LF",13,Out To LF,night,0
+824821,2026-06-28,2026,R,BAL,WSH,2,Oriole Park at Camden Yards,76,Partly Cloudy,"5 mph, In From RF",5,In From RF,day,0
+824822,2026-06-29,2026,R,BAL,CWS,2,Oriole Park at Camden Yards,86,Clear,"6 mph, R To L",6,R To L,night,0
+824825,2026-06-27,2026,R,BAL,WSH,2,Oriole Park at Camden Yards,75,Overcast,"5 mph, In From RF",5,In From RF,night,0
+824826,2026-06-12,2026,R,BAL,SD,2,Oriole Park at Camden Yards,89,Partly Cloudy,"9 mph, Out To RF",9,Out To RF,night,0
+824827,2026-06-11,2026,R,BAL,SEA,2,Oriole Park at Camden Yards,94,Cloudy,"6 mph, Out To RF",6,Out To RF,night,0
+824828,2026-06-13,2026,R,BAL,SD,2,Oriole Park at Camden Yards,86,Cloudy,"7 mph, L To R",7,L To R,day,0
+824829,2026-06-08,2026,R,BAL,SEA,2,Oriole Park at Camden Yards,74,Partly Cloudy,"6 mph, In From RF",6,In From RF,night,0
+824830,2026-06-09,2026,R,BAL,SEA,2,Oriole Park at Camden Yards,78,Partly Cloudy,"15 mph, Out To LF",15,Out To LF,night,0
+824831,2026-06-10,2026,R,BAL,SEA,2,Oriole Park at Camden Yards,76,Cloudy,"11 mph, Out To CF",11,Out To CF,night,0
+824832,2026-05-31,2026,R,BAL,TOR,2,Oriole Park at Camden Yards,69,Sunny,"6 mph, R To L",6,R To L,day,0
+824833,2026-05-30,2026,R,BAL,TOR,2,Oriole Park at Camden Yards,67,Sunny,"14 mph, In From LF",14,In From LF,day,0
+824834,2026-05-28,2026,R,BAL,TOR,2,Oriole Park at Camden Yards,77,Partly Cloudy,"9 mph, In From LF",9,In From LF,night,0
+824835,2026-05-29,2026,R,BAL,TOR,2,Oriole Park at Camden Yards,80,Clear,"6 mph, Out To RF",6,Out To RF,night,0
+824836,2026-05-27,2026,R,BAL,TB,2,Oriole Park at Camden Yards,80,Partly Cloudy,"2 mph, Out To RF",2,Out To RF,night,0
+824837,2026-05-26,2026,R,BAL,TB,2,Oriole Park at Camden Yards,74,Partly Cloudy,"2 mph, Out To LF",2,Out To LF,night,0
+824838,2026-05-25,2026,R,BAL,TB,2,Oriole Park at Camden Yards,69,Rain,"2 mph, Out To LF",2,Out To LF,day,0
+824839,2026-05-24,2026,R,BAL,DET,2,Oriole Park at Camden Yards,58,Overcast,"3 mph, In From CF",3,In From CF,day,0
+824840,2026-05-24,2026,R,BAL,DET,2,Oriole Park at Camden Yards,62,Partly Cloudy,"5 mph, In From RF",5,In From RF,day,0
+824842,2026-05-22,2026,R,BAL,DET,2,Oriole Park at Camden Yards,55,Drizzle,"6 mph, In From RF",6,In From RF,night,0
+824843,2026-05-12,2026,R,BAL,NYY,2,Oriole Park at Camden Yards,65,Clear,"8 mph, Out To LF",8,Out To LF,night,0
+824844,2026-05-11,2026,R,BAL,NYY,2,Oriole Park at Camden Yards,62,Clear,"4 mph, In From LF",4,In From LF,night,0
+824845,2026-05-10,2026,R,BAL,ATH,2,Oriole Park at Camden Yards,77,Partly Cloudy,"3 mph, R To L",3,R To L,day,0
+824846,2026-05-08,2026,R,BAL,ATH,2,Oriole Park at Camden Yards,70,Cloudy,"4 mph, L To R",4,L To R,night,0
+824847,2026-05-09,2026,R,BAL,ATH,2,Oriole Park at Camden Yards,68,Cloudy,"4 mph, R To L",4,R To L,day,0
+824851,2026-04-25,2026,R,BAL,BOS,2,Oriole Park at Camden Yards,57,Partly Cloudy,"13 mph, In From RF",13,In From RF,day,0
+824852,2026-04-26,2026,R,BAL,BOS,2,Oriole Park at Camden Yards,53,Partly Cloudy,"14 mph, In From LF",14,In From LF,day,0
+824853,2026-04-14,2026,R,BAL,AZ,2,Oriole Park at Camden Yards,86,Partly Cloudy,"7 mph, Out To CF",7,Out To CF,night,0
+824854,2026-04-24,2026,R,BAL,BOS,2,Oriole Park at Camden Yards,69,Cloudy,"3 mph, R To L",3,R To L,night,0
+824855,2026-04-15,2026,R,BAL,AZ,2,Oriole Park at Camden Yards,85,Partly Cloudy,"5 mph, Out To RF",5,Out To RF,day,0
+824856,2026-04-13,2026,R,BAL,AZ,2,Oriole Park at Camden Yards,80,Partly Cloudy,"8 mph, Out To RF",8,Out To RF,night,0
+824858,2026-04-10,2026,R,BAL,SF,2,Oriole Park at Camden Yards,66,Partly Cloudy,"7 mph, Out To LF",7,Out To LF,night,0
+824860,2026-04-01,2026,R,BAL,TEX,2,Oriole Park at Camden Yards,81,Partly Cloudy,"5 mph, Out To RF",5,Out To RF,day,0
+824861,2026-03-31,2026,R,BAL,TEX,2,Oriole Park at Camden Yards,82,Partly Cloudy,"17 mph, Out To CF",17,Out To CF,night,0
+824862,2026-03-28,2026,R,BAL,MIN,2,Oriole Park at Camden Yards,46,Sunny,"9 mph, In From LF",9,In From LF,day,0
+824863,2026-03-30,2026,R,BAL,TEX,2,Oriole Park at Camden Yards,70,Partly Cloudy,"8 mph, Out To RF",8,Out To RF,night,0
+824864,2026-03-29,2026,R,BAL,MIN,2,Oriole Park at Camden Yards,56,Partly Cloudy,"13 mph, Out To LF",13,Out To LF,day,0
+824867,2026-09-22,2026,R,ATL,CIN,4705,Truist Park,81,Overcast,"5 mph, Out To RF",5,Out To RF,night,0
+824868,2026-09-23,2026,R,ATL,CIN,4705,Truist Park,74,Partly Cloudy,"12 mph, L To R",12,L To R,night,0
+824869,2026-09-13,2026,R,ATL,PHI,4705,Truist Park,88,Partly Cloudy,"8 mph, Out To LF",8,Out To LF,day,0
+824870,2026-09-12,2026,R,ATL,PHI,4705,Truist Park,85,Partly Cloudy,"11 mph, In From RF",11,In From RF,night,0
+824871,2026-09-09,2026,R,ATL,TB,4705,Truist Park,87,Partly Cloudy,"4 mph, L To R",4,L To R,night,0
+824874,2026-08-29,2026,R,ATL,COL,4705,Truist Park,85,Partly Cloudy,"6 mph, L To R",6,L To R,day,0
+824876,2026-08-30,2026,R,ATL,COL,4705,Truist Park,86,Partly Cloudy,"6 mph, L To R",6,L To R,day,0
+824879,2026-08-27,2026,R,ATL,LAD,4705,Truist Park,84,Partly Cloudy,"2 mph, Calm",2,Calm,night,0
+824880,2026-08-16,2026,R,ATL,AZ,4705,Truist Park,92,Sunny,"5 mph, Out To CF",5,Out To CF,day,0
+824881,2026-08-25,2026,R,ATL,LAD,4705,Truist Park,90,Clear,"3 mph, Calm",3,Calm,night,0
+824882,2026-08-14,2026,R,ATL,AZ,4705,Truist Park,87,Cloudy,"7 mph, Out To LF",7,Out To LF,night,0
+824883,2026-08-12,2026,R,ATL,NYM,4705,Truist Park,90,Partly Cloudy,"7 mph, R To L",7,R To L,night,0
+824884,2026-08-15,2026,R,ATL,AZ,4705,Truist Park,91,Partly Cloudy,"6 mph, Out To RF",6,Out To RF,night,0
+824885,2026-08-06,2026,R,ATL,MIA,4705,Truist Park,87,Cloudy,"6 mph, L To R",6,L To R,night,0
+824886,2026-08-11,2026,R,ATL,NYM,4705,Truist Park,75,Overcast,"6 mph, R To L",6,R To L,night,0
+824887,2026-08-10,2026,R,ATL,NYM,4705,Truist Park,90,Partly Cloudy,"4 mph, R To L",4,R To L,night,0
+824888,2026-08-04,2026,R,ATL,MIA,4705,Truist Park,85,Partly Cloudy,"3 mph, L To R",3,L To R,night,0
+824890,2026-08-01,2026,R,ATL,WSH,4705,Truist Park,88,Clear,"8 mph, L To R",8,L To R,night,0
+824891,2026-08-02,2026,R,ATL,WSH,4705,Truist Park,86,Partly Cloudy,"8 mph, R To L",8,R To L,day,0
+824892,2026-07-31,2026,R,ATL,WSH,4705,Truist Park,89,Clear,"3 mph, R To L",3,R To L,night,0
+824893,2026-07-23,2026,R,ATL,SD,4705,Truist Park,82,Cloudy,"6 mph, Out To LF",6,Out To LF,day,0
+824894,2026-07-30,2026,R,ATL,WSH,4705,Truist Park,87,Clear,"8 mph, Out To LF",8,Out To LF,night,0
+824895,2026-07-21,2026,R,ATL,SD,4705,Truist Park,87,Partly Cloudy,"9 mph, In From CF",9,In From CF,night,0
+824896,2026-07-22,2026,R,ATL,SD,4705,Truist Park,87,Clear,"6 mph, L To R",6,L To R,night,0
+824897,2026-07-19,2026,R,ATL,TEX,4705,Truist Park,91,Partly Cloudy,"5 mph, Out To LF",5,Out To LF,day,0
+824899,2026-07-18,2026,R,ATL,TEX,4705,Truist Park,92,Partly Cloudy,"5 mph, Out To LF",5,Out To LF,day,0
+824900,2026-07-06,2026,R,ATL,NYM,4705,Truist Park,88,Partly Cloudy,"7 mph, R To L",7,R To L,night,0
+824901,2026-07-17,2026,R,ATL,TEX,4705,Truist Park,75,Cloudy,"5 mph, Out To RF",5,Out To RF,night,0
+824902,2026-07-05,2026,R,ATL,NYM,4705,Truist Park,89,Partly Cloudy,"5 mph, Out To LF",5,Out To LF,day,0
+824903,2026-07-04,2026,R,ATL,NYM,4705,Truist Park,86,Partly Cloudy,"3 mph, L To R",3,L To R,night,0
+824904,2026-07-03,2026,R,ATL,NYM,4705,Truist Park,79,Overcast,"3 mph, L To R",3,L To R,night,0
+824905,2026-07-01,2026,R,ATL,STL,4705,Truist Park,89,Cloudy,"5 mph, In From LF",5,In From LF,night,0
+824906,2026-07-02,2026,R,ATL,STL,4705,Truist Park,93,Partly Cloudy,"6 mph, L To R",6,L To R,night,0
+824909,2026-06-20,2026,R,ATL,MIL,4705,Truist Park,82,Cloudy,"5 mph, In From RF",5,In From RF,day,0
+824910,2026-06-19,2026,R,ATL,MIL,4705,Truist Park,83,Partly Cloudy,"9 mph, Out To CF",9,Out To CF,night,0
+824912,2026-06-16,2026,R,ATL,SF,4705,Truist Park,69,Rain,"4 mph, L To R",4,L To R,night,0
+824913,2026-06-17,2026,R,ATL,SF,4705,Truist Park,82,Partly Cloudy,"7 mph, Out To LF",7,Out To LF,night,0
+824914,2026-06-05,2026,R,ATL,PIT,4705,Truist Park,82,Partly Cloudy,"5 mph, R To L",5,R To L,night,0
+824915,2026-06-06,2026,R,ATL,PIT,4705,Truist Park,84,Cloudy,"4 mph, In From RF",4,In From RF,day,0
+824916,2026-06-07,2026,R,ATL,PIT,4705,Truist Park,78,Cloudy,"4 mph, Calm",4,Calm,day,0
+824918,2026-06-02,2026,R,ATL,TOR,4705,Truist Park,72,Partly Cloudy,"10 mph, L To R",10,L To R,night,0
+824919,2026-06-04,2026,R,ATL,TOR,4705,Truist Park,80,Clear,"5 mph, In From LF",5,In From LF,night,0
+824922,2026-05-22,2026,R,ATL,WSH,4705,Truist Park,73,Cloudy,"7 mph, In From CF",7,In From CF,night,0
+824924,2026-05-16,2026,R,ATL,BOS,4705,Truist Park,82,Cloudy,"3 mph, Calm",3,Calm,night,0
+824925,2026-05-15,2026,R,ATL,BOS,4705,Truist Park,77,Clear,"5 mph, In From RF",5,In From RF,night,0
+824927,2026-05-12,2026,R,ATL,CHC,4705,Truist Park,70,Clear,"6 mph, L To R",6,L To R,night,0
+824928,2026-05-13,2026,R,ATL,CHC,4705,Truist Park,76,Clear,"7 mph, R To L",7,R To L,night,0
+824929,2026-04-30,2026,R,ATL,DET,4705,Truist Park,62,Cloudy,"9 mph, R To L",9,R To L,day,0
+824930,2026-04-29,2026,R,ATL,DET,4705,Truist Park,77,Cloudy,"9 mph, Out To LF",9,Out To LF,night,0
+824931,2026-04-28,2026,R,ATL,DET,4705,Truist Park,65,Cloudy,"6 mph, In From RF",6,In From RF,night,0
+824932,2026-04-24,2026,R,ATL,PHI,4705,Truist Park,79,Partly Cloudy,"4 mph, R To L",4,R To L,night,0
+824933,2026-04-25,2026,R,ATL,PHI,4705,Truist Park,68,Cloudy,"3 mph, Calm",3,Calm,night,0
+824937,2026-04-13,2026,R,ATL,MIA,4705,Truist Park,78,Clear,"7 mph, R To L",7,R To L,night,0
+824938,2026-04-12,2026,R,ATL,CLE,4705,Truist Park,81,Clear,"7 mph, L To R",7,L To R,night,0
+824939,2026-04-11,2026,R,ATL,CLE,4705,Truist Park,81,Clear,"5 mph, R To L",5,R To L,night,0
+824942,2026-03-31,2026,R,ATL,ATH,4705,Truist Park,79,Partly Cloudy,"10 mph, R To L",10,R To L,night,0
+824943,2026-03-30,2026,R,ATL,ATH,4705,Truist Park,70,Cloudy,"5 mph, In From LF",5,In From LF,night,0
+824944,2026-03-29,2026,R,ATL,KC,4705,Truist Park,57,Cloudy,"10 mph, L To R",10,L To R,day,0
+824945,2026-03-28,2026,R,ATL,KC,4705,Truist Park,64,Clear,"10 mph, L To R",10,L To R,night,0
+824946,2026-03-27,2026,R,ATL,KC,4705,Truist Park,77,Partly Cloudy,"12 mph, R To L",12,R To L,night,0
+824947,2026-09-25,2026,R,ATH,HOU,2529,Sutter Health Park,77,Clear,"8 mph, Out To LF",8,Out To LF,night,0
+824948,2026-09-27,2026,R,ATH,HOU,2529,Sutter Health Park,66,Partly Cloudy,"6 mph, Out To CF",6,Out To CF,day,0
+824949,2026-09-26,2026,R,ATH,HOU,2529,Sutter Health Park,79,Partly Cloudy,"6 mph, Out To LF",6,Out To LF,night,0
+824950,2026-09-24,2026,R,ATH,HOU,2529,Sutter Health Park,87,Partly Cloudy,"6 mph, Out To RF",6,Out To RF,night,0
+824951,2026-09-23,2026,R,ATH,LAA,2529,Sutter Health Park,86,Clear,"3 mph, Calm",3,Calm,night,0
+824953,2026-09-22,2026,R,ATH,LAA,2529,Sutter Health Park,79,Clear,"6 mph, Out To LF",6,Out To LF,night,0
+824954,2026-09-11,2026,R,ATH,SEA,2529,Sutter Health Park,85,Clear,"8 mph, Out To LF",8,Out To LF,night,0
+824955,2026-09-12,2026,R,ATH,SEA,2529,Sutter Health Park,78,Partly Cloudy,"12 mph, Out To LF",12,Out To LF,night,0
+824956,2026-09-09,2026,R,ATH,TOR,2529,Sutter Health Park,89,Partly Cloudy,"8 mph, Calm",8,Calm,day,0
+824957,2026-09-08,2026,R,ATH,TOR,2529,Sutter Health Park,92,Partly Cloudy,"4 mph, L To R",4,L To R,night,0
+824958,2026-09-07,2026,R,ATH,TOR,2529,Sutter Health Park,84,Clear,"4 mph, L To R",4,L To R,night,0
+824959,2026-08-30,2026,R,ATH,BAL,2529,Sutter Health Park,82,Sunny,"4 mph, Out To LF",4,Out To LF,day,0
+824960,2026-08-28,2026,R,ATH,BAL,2529,Sutter Health Park,74,Cloudy,"7 mph, Out To LF",7,Out To LF,night,0
+824961,2026-08-29,2026,R,ATH,BAL,2529,Sutter Health Park,83,Clear,"11 mph, R To L",11,R To L,night,0
+824962,2026-08-25,2026,R,ATH,MIN,2529,Sutter Health Park,90,Partly Cloudy,"8 mph, Out To LF",8,Out To LF,night,0
+824965,2026-08-16,2026,R,ATH,TEX,2529,Sutter Health Park,85,Partly Cloudy,"4 mph, L To R",4,L To R,day,0
+824966,2026-08-15,2026,R,ATH,TEX,2529,Sutter Health Park,85,Clear,"9 mph, Out To LF",9,Out To LF,night,0
+824967,2026-08-12,2026,R,ATH,TB,2529,Sutter Health Park,82,Partly Cloudy,"5 mph, Calm",5,Calm,day,0
+824968,2026-08-14,2026,R,ATH,TEX,2529,Sutter Health Park,77,Clear,"10 mph, R To L",10,R To L,night,0
+824969,2026-08-10,2026,R,ATH,TB,2529,Sutter Health Park,87,Clear,"8 mph, R To L",8,R To L,night,0
+824970,2026-08-11,2026,R,ATH,TB,2529,Sutter Health Park,86,Clear,"11 mph, R To L",11,R To L,night,0
+824971,2026-08-02,2026,R,ATH,DET,2529,Sutter Health Park,95,Sunny,"3 mph, L To R",3,L To R,day,0
+824972,2026-08-01,2026,R,ATH,DET,2529,Sutter Health Park,98,Clear,"6 mph, Out To RF",6,Out To RF,night,0
+824974,2026-07-30,2026,R,ATH,BOS,2529,Sutter Health Park,90,Clear,"10 mph, Out To LF",10,Out To LF,night,0
+824975,2026-07-31,2026,R,ATH,DET,2529,Sutter Health Park,95,Clear,"6 mph, Out To CF",6,Out To CF,night,0
+824976,2026-07-28,2026,R,ATH,BOS,2529,Sutter Health Park,92,Clear,"6 mph, Out To CF",6,Out To CF,night,0
+824977,2026-07-27,2026,R,ATH,BOS,2529,Sutter Health Park,88,Clear,"8 mph, R To L",8,R To L,night,0
+824978,2026-07-19,2026,R,ATH,WSH,2529,Sutter Health Park,86,Partly Cloudy,"3 mph, Out To RF",3,Out To RF,day,0
+824979,2026-07-18,2026,R,ATH,WSH,2529,Sutter Health Park,88,Clear,"9 mph, Out To CF",9,Out To CF,night,0
+824981,2026-07-17,2026,R,ATH,WSH,2529,Sutter Health Park,85,Clear,"11 mph, Out To LF",11,Out To LF,night,0
+824982,2026-07-03,2026,R,ATH,MIA,2529,Sutter Health Park,89,Clear,"10 mph, Out To LF",10,Out To LF,night,0
+824983,2026-07-04,2026,R,ATH,MIA,2529,Sutter Health Park,89,Clear,"8 mph, Out To RF",8,Out To RF,night,0
+824985,2026-07-01,2026,R,ATH,LAD,2529,Sutter Health Park,83,Partly Cloudy,"8 mph, Out To CF",8,Out To CF,night,0
+824986,2026-06-29,2026,R,ATH,LAD,2529,Sutter Health Park,87,Partly Cloudy,"5 mph, Out To RF",5,Out To RF,night,0
+824988,2026-06-20,2026,R,ATH,LAA,2529,Sutter Health Park,79,Clear,"7 mph, R To L",7,R To L,night,0
+824990,2026-06-19,2026,R,ATH,LAA,2529,Sutter Health Park,77,Clear,"11 mph, Out To CF",11,Out To CF,night,0
+824991,2026-06-16,2026,R,ATH,PIT,2529,Sutter Health Park,85,Clear,"10 mph, Out To CF",10,Out To CF,night,0
+824992,2026-06-17,2026,R,ATH,PIT,2529,Sutter Health Park,82,Partly Cloudy,"6 mph, Out To CF",6,Out To CF,night,0
+824993,2026-06-15,2026,R,ATH,PIT,2529,Sutter Health Park,86,Clear,"11 mph, Out To LF",11,Out To LF,night,0
+824994,2026-06-14,2026,R,ATH,COL,5355,Las Vegas Ballpark,101,Sunny,"8 mph, Out To LF",8,Out To LF,day,0
+824995,2026-06-13,2026,R,ATH,COL,5355,Las Vegas Ballpark,102,Clear,"7 mph, Out To RF",7,Out To RF,night,0
+824996,2026-06-10,2026,R,ATH,MIL,5355,Las Vegas Ballpark,102,Clear,"6 mph, Out To RF",6,Out To RF,night,0
+824997,2026-06-12,2026,R,ATH,COL,5355,Las Vegas Ballpark,103,Clear,"5 mph, Out To RF",5,Out To RF,night,0
+824998,2026-06-08,2026,R,ATH,MIL,5355,Las Vegas Ballpark,87,Partly Cloudy,"9 mph, R To L",9,R To L,night,0
+824999,2026-06-09,2026,R,ATH,MIL,5355,Las Vegas Ballpark,94,Clear,"8 mph, Out To RF",8,Out To RF,night,0
+825000,2026-05-30,2026,R,ATH,NYY,2529,Sutter Health Park,80,Clear,"6 mph, Out To RF",6,Out To RF,night,0
+825002,2026-05-29,2026,R,ATH,NYY,2529,Sutter Health Park,72,Partly Cloudy,"3 mph, Out To CF",3,Out To CF,night,0
+825004,2026-05-26,2026,R,ATH,SEA,2529,Sutter Health Park,62,Cloudy,"8 mph, Out To LF",8,Out To LF,night,0
+825005,2026-05-25,2026,R,ATH,SEA,2529,Sutter Health Park,68,Partly Cloudy,"18 mph, Varies",18,Varies,night,0
+825006,2026-05-17,2026,R,ATH,SF,2529,Sutter Health Park,74,Sunny,"26 mph, Out To RF",26,Out To RF,day,0
+825008,2026-05-14,2026,R,ATH,STL,2529,Sutter Health Park,79,Sunny,"9 mph, Out To RF",9,Out To RF,day,0
+825009,2026-05-15,2026,R,ATH,SF,2529,Sutter Health Park,84,Clear,"7 mph, L To R",7,L To R,night,0
+825010,2026-05-13,2026,R,ATH,STL,2529,Sutter Health Park,78,Clear,"3 mph, Out To RF",3,Out To RF,night,0
+825011,2026-05-12,2026,R,ATH,STL,2529,Sutter Health Park,78,Partly Cloudy,"13 mph, Out To CF",13,Out To CF,night,0
+825013,2026-05-03,2026,R,ATH,CLE,2529,Sutter Health Park,64,Cloudy,"11 mph, Out To LF",11,Out To LF,day,0
+825014,2026-05-02,2026,R,ATH,CLE,2529,Sutter Health Park,70,Partly Cloudy,"6 mph, Out To LF",6,Out To LF,day,0
+825015,2026-04-29,2026,R,ATH,KC,2529,Sutter Health Park,80,Clear,"5 mph, R To L",5,R To L,night,0
+825016,2026-04-30,2026,R,ATH,KC,2529,Sutter Health Park,74,Sunny,"2 mph, Out To RF",2,Out To RF,day,0
+825017,2026-04-28,2026,R,ATH,KC,2529,Sutter Health Park,74,Clear,"3 mph, In From LF",3,In From LF,night,0
+825018,2026-04-19,2026,R,ATH,CWS,2529,Sutter Health Park,74,Partly Cloudy,"7 mph, Out To LF",7,Out To LF,day,0
+825019,2026-04-17,2026,R,ATH,CWS,2529,Sutter Health Park,72,Partly Cloudy,"2 mph, L To R",2,L To R,night,0
+825020,2026-04-18,2026,R,ATH,CWS,2529,Sutter Health Park,74,Partly Cloudy,"1 mph, Calm",1,Calm,day,0
+825021,2026-04-15,2026,R,ATH,TEX,2529,Sutter Health Park,65,Partly Cloudy,"9 mph, Out To CF",9,Out To CF,night,0
+825022,2026-04-14,2026,R,ATH,TEX,2529,Sutter Health Park,66,Clear,"8 mph, Out To RF",8,Out To RF,night,0
+825023,2026-04-16,2026,R,ATH,TEX,2529,Sutter Health Park,64,Sunny,"17 mph, L To R",17,L To R,day,0
+825024,2026-04-13,2026,R,ATH,TEX,2529,Sutter Health Park,66,Clear,"5 mph, Out To RF",5,Out To RF,night,0
+825025,2026-04-05,2026,R,ATH,HOU,2529,Sutter Health Park,78,Partly Cloudy,"4 mph, Out To RF",4,Out To RF,day,0
+825028,2026-09-20,2026,R,AZ,NYY,15,Chase Field,73,Roof Closed,"0 mph, None",0,None,day,1
+825031,2026-09-16,2026,R,AZ,MIA,15,Chase Field,74,Roof Closed,"0 mph, None",0,None,night,1
+825032,2026-09-18,2026,R,AZ,NYY,15,Chase Field,74,Roof Closed,"0 mph, None",0,None,night,1
+825034,2026-09-14,2026,R,AZ,MIA,15,Chase Field,76,Roof Closed,"0 mph, None",0,None,night,1
+825035,2026-09-12,2026,R,AZ,TEX,15,Chase Field,77,Roof Closed,"0 mph, None",0,None,night,1
+825036,2026-09-11,2026,R,AZ,TEX,15,Chase Field,76,Roof Closed,"0 mph, None",0,None,night,1
+825037,2026-09-02,2026,R,AZ,PHI,15,Chase Field,76,Roof Closed,"0 mph, None",0,None,day,1
+825038,2026-09-01,2026,R,AZ,PHI,15,Chase Field,76,Roof Closed,"0 mph, None",0,None,night,1
+825039,2026-08-26,2026,R,AZ,CHC,15,Chase Field,76,Roof Closed,"0 mph, None",0,None,day,1
+825040,2026-08-31,2026,R,AZ,PHI,15,Chase Field,76,Roof Closed,"0 mph, None",0,None,night,1
+825041,2026-08-24,2026,R,AZ,CHC,15,Chase Field,75,Roof Closed,"0 mph, None",0,None,night,1
+825042,2026-08-25,2026,R,AZ,CHC,15,Chase Field,76,Roof Closed,"0 mph, None",0,None,night,1
+825043,2026-08-23,2026,R,AZ,CIN,15,Chase Field,75,Roof Closed,"0 mph, None",0,None,day,1
+825044,2026-08-22,2026,R,AZ,CIN,15,Chase Field,75,Roof Closed,"0 mph, None",0,None,night,1
+825045,2026-08-21,2026,R,AZ,CIN,15,Chase Field,75,Roof Closed,"0 mph, None",0,None,night,1
+825046,2026-08-11,2026,R,AZ,COL,15,Chase Field,75,Roof Closed,"0 mph, None",0,None,night,1
+825047,2026-08-12,2026,R,AZ,COL,15,Chase Field,75,Roof Closed,"0 mph, None",0,None,day,1
+825048,2026-08-10,2026,R,AZ,COL,15,Chase Field,77,Roof Closed,"0 mph, None",0,None,night,1
+825049,2026-08-08,2026,R,AZ,LAD,15,Chase Field,76,Roof Closed,"0 mph, None",0,None,night,1
+825050,2026-08-09,2026,R,AZ,LAD,15,Chase Field,77,Roof Closed,"0 mph, None",0,None,day,1
+825051,2026-08-07,2026,R,AZ,LAD,15,Chase Field,76,Roof Closed,"0 mph, None",0,None,night,1
+825052,2026-08-05,2026,R,AZ,SD,15,Chase Field,76,Roof Closed,"0 mph, None",0,None,night,1
+825053,2026-08-06,2026,R,AZ,SD,15,Chase Field,76,Roof Closed,"0 mph, None",0,None,night,1
+825054,2026-08-04,2026,R,AZ,SD,15,Chase Field,76,Roof Closed,"0 mph, None",0,None,night,1
+825055,2026-07-22,2026,R,AZ,ATH,15,Chase Field,74,Roof Closed,"0 mph, None",0,None,day,1
+825056,2026-07-21,2026,R,AZ,ATH,15,Chase Field,75,Roof Closed,"0 mph, None",0,None,night,1
+825057,2026-07-19,2026,R,AZ,STL,15,Chase Field,75,Roof Closed,"0 mph, None",0,None,day,1
+825060,2026-07-17,2026,R,AZ,STL,15,Chase Field,77,Roof Closed,"0 mph, None",0,None,night,1
+825061,2026-07-05,2026,R,AZ,MIL,15,Chase Field,73,Roof Closed,"0 mph, None",0,None,day,1
+825062,2026-07-03,2026,R,AZ,MIL,15,Chase Field,75,Roof Closed,"0 mph, None",0,None,night,1
+825063,2026-07-04,2026,R,AZ,MIL,15,Chase Field,73,Roof Closed,"0 mph, None",0,None,night,1
+825064,2026-07-01,2026,R,AZ,SF,15,Chase Field,74,Roof Closed,"0 mph, None",0,None,night,1
+825067,2026-06-21,2026,R,AZ,MIN,15,Chase Field,74,Roof Closed,"0 mph, None",0,None,day,1
+825068,2026-06-20,2026,R,AZ,MIN,15,Chase Field,75,Roof Closed,"0 mph, None",0,None,night,1
+825069,2026-06-19,2026,R,AZ,MIN,15,Chase Field,77,Roof Closed,"0 mph, None",0,None,night,1
+825070,2026-06-16,2026,R,AZ,LAA,15,Chase Field,77,Roof Closed,"0 mph, None",0,None,night,1
+825071,2026-06-15,2026,R,AZ,LAA,15,Chase Field,78,Roof Closed,"0 mph, None",0,None,night,1
+825072,2026-06-17,2026,R,AZ,LAA,15,Chase Field,77,Roof Closed,"0 mph, None",0,None,day,1
+825073,2026-06-05,2026,R,AZ,WSH,15,Chase Field,75,Roof Closed,"0 mph, None",0,None,night,1
+825074,2026-06-07,2026,R,AZ,WSH,15,Chase Field,74,Roof Closed,"0 mph, None",0,None,day,1
+825075,2026-06-06,2026,R,AZ,WSH,15,Chase Field,75,Roof Closed,"0 mph, None",0,None,day,1
+825076,2026-06-04,2026,R,AZ,LAD,15,Chase Field,74,Roof Closed,"0 mph, None",0,None,night,1
+825077,2026-06-03,2026,R,AZ,LAD,15,Chase Field,74,Roof Closed,"0 mph, None",0,None,night,1
+825078,2026-06-01,2026,R,AZ,LAD,15,Chase Field,75,Roof Closed,"0 mph, None",0,None,night,1
+825079,2026-06-02,2026,R,AZ,LAD,15,Chase Field,74,Roof Closed,"0 mph, None",0,None,night,1
+825080,2026-05-23,2026,R,AZ,COL,15,Chase Field,94,Clear,"1 mph, Varies",1,Varies,night,0
+825081,2026-05-24,2026,R,AZ,COL,15,Chase Field,73,Roof Closed,"0 mph, None",0,None,day,1
+825082,2026-05-22,2026,R,AZ,COL,15,Chase Field,95,Clear,"1 mph, Varies",1,Varies,night,0
+825083,2026-05-21,2026,R,AZ,COL,15,Chase Field,94,Clear,"3 mph, R To L",3,R To L,night,0
+825086,2026-05-19,2026,R,AZ,SF,15,Chase Field,88,Overcast,"8 mph, Out To RF",8,Out To RF,night,0
+825087,2026-05-18,2026,R,AZ,SF,15,Chase Field,85,Clear,"5 mph, Varies",5,Varies,night,0
+825089,2026-05-09,2026,R,AZ,NYM,15,Chase Field,78,Roof Closed,"0 mph, None",0,None,day,1
+825090,2026-05-07,2026,R,AZ,PIT,15,Chase Field,78,Roof Closed,"0 mph, None",0,None,day,1
+825091,2026-05-06,2026,R,AZ,PIT,15,Chase Field,83,Clear,"9 mph, Varies",9,Varies,night,0
+825092,2026-05-05,2026,R,AZ,PIT,15,Chase Field,76,Partly Cloudy,"11 mph, Varies",11,Varies,night,0
+825095,2026-08-03,2026,R,AZ,SD,15,Chase Field,78,Roof Closed,"0 mph, None",0,None,night,1
+825098,2026-04-18,2026,R,AZ,TOR,15,Chase Field,89,Partly Cloudy,"1 mph, Varies",1,Varies,night,0
+825099,2026-04-21,2026,R,AZ,CWS,15,Chase Field,89,Overcast,"9 mph, R To L",9,R To L,night,0
+825100,2026-04-19,2026,R,AZ,TOR,15,Chase Field,78,Roof Closed,"0 mph, None",0,None,day,1
+825101,2026-04-17,2026,R,AZ,TOR,15,Chase Field,81,Clear,"3 mph, R To L",3,R To L,night,0
+825102,2026-04-05,2026,R,AZ,ATL,15,Chase Field,76,Roof Closed,"0 mph, None",0,None,day,1
+825103,2026-04-03,2026,R,AZ,ATL,15,Chase Field,83,Partly Cloudy,"4 mph, In From CF",4,In From CF,night,0
+825104,2026-04-04,2026,R,AZ,ATL,15,Chase Field,89,Partly Cloudy,"1 mph, Varies",1,Varies,day,0
+825105,2026-04-02,2026,R,AZ,ATL,15,Chase Field,80,Partly Cloudy,"0 mph, None",0,None,night,0
+825106,2026-04-01,2026,R,AZ,DET,15,Chase Field,80,Partly Cloudy,"11 mph, Varies",11,Varies,day,0
+825107,2026-03-31,2026,R,AZ,DET,15,Chase Field,86,Partly Cloudy,"1 mph, In From RF",1,In From RF,night,0

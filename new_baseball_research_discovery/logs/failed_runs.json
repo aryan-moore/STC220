@@ -1,0 +1,29 @@
+[
+  {
+    "script": "screen.py",
+    "stage": "Feature join, before any fitted model",
+    "error": "Original game/PA join was nonunique for mid-PA batter substitutions",
+    "fix": "Include batter ID in PA-segment key and retain unique-key validation",
+    "result_selection": false
+  },
+  {
+    "script": "screen.py",
+    "error": "LSQR iteration cap reached in unscaled numeric and sparse fixed-effect design",
+    "action": "Discarded entire initial screen; L2 column preconditioning and convergence assertion; exact same hypotheses and covariates rerun"
+  },
+  {
+    "script": "forecast.py",
+    "error": "Sparse matrix rejected pandas boolean index",
+    "action": "Converted mask to numpy; same plans reproduced"
+  },
+  {
+    "script": "command_join_audit.py",
+    "error": "Initial four-decimal coordinate join yielded no matches because local historical coordinates have two decimals",
+    "action": "Source precision audit; round independently to two decimals, exclude ambiguous keys, report max error and match fraction; no outcome-based matching"
+  },
+  {
+    "script": "forecast.py",
+    "error": "Cross-game hitter blocks initially followed game identifiers rather than actual dates",
+    "action": "Discarded hitter forecasts; date-plus-pitch-key sorting before block formation; rerun unchanged features and folds; verify monotone current and future block dates"
+  }
+]

@@ -1,0 +1,17 @@
+from common import *
+import sqlite3
+p=pd.read_pickle(OUT/'results/permitted_features.pkl.gz');auth(p);p=p[p.game_date.lt('2026-09-01')&p.delivered].copy()
+req=pd.read_csv(OUT/'results/schema.json') if False else json.loads((OUT/'results/schema.json').read_text())
+rows=[]
+for i,needed,note in [(53,['lead_distance','runner_lead','primary_lead'],'No essential lead-distance field in audited MLB pitch schema; search definitions/lead papers are not a public opportunity dataset.'),(59,['pickoff_attempt','stolen_base_attempt','runner_play_id'],'Runner-on-first snapshots exist, but terminal PA events do not give a verified complete mid-PA attempt universe.'),(25,['vx0','vy0','vz0','ax','ay','az'],'Raw trajectory parameters exist in SQLite; perceptual decision-point construction remains extra work and generic hypothesis directly overlaps2026 prior art.'),(85,['game_date','pitch_type','pfx_x','pfx_z'],'Count candidate label additions using2025→2026 usage, not a verified pitch debut or an estimated spillover.')]:
+ rows.append(dict(id=i,required=';'.join(needed),present=';'.join(x for x in needed if x in req['pitches']),rows_upper_bound=len(p),games_upper_bound=p.game_pk.nunique(),effect_estimated=False,reason=note))
+save('results/blocked_finalist_audits.csv',pd.DataFrame(rows))
+runner=p[p.on_1b.notna()&p.on_2b.isna()&p.on_3b.isna()]
+save('results/runner_opportunity_support.csv',pd.DataFrame([dict(pitches=len(runner),games=runner.game_pk.nunique(),catchers=runner.fielder_2.nunique(),runner_spells_upper_bound=runner[['game_pk','on_1b','pitcher','fielder_2']].drop_duplicates().shape[0],terminal_events_with_steal_text=int(p.events.fillna('').str.contains('steal|pickoff',case=False).sum()),warning='Not a complete legal opportunity or attempt reconstruction; no deterrence coefficient fit')]))
+c=sqlite3.connect(f'file:{ROOT}/Data/MLB.sqlite?mode=ro',uri=True);c.execute('PRAGMA query_only=ON')
+old=pd.read_sql_query("SELECT pitcher,pitch_type,COUNT(*) AS n2025 FROM pitches WHERE game_year=2025 AND game_type='R' GROUP BY pitcher,pitch_type",c);c.close()
+new=p.groupby(['pitcher','pitch_type']).size().rename('n2026').reset_index();m=new.merge(old,on=['pitcher','pitch_type'],how='outer').fillna({'n2025':0,'n2026':0});m['old_total']=m.groupby('pitcher').n2025.transform('sum');m['new_total']=m.groupby('pitcher').n2026.transform('sum');m['old_share']=m.n2025/m.old_total;m['new_share']=m.n2026/m.new_total
+can=m[m.old_total.ge(300)&m.new_total.ge(200)&m.old_share.lt(.01)&m.new_share.ge(.08)&m.n2026.ge(50)].copy();save('results/new_pitch_label_candidates.csv',can)
+dump('results/new_pitch_audit.json',dict(label_candidates=len(can),candidate_pitchers=can.pitcher.nunique(),rule='2025 regular ≥300 pitches;2026 permitted throughAugust ≥200; type share<1%→≥8% with≥50 observed new-type pitches',verified_innovations=0,causal_spillover_effects=0,limitation='Offseason cochanges, protected missing games, pitch relabeling and type-shape validation. No evidence presented that labels are genuine innovations.'))
+dump('logs/deadline.json',dict(user_deadline='2026-12-06',today='2026-12-03',days_remaining=3,ranking_implication='Scope/sufficient existing evidence take precedence over projects requiring new multiweek acquisition or injury/coaching metadata. No poster authored.'))
+print('New-pitch label candidates',len(can),'across',can.pitcher.nunique(),'pitchers;0 verified innovations');print('Runner snapshots',len(runner),'not verified attempts')

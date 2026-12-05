@@ -1,0 +1,6 @@
+{
+  "scope": "Three fixed hypotheses only. One prespecified primary per hypothesis; all secondary outcomes/robustness and seasons retained.",
+  "preprocessing": "Resolved pre-event versus PA-opening states and primary versus secondary continuation requirements before fitting outcome models. Added available weather/venue covariates and efficient paired-coordinate dispersion calculation without inspecting outcome effects.",
+  "chronology": "Development fits completed before later-season model outputs within each fixed hypothesis; no spec chosen from later outcomes. No pristine outcome sample claimed.",
+  "stopping": "No post-result threshold, subgroup or outcome search; no poster build. H1 conditional descriptive-null candidate, H2/H3 no-go."
+}

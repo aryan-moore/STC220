@@ -1,0 +1,11 @@
+target,model,iterations,converged
+raw,A,682,True
+raw,B,663,True
+raw,C,691,True
+raw,D,735,True
+raw,D_additive,730,True
+training_only_calibrated,A,682,True
+training_only_calibrated,B,663,True
+training_only_calibrated,C,607,True
+training_only_calibrated,D,713,True
+training_only_calibrated,D_additive,572,True

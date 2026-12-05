@@ -1,0 +1,7 @@
+{
+  "reason": "Small source/coordinate pilot passed95.4% unique matching, duplicate keys dropped. Before expanding, variables and leakage risk verified. Bounded2025-only expansion, max20MiB compressed; no2026 data.",
+  "target": "Next complete10-FF block mean distance from pre-pitch naive glove target, not certified intended target",
+  "features": "Current naive miss/dispersion/velocity/change/movement/workload/initial miss baseline; add release drift. Then movement-loss comparator. No exported inferred target used for forecasting.",
+  "split": "Nonheld pitchers with target-end date before2025-09-15 train; hash-held pitchers with current date September15+ and target end bySep28 evaluate; known pitchers secondary. This short nonrepresentative prefix is exploratory feasibility, not season confirmation.",
+  "joint_reason": "2026 realized location forecast is nearly null; target-miss is a different endpoint, not a favorable subgroup of that endpoint. All results reported."
+}

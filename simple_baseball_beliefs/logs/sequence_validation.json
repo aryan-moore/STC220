@@ -1,0 +1,15 @@
+{
+  "anchors": 6,
+  "games": 5,
+  "selection": "Fixed hash of anchor keys, one per hypothesis/arm; no next-response selection",
+  "all_event_and_identity_checks": true,
+  "all_base_out_checks": true,
+  "scope": "Independent spot check, not a proof of every game feed or historical scorer correctness",
+  "sources": {
+    "sources/feed_778115.json": "0b2f72825199da337cbce583c77790f5593be350d95264968876338d4c91b87f",
+    "sources/feed_778173.json": "5afc997d395f2205b32d3d458966f6f8f636ca15b733c83b68f5e2a6ba8632c0",
+    "sources/feed_777618.json": "bd97b392d1ed97c5710bc1458b8b31dc0dc16a94c93efdd2d448b1637654b400",
+    "sources/feed_776352.json": "56fdb28d06ee91a89cba4b922c462545e92e8b12e9af0e87b208944692b5d3c2",
+    "sources/feed_777981.json": "760bfc9d157b6d6f7ff3275fddd75de05bd165b5778ca58334e223f13df8e441"
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "plans": [
+    [
+      1,
+      "swing",
+      "previous_high",
+      "Swing probability / previous zone-height unit",
+      "outside_pair"
+    ],
+    [
+      2,
+      "swing",
+      "prev_called_strike",
+      "Swing probability / previous original called strike",
+      "pair"
+    ],
+    [
+      3,
+      "swing",
+      "prev_z3",
+      "Chase probability / prior3 mean zone-height unit",
+      "outside_pair"
+    ],
+    [
+      4,
+      "swing",
+      "previous_inside",
+      "Outside chase / foot of previous inside location",
+      "outside_away"
+    ],
+    [
+      5,
+      "swing",
+      "velocity_contrast5",
+      "Chase probability /5mph previous-minus-current contrast",
+      "outside_pair"
+    ],
+    [
+      6,
+      "swing",
+      "prev_whiff",
+      "Next swing: previous whiff minus foul",
+      "whiff_foul"
+    ],
+    [
+      9,
+      "swing",
+      "pa_pitch5",
+      "Chase probability /5 additional PA pitches",
+      "outside_pair"
+    ],
+    [
+      11,
+      "swing_length",
+      "two_strikes",
+      "Swing length feet: two strikes minus earlier",
+      "tracked"
+    ],
+    [
+      12,
+      "contact",
+      "bat_speed5",
+      "Contact probability /5mph bat speed",
+      "tracked"
+    ],
+    [
+      12,
+      "launch_speed",
+      "bat_speed5",
+      "In-play exit velocity mph /5mph bat speed",
+      "bbe"
+    ],
+    [
+      13,
+      "swing_length",
+      "two_strikes",
+      "Swing-length difference in high-velocity fastballs \u226595mph",
+      "highvelo"
+    ],
+    [
+      14,
+      "swing_length",
+      "prev_whiff",
+      "Swing length after breaking-pitch whiff vs other prior breaking outcomes",
+      "breaking_tracked"
+    ],
+    [
+      15,
+      "launch_speed",
+      "alignment10",
+      "In-play exit velocity mph /10deg angle-mismatch proxy",
+      "bbe"
+    ],
+    [
+      18,
+      "swing_length",
+      "prev_whiff",
+      "Tracked swing length after whiff vs foul",
+      "tracked_whiff_foul"
+    ],
+    [
+      19,
+      "swing_length",
+      "previous_high",
+      "Swing length feet / previous height",
+      "tracked_pair"
+    ],
+    [
+      24,
+      "whiff",
+      "location_change",
+      "Whiff probability / location switch given type switch",
+      "swings_pair"
+    ],
+    [
+      26,
+      "launch_speed",
+      "shape_change",
+      "Exit velocity / inch consecutive movement separation",
+      "bbe_pair"
+    ],
+    [
+      27,
+      "whiff",
+      "velocity_contrast5",
+      "Changeup whiff /5mph prior-minus-current speed",
+      "changeup_after_fastball"
+    ],
+    [
+      28,
+      "whiff",
+      "repeat",
+      "Whiff probability: repeated minus changed type",
+      "swings_pair"
+    ],
+    [
+      37,
+      "whiff",
+      "prior_pa_length10",
+      "Whiff /10 pitches in preceding batter PA",
+      "next_batter"
+    ],
+    [
+      38,
+      "whiff",
+      "previous_fast5",
+      "Whiff /5mph previous pitch speed given current speed",
+      "swings_pair"
+    ],
+    [
+      42,
+      "release_speed",
+      "first_after_break",
+      "Velocity mph: first after half-inning break vs later same outing",
+      "all"
+    ],
+    [
+      57,
+      "original_strike",
+      "shape_change",
+      "Original strike probability / consecutive movement separation inches",
+      "taken_pair"
+    ],
+    [
+      61,
+      "pfx_z",
+      "roof_closed",
+      "Vertical induced movement feet: closed roof vs open/outdoor",
+      "all"
+    ],
+    [
+      65,
+      "swing",
+      "night",
+      "Chase probability: night minus day",
+      "outside"
+    ],
+    [
+      69,
+      "launch_speed",
+      "temperature10",
+      "Exit velocity mph /10F",
+      "bbe"
+    ],
+    [
+      72,
+      "swing",
+      "prior_walk",
+      "Swing probability after walk vs other completed prior PA",
+      "prior_pa"
+    ],
+    [
+      75,
+      "swing",
+      "repeat_fouls",
+      "Swing probability / immediately preceding foul in last2",
+      "pair"
+    ],
+    [
+      76,
+      "swing",
+      "inside2",
+      "Swing probability after two inside pitches",
+      "pair"
+    ],
+    [
+      79,
+      "swing",
+      "prior_long_k",
+      "Swing probability after \u22657pitch strikeout vs other prior PA",
+      "prior_pa"
+    ]
+  ],
+  "cutoff": "2026-08-31",
+  "primary_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15,
+    18,
+    19,
+    24,
+    26,
+    27,
+    28,
+    37,
+    38,
+    42,
+    57,
+    61,
+    65,
+    69,
+    72,
+    75,
+    76,
+    79
+  ],
+  "selection": "Registered finite contrasts; remaining GREEN questions deferred when duplicate/known or require a separate valid model. No exposure threshold search.",
+  "confidence": "Exploratory nominal working95% intervals; BH across all scalar association fits here, no confirmation."
+}

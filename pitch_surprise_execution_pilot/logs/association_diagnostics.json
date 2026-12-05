@@ -1,0 +1,10 @@
+{
+  "projection_error": 1.6367924601796254e-12,
+  "residual_interaction_information": 8073.0775090801035,
+  "rank": 79,
+  "FE": {
+    "rank": 985,
+    "levels": 986,
+    "max_group_mean": 3.740202592084074e-13
+  }
+}

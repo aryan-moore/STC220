@@ -1,0 +1,42 @@
+[
+  {
+    "file": "opencommand_readme.txt",
+    "url": "https://raw.githubusercontent.com/tomdoyo/open-command/main/README.md",
+    "bytes": 14134,
+    "sha256": "20b1cc569b472a62f969d8c8c55838db9ad9f6076b0ee67eaab080a9e568f607",
+    "partial": false,
+    "season": null
+  },
+  {
+    "file": "opencommand_tree2025.json",
+    "url": "https://huggingface.co/api/datasets/tomdoyo/open-command/tree/main/2025",
+    "bytes": 1233,
+    "sha256": "d229632b9329cba3416ba2331ff005b3edb4bf683be2c2a5b7ce34fbf65d9040",
+    "partial": false,
+    "season": 2025
+  },
+  {
+    "file": "opencommand_target_inference.py.txt",
+    "url": "https://raw.githubusercontent.com/tomdoyo/open-command/main/src/target_inference.py",
+    "bytes": 13762,
+    "sha256": "cfdffbc6b4080da9879f2eb7d4dace84a3f8d5b8d7298d563a74ca06b79a1f9d",
+    "partial": false,
+    "season": null
+  },
+  {
+    "file": "targets_2025_prefix.gz",
+    "url": "https://huggingface.co/datasets/tomdoyo/open-command/resolve/main/2025/targets.csv.gz",
+    "bytes": 262144,
+    "sha256": "4e3d191cc598faa00ceee9237d8a3d24880cfd12e1c5b977536627d645c92548",
+    "partial": true,
+    "season": 2025
+  },
+  {
+    "file": "pbp_2025_prefix.gz",
+    "url": "https://huggingface.co/datasets/tomdoyo/open-command/resolve/main/2025/pbp_info.csv.gz",
+    "bytes": 262144,
+    "sha256": "3a3a4d56a54b68583961884ddb61d7b0c03a6440d76d220e1276cb1dc7c3a415",
+    "partial": true,
+    "season": 2025
+  }
+]

@@ -1,0 +1,5 @@
+split,pitches,games,pitchers,batters,swings,whiffs,date_min,date_max
+evaluation,48397,180,478,446,23400.0,5714.0,2025-09-15,2025-09-28
+train,27983,105,442,426,13395.0,3183.0,2025-09-06,2025-09-14
+
+{'prior_files_preserved': 4012, 'poster_hashes_verified': 81, 'protected_games': 483, 'protected_outcomes_read': False}

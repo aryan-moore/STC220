@@ -1,0 +1,10 @@
+{
+  "selection": "Idea72 nominated because data ready and bounded literature gap, after full primary screen. This is exploratory robustness, not confirmation.",
+  "models": [
+    "Same primary context plus batter-game FE",
+    "Add previous PA swing rate, length, zone fraction, velocity and current pitcher continuity",
+    "Single first delivered pitch of current PA, with previous behavior controls"
+  ],
+  "reason": "Distinguish a prior-walk indicator from persistence in prior swing behavior. Do not assert walk causes patience.",
+  "figures": "Adjusted coefficient progression, prior-behavior decomposition, chronological replication design"
+}

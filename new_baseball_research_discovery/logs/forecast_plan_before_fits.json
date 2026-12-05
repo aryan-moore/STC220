@@ -1,0 +1,8 @@
+{
+  "pitcher": "Nonoverlapping10 four-seam blocks in starter outings; first block reference; predict next complete block; conditional on observed continuation, not removal or injury",
+  "hitter": "Nonoverlapping50 tracked swings per batter; prior-only personal baseline; residualization learned on nonheld batters through May31; predict next complete block",
+  "split": "Regressions trained through July31 target completion; exploratory August evaluation. Main evaluation uses hash-held20% players absent from forecast fitting, known-player August secondary. September not analyzed.",
+  "baselines": "Pitcher: current/previous velocity, current location dispersion, current whiff rate, workload, baseline movement and location. Hitter: recent exit velocity/contact, speed/length levels, current pitch mix/location/count; compare incremental variability/change.",
+  "models": "Fixed ridge alpha1, train-only scales, no tuning. Paired MSE improvement and player-cluster bootstrap95%; effect coefficient OLS and cluster by player.",
+  "confirmation": "All2026 results exploratory. Historical command target pilot is measurement feasibility only. Future confirmation must be separately locked."
+}

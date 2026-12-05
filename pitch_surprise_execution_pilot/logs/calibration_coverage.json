@@ -1,0 +1,7 @@
+{
+  "primary_n": 76380,
+  "calibrated_n": 70671,
+  "train_n": 27983,
+  "evaluation_n": 42688,
+  "note": "Unseen pitcher\u00d7type cells have no frozen calibration and are excluded only from this sensitivity; never substitute season exports."
+}

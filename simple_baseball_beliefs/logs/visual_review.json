@@ -1,0 +1,18 @@
+{
+  "figures": [
+    {
+      "file": "figures/H1_primary.png",
+      "sha256": "30e61805399d937f880b532b80610822bd9e904f8f5deebc60dd53bdad93d8df"
+    },
+    {
+      "file": "figures/H2_primary.png",
+      "sha256": "276ba5f9052cc1f758d1e9fa6fdbf5fea445c1e7689e8039a1f76fa0afd42d55"
+    },
+    {
+      "file": "figures/H3_primary.png",
+      "sha256": "6526977c62d3c8ec85fe64371cfa84ffe3a7296719daa5320a1bbe23d582bb70"
+    }
+  ],
+  "review": "All three figures inspected; raw/adjusted estimates, CIs, practical margins, sample labels and chronology footnotes readable; no clipping.",
+  "poster_modified": false
+}

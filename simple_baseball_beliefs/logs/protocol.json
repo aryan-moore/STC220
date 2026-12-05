@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-03",
+  "scope": "Exactly three user-requested hypotheses; no screen or full poster",
+  "population": "Local regular seasons 2021\u20132025 and authorized 2026 games only; all 483 protected IDs excluded in SQL",
+  "chronology": "Primary development 2021\u20132024, locked specifications repeated in 2025 and authorized2026; all are exploratory, no defensibly pristine chronological outcome sample identified",
+  "H1": {
+    "exposure": "Hard-hit >=95mph versus weak <80mph field outs; exclude80\u201395 from binary contrast, no threshold search",
+    "primary": "Repeat previous terminal pitch family on next hitter first delivered pitch",
+    "secondary": [
+      "Geometric zone rate",
+      "Velocity with next-family adjustment"
+    ],
+    "estimand": "Within-pitcher-season adjusted hard-minus-weak percentage-point repetition association among immediate same-pitcher/same-half next-PA pairs with 0\u20130 first delivered pitch and a single non-scoring field out",
+    "meaningful_pp": 3
+  },
+  "H2": {
+    "exposure": "Nonintentional walk versus single, prior PA starts bases empty; next PA starts same outs with runner on first only, no runs",
+    "primary": "Next-hitter first-delivered-pitch geometric zone rate",
+    "secondary": [
+      "Next complete PA walk probability",
+      "Subsequent location dispersion about pitcher-season-family mean; consistency proxy, not command"
+    ],
+    "meaningful_pp": 2
+  },
+  "H3": {
+    "exposure": "Ground-ball reach-on-error attributed in text to first/second/third baseman or shortstop versus ground-ball single handled by positions3\u20136; same before-and-after base-out/run state common cells",
+    "primary": "Next-hitter first-delivered-pitch geometric zone rate",
+    "secondary": [
+      "First pitch velocity with next-family adjustment",
+      "Next complete PA walk probability"
+    ],
+    "meaningful_pp": 2
+  },
+  "common": "Immediate at_bat_number+1, same pitcher through anchor PA and on next first delivered pitch, same half, different next batter, no jumping missing PAs; next first pitch0\u20130 and no automatic award in anchor. Next complete-PA outcomes additionally require unchanged pitcher through that PA; primary does not condition on future removal.",
+  "adjustment": "Pitcher-season and next-batter fixed effects; previous family, pre/post base-out state, inning, batting/fielding team and season, handedness, prior PA length, score, workload, pre-anchor rolling10-pitch zone/velocity and recent PA walk history. H1 additionally contact type, launch angle and previous pitcher quality; H3 adds contact trajectory/EV, home park and fielding team. Missing measured covariates explicitly flagged. For H1 the pitcher effect is pitcher-season \u00d7 preceding family, so the contrast holds the pitcher and prior family-specific tendency fixed. Alternative is pitcher-game \u00d7 preceding family. Available game weather/venue fields enter H3; missingness is flagged.",
+  "robustness": "Fixed season replication; pitcher-game rather than pitcher-season FE; H2 add anchor-PA zone fraction; H1 all measured field outs continuous EV/10; H3 excludes self/catcher errors from start and includes fixed text/event classification audit",
+  "uncertainty": "Raw differences and linear adjusted associations; game/pitcher two-way sandwich with floor at one-way variances, CR1 and t with min cluster df; no p-value selection. First-stage history covariates treated fixed.",
+  "precision": "Meaningful null only when95%CI lies inside practical margin; reference80%MDE reported, not posthoc observed power. Secondary benchmarks zone2pp, walk1pp, velocity0.5mph, dispersion0.1ft; no promotion based solely on secondary results.",
+  "originality": "Bounded primary literature check precedes model effects; no first-ever claim from failing to find an exact regression",
+  "pre_fit_clarification": "Before model outcomes, narrowed full-next-PA stability to secondary outcomes only to avoid conditioning the first-pitch primary on later managerial removal. This changes cohort construction, not a result-driven specification. Before fitting, state transitions are defined from the final pitch immediately before the terminal event (end_bases/end_outs), not the PA opening state; extraction retains both for audit. event_states() harmonizes these fields before all models."
+}

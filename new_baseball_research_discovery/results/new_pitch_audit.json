@@ -1,0 +1,8 @@
+{
+  "label_candidates": 75,
+  "candidate_pitchers": 66,
+  "rule": "2025 regular \u2265300 pitches;2026 permitted throughAugust \u2265200; type share<1%\u2192\u22658% with\u226550 observed new-type pitches",
+  "verified_innovations": 0,
+  "causal_spillover_effects": 0,
+  "limitation": "Offseason cochanges, protected missing games, pitch relabeling and type-shape validation. No evidence presented that labels are genuine innovations."
+}

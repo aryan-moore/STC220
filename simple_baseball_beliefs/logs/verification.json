@@ -1,0 +1,23 @@
+{
+  "prior_files_preserved": 4100,
+  "poster_hashes_verified": 81,
+  "protected_games": 483,
+  "protected_outcomes_read": false,
+  "seasons": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "fixed_primary_hypotheses": 3,
+  "raw_primary_estimates_independently_recomputed": true,
+  "event_sequences_verified": true,
+  "independent_feed_checks": 6,
+  "unique_feed_anchors": 5,
+  "adjusted_projection_and_absorption_checks": true,
+  "no_independent_confirmation_claimed": true,
+  "figures_per_project": 1,
+  "poster_modified": false
+}

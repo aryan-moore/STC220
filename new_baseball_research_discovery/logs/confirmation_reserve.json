@@ -1,0 +1,10 @@
+{
+  "created": "2026-12-03",
+  "status": "Prospective reserve; no automatic acquisition or analysis",
+  "reserved_population": "2027 MLB regular-season outcomes, especially new public target-proxy measurements",
+  "accessed": false,
+  "reason": "Reused2026 and inspected2025 pilot outcomes cannot provide independent confirmation after this search. Earlier local seasons have not been certified untouched across repository history.",
+  "release_condition": "After one final hypothesis, baseline, estimand, coverage rules and analysis are frozen, use an explicit training period and a later untouched evaluation period. Do not use evaluation outcomes for choosing variables, windows or subgroups.",
+  "measurement_gate": "Verify public target coverage, coordinate convention and unchanged definitions before any cross-year application; do not directly pool2025 front-plane and later middle-plane locations.",
+  "deadline_limit": "This reserve cannot support the December6,2026 poster. No independent-confirmation claim is made for the present candidate recommendation."
+}

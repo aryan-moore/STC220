@@ -1,0 +1,16 @@
+{
+  "prior_files_preserved": 4012,
+  "poster_hashes_verified": 81,
+  "protected_games": 483,
+  "protected_outcomes_read": false,
+  "n": 76380,
+  "train_n": 27983,
+  "evaluation_n": 48397,
+  "independent_history_checks": 8,
+  "surprise_probability_identity": true,
+  "identifier_validation_rows": 2185,
+  "prediction_metrics_recomputed": true,
+  "all_models_converged": true,
+  "figures": 3,
+  "recommendation": "NO-GO; finished ABS poster unchanged"
+}

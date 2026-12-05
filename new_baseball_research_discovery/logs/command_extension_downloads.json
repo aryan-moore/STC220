@@ -1,0 +1,20 @@
+[
+  {
+    "file": "sources/command_targets_prefix.gz",
+    "url": "https://huggingface.co/datasets/tomdoyo/open-command/resolve/main/2025/targets.csv.gz?download=true",
+    "bytes": 8388608,
+    "rows": 89049,
+    "sha256": "77341426eee45101a12a998b763940bd80f89c284c83c37cf77a621766705269",
+    "partial": true,
+    "season": 2025
+  },
+  {
+    "file": "sources/command_pbp_prefix.gz",
+    "url": "https://huggingface.co/datasets/tomdoyo/open-command/resolve/main/2025/pbp_info.csv.gz?download=true",
+    "bytes": 12582912,
+    "rows": 85007,
+    "sha256": "971407852905f2683c2adfd810f9f7251a8cd3860f5f961ae2965b4385728826",
+    "partial": true,
+    "season": 2025
+  }
+]

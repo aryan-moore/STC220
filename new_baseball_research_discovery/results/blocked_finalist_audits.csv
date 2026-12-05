@@ -1,0 +1,5 @@
+id,required,present,rows_upper_bound,games_upper_bound,effect_estimated,reason
+53,lead_distance;runner_lead;primary_lead,,486457,1654,False,No essential lead-distance field in audited MLB pitch schema; search definitions/lead papers are not a public opportunity dataset.
+59,pickoff_attempt;stolen_base_attempt;runner_play_id,,486457,1654,False,"Runner-on-first snapshots exist, but terminal PA events do not give a verified complete mid-PA attempt universe."
+25,vx0;vy0;vz0;ax;ay;az,vx0;vy0;vz0;ax;ay;az,486457,1654,False,Raw trajectory parameters exist in SQLite; perceptual decision-point construction remains extra work and generic hypothesis directly overlaps2026 prior art.
+85,game_date;pitch_type;pfx_x;pfx_z,game_date;pitch_type;pfx_x;pfx_z,486457,1654,False,"Count candidate label additions using2025→2026 usage, not a verified pitch debut or an estimated spillover."

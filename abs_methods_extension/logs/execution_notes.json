@@ -1,0 +1,6 @@
+{
+  "numerical_implementation": "Initial import and boolean-negation errors were corrected before a complete result set. No outcome-driven specification changes.",
+  "performance": "Replaced sparse multiplication of standardized dense covariate columns with the algebraically identical dense/sparse block Hessian. Validated on observed rows to 2.14e-14 maximum matrix difference; original completed batting point estimates independently checked within 1e-8.",
+  "refits": "Identical fixed specifications were repeated to validate the numerical implementation. They are not independent evidence or additional hypotheses.",
+  "figure_review": "Reviewed all six PNGs. Replaced overlapping calibration labels with bank-specific observed-versus-fitted rate panels and explicit common y limits within role."
+}
