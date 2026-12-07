@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="12.4722in" height="4.72222in" viewBox="0 0 898 340" role="img" aria-labelledby="title description">
+<title id="title">The Last Challenge</title>
+<desc id="description">Three questions: how challenge availability relates to review decisions, which successful challenges survive a comparable-situation restriction, and how changing the comparison population changes the estimated association.</desc>
+<rect x="0" y="0" width="898" height="340" fill="#FAFAF7" stroke="none" stroke-width="1"/>
+<g id="figure-5-estimate-change">
+<text x="26" y="46.25" font-family="Arial" font-size="25" font-weight="400" fill="#111111">Corrections / 1,000 called balls; one minus two</text>
+<line x1="296.0" y1="98" x2="296.0" y2="253" stroke="#DCE0E3" stroke-width="1"/>
+<text x="282.888427734375" y="288.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">−8</text>
+<line x1="415.1111111111111" y1="98" x2="415.1111111111111" y2="253" stroke="#DCE0E3" stroke-width="1"/>
+<text x="401.9995388454861" y="288.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">−6</text>
+<line x1="534.2222222222222" y1="98" x2="534.2222222222222" y2="253" stroke="#DCE0E3" stroke-width="1"/>
+<text x="521.1106499565972" y="288.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">−4</text>
+<line x1="653.3333333333333" y1="98" x2="653.3333333333333" y2="253" stroke="#DCE0E3" stroke-width="1"/>
+<text x="640.2217610677083" y="288.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">−2</text>
+<line x1="772.4444444444443" y1="98" x2="772.4444444444443" y2="253" stroke="#111111" stroke-width="1"/>
+<text x="766.0486924913193" y="288.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">0</text>
+<text x="26" y="130.06" font-family="Arial" font-size="26" font-weight="700" fill="#111111">Before restriction</text>
+<text x="26" y="168.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">−5.41 [−6.78, −4.04]</text>
+<line x1="368.37721781161247" y1="123" x2="532.1361739706376" y2="123" stroke="#14263D" stroke-width="3.2"/>
+<line x1="368.37721781161247" y1="116" x2="368.37721781161247" y2="130" stroke="#14263D" stroke-width="2.3"/>
+<line x1="532.1361739706376" y1="116" x2="532.1361739706376" y2="130" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="450.25669589112505" cy="123" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="26" y="233.06" font-family="Arial" font-size="26" font-weight="700" fill="#111111">Strict comparison</text>
+<text x="26" y="271.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">−0.44 [−1.07, +0.19]</text>
+<line x1="708.5880237558367" y1="226" x2="783.9137765254503" y2="226" stroke="#A84C00" stroke-width="3.2"/>
+<line x1="708.5880237558367" y1="219" x2="708.5880237558367" y2="233" stroke="#A84C00" stroke-width="2.3"/>
+<line x1="783.9137765254503" y1="219" x2="783.9137765254503" y2="233" stroke="#A84C00" stroke-width="2.3"/>
+<polygon points="746.2509001406435,217 755.2509001406435,226 746.2509001406435,235 737.2509001406435,226" fill="#A84C00" stroke="#A84C00" stroke-width="2"/>
+</g>
+</svg>

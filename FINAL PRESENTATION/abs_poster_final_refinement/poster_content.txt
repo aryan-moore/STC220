@@ -1,0 +1,208 @@
+The Last Challenge
+Aryan Moore  |  Princeton University  |  STC 220
+Keeping most pitches can hide the loss of successful ABS challenges
+Our empirical contribution: explain why a strict comparison keeps 88.5% of eligible called balls but only 11.0% of successes.
+1  One left: fewer reviews
+The Automated Ball-Strike System (ABS) reviews called pitches
+using tracking. Teams start with two shared challenges.
+Overturned call: keep it. Upheld call: lose one.
+Prior work: teams may conserve the last challenge [1,2].
+Batting
+Defense
+Adjusted; 95% CIs
+Changes below each graph are one minus two.
+Challenge requests
+Per 1,000 opportunities
+0
+20
+40
+60
+Two left
+One left
+58.2
+42.3
+33.0
+18.5
+Batting: −15.87 [−20.22, −11.51]
+Defense: −14.48 [−16.56, −12.41]
+Challenge success
+Official overturns per 100 requests
+0
+20
+40
+60
+Two left
+One left
+44.5%
+46.8%
+49.4%
+58.8%
+Batting: +2.27 percentage points [−2.08, +6.63]
+Defense: +9.41 percentage points [+5.37, +13.46]
+Successful challenges
+Per 1,000 opportunities
+0
+10
+20
+30
+Two left
+One left
+25.9
+19.8
+16.3
+10.9
+Batting: −6.10 [−8.85, −3.36]
+Defense: −5.41 [−6.78, −4.04]
+Corrections per opportunity = request frequency × success
+fraction, using the same pitch weights.
+Example: 18.55 × 0.5882 = 10.91 per 1,000.
+1,339 explored games; 188,289 opportunities: 58,503 batting
+and 129,786 defense.
+How we compare
+One pitch = one opportunity: called balls for defense, called strikes
+for batting. Overlap weights balance measured game, player and
+location characteristics [3].
+Defense imbalance: 0.664 → 0.016 (0 = balanced).
+2  Our ABS finding: unequal retention
+We compare groups with the same inning, ball-strike count and batter handedness, plus
+similar score and pitch location. Each group needs ≥5 pitches from ≥3 games at BOTH
+challenge levels.
+Most pitches remain; most successes do not.
+0%
+50%
+100%
+88.5%
+Eligible
+called balls
+114,908 / 129,786
+25.7%
+Challenges
+requested
+797 / 3,103
+11.0%
+Successful
+challenges
+198 / 1,799
+Combining pitch-location groups restores successes.
+Only 4.4% of called balls have estimated locations that favor an overturn. Few of these rare
+pitches meet the strict group requirements.
+Successful challenges retained; relax ONE rule at a time
+Strict comparison
+11.0%
+Allow different innings
+71.8%
+Allow different ball-strike counts
+76.8%
+Allow different pitch-location bands
+98.1%
+The fitted weighting model still adjusts for pitch location. Combining location groups retains 1,764
+of 1,799 successful challenges.
+The strict comparison concentrates successes at 0–0.
+Eligible called balls retained
+n = 129,786 before restriction
+0 strikes
+1 strike
+2 strikes
+0 balls
+94.1%
+88.8%
+91.5%
+1 ball
+87.8%
+88.7%
+91.6%
+2 balls
+72.5%
+80.5%
+89.0%
+3 balls
+28.5%
+62.7%
+81.4%
+Successful challenges retained
+n = 1,799 before restriction
+0 strikes
+1 strike
+2 strikes
+0 balls
+37.6%
+3.1%
+0.0%
+1 ball
+6.3%
+0.0%
+0.0%
+2 balls
+0.0%
+0.0%
+0.0%
+3 balls
+0.0%
+0.0%
+0.0%
+Same % scale for both panels
+0%
+50%
+100%
+0–0 share of successes: 26.8% before → 91.4% after (181/198).
+3  The sample changes the estimate
+5.41 fewer becomes 0.44 fewer.
+Successful defensive challenges per 1,000 eligible called balls: one
+challenge remaining minus two.
+−8
+−6
+−4
+−2
+0
+
+Before restriction
+−5.41 [−6.78, −4.04]
+Strict comparison
+−0.44 [−1.07, +0.19]
+91.9% smaller estimated difference
+Different pitches; the same fitted weighting function.
+Change: +4.97 [3.66, 6.28]
+Corrections also become rarer: with two challenges, 16.32 → 2.16 per
+1,000. A smaller difference does not establish less bias or a zero
+association.
+Refitted: −0.63 [−1.18, −0.08]
+Cell weights: −0.69 [−1.24, −0.13]
+Across rules, more successes accompany larger gaps.
+Defense: nine original rules + three individual relaxations; 95% CIs
+Difference / 1,000 opportunities (one minus two)
+0
+25
+50
+75
+100
+−8
+−6
+−4
+−2
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+A
+B
+C
+Before
+Successful challenges retained (%)
+1 Strict comparison  ·  2 / 3: minimum 3 / 10 pitches
+4–6 Wider location bands; minimum 3 / 5 / 10 pitches
+7 Grouped innings  ·  8 Allow different scores
+9 Wider location bands + grouped innings
+A Allow different innings  ·  B Different counts
+C Allow different pitch-location bands
+All use the original fitted weights; ≥3 games per group. These related
+comparisons do not identify a causal relationship.
+Keeping most pitches does not mean keeping most successful challenges.
+Empirical ABS audit; population-change principle is established [3].
+Exploratory; prior failures determine availability, so causal scarcity effects are unidentified. Success = official overturn. Eligibility/zone are proxies. 483 validation games excluded. 95% working CIs: fitted weights + max game/player/team cluster candidates, t(29); grouping/preprocessing fixed.
+[1] Lee et al. (2026), §6.3.3, arXiv:2609.25525.  [2] Pipping-Gamón et al. (2026), §5.2, arXiv:2610.39452.  [3] Li et al. (2018), JASA, doi:10.1080/01621459.2016.1260466.  [4] MLB, ABS Metrics Documentation, Baseball Savant.

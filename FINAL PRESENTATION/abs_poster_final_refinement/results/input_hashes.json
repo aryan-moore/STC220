@@ -1,0 +1,19 @@
+{
+  "FINAL PRESENTATION/abs_hostile_review/results/poster_data.json": "c3cad254d92132810b0c7036191e625dc4b96a82b03198bfc9bf818753fffee9",
+  "FINAL PRESENTATION/abs_hostile_review/results/relaxation_estimates.csv": "ef8c9ed6aaa3bbc5059b8ad54ebf8b9bcfc67b481fcf4476dec5ee26dcd4bb04",
+  "FINAL PRESENTATION/abs_hostile_review/results/restriction_relaxations.csv": "86e8c72ebfdac3c9e9294ef909a2685845c11b5149fbb56f3d267132526ec55b",
+  "FINAL PRESENTATION/abs_hostile_review/results/count_retention.csv": "0fac533c93f5f866b5b22147abd3af65a40a1666f191c355b77699d95fea239b",
+  "FINAL PRESENTATION/abs_hostile_review/results/inference_recovery.json": "ce17e04334c5f6a1c0394d482f75abe7f17f5665b4aea16deee30f5e2cd23ced",
+  "FINAL PRESENTATION/abs_hostile_review/results/raw_audit.json": "306e01da05f071fe56d139ba29b08593d7fa8c16814e60959396e6c60cd394a2",
+  "FINAL PRESENTATION/abs_hostile_review/sources/unified_outcomes.csv": "cfcc4d73e8ec4f82d751caff6d7ee1afae233cda20200aa164dc8661fef84eb1",
+  "FINAL PRESENTATION/abs_hostile_review/sources/bridge_results.csv": "44fa3d72343cdfc21e298c35f7d2884ac1736cdf959a4e2eabafa69e6b578089",
+  "FINAL PRESENTATION/abs_hostile_review/sources/matching_sensitivity.csv": "226c8d5d7bf1f427870bffd46f684cc7785c85f7b9c0f702ee793b1dd0ac4ba2",
+  "FINAL PRESENTATION/abs_hostile_review/sources/selection_bridge_changes.csv": "6784000447272dfd3e3df6fcfef59b5429a2649047bdbf3949c0fb7797edc9d0",
+  "FINAL PRESENTATION/abs_hostile_review/sources/frequency_accuracy.csv": "c2d54905fcaa8910c706367066a46151d39ca39b28a7e26adec6ed352c910f71",
+  "FINAL PRESENTATION/abs_hostile_review/sources/raw_counts_rates.csv": "8159b77993227e4dc38ee46978615c31d530e6800641e7c0abb5c12dc4279e67",
+  "FINAL PRESENTATION/abs_hostile_review/logs/verification.json": "457a02176ae715245669dfb85f13fc9fd74b7d45548e4f4b6a54be31cc5297fd",
+  "FINAL PRESENTATION/abs_hostile_review/literature_review.md": "49989953648c5854a90d58645ead1ce441ccaa646c94859ab516c9a97f78e033",
+  "FINAL PRESENTATION/abs_hostile_review/methods.md": "723419a7e712d48cb0db118fae8d005090958f9c1a4c493a6f2bc9ad3a869070",
+  "FINAL PRESENTATION/abs_hostile_review/poster_abs_final_review.pdf": "3a12a3128ddab1730818c94d6515f83a449896de4b0fcee79dfd7e031cb23659",
+  "FINAL PRESENTATION/abs_hostile_review/poster_abs_final_review.svg": "efd47dfed0e13eb81e972dfd70a0a2efbe0d7a68139a9567857e9d264a198f97"
+}

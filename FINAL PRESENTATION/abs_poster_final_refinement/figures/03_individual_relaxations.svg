@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="15.6111in" height="7.29167in" viewBox="0 0 1124 525" role="img" aria-labelledby="title description">
+<title id="title">The Last Challenge</title>
+<desc id="description">Three questions: how challenge availability relates to review decisions, which successful challenges survive a comparable-situation restriction, and how changing the comparison population changes the estimated association.</desc>
+<rect x="0" y="0" width="1124" height="525" fill="#FAFAF7" stroke="none" stroke-width="1"/>
+<g id="figure-3-individual-rule-relaxations">
+<text x="26" y="51.11" font-family="Arial" font-size="31" font-weight="700" fill="#14263D">Combining pitch-location groups restores successes.</text>
+<text x="26" y="91.06" font-family="Arial" font-size="26" font-weight="400" fill="#111111">Only 4.4% of called balls have estimated locations that favor an overturn. Few of these rare</text>
+<text x="26" y="123.82" font-family="Arial" font-size="26" font-weight="400" fill="#111111">pitches meet the strict group requirements.</text>
+<text x="26" y="171.25" font-family="Arial" font-size="25" font-weight="700" fill="#111111">Successful challenges retained; relax ONE rule at a time</text>
+<text x="26" y="224.44" font-family="Arial" font-size="24" font-weight="700" fill="#111111">Strict comparison</text>
+<rect x="486" y="205" width="56.35130628126737" height="32" fill="#B33A3A" stroke="none" stroke-width="1"/>
+<text x="1010.10107421875" y="227.11" font-family="Arial" font-size="31" font-weight="700" fill="#B33A3A">11.0%</text>
+<text x="26" y="278.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Allow different innings</text>
+<rect x="486" y="259" width="367.4219010561423" height="32" fill="#14263D" stroke="none" stroke-width="1"/>
+<text x="1010.10107421875" y="281.11" font-family="Arial" font-size="31" font-weight="700" fill="#14263D">71.8%</text>
+<text x="26" y="332.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Allow different ball-strike counts</text>
+<rect x="486" y="313" width="393.0361311839912" height="32" fill="#14263D" stroke="none" stroke-width="1"/>
+<text x="1010.10107421875" y="335.11" font-family="Arial" font-size="31" font-weight="700" fill="#14263D">76.8%</text>
+<text x="26" y="386.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Allow different pitch-location bands</text>
+<rect x="486" y="367" width="502.03891050583655" height="32" fill="#14263D" stroke="none" stroke-width="1"/>
+<text x="1010.10107421875" y="389.11" font-family="Arial" font-size="31" font-weight="700" fill="#14263D">98.1%</text>
+<text x="26" y="438.25" font-family="Arial" font-size="25" font-weight="400" fill="#111111">The fitted weighting model still adjusts for pitch location. Combining location groups retains 1,764</text>
+<text x="26" y="469.75" font-family="Arial" font-size="25" font-weight="400" fill="#111111">of 1,799 successful challenges.</text>
+</g>
+</svg>

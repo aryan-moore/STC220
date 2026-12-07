@@ -1,0 +1,171 @@
+# Final Poster Design — Professional MLB Research Presentation
+
+Use poster_abs_refined.pdf as the scientific and visual starting point.
+
+Do NOT revert to the layout of poster_print.pdf. I prefer the current three-column design, but it has become too crowded, text-heavy, and visually noisy.
+
+Imagine that I am presenting this research to an MLB front-office executive, a professional baseball analytics department, and Professor Adam Maloof. The poster must be appropriate for all three audiences.
+
+It should combine exceptional scientific rigor with the clarity and visual sophistication of professional sports research.
+
+## Layout
+
+Maintain a three-column landscape composition, conceptually organized as a 2 × 3 grid of six research sections.
+
+This should be an invisible alignment grid. Do not draw visible gridlines, boxes, or borders around the six sections.
+
+Allow flexibility in the relative height and width of sections. The layout should feel intentionally designed rather than mechanically divided into six identical rectangles.
+
+Use whitespace, alignment, typography, and figure placement to establish organization.
+
+The six sections should approximately cover:
+
+1. Research question, ABS mechanics, data, and comparison methodology.
+2. Challenge behavior with one versus two challenges remaining.
+3. The disproportionate loss of successful challenges under the strict comparison.
+4. The investigation explaining why successful challenges are excluded.
+5. The changing composition of retained pitches and corrections across ball-strike counts.
+6. The change in estimated associations and sensitivity across comparison rules.
+
+Preserve a prominent title and a concise conclusion.
+
+## Visual direction
+
+Think professional MLB baseball operations research, MIT Sloan Sports Analytics Conference, and high-quality scientific publishing.
+
+I want:
+
+- Large, informative figures.
+- Short, precise explanatory text.
+- Strong black typography.
+- Clearly labeled results.
+- Generous whitespace.
+- Consistent visual language.
+- Excellent statistical graphics.
+- A natural reading order.
+- A restrained and professional color palette.
+
+Aim for approximately 65–75% visual content where feasible.
+
+Do not make the poster resemble a dashboard, a website, a research paper squeezed onto a poster, or six disconnected presentation slides.
+
+## Original research contribution
+
+Give our original empirical contributions substantially more visual prominence than established challenge-conservation findings.
+
+The main scientific narrative is:
+
+- Teams with one challenge remaining request fewer reviews, although defensive challenge success is higher.
+- Strict comparison rules retain 88.5% of eligible called balls but only 11.0% of successful defensive challenges.
+- Fine-grained pitch-location grouping disproportionately excludes rare pitches whose reconstructed geometry favors an overturn.
+- Combining pitch-location groups increases successful-challenge retention to 98.1%.
+- Changing the comparison population substantially changes the estimated association, even when the original fitted weighting function remains fixed.
+
+Clearly distinguish these contributions from findings previously established in ABS literature.
+
+Do not repeatedly announce "our novel contribution" or "our empirical contribution." Make the originality apparent through the organization, figures, and concise scientific explanation.
+
+## Figure requirements
+
+Make figures the main means of communication.
+
+Retain the strongest existing analyses and improve their presentation.
+
+**Challenge behavior:** Use intuitive, coordinated small-multiple graphs showing request frequency, success rates, and successful corrections. Include batting and defense, direct numerical labels where useful, and appropriate confidence intervals.
+
+**Event retention:** Use a large, simple bar chart showing 88.5%, 25.7%, and 11.0%. Avoid printing the same values twice in different formats.
+
+**Restriction analysis:** Use a clean horizontal bar chart showing how relaxing individual comparison requirements changes correction retention. This explains a major original finding and should receive significant visual prominence.
+
+**Pitch-count analysis:** Retain the two adjacent heatmaps showing opportunity retention and successful-challenge retention. Use a consistent color scale and aligned count axes.
+
+**Estimate comparison:** Present the −5.41 and −0.44 estimates clearly with confidence intervals and a concise explanation of their meaning.
+
+**Sensitivity analysis:** Preserve the informative scatterplot, but simplify its labels. Highlight important specifications and visually de-emphasize secondary ones. Preserve all underlying evidence and avoid implying that the specifications are independent experiments.
+
+Consider whether a small, meaningful strike-zone visualization would help explain the methodology or why rare potentially overturnable pitches are excluded. Include it only if it serves a clear analytical purpose and does not create clutter.
+
+## Readability
+
+Use large black or near-black typography. No gray text.
+
+All important numbers, labels, axes, confidence intervals, units, and captions must be legible on the printed poster.
+
+Avoid bolding too many sentences. Reserve emphasis for the most important findings.
+
+Use consistent navy and a restrained accent color. Do not use different colors without a meaningful purpose.
+
+Reduce text whenever a figure communicates the same information.
+
+Do not shrink fonts to accommodate secondary information.
+
+## Writing
+
+Use natural, straightforward academic writing.
+
+Avoid AI-sounding sentences, overly clever headings, rhetorical slogans, exaggerated conclusions, and unnecessary technical language.
+
+Prefer simple headings and specific findings.
+
+Every sentence should explain something the reader cannot already learn from the figure.
+
+Write as a knowledgeable Princeton student presenting original baseball research, not as a marketing department or generative AI.
+
+## MLB executive comprehension test
+
+Assume an MLB executive with strong baseball knowledge but limited time approaches the poster.
+
+They should quickly understand:
+
+- What baseball problem we investigated.
+- What teams appear to do when they have one challenge remaining.
+- What is new about our research.
+- Why the comparison methodology matters.
+- Why successful challenges are disproportionately excluded.
+- How this changes the interpretation of challenge-behavior estimates.
+
+Explain what a baseball analytics department should learn from these findings without claiming that we identified an optimal challenge strategy or established causal effects.
+
+## Academic standards
+
+Maintain the scientific rigor of the current analysis.
+
+Verify every numerical claim, denominator, percentage, statistical estimate, confidence interval, and interpretation against the underlying research.
+
+Clearly distinguish:
+
+- Observed counts and adjusted estimates.
+- Success rates and retention rates.
+- Absolute changes and percentage-point changes.
+- Associations and causal effects.
+- Different comparison populations and statistical targets.
+
+Preserve necessary methodological information, uncertainty, limitations, and citations.
+
+Move secondary technical details to a compact methodology note or supporting document where appropriate.
+
+Do not expand the research merely to fill space.
+
+## Final visual inspection
+
+Follow Princeton's poster design guidelines:
+
+https://libguides.princeton.edu/posters
+
+Render the poster and inspect it visually at both normal viewing distance and close range.
+
+Evaluate it as:
+
+1. An MLB executive.
+2. A professional sports analytics researcher.
+3. An ordinary baseball fan.
+4. An extremely demanding Princeton professor.
+5. A professional scientific graphic designer.
+
+Revise until the poster is visually engaging, scientifically credible, clear, and professionally formatted.
+
+The final poster should have six well-arranged research sections, substantial figures, minimal unnecessary text, no visible grid boundaries, and a clear emphasis on our original findings.
+
+Preserve previous versions. Deliver the final print-ready PDF, editable source, and high-resolution preview.
+
+Do not make the poster more complicated. Make the existing research easier to understand and more impressive to present.

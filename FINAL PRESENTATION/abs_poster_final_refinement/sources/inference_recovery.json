@@ -1,0 +1,24 @@
+[
+  {
+    "role": "Batter",
+    "max_recovered_weight_error": 0.0,
+    "max_full_influence_error": 5.763445276585344e-14,
+    "features": 1813,
+    "teams": 30,
+    "games": 1339,
+    "catchers": 110,
+    "pitchers": 791,
+    "batters": 644
+  },
+  {
+    "role": "Defense",
+    "max_recovered_weight_error": 0.0,
+    "max_full_influence_error": 6.737638875639607e-14,
+    "features": 1829,
+    "teams": 30,
+    "games": 1339,
+    "catchers": 110,
+    "pitchers": 802,
+    "batters": 649
+  }
+]

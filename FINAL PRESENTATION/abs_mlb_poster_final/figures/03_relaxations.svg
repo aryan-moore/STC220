@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="15.6111in" height="6.80556in" viewBox="0 0 1124 490" role="img" aria-labelledby="title description">
+<title id="title">The Last Challenge</title>
+<desc id="description">Three questions: how challenge availability relates to review decisions, which successful challenges survive a comparable-situation restriction, and how changing the comparison population changes the estimated association.</desc>
+<rect x="0" y="0" width="1124" height="490" fill="#FAFAF7" stroke="none" stroke-width="1"/>
+<g id="figure-3-rule-relaxations">
+<text x="26" y="47.870000000000005" font-family="Arial" font-size="27" font-weight="400" fill="#111111">Successful challenges retained (%)</text>
+<text x="26" y="86.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Relax one comparison requirement at a time</text>
+<text x="26" y="164.06" font-family="Arial" font-size="26" font-weight="400" fill="#111111">Strict comparison</text>
+<rect x="496" y="139" width="55.25069483046137" height="48" fill="#14263D" stroke="none" stroke-width="1"/>
+<text x="1001.5947265625" y="164.54" font-family="Arial" font-size="34" font-weight="700" fill="#14263D">11.0%</text>
+<text x="26" y="247.06" font-family="Arial" font-size="26" font-weight="400" fill="#111111">Allow different innings</text>
+<rect x="496" y="222" width="360.24569205113954" height="48" fill="#14263D" stroke="none" stroke-width="1"/>
+<text x="1001.5947265625" y="247.54" font-family="Arial" font-size="34" font-weight="700" fill="#14263D">71.8%</text>
+<text x="26" y="330.06" font-family="Arial" font-size="26" font-weight="400" fill="#111111">Allow different ball-strike counts</text>
+<rect x="496" y="305" width="385.3596442468039" height="48" fill="#14263D" stroke="none" stroke-width="1"/>
+<text x="1001.5947265625" y="330.54" font-family="Arial" font-size="34" font-weight="700" fill="#14263D">76.8%</text>
+<text x="26" y="413.06" font-family="Arial" font-size="26" font-weight="400" fill="#111111">Allow different pitch-location bands</text>
+<rect x="496" y="388" width="492.23346303501944" height="48" fill="#A84C00" stroke="none" stroke-width="1"/>
+<text x="1001.5947265625" y="413.54" font-family="Arial" font-size="34" font-weight="700" fill="#A84C00">98.1%</text>
+</g>
+</svg>

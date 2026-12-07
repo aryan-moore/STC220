@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="12.4722in" height="11.4583in" viewBox="0 0 898 825" role="img" aria-labelledby="title description">
+<title id="title">The Last Challenge</title>
+<desc id="description">Three questions: how challenge availability relates to review decisions, which successful challenges survive a comparable-situation restriction, and how changing the comparison population changes the estimated association.</desc>
+<rect x="0" y="0" width="898" height="825" fill="#FAFAF7" stroke="none" stroke-width="1"/>
+<g id="figure-5-estimated-association-before-after">
+<text x="26" y="52.730000000000004" font-family="Arial" font-size="33" font-weight="700" fill="#14263D">5.41 fewer becomes 0.44 fewer.</text>
+<text x="26" y="95.06" font-family="Arial" font-size="26" font-weight="400" fill="#111111">Successful defensive challenges per 1,000 eligible called balls: one</text>
+<text x="26" y="127.82" font-family="Arial" font-size="26" font-weight="400" fill="#111111">challenge remaining minus two.</text>
+<line x1="286.0" y1="183" x2="286.0" y2="349" stroke="#DCE0E3" stroke-width="1"/>
+<text x="272.888427734375" y="383.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">−8</text>
+<line x1="407.3333333333333" y1="183" x2="407.3333333333333" y2="349" stroke="#DCE0E3" stroke-width="1"/>
+<text x="394.2217610677083" y="383.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">−6</text>
+<line x1="528.6666666666666" y1="183" x2="528.6666666666666" y2="349" stroke="#DCE0E3" stroke-width="1"/>
+<text x="515.5550944010416" y="383.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">−4</text>
+<line x1="650.0" y1="183" x2="650.0" y2="349" stroke="#DCE0E3" stroke-width="1"/>
+<text x="636.888427734375" y="383.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">−2</text>
+<line x1="771.3333333333333" y1="183" x2="771.3333333333333" y2="349" stroke="#DCE0E3" stroke-width="1"/>
+<text x="764.9375813802083" y="383.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">0</text>
+<line x1="771.3333333333333" y1="183" x2="771.3333333333333" y2="349" stroke="#111111" stroke-width="1.6"/>
+<text x="559.0" y="422.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111"></text>
+<text x="26" y="218.06" font-family="Arial" font-size="26" font-weight="700" fill="#111111">Before restriction</text>
+<text x="26" y="257.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">−5.41 [−6.78, −4.04]</text>
+<line x1="359.7275390394411" y1="211" x2="526.5416996044181" y2="211" stroke="#14263D" stroke-width="3.2"/>
+<line x1="359.7275390394411" y1="204" x2="359.7275390394411" y2="218" stroke="#14263D" stroke-width="2.3"/>
+<line x1="526.5416996044181" y1="204" x2="526.5416996044181" y2="218" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="443.1346193219296" cy="211" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="26" y="325.06" font-family="Arial" font-size="26" font-weight="700" fill="#111111">Strict comparison</text>
+<text x="26" y="364.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">−0.44 [−1.07, +0.19]</text>
+<line x1="706.2855615124754" y1="318" x2="783.0166454904773" y2="318" stroke="#B33A3A" stroke-width="3.2"/>
+<line x1="706.2855615124754" y1="311" x2="706.2855615124754" y2="325" stroke="#B33A3A" stroke-width="2.3"/>
+<line x1="783.0166454904773" y1="311" x2="783.0166454904773" y2="325" stroke="#B33A3A" stroke-width="2.3"/>
+<polygon points="744.6511035014764,309 753.6511035014764,318 744.6511035014764,327 735.6511035014764,318" fill="#B33A3A" stroke="#B33A3A" stroke-width="2"/>
+<text x="26" y="442.54" font-family="Arial" font-size="34" font-weight="700" fill="#B33A3A">91.9% smaller estimated difference</text>
+<text x="26" y="489.87" font-family="Arial" font-size="27" font-weight="700" fill="#111111">Different pitches; the same fitted weighting function.</text>
+<text x="26" y="567.87" font-family="Arial" font-size="27" font-weight="700" fill="#111111">Change: +4.97 [3.66, 6.28]</text>
+<text x="26" y="612.25" font-family="Arial" font-size="25" font-weight="400" fill="#111111">Corrections also become rarer: with two challenges, 16.32 → 2.16 per</text>
+<text x="26" y="643.75" font-family="Arial" font-size="25" font-weight="400" fill="#111111">1,000. A smaller difference does not establish less bias or a zero</text>
+<text x="26" y="675.25" font-family="Arial" font-size="25" font-weight="400" fill="#111111">association.</text>
+<text x="26" y="733.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Refitted: −0.63 [−1.18, −0.08]</text>
+<text x="26" y="766.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Cell weights: −0.69 [−1.24, −0.13]</text>
+</g>
+</svg>

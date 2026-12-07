@@ -1,0 +1,35 @@
+claim,estimate,ci_low,ci_high,source,selection
+Batter request_one,42.346151934196165,38.13970902556265,46.55259484282968,sources/unified_outcomes.csv,method=overlap_geometry; role=Batter; outcome=request_one
+Batter request_two,58.21194820473355,53.98820379102157,62.435692618445536,sources/unified_outcomes.csv,method=overlap_geometry; role=Batter; outcome=request_two
+Batter success_one,46.81202831030232,43.06408057665073,50.5599760439539,sources/unified_outcomes.csv,method=overlap_geometry; role=Batter; outcome=success_one
+Batter success_two,44.54003092954451,41.588303697110526,47.49175816197849,sources/unified_outcomes.csv,method=overlap_geometry; role=Batter; outcome=success_two
+Batter yield_one,19.82309263175954,17.307219282693634,22.338965980825446,sources/unified_outcomes.csv,method=overlap_geometry; role=Batter; outcome=yield_one
+Batter yield_two,25.92761973507875,23.59300188122481,28.26223758893269,sources/unified_outcomes.csv,method=overlap_geometry; role=Batter; outcome=yield_two
+Batter request_difference,-15.865796270537386,-20.21890693406641,-11.512685607008361,sources/unified_outcomes.csv,method=overlap_geometry; role=Batter; outcome=request_difference
+Batter success_difference,2.2719973807578118,-2.08325295782942,6.627247719345044,sources/unified_outcomes.csv,method=overlap_geometry; role=Batter; outcome=success_difference
+Batter yield_difference,-6.104527103319209,-8.850728537574044,-3.358325669064375,sources/unified_outcomes.csv,method=overlap_geometry; role=Batter; outcome=yield_difference
+Defense request_one,18.547491111467927,16.530461055683844,20.56452116725201,sources/unified_outcomes.csv,method=overlap_geometry; role=Defense; outcome=request_one
+Defense request_two,33.031805497948696,30.82417519280881,35.23943580308858,sources/unified_outcomes.csv,method=overlap_geometry; role=Defense; outcome=request_two
+Defense success_one,58.82009031331922,54.84520295054889,62.79497767608955,sources/unified_outcomes.csv,method=overlap_geometry; role=Defense; outcome=success_one
+Defense success_two,49.405473569737595,46.364376338887986,52.4465708005872,sources/unified_outcomes.csv,method=overlap_geometry; role=Defense; outcome=success_two
+Defense yield_one,10.90965102262029,9.53028283104859,12.28901921419199,sources/unified_outcomes.csv,method=overlap_geometry; role=Defense; outcome=yield_one
+Defense yield_two,16.31951993489617,15.067699269133309,17.571340600659035,sources/unified_outcomes.csv,method=overlap_geometry; role=Defense; outcome=yield_two
+Defense request_difference,-14.484314386480765,-16.56117722740267,-12.407451545558862,sources/unified_outcomes.csv,method=overlap_geometry; role=Defense; outcome=request_difference
+Defense success_difference,9.414616743581622,5.3662626453613305,13.462970841801912,sources/unified_outcomes.csv,method=overlap_geometry; role=Defense; outcome=success_difference
+Defense yield_difference,-5.409868912275882,-6.784710894954264,-4.0350269295975,sources/unified_outcomes.csv,method=overlap_geometry; role=Defense; outcome=yield_difference
+Sensitivity 1 F5,-0.4398169752503893,-1.072216019025125,0.19258206852434645,sources/matching_sensitivity.csv,role=Defense; rule=F5
+Sensitivity 2 F3,-1.386868409927142,-2.2932715947543816,-0.4804652250999023,sources/matching_sensitivity.csv,role=Defense; rule=F3
+Sensitivity 3 F10,0.01742060472951411,-0.279586122705848,0.3144273321648762,sources/matching_sensitivity.csv,role=Defense; rule=F10
+Sensitivity 4 M3,-1.89574194435908,-3.029665730036055,-0.7618181586821049,sources/matching_sensitivity.csv,role=Defense; rule=M3
+Sensitivity 5 M5,-0.9329569858042129,-1.7641173634569118,-0.10179660815151403,sources/matching_sensitivity.csv,role=Defense; rule=M5
+Sensitivity 6 M10,-0.348771817799177,-0.8302919098755505,0.1327482742771965,sources/matching_sensitivity.csv,role=Defense; rule=M10
+Sensitivity 7 I5,-1.922987922877619,-3.0106744951835553,-0.8353013505716826,sources/matching_sensitivity.csv,role=Defense; rule=I5
+Sensitivity 8 S5,-1.4847333801675753,-2.5761681778796035,-0.39329858245554683,sources/matching_sensitivity.csv,role=Defense; rule=S5
+Sensitivity 9 IM5,-2.7510355834397373,-3.9982647647360086,-1.5038064021434658,sources/matching_sensitivity.csv,role=Defense; rule=IM5
+Sensitivity A omit_inning,-3.5942441437872876,-4.853551899179578,-2.334936388394997,sources/relaxation_estimates.csv,role=Defense; rule=omit_inning
+Sensitivity B omit_count,-4.852803428642638,-6.186539860002188,-3.5190669972830864,sources/relaxation_estimates.csv,role=Defense; rule=omit_count
+Sensitivity C omit_geometry,-5.317095290007751,-6.67004343315355,-3.9641471468619525,sources/relaxation_estimates.csv,role=Defense; rule=omit_geometry
+Defense yield full_overlap,-5.409868912275885,-6.784710894954268,-4.035026929597503,sources/bridge_results.csv,role=Defense; outcome=yield_difference; method=full_overlap
+Defense yield full_fit_matched_target,-0.4398169752503893,-1.0722160190251309,0.19258206852435233,sources/bridge_results.csv,role=Defense; outcome=yield_difference; method=full_fit_matched_target
+Defense yield matched_refit_overlap,-0.632300657898536,-1.1822087129698016,-0.08239260282727034,sources/bridge_results.csv,role=Defense; outcome=yield_difference; method=matched_refit_overlap
+Defense yield strict_cell_weighting,-0.6881929837953451,-1.2433046235026843,-0.13308134408800587,sources/bridge_results.csv,role=Defense; outcome=yield_difference; method=strict_cell_weighting

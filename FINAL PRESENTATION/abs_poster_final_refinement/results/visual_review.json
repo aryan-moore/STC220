@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-06",
+  "foundation": "poster_abs_final_review.pdf",
+  "overall_design_preserved": true,
+  "poster_full_page_inspected": true,
+  "close_up_columns_inspected": [
+    "left",
+    "center",
+    "right"
+  ],
+  "standalone_exhibits_inspected": 6,
+  "observed_clipping_or_text_overlap": false,
+  "body_and_axis_text_black": true,
+  "editorial_perspectives": {
+    "casual_baseball_fan": "ABS keep/lose mechanics, prior context, direct values and the central event-loss finding are visible without advanced-statistical terminology.",
+    "sports_analytics_researcher": "Denominators, original intervals, fixed fitted-function bridge, individual relaxations and all sensitivity choices remain identifiable.",
+    "demanding_princeton_professor": "Empirical contribution is separated from established conservation and population-change principles; proxies, endogeneity and conditional uncertainty remain explicit."
+  },
+  "real_human_comprehension_tested": false,
+  "native_design_application_tested": false,
+  "fixes_after_first_render": [
+    "Moved behavior value labels away from connecting lines",
+    "Enlarged interval caps and reduced marker occlusion",
+    "Separated before-restriction label from the sensitivity axis",
+    "Scoped the 88.5% headline to eligible called balls and a specific comparison",
+    "Made empirical contribution and established principle explicit",
+    "Added defensive scope to sensitivity and called-ball scope to heatmap",
+    "Embedded 300-dpi PNG resolution metadata"
+  ],
+  "pdf_sha256": "82818c236b8992e677d3895a8ecf288a16f8992d91ece9d120953660bd43aea2",
+  "svg_sha256": "b98d1d83a36cc0be9b9e6cd28d6016716c3a4c4ef035268f75a9ba78b4ce3e57",
+  "preview_sha256": "0fe2072c5e37f4512d218297a0456143a8aca93bc18643eb0695998e9732d669"
+}

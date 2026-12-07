@@ -1,0 +1,50 @@
+{
+  "all_checks_passed": true,
+  "prior_files_preserved": 6761,
+  "prior_poster_hashes_verified": 100,
+  "frozen_inputs_verified": 13,
+  "new_models": 0,
+  "new_hypothesis_tests": 0,
+  "protected_outcomes_accessed": false,
+  "sections": 6,
+  "visible_section_borders": false,
+  "three_behavior_graphs": true,
+  "behavior_level_intervals": 12,
+  "additional_difference_intervals_in_supplement": 6,
+  "sensitivity_rules": 12,
+  "full_reference_point": true,
+  "paired_heatmap_scale": [
+    0,
+    100
+  ],
+  "retention_plot_height_pt": 360,
+  "current_words": 563,
+  "previous_words": 759,
+  "word_reduction_pct": 25.823451910408433,
+  "all_nonbold_text_black": true,
+  "palette": [
+    "navy",
+    "dark orange"
+  ],
+  "secondary_graphics_gray": true,
+  "text_box_overlaps": 0,
+  "page_inches": [
+    40,
+    30
+  ],
+  "preview_pixels": [
+    12000,
+    9000
+  ],
+  "preview_dpi": 300,
+  "fonts_embedded": true,
+  "pdf_vector": true,
+  "svg_text_editable": true,
+  "real_human_reader_tested": false,
+  "native_editor_tested": false,
+  "artifacts": {
+    "poster_abs_mlb_final.pdf": "6681c0c6fbe843e737d0b3d12869add1e92742715511c6e2f39d8e64db489e17",
+    "poster_abs_mlb_final.svg": "c6eea6a42538fa4ce436763a0418de1a0c7d1a742be84f2a7b3d1894a5efad63",
+    "poster_abs_mlb_final_preview.png": "6b7eecebee6f0a557e863fe65a5d5087395c80dd7cb7a90ca47769b8151d7990"
+  }
+}

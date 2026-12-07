@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-06",
+  "full_page_inspected": true,
+  "close_up_columns_inspected": [
+    "left",
+    "center",
+    "right"
+  ],
+  "six_sections": true,
+  "visible_section_boundaries": false,
+  "observed_clipping_or_overlapping_text": false,
+  "fixes_after_first_render": [
+    "Moved behavior caption below x-axis labels",
+    "Moved sensitivity leaders outside text",
+    "Increased secondary interval contrast",
+    "Kept bottom source notes inside print margin",
+    "Stated that causal scarcity effects are unidentified",
+    "Shifted retention bars inside the plot area to separate the y-axis and percentage labels",
+    "Removed the top gridline from behind the large percentage annotation"
+  ],
+  "audience_assessments": {
+    "MLB_executive": "Main retention loss and location-group explanation dominate the center; changed estimates are adjacent.",
+    "sports_analytics_researcher": "All plotted means/intervals and related sensitivity cases remain; complete definitions and contrast tables are in the supplement.",
+    "ordinary_fan": "ABS mechanics, remaining challenges, called-ball denominator and percentage labels are explicit.",
+    "demanding_professor": "Raw retention and adjusted associations are distinguished; target change, uncertainty and endogeneity are disclosed.",
+    "scientific_graphic_designer": "Six whitespace-aligned sections, one accent, black labels, large plots, and no section frames or dashboard cards."
+  },
+  "real_human_reader_tested": false,
+  "native_editor_tested": false,
+  "pdf_sha256": "6681c0c6fbe843e737d0b3d12869add1e92742715511c6e2f39d8e64db489e17",
+  "svg_sha256": "c6eea6a42538fa4ce436763a0418de1a0c7d1a742be84f2a7b3d1894a5efad63",
+  "preview_sha256": "6b7eecebee6f0a557e863fe65a5d5087395c80dd7cb7a90ca47769b8151d7990"
+}

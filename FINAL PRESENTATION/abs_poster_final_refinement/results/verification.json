@@ -1,0 +1,54 @@
+{
+  "all_checks_passed": true,
+  "source_inputs_hash_verified": 17,
+  "prior_files_metadata_verified": 6694,
+  "prior_poster_content_hashes_verified": 86,
+  "new_models": 0,
+  "new_hypothesis_tests": 0,
+  "pitch_outcome_files_opened": 0,
+  "protected_game_outcomes_accessed": false,
+  "behavior_absolute_estimates_with_ci": 12,
+  "behavior_differences_with_ci": 6,
+  "scatter_existing_rules": 9,
+  "scatter_previously_calculated_additional_rules": 3,
+  "scatter_full_reference": true,
+  "paired_heatmaps": 2,
+  "heatmaps_identical_0_100_scale": true,
+  "retention_bar_height_pt": 180,
+  "previous_bar_height_pt": 108,
+  "main_title_pt": 100,
+  "previous_title_pt": 79,
+  "minimum_font_pt": 18,
+  "all_nonbold_text_near_black": true,
+  "text_colors": [
+    "#111111",
+    "#14263D",
+    "#A84C00",
+    "#B33A3A"
+  ],
+  "minimum_text_contrast": 5.429445382290976,
+  "minimum_heatmap_text_contrast": 6.954344904026806,
+  "text_box_intersections": 0,
+  "current_words": 759,
+  "previous_words": 882,
+  "word_count_reduction_pct": 13.945578231292522,
+  "poster_dimensions_inches": [
+    40,
+    30
+  ],
+  "preview_pixels": [
+    12000,
+    9000
+  ],
+  "preview_dpi": 300,
+  "pdf_vector": true,
+  "fonts_embedded": true,
+  "svg_editable_texts": 208,
+  "native_design_application_tested": false,
+  "real_human_comprehension_tested": false,
+  "artifacts": {
+    "poster_abs_refined.pdf": "82818c236b8992e677d3895a8ecf288a16f8992d91ece9d120953660bd43aea2",
+    "poster_abs_refined.svg": "b98d1d83a36cc0be9b9e6cd28d6016716c3a4c4ef035268f75a9ba78b4ce3e57",
+    "poster_abs_refined_preview.png": "0fe2072c5e37f4512d218297a0456143a8aca93bc18643eb0695998e9732d669"
+  }
+}
