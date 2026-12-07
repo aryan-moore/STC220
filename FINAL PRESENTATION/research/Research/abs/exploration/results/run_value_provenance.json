@@ -1,0 +1,9 @@
+{
+  "training_end": "2026-04-30",
+  "evaluation_start": "2026-05-01",
+  "training_games": 116,
+  "training_rows": 33969,
+  "training_complete_value_pitches": 30941,
+  "negative_stake_states": 40,
+  "method": "RE288 shrunk by 100 pseudopitches toward training RE24; negative ball-minus-strike stakes truncated at zero"
+}

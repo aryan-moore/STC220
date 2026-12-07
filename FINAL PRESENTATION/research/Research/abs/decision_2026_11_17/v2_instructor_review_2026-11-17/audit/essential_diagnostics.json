@@ -1,0 +1,73 @@
+{
+  "status": "passed",
+  "purpose": "essential profile/measurement/accounting diagnostics; no model fits",
+  "source": "results/abs_equity_feasibility/called_sample.pkl.gz",
+  "source_sha256": "218d54a51edaf4fd1156d780001319865d383f9c9bebf0cfc5ac855550fc392e",
+  "source_games": 1942,
+  "profile_summary": [
+    {
+      "population": "training",
+      "batters": 633,
+      "calls": 91126,
+      "varying_top": 0,
+      "varying_bot": 0,
+      "varying_zone": 0,
+      "crossing_groups": 0,
+      "max_top_range_in": 0.0,
+      "max_bot_range_in": 0.0,
+      "max_zone_range_in": 0.0
+    },
+    {
+      "population": "exploration",
+      "batters": 651,
+      "calls": 202937,
+      "varying_top": 2,
+      "varying_bot": 2,
+      "varying_zone": 2,
+      "crossing_groups": 1,
+      "max_top_range_in": 0.6150393599999955,
+      "max_bot_range_in": 0.31039370400000177,
+      "max_zone_range_in": 0.3046456559999946
+    },
+    {
+      "population": "combined",
+      "batters": 658,
+      "calls": 294063,
+      "varying_top": 2,
+      "varying_bot": 2,
+      "varying_zone": 2,
+      "crossing_groups": 1,
+      "max_top_range_in": 0.6150393599999955,
+      "max_bot_range_in": 0.31039370400000177,
+      "max_zone_range_in": 0.3046456559999946
+    }
+  ],
+  "cross_split": {
+    "shared_batters": 626,
+    "median_changes": 0,
+    "max_abs_median_change_in": 0.0
+  },
+  "anomaly_impact": {
+    "unstable_batters": [
+      701852,
+      805346
+    ],
+    "called_rows": 227,
+    "errors": 6,
+    "corrections": 0
+  },
+  "height_fraction_residual_in": 3.239875567828676e-08,
+  "counts": {
+    "exploration_tracked_calls": 202937,
+    "classifiable_calls": 192370,
+    "errors": 4818,
+    "corrections": 986,
+    "inventory_supported": 4461,
+    "error_batters": 571,
+    "error_games": 1271
+  },
+  "new_fits": 0,
+  "new_specification_searches": 0,
+  "reserved_records_accessed": false,
+  "database_opened": false
+}

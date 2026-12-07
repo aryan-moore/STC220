@@ -1,0 +1,26 @@
+{
+  "original_rule_reproduced": [
+    {
+      "role": "Batter",
+      "weight_max_error": 0.0,
+      "F5_influence_max_error": 1.4447319209021092e-14,
+      "hessian_solve_error": 1.942890293094024e-16,
+      "full": -6.104527103319213
+    },
+    {
+      "role": "Defense",
+      "weight_max_error": 0.0,
+      "F5_influence_max_error": 1.3162229620567074e-14,
+      "hessian_solve_error": 1.7694179454963432e-16,
+      "full": -5.409868912275882
+    }
+  ],
+  "new_models_fit": 0,
+  "rules": 9,
+  "roles": 2,
+  "uncertainty": "paired fit-aware analytic influence intervals; support/preprocessing conditional; no bootstrap",
+  "prior_files_preserved": 6287,
+  "poster_files_content_verified": 4,
+  "protected_games": 483,
+  "protected_outcomes_opened": false
+}

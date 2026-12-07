@@ -1,0 +1,6 @@
+{
+  "numerical_fix": "Initial weighting run completed batting geometry/context comparisons,then stopped on an endpoint assertion in the history subset. Replaced subtraction 1-expit(eta) with stable expit(-eta). Used the same C=1 objective with Newton optimization and an explicit absolute objective-gradient convergence check,following existing repository infrastructure. Recomputed the unified tables under that same objective;no predictor,bound,population,comparison or outcome definition was chosen from results.",
+  "initial_incomplete_run": "Only two batting propensity fits completed in the initial L-BFGS run;their interim artifacts were superseded by the final numerically checked run. They were not treated as independent models or evidence.",
+  "scope": "Six existing models reproduced:four original opportunity/context-selected models plus two existing three-participant selected-success checks. Two prespecified selected-geometry sensitivities and six fixed bank-propensity fits complete the coherent framework. The prior148 tests were retained and their multiplicity checked,not refitted.",
+  "protected_outcomes_accessed": false
+}

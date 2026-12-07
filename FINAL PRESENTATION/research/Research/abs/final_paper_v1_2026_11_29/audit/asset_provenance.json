@@ -1,0 +1,230 @@
+[
+  {
+    "source": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/figures/02_boundary_mix.png",
+    "output": "sources/original_figures/02_boundary_mix.png",
+    "sha256": "2ad75eabf37f15ac874619d3649ff5e518951313e87255d0ff91b46fa3683efd",
+    "unchanged_copy": true
+  },
+  {
+    "source": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/figures/02_boundary_mix.svg",
+    "output": "sources/original_figures/02_boundary_mix.svg",
+    "sha256": "980a6bf9f8079b00bc4e532354803cb1f3508eecf30b6b357656db65a7c51c29",
+    "unchanged_copy": true
+  },
+  {
+    "source": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/figures/01_correction_shares.svg",
+    "output": "sources/original_figures/01_correction_shares.svg",
+    "sha256": "d5afa51f54ca8e3447e2a265b83f7271e325ee45c8dde127a52df7b1f000d59c",
+    "unchanged_copy": true
+  },
+  {
+    "source": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/figures/03_gap_decomposition.png",
+    "output": "sources/original_figures/03_gap_decomposition.png",
+    "sha256": "d3c2d249ab30be368ae502678b18cc9617718fbcfee69da9899167678703dc2f",
+    "unchanged_copy": true
+  },
+  {
+    "source": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/figures/03_gap_decomposition.svg",
+    "output": "sources/original_figures/03_gap_decomposition.svg",
+    "sha256": "6f623eb1e254e8b81d3af7b24dbefd5eb9c817dbe3191a6df0ad20f7d377b70e",
+    "unchanged_copy": true
+  },
+  {
+    "source": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/figures/01_correction_shares.png",
+    "output": "sources/original_figures/01_correction_shares.png",
+    "sha256": "10f823bab93dd81f7996ec0582ad1de1294e3389d439a4a299734bd108b11320",
+    "unchanged_copy": true
+  },
+  {
+    "source": "results/abs_equity_feasibility/group_rates.csv",
+    "output": "tables/source/equity_group_rates.csv",
+    "sha256": "5b01021c8e07288033c98e00bfcf1b1d96b2b7b1109685f594e9bb87c6fbf946",
+    "unchanged_copy": true
+  },
+  {
+    "source": "results/abs_equity_feasibility/group_support.csv",
+    "output": "tables/source/equity_group_support.csv",
+    "sha256": "e28e407055c69ea48ff26f2117475926414e66c9a5d8dc93e74612d9c700caf2",
+    "unchanged_copy": true
+  },
+  {
+    "source": "results/abs_equity_feasibility/sample_flow.csv",
+    "output": "tables/source/equity_sample_flow.csv",
+    "sha256": "a253744e27e590a908da8c7d9b84603ed6e09682be94511659da0bb8f00a15b9",
+    "unchanged_copy": true
+  },
+  {
+    "source": "results/abs_equity_feasibility/error_decomposition.csv",
+    "output": "tables/source/equity_error_decomposition.csv",
+    "sha256": "b39c436b68a7434c9c41a5ea5fa81dc68d9dab0ad700f10692c87341ef322b01",
+    "unchanged_copy": true
+  },
+  {
+    "source": "results/abs_boundary_exploratory/boundary_rates.csv",
+    "output": "tables/source/boundary_rates.csv",
+    "sha256": "268e89a67bc5313ba427188dffd384a026b142dea6b95629ed264a63b7998159",
+    "unchanged_copy": true
+  },
+  {
+    "source": "results/abs_boundary_exploratory/boundary_by_height_rates.csv",
+    "output": "tables/source/boundary_by_height_rates.csv",
+    "sha256": "e26536f201bc68c612e2d0f9bfacc59c77081118567b485f2926254fd734a687",
+    "unchanged_copy": true
+  },
+  {
+    "source": "results/abs_boundary_exploratory/boundary_composition.csv",
+    "output": "tables/source/boundary_composition.csv",
+    "sha256": "de4b41495299fd01685c8dba2a1116585af82d54acc5c183e15e9fadfbf50672",
+    "unchanged_copy": true
+  },
+  {
+    "source": "results/abs_boundary_exploratory/raw_boundary_contrasts.csv",
+    "output": "tables/source/raw_boundary_contrasts.csv",
+    "sha256": "a8ad05e032e68ceee21c1241860459d4c3a105e1fab2a58b97a36fbdf1d24401",
+    "unchanged_copy": true
+  },
+  {
+    "source": "results/abs_boundary_exploratory/boundary_models.csv",
+    "output": "tables/source/boundary_models.csv",
+    "sha256": "1252c49032dd5953609b0c141da0c7aad21fbdc580f1d19313d851444aa996ed",
+    "unchanged_copy": true
+  },
+  {
+    "source": "results/abs_boundary_exploratory/within_batter_support.csv",
+    "output": "tables/source/within_batter_support.csv",
+    "sha256": "88fff9014245649830a1055bef0ac14d9aad1f04f52e8f21b59a807fc96beb60",
+    "unchanged_copy": true
+  },
+  {
+    "source": "results/abs_boundary_exploratory/bounded_logistic_diagnostic.csv",
+    "output": "tables/source/bounded_logistic_diagnostic.csv",
+    "sha256": "35ff09e84506d0fe75c0aed324a579f26e6a4664f00516bd588b46be5f8cc1c1",
+    "unchanged_copy": true
+  },
+  {
+    "source": "results/abs_boundary_exploratory/boundary_decomposition.csv",
+    "output": "tables/source/boundary_decomposition.csv",
+    "sha256": "3ef8bd772d3894e434597a6d1200e73c64555570798f5ae3500696843a962f12",
+    "unchanged_copy": true
+  },
+  {
+    "source": "results/abs_boundary_exploratory/comparable_location_decomposition.csv",
+    "output": "tables/source/comparable_location_decomposition.csv",
+    "sha256": "68f417fbdf6229d92042e7b5ca773cd2a912af54b138c309feb12f472e86da43",
+    "unchanged_copy": true
+  },
+  {
+    "source": "results/abs_boundary_exploratory/decomposition_common_cells.csv",
+    "output": "tables/source/decomposition_common_cells.csv",
+    "sha256": "bd1ffc8e1c929a59b0c90a60f15f94c333572d7030aa4dc334578c9b8dfbfc98",
+    "unchanged_copy": true
+  },
+  {
+    "source": "results/abs_boundary_exploratory/decomposition_retention.csv",
+    "output": "tables/source/decomposition_retention.csv",
+    "sha256": "017174cc564f71c60896fc914b1920e7fc685f25c5e8eea412a4d3cbe31ed366",
+    "unchanged_copy": true
+  },
+  {
+    "source": "results/abs_boundary_exploratory/geometry_decompositions.csv",
+    "output": "tables/source/geometry_decompositions.csv",
+    "sha256": "8601808311adbbbbbd3b12e8a2469131c9b57f055faa9f179a9a30ecb06a4acc",
+    "unchanged_copy": true
+  },
+  {
+    "source": "results/abs_boundary_exploratory/geometry_detailed_decompositions.csv",
+    "output": "tables/source/geometry_detailed_decompositions.csv",
+    "sha256": "d9d5710bff11d8cf0c5465ef22f085d4db9e2a24c8b947a3ec0d619f13460056",
+    "unchanged_copy": true
+  },
+  {
+    "source": "results/abs_boundary_exploratory/geometry_detailed_support.csv",
+    "output": "tables/source/geometry_detailed_support.csv",
+    "sha256": "d093116b7a50d16d338659eaff3796ce3ab9058e60551bba4095106a97b67d14",
+    "unchanged_copy": true
+  },
+  {
+    "source": "results/abs_boundary_exploratory/geometry_sample_sizes.csv",
+    "output": "tables/source/geometry_sample_sizes.csv",
+    "sha256": "1a5e716a130b20794ce1b0cb5ae6f2ddbe80a56a2637728595487fefab52f5df",
+    "unchanged_copy": true
+  },
+  {
+    "source": "results/abs_boundary_exploratory/review_geometry_agreement.csv",
+    "output": "tables/source/review_geometry_agreement.csv",
+    "sha256": "3071f4ee38d615960bcf7af7ea3018a91a503d2c3749024b078d6798ac345bf6",
+    "unchanged_copy": true
+  },
+  {
+    "source": "results/abs_boundary_exploratory/review_geometry_disagreements.csv",
+    "output": "tables/source/review_geometry_disagreements.csv",
+    "sha256": "67f0513b8aeece715a853e61b9bdf7ee496b044726d589f7d8d201909980d98c",
+    "unchanged_copy": true
+  },
+  {
+    "source": "results/abs_boundary_exploratory/additional_boundary_sensitivities.csv",
+    "output": "tables/source/additional_boundary_sensitivities.csv",
+    "sha256": "e9caf5081343741860692fc0c86381b302ae1256153f5086d99596f9da1c8f7e",
+    "unchanged_copy": true
+  },
+  {
+    "source": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/audit/batter_profile_stability.csv",
+    "output": "tables/source/audit_batter_profile_stability.csv",
+    "sha256": "dc2e2c0e505636f560901deb8efde7b5b081128ac162612df312ad47fb134be4",
+    "unchanged_copy": true
+  },
+  {
+    "source": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/audit/profile_summary.csv",
+    "output": "tables/source/audit_profile_summary.csv",
+    "sha256": "a9338410ef6ee21f94cfcc1f4dd2a4484df471fe0aa80cf2f9bdc0982bca1fce",
+    "unchanged_copy": true
+  },
+  {
+    "source": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/audit/varying_profile_records.csv",
+    "output": "tables/source/audit_varying_profile_records.csv",
+    "sha256": "546746a730c2c37216003ed784deaa7cab2cd76cf90d3f126914e4bf8d55929e",
+    "unchanged_copy": true
+  },
+  {
+    "source": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/audit/group_reconciliation.csv",
+    "output": "tables/source/audit_group_reconciliation.csv",
+    "sha256": "54cc59969fd6f5dde649870a81275666f6137acce59fd22c266bcee3ffc3a0c2",
+    "unchanged_copy": true
+  },
+  {
+    "source": "Research/abs/decision_2026_11_17/v2_instructor_review_2026-11-17/audit/decomposition_reconciliation.csv",
+    "output": "tables/source/audit_decomposition_reconciliation.csv",
+    "sha256": "4a6220fe3e74b233fbde575d056f0933184dfec4314d4627ded34088b098e5ab",
+    "unchanged_copy": true
+  },
+  {
+    "source": "results/abs_equity_feasibility/training_group_cutoffs.json",
+    "output": "sources/abs_equity_feasibility_training_group_cutoffs.json",
+    "sha256": "bd658a7b3644e560c2f505b9bea03b49de53211e71f3325eff18e87eba5bb60f",
+    "unchanged_copy": true
+  },
+  {
+    "source": "results/abs_equity_feasibility/data_manifest.json",
+    "output": "sources/abs_equity_feasibility_data_manifest.json",
+    "sha256": "62c8162dec1ad76b47f1307bfebd408768401437472d1cc24ffd33cc5ce128c2",
+    "unchanged_copy": true
+  },
+  {
+    "source": "results/abs_boundary_exploratory/analysis_design.json",
+    "output": "sources/abs_boundary_exploratory_analysis_design.json",
+    "sha256": "bc4f1d5826bc96bae3af83d0e07c8431fcf2ed5319700313e73a8822aa56f91e",
+    "unchanged_copy": true
+  },
+  {
+    "source": "results/abs_boundary_exploratory/secondary_geometry_design.json",
+    "output": "sources/abs_boundary_exploratory_secondary_geometry_design.json",
+    "sha256": "eb7c34c6649f71ff45266ebd406d4f03ce6dee0d0c275584c88dd06300bfb8c0",
+    "unchanged_copy": true
+  },
+  {
+    "source": "results/abs_boundary_exploratory/verification_results.json",
+    "output": "sources/abs_boundary_exploratory_verification_results.json",
+    "sha256": "ef5b2b6f87d083265485942c979e908acab496b773ef59cc93d74b397c994431",
+    "unchanged_copy": true
+  }
+]

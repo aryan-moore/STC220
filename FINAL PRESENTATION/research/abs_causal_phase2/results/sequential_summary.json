@@ -1,0 +1,19 @@
+{
+  "regulation_adverse_takes": 294182,
+  "available_take_proxy": 273270,
+  "available_requests": 8246,
+  "available_observed_overturns": 4462,
+  "unrequested_available_takes": 265024,
+  "unknown_potential_review_outcomes": 265024,
+  "coarse_history_cells": 432,
+  "zero_request_cells": 18,
+  "opportunities_in_zero_request_cells": 1724,
+  "zero_pass_cells": 0,
+  "complete_history_bank_deterministic": true,
+  "private_player_confidence_observed": false,
+  "important_in_game_communication_observed": false,
+  "unchallenged_official_truth_observed": false,
+  "causal_models_fit": 0,
+  "ipw_models_fit": 0,
+  "reason": "Sequential exchangeability and counterfactual outcome observation unverified; no propensity model or weights fit just to illustrate sophistication."
+}

@@ -1,0 +1,22 @@
+{
+  "figures": 4,
+  "formats": [
+    "PNG 300 dpi",
+    "PDF",
+    "SVG"
+  ],
+  "files": {
+    "figures/03_raw_and_adjusted.svg": "315182426038864db132a32a6e5926ffb20632d4532f0ed6f8c7ecacac1180c9",
+    "figures/01_matching_sensitivity.pdf": "7b676801726760138e0dc62d99ce426ec2ad5c608e7e948bd594db3a9ddd6e5d",
+    "figures/04_composition_explanation.svg": "4df305838f2c40bcdef520fdab8c898340e599bcd8f465d88fc1eb14c097cb87",
+    "figures/01_matching_sensitivity.png": "08bc35e3f3fe3561fd98df85cedecd190575e4923fe937bf3b00c1d91d9d2a1f",
+    "figures/04_composition_explanation.png": "fb835750917af4291813213c1d2c56f8a2e9a2f1dd149410fc6238c9a19727bc",
+    "figures/01_matching_sensitivity.svg": "f94a0110eeae90a34d0b349b5100e68fb37f9671767473fceb7fcc40c3745648",
+    "figures/04_composition_explanation.pdf": "5c5346c32abb2809ae59da0a8a5b43725a3b854c15a7798ef587c419e0028709",
+    "figures/03_raw_and_adjusted.pdf": "c2d932d400f81f309e29a9719fc92f180ba1822fbe556b96d559a1d604928084",
+    "figures/03_raw_and_adjusted.png": "971eb2550d19e84a91420b436d2ef31c9d1ae1638d6035740cc335ebead726f9",
+    "figures/02_cluster_deletion.pdf": "10674b78eafe63cab33e273dc54f8e9f7e3695dfda1075a2739e0d01bdd1ff5d",
+    "figures/02_cluster_deletion.png": "c2fb4b263baebdbf48c4c9737695e37adb03645a3dd7a7d98f472adf0b20fa7d",
+    "figures/02_cluster_deletion.svg": "a9bd5dc588d9dd7c973e3491e5e92a7e666a7f5d6016e9af3636f940fc355bc1"
+  }
+}

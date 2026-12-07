@@ -1,0 +1,205 @@
+model,role,contrast,cells,pitches,games,pitchers,pitcher_games,status,outcome,estimate,se,ci_low,ci_high,p_value,df
+exact_overlap,bat,0vs1,151,1431,84,71,84,Estimated,outside2,0.019552750563300983,0.016401076055209428,-0.01315816419419047,0.052263665320792435,0.23722335950234383,70
+exact_overlap,bat,0vs1,151,1431,84,71,84,Estimated,in_zone,0.003880932548154827,0.0255704556685889,-0.04711773320217877,0.05487959829848843,0.879801703410767,70
+exact_overlap,bat,0vs1,151,1431,84,71,84,Estimated,fastball,-0.028855749132767,0.02689623989532419,-0.08249860814710233,0.024787109881568327,0.28702116542490125,70
+exact_overlap,bat,0vs1,151,1431,84,71,84,Estimated,breaking,-0.011458864626632523,0.023300426989085153,-0.05793010093377891,0.03501237168051386,0.6244080727430471,70
+exact_overlap,bat,0vs1,151,1431,84,71,84,Estimated,offspeed,0.040314613759399515,0.0219044802036512,-0.0033724944728197107,0.08400172199161873,0.0699375165613707,70
+exact_overlap,bat,0vs1,151,1431,84,71,84,Estimated,speed,-0.5282390631395112,0.2994677987915795,-1.1255087548298637,0.0690306285508413,0.08210765485204066,70
+exact_overlap,bat,0vs1,151,1431,84,71,84,Estimated,spin,-37.13682338404418,22.266668850343965,-81.54629409468964,7.27264732660128,0.09981911071760026,70
+exact_overlap,bat,0vs1,151,1431,84,71,84,Estimated,arm_side_move,0.017961613643169803,0.5249647838931898,-1.0290476337263486,1.064970861012688,0.9728031689208154,70
+exact_overlap,bat,0vs1,151,1431,84,71,84,Estimated,vertical_move,-0.4542070283246543,0.4599656565696162,-1.371579603927297,0.4631655472779883,0.3268082962122535,70
+type_exact_overlap,bat,0vs1,16,125,14,14,14,Point only; fewer than 20 game or pitcher clusters,outside2,-0.03288676677999581,,,,,13
+type_exact_overlap,bat,0vs1,16,125,14,14,14,Point only; fewer than 20 game or pitcher clusters,edge2,-0.06602577083355542,,,,,13
+type_exact_overlap,bat,0vs1,16,125,14,14,14,Point only; fewer than 20 game or pitcher clusters,in_zone,0.0640576095722269,,,,,13
+type_exact_overlap,bat,0vs1,16,125,14,14,14,Point only; fewer than 20 game or pitcher clusters,heart,0.06333642412809393,,,,,13
+type_exact_overlap,bat,0vs1,16,125,14,14,14,Point only; fewer than 20 game or pitcher clusters,far_outside,0.023287539833949704,,,,,13
+type_exact_overlap,bat,0vs1,16,125,14,14,14,Point only; fewer than 20 game or pitcher clusters,abs_x_inches,-0.27298940214950207,,,,,13
+type_exact_overlap,bat,0vs1,16,125,14,14,14,Point only; fewer than 20 game or pitcher clusters,x_batter_in,1.4896082538231088,,,,,13
+type_exact_overlap,bat,0vs1,16,125,14,14,14,Point only; fewer than 20 game or pitcher clusters,z_center_inches,-0.42381086590117567,,,,,13
+type_exact_overlap,bat,0vs1,16,125,14,14,14,Point only; fewer than 20 game or pitcher clusters,low,0.01977042855468043,,,,,13
+type_exact_overlap,bat,0vs1,16,125,14,14,14,Point only; fewer than 20 game or pitcher clusters,high,-0.08691172761216566,,,,,13
+type_exact_overlap,bat,0vs1,16,125,14,14,14,Point only; fewer than 20 game or pitcher clusters,speed,-0.08586334423992918,,,,,13
+type_exact_overlap,bat,0vs1,16,125,14,14,14,Point only; fewer than 20 game or pitcher clusters,spin,27.83602090371997,,,,,13
+type_exact_overlap,bat,0vs1,16,125,14,14,14,Point only; fewer than 20 game or pitcher clusters,arm_side_move,0.3168482419772561,,,,,13
+type_exact_overlap,bat,0vs1,16,125,14,14,14,Point only; fewer than 20 game or pitcher clusters,vertical_move,0.2695573768744604,,,,,13
+type_exact_overlap,bat,0vs1,16,125,14,14,14,Point only; fewer than 20 game or pitcher clusters,release_arm_side,-0.454478135291547,,,,,13
+type_exact_overlap,bat,0vs1,16,125,14,14,14,Point only; fewer than 20 game or pitcher clusters,release_height,-0.08028307416841671,,,,,13
+type_exact_overlap,bat,0vs1,16,125,14,14,14,Point only; fewer than 20 game or pitcher clusters,extension_inches,0.2138659447706963,,,,,13
+type_exact_overlap,bat,0vs1,16,125,14,14,14,Point only; fewer than 20 game or pitcher clusters,haa_arm_side,-0.008196173042749643,,,,,13
+type_exact_overlap,bat,0vs1,16,125,14,14,14,Point only; fewer than 20 game or pitcher clusters,vaa_deg,0.0008580299055045823,,,,,13
+inning_exact_overlap,bat,0vs1,4,27,4,4,4,Point only; fewer than 20 game or pitcher clusters,outside2,0.02564102564102564,,,,,3
+inning_exact_overlap,bat,0vs1,4,27,4,4,4,Point only; fewer than 20 game or pitcher clusters,in_zone,-8.540177112501205e-18,,,,,3
+inning_exact_overlap,bat,0vs1,4,27,4,4,4,Point only; fewer than 20 game or pitcher clusters,fastball,0.33333333333333337,,,,,3
+inning_exact_overlap,bat,0vs1,4,27,4,4,4,Point only; fewer than 20 game or pitcher clusters,breaking,-0.46153846153846156,,,,,3
+inning_exact_overlap,bat,0vs1,4,27,4,4,4,Point only; fewer than 20 game or pitcher clusters,offspeed,0.1282051282051282,,,,,3
+inning_exact_overlap,bat,0vs1,4,27,4,4,4,Point only; fewer than 20 game or pitcher clusters,speed,5.117948717948717,,,,,3
+inning_exact_overlap,bat,0vs1,4,27,4,4,4,Point only; fewer than 20 game or pitcher clusters,spin,-229.84615384615384,,,,,3
+inning_exact_overlap,bat,0vs1,4,27,4,4,4,Point only; fewer than 20 game or pitcher clusters,arm_side_move,12.944615384615386,,,,,3
+inning_exact_overlap,bat,0vs1,4,27,4,4,4,Point only; fewer than 20 game or pitcher clusters,vertical_move,3.132307692307692,,,,,3
+exact_overlap,bat,1vs2,1449,15385,542,233,586,Estimated,outside2,-0.005889758729776258,0.005946171866188987,-0.01760515590040375,0.005825638440851232,0.32295551540232925,232
+exact_overlap,bat,1vs2,1449,15385,542,233,586,Estimated,in_zone,-0.021291892331209768,0.008592650173723437,-0.03822149204658938,-0.004362292615830151,0.013928214509322618,232
+exact_overlap,bat,1vs2,1449,15385,542,233,586,Estimated,fastball,-0.07943424341740755,0.009293857868138286,-0.09774539193831053,-0.06112309489650458,1.7095053230978732e-15,232
+exact_overlap,bat,1vs2,1449,15385,542,233,586,Estimated,breaking,0.03639260137011451,0.007975988060853752,0.02067797520997741,0.05210722753025161,8.183435857865263e-06,232
+exact_overlap,bat,1vs2,1449,15385,542,233,586,Estimated,offspeed,0.043041642047292585,0.006298416790522987,0.030632237154928098,0.05545104693965707,7.22131863031558e-11,232
+exact_overlap,bat,1vs2,1449,15385,542,233,586,Estimated,speed,-1.1087187692053722,0.10842474309817056,-1.3223417449792696,-0.8950957934314748,1.679440111692368e-20,232
+exact_overlap,bat,1vs2,1449,15385,542,233,586,Estimated,spin,-30.402341175976105,6.623255166992561,-43.45175626014858,-17.35292609180363,7.255513858907381e-06,232
+exact_overlap,bat,1vs2,1449,15385,542,233,586,Estimated,arm_side_move,-0.6270859029930117,0.17993946531069843,-0.9816101835258373,-0.27256162246018606,0.0005883413375972953,232
+exact_overlap,bat,1vs2,1449,15385,542,233,586,Estimated,vertical_move,-1.0628006117246032,0.17819761773266218,-1.4138930311127107,-0.7117081923364956,9.102337724438788e-09,232
+type_exact_overlap,bat,1vs2,262,2116,208,127,210,Estimated,outside2,-0.006318293387638177,0.016009150462128977,-0.0379999315150361,0.025363344739759746,0.6937554555496888,126
+type_exact_overlap,bat,1vs2,262,2116,208,127,210,Estimated,edge2,-0.0332334989026956,0.02391587230204253,-0.0805623071093997,0.0140953093040085,0.16710087600675816,126
+type_exact_overlap,bat,1vs2,262,2116,208,127,210,Estimated,in_zone,-0.011933880753495593,0.02484554652936379,-0.06110248692549681,0.03723472541850562,0.6318307895278021,126
+type_exact_overlap,bat,1vs2,262,2116,208,127,210,Estimated,heart,0.007966960226171247,0.022418683432783262,-0.036398955222641166,0.05233287567498367,0.7229055354067486,126
+type_exact_overlap,bat,1vs2,262,2116,208,127,210,Estimated,far_outside,0.048632837287629925,0.018549320004589174,0.011924278311631287,0.08534139626362856,0.00982385441993948,126
+type_exact_overlap,bat,1vs2,262,2116,208,127,210,Estimated,abs_x_inches,0.00866551186811354,0.27825158130590366,-0.5419861874936749,0.5593172112299019,0.9752049949224015,126
+type_exact_overlap,bat,1vs2,262,2116,208,127,210,Estimated,x_batter_in,-0.21851335356851284,0.4511741777976456,-1.1113737878073462,0.6743470806703206,0.6289985216251268,126
+type_exact_overlap,bat,1vs2,262,2116,208,127,210,Estimated,z_center_inches,0.9144559942449031,0.45143960356203516,0.02107029022133189,1.8078416982684744,0.044913352220143275,126
+type_exact_overlap,bat,1vs2,262,2116,208,127,210,Estimated,low,-0.0027657820138522952,0.014271702998930078,-0.031009062689076404,0.025477498661371813,0.846648625219308,126
+type_exact_overlap,bat,1vs2,262,2116,208,127,210,Estimated,high,0.039039858216385136,0.020862647748476765,-0.002246708357536348,0.08032642479030662,0.06362540940817951,126
+type_exact_overlap,bat,1vs2,262,2116,208,127,210,Estimated,speed,-0.39983467903151093,0.06715088917325861,-0.5327243146029205,-0.2669450434601014,2.4273766949615742e-08,126
+type_exact_overlap,bat,1vs2,262,2116,208,127,210,Estimated,spin,-8.321442507502798,4.5244665298474915,-17.27522875976154,0.632343744755941,0.0682385410196142,126
+type_exact_overlap,bat,1vs2,262,2116,208,127,210,Estimated,arm_side_move,-0.1319923619241866,0.09920372442138149,-0.3283136161620803,0.06432889231370711,0.18575057751785826,126
+type_exact_overlap,bat,1vs2,262,2116,208,127,210,Estimated,vertical_move,-0.037205652700709364,0.09005964679259375,-0.21543104612891195,0.14101974072749324,0.6802191794379562,126
+type_exact_overlap,bat,1vs2,262,2116,208,127,210,Estimated,release_arm_side,-0.15269710477501647,0.07855250921639376,-0.3081502112268576,0.00275600167682466,0.054138275190716095,126
+type_exact_overlap,bat,1vs2,262,2116,208,127,210,Estimated,release_height,-0.41063597817738035,0.05589532379949016,-0.5212511807653185,-0.30002077558944223,2.2405542275927663e-11,126
+type_exact_overlap,bat,1vs2,262,2116,208,127,210,Estimated,extension_inches,0.1606580673400193,0.0920912736538744,-0.0215878559208722,0.3429039906009108,0.08350117586398989,126
+type_exact_overlap,bat,1vs2,262,2116,208,127,210,Estimated,haa_arm_side,-0.008543283384525565,0.04260116676259393,-0.0928497400181992,0.07576317324914808,0.8413807817744301,126
+type_exact_overlap,bat,1vs2,262,2116,208,127,210,Estimated,vaa_deg,0.08224095627208006,0.04003246622357601,0.0030178824904403545,0.16146403005371976,0.0420089368652393,126
+inning_exact_overlap,bat,1vs2,10,61,10,10,10,Point only; fewer than 20 game or pitcher clusters,outside2,0.12206572769953053,,,,,9
+inning_exact_overlap,bat,1vs2,10,61,10,10,10,Point only; fewer than 20 game or pitcher clusters,in_zone,0.08920187793427231,,,,,9
+inning_exact_overlap,bat,1vs2,10,61,10,10,10,Point only; fewer than 20 game or pitcher clusters,fastball,0.0751173708920188,,,,,9
+inning_exact_overlap,bat,1vs2,10,61,10,10,10,Point only; fewer than 20 game or pitcher clusters,breaking,-0.07511737089201878,,,,,9
+inning_exact_overlap,bat,1vs2,10,61,10,10,10,Point only; fewer than 20 game or pitcher clusters,offspeed,1.824310134360586e-18,,,,,9
+inning_exact_overlap,bat,1vs2,10,61,10,10,10,Point only; fewer than 20 game or pitcher clusters,speed,1.3633802816901406,,,,,9
+inning_exact_overlap,bat,1vs2,10,61,10,10,10,Point only; fewer than 20 game or pitcher clusters,spin,-64.6244131455399,,,,,9
+inning_exact_overlap,bat,1vs2,10,61,10,10,10,Point only; fewer than 20 game or pitcher clusters,arm_side_move,2.9256338028169018,,,,,9
+inning_exact_overlap,bat,1vs2,10,61,10,10,10,Point only; fewer than 20 game or pitcher clusters,vertical_move,-0.7881690140845073,,,,,9
+exact_overlap,bat,0vs2,151,1540,67,52,67,Estimated,outside2,0.01177427858727584,0.020991845389027663,-0.030368609524715415,0.05391716669926709,0.5773234047009702,51
+exact_overlap,bat,0vs2,151,1540,67,52,67,Estimated,in_zone,-0.04395248907013981,0.029828613919949978,-0.10383593026684841,0.015930952126568795,0.14676182079235509,51
+exact_overlap,bat,0vs2,151,1540,67,52,67,Estimated,fastball,-0.04892084793000783,0.024603875711770747,-0.09831518949582677,0.0004734936358111036,0.052153815241597956,51
+exact_overlap,bat,0vs2,151,1540,67,52,67,Estimated,breaking,0.020231852722373832,0.021909789703727443,-0.02375388549786239,0.06421759094261005,0.36013878041050235,51
+exact_overlap,bat,0vs2,151,1540,67,52,67,Estimated,offspeed,0.028688995207634023,0.019552718072484317,-0.010564724260246627,0.06794271467551467,0.148444417484612,51
+exact_overlap,bat,0vs2,151,1540,67,52,67,Estimated,speed,-0.9473298406144172,0.3184864666458845,-1.5867181021179306,-0.3079415791109037,0.0044752784728182195,51
+exact_overlap,bat,0vs2,151,1540,67,52,67,Estimated,spin,-38.00564849713492,19.061205553251348,-76.27261540849642,0.2613184142265723,0.05152628707483249,51
+exact_overlap,bat,0vs2,151,1540,67,52,67,Estimated,arm_side_move,-0.48769149170581677,0.5278516743817142,-1.5473979463285856,0.572014962916952,0.35988007277336176,51
+exact_overlap,bat,0vs2,151,1540,67,52,67,Estimated,vertical_move,-0.7619809294279601,0.4913644225761877,-1.7484361695025266,0.2244743106466064,0.1271467609148009,51
+type_exact_overlap,bat,0vs2,23,184,19,17,19,Point only; fewer than 20 game or pitcher clusters,outside2,0.04898262803558544,,,,,16
+type_exact_overlap,bat,0vs2,23,184,19,17,19,Point only; fewer than 20 game or pitcher clusters,edge2,-0.0024620301354492595,,,,,16
+type_exact_overlap,bat,0vs2,23,184,19,17,19,Point only; fewer than 20 game or pitcher clusters,in_zone,0.00709806043119338,,,,,16
+type_exact_overlap,bat,0vs2,23,184,19,17,19,Point only; fewer than 20 game or pitcher clusters,heart,0.03121243087280594,,,,,16
+type_exact_overlap,bat,0vs2,23,184,19,17,19,Point only; fewer than 20 game or pitcher clusters,far_outside,-0.03180351847399217,,,,,16
+type_exact_overlap,bat,0vs2,23,184,19,17,19,Point only; fewer than 20 game or pitcher clusters,abs_x_inches,-1.0414935095075488,,,,,16
+type_exact_overlap,bat,0vs2,23,184,19,17,19,Point only; fewer than 20 game or pitcher clusters,x_batter_in,0.29637268807956224,,,,,16
+type_exact_overlap,bat,0vs2,23,184,19,17,19,Point only; fewer than 20 game or pitcher clusters,z_center_inches,-0.03340437737131,,,,,16
+type_exact_overlap,bat,0vs2,23,184,19,17,19,Point only; fewer than 20 game or pitcher clusters,low,0.012177406427827197,,,,,16
+type_exact_overlap,bat,0vs2,23,184,19,17,19,Point only; fewer than 20 game or pitcher clusters,high,0.015884226977638853,,,,,16
+type_exact_overlap,bat,0vs2,23,184,19,17,19,Point only; fewer than 20 game or pitcher clusters,speed,-0.4504828885148675,,,,,16
+type_exact_overlap,bat,0vs2,23,184,19,17,19,Point only; fewer than 20 game or pitcher clusters,spin,-24.032740242045357,,,,,16
+type_exact_overlap,bat,0vs2,23,184,19,17,19,Point only; fewer than 20 game or pitcher clusters,arm_side_move,-0.15709214955518144,,,,,16
+type_exact_overlap,bat,0vs2,23,184,19,17,19,Point only; fewer than 20 game or pitcher clusters,vertical_move,-0.59553288050012,,,,,16
+type_exact_overlap,bat,0vs2,23,184,19,17,19,Point only; fewer than 20 game or pitcher clusters,release_arm_side,0.03491584515508549,,,,,16
+type_exact_overlap,bat,0vs2,23,184,19,17,19,Point only; fewer than 20 game or pitcher clusters,release_height,-0.4611460086559278,,,,,16
+type_exact_overlap,bat,0vs2,23,184,19,17,19,Point only; fewer than 20 game or pitcher clusters,extension_inches,0.4802356335657607,,,,,16
+type_exact_overlap,bat,0vs2,23,184,19,17,19,Point only; fewer than 20 game or pitcher clusters,haa_arm_side,-0.07045245063752514,,,,,16
+type_exact_overlap,bat,0vs2,23,184,19,17,19,Point only; fewer than 20 game or pitcher clusters,vaa_deg,-0.03536616551849033,,,,,16
+exact_overlap,def,0vs1,157,1441,90,83,91,Estimated,outside2,-0.029674319890268034,0.0211941863051684,-0.07183630801054934,0.01248766823001327,0.16525089183340894,82
+exact_overlap,def,0vs1,157,1441,90,83,91,Estimated,in_zone,0.003924635738823708,0.03262857697145984,-0.060983997923460376,0.06883326940110779,0.904553863842994,82
+exact_overlap,def,0vs1,157,1441,90,83,91,Estimated,fastball,-0.04480823861032091,0.026389065483431663,-0.0973044962820037,0.007688019061361878,0.09330261141479793,82
+exact_overlap,def,0vs1,157,1441,90,83,91,Estimated,breaking,0.027897399853062152,0.021488416713432372,-0.014849906278452535,0.07064470598457684,0.1978400349322544,82
+exact_overlap,def,0vs1,157,1441,90,83,91,Estimated,offspeed,0.016910838757258757,0.02146485179345224,-0.025789589241642017,0.059611266756159534,0.4330626322825463,82
+exact_overlap,def,0vs1,157,1441,90,83,91,Estimated,speed,-0.8556936262988175,0.3091421051343083,-1.470675752834762,-0.24071149976287287,0.0069713568032879645,82
+exact_overlap,def,0vs1,157,1441,90,83,91,Estimated,spin,0.9356449315583498,20.728529736941557,-40.300003936296754,42.171293799413455,0.9641070342609238,82
+exact_overlap,def,0vs1,157,1441,90,83,91,Estimated,arm_side_move,-0.902127341461397,0.4961997489781254,-1.8892267101500906,0.0849720272272968,0.07270479823562484,82
+exact_overlap,def,0vs1,157,1441,90,83,91,Estimated,vertical_move,-0.4504447865440733,0.4733316172054614,-1.392052156330362,0.4911625832422155,0.3440725270794291,82
+type_exact_overlap,def,0vs1,18,133,17,16,17,Point only; fewer than 20 game or pitcher clusters,outside2,-0.03582245906492678,,,,,15
+type_exact_overlap,def,0vs1,18,133,17,16,17,Point only; fewer than 20 game or pitcher clusters,edge2,-0.16070005237867505,,,,,15
+type_exact_overlap,def,0vs1,18,133,17,16,17,Point only; fewer than 20 game or pitcher clusters,in_zone,-0.012661975359249386,,,,,15
+type_exact_overlap,def,0vs1,18,133,17,16,17,Point only; fewer than 20 game or pitcher clusters,heart,0.11141855116030154,,,,,15
+type_exact_overlap,def,0vs1,18,133,17,16,17,Point only; fewer than 20 game or pitcher clusters,far_outside,0.08739268064949557,,,,,15
+type_exact_overlap,def,0vs1,18,133,17,16,17,Point only; fewer than 20 game or pitcher clusters,abs_x_inches,0.2315926757347173,,,,,15
+type_exact_overlap,def,0vs1,18,133,17,16,17,Point only; fewer than 20 game or pitcher clusters,x_batter_in,-0.4129028803028108,,,,,15
+type_exact_overlap,def,0vs1,18,133,17,16,17,Point only; fewer than 20 game or pitcher clusters,z_center_inches,0.6947535320434384,,,,,15
+type_exact_overlap,def,0vs1,18,133,17,16,17,Point only; fewer than 20 game or pitcher clusters,low,-0.04855275443510738,,,,,15
+type_exact_overlap,def,0vs1,18,133,17,16,17,Point only; fewer than 20 game or pitcher clusters,high,0.019243469745621827,,,,,15
+type_exact_overlap,def,0vs1,18,133,17,16,17,Point only; fewer than 20 game or pitcher clusters,speed,-0.41537314112636886,,,,,15
+type_exact_overlap,def,0vs1,18,133,17,16,17,Point only; fewer than 20 game or pitcher clusters,spin,13.51217234861424,,,,,15
+type_exact_overlap,def,0vs1,18,133,17,16,17,Point only; fewer than 20 game or pitcher clusters,arm_side_move,0.09978820796611323,,,,,15
+type_exact_overlap,def,0vs1,18,133,17,16,17,Point only; fewer than 20 game or pitcher clusters,vertical_move,-0.1524929971988797,,,,,15
+type_exact_overlap,def,0vs1,18,133,17,16,17,Point only; fewer than 20 game or pitcher clusters,release_arm_side,0.08561727129876337,,,,,15
+type_exact_overlap,def,0vs1,18,133,17,16,17,Point only; fewer than 20 game or pitcher clusters,release_height,-0.07023980323836813,,,,,15
+type_exact_overlap,def,0vs1,18,133,17,16,17,Point only; fewer than 20 game or pitcher clusters,extension_inches,-0.0002732800437274289,,,,,15
+type_exact_overlap,def,0vs1,18,133,17,16,17,Point only; fewer than 20 game or pitcher clusters,haa_arm_side,0.09043869507503535,,,,,15
+type_exact_overlap,def,0vs1,18,133,17,16,17,Point only; fewer than 20 game or pitcher clusters,vaa_deg,0.016844581489603827,,,,,15
+inning_exact_overlap,def,0vs1,2,12,2,2,2,Point only; fewer than 20 game or pitcher clusters,outside2,0.0,,,,,1
+inning_exact_overlap,def,0vs1,2,12,2,2,2,Point only; fewer than 20 game or pitcher clusters,in_zone,-0.3333333333333333,,,,,1
+inning_exact_overlap,def,0vs1,2,12,2,2,2,Point only; fewer than 20 game or pitcher clusters,fastball,0.16666666666666666,,,,,1
+inning_exact_overlap,def,0vs1,2,12,2,2,2,Point only; fewer than 20 game or pitcher clusters,breaking,-0.16666666666666666,,,,,1
+inning_exact_overlap,def,0vs1,2,12,2,2,2,Point only; fewer than 20 game or pitcher clusters,offspeed,0.0,,,,,1
+inning_exact_overlap,def,0vs1,2,12,2,2,2,Point only; fewer than 20 game or pitcher clusters,speed,1.8166666666666653,,,,,1
+inning_exact_overlap,def,0vs1,2,12,2,2,2,Point only; fewer than 20 game or pitcher clusters,spin,-30.666666666666668,,,,,1
+inning_exact_overlap,def,0vs1,2,12,2,2,2,Point only; fewer than 20 game or pitcher clusters,arm_side_move,0.14000000000000026,,,,,1
+inning_exact_overlap,def,0vs1,2,12,2,2,2,Point only; fewer than 20 game or pitcher clusters,vertical_move,4.420000000000001,,,,,1
+exact_overlap,def,1vs2,1603,16615,580,239,628,Estimated,outside2,-0.01194575748497205,0.005710079325670561,-0.023194508288693856,-0.0006970066812502437,0.03749423944843149,238
+exact_overlap,def,1vs2,1603,16615,580,239,628,Estimated,in_zone,0.004359232992880509,0.00878052416642238,-0.012938237434562894,0.02165670342032391,0.6200237857045896,238
+exact_overlap,def,1vs2,1603,16615,580,239,628,Estimated,fastball,-0.08257907446247953,0.00898704403039752,-0.10028338520743499,-0.06487476371752407,2.0311646620694984e-17,238
+exact_overlap,def,1vs2,1603,16615,580,239,628,Estimated,breaking,0.04019812892010099,0.008369280754615932,0.023710800418057166,0.056685457422144814,2.7653958270857363e-06,238
+exact_overlap,def,1vs2,1603,16615,580,239,628,Estimated,offspeed,0.04231437064816443,0.005609949770795056,0.031262873218107425,0.05336586807822143,9.67922272365614e-13,238
+exact_overlap,def,1vs2,1603,16615,580,239,628,Estimated,speed,-1.1600657708628594,0.117686898327619,-1.3919067868359374,-0.9282247548897815,1.9259790465300004e-19,238
+exact_overlap,def,1vs2,1603,16615,580,239,628,Estimated,spin,-27.61625078803266,5.5998108859507765,-38.647774802216404,-16.584726773848914,1.5308445305979182e-06,238
+exact_overlap,def,1vs2,1603,16615,580,239,628,Estimated,arm_side_move,-0.5990784201353115,0.19314589057336545,-0.9795722570694534,-0.21858458320116975,0.00215641528339471,238
+exact_overlap,def,1vs2,1603,16615,580,239,628,Estimated,vertical_move,-1.2287229784420457,0.1629592369606995,-1.5497496653209173,-0.9076962915631742,9.840678053924837e-13,238
+type_exact_overlap,def,1vs2,242,1889,190,114,191,Estimated,outside2,-0.024491157821567463,0.017493604119843312,-0.05914914271917643,0.010166827076041506,0.16425098169063446,113
+type_exact_overlap,def,1vs2,242,1889,190,114,191,Estimated,edge2,-0.03390784683899435,0.02151101474234451,-0.07652504675760652,0.008709353079617822,0.11775187067462924,113
+type_exact_overlap,def,1vs2,242,1889,190,114,191,Estimated,in_zone,0.005903353872733386,0.029581212506351696,-0.05270236335252194,0.0645090710979887,0.8421800248572043,113
+type_exact_overlap,def,1vs2,242,1889,190,114,191,Estimated,heart,0.0015976891409635854,0.02398874470402227,-0.045928340713657805,0.04912371899558498,0.9470165549363877,113
+type_exact_overlap,def,1vs2,242,1889,190,114,191,Estimated,far_outside,0.005041384983150279,0.019338678723560043,-0.033272025480997065,0.043354795447297624,0.7948066562347622,113
+type_exact_overlap,def,1vs2,242,1889,190,114,191,Estimated,abs_x_inches,-0.2964332370062335,0.2776715484142308,-0.8465506550927647,0.2536841810802978,0.2879909043686236,113
+type_exact_overlap,def,1vs2,242,1889,190,114,191,Estimated,x_batter_in,-0.36397629357134675,0.47034731145841424,-1.2958191491362474,0.5678665619935539,0.4406379530842866,113
+type_exact_overlap,def,1vs2,242,1889,190,114,191,Estimated,z_center_inches,0.5610425317496728,0.48647342263820736,-0.4027490585583712,1.5248341220577166,0.2512270320466419,113
+type_exact_overlap,def,1vs2,242,1889,190,114,191,Estimated,low,-0.006128170674221925,0.01781170159291884,-0.04141636403786757,0.02916002268942372,0.7314457786283278,113
+type_exact_overlap,def,1vs2,242,1889,190,114,191,Estimated,high,0.020596700593475237,0.019417457613168564,-0.017872785059501003,0.05906618624645148,0.29107404547106996,113
+type_exact_overlap,def,1vs2,242,1889,190,114,191,Estimated,speed,-0.4067118644773432,0.074946342135679,-0.5551940855265218,-0.25822964342816457,3.3145286006086394e-07,113
+type_exact_overlap,def,1vs2,242,1889,190,114,191,Estimated,spin,-11.70902049462282,4.611412139552749,-20.84505965467107,-2.572981334574573,0.012472286885292077,113
+type_exact_overlap,def,1vs2,242,1889,190,114,191,Estimated,arm_side_move,-0.22093433068529886,0.11595522791299405,-0.45066255079797335,0.008793889427375634,0.0592770485935995,113
+type_exact_overlap,def,1vs2,242,1889,190,114,191,Estimated,vertical_move,-0.033365121648712144,0.11418422967092291,-0.2595846748276374,0.19285443153021312,0.7706662445686983,113
+type_exact_overlap,def,1vs2,242,1889,190,114,191,Estimated,release_arm_side,-0.14749122778113052,0.09906963451575664,-0.34376604189813637,0.04878358633587532,0.1393353241941146,113
+type_exact_overlap,def,1vs2,242,1889,190,114,191,Estimated,release_height,-0.48450989079070833,0.07826902171946358,-0.6395749393719091,-0.32944484220950754,9.930130928470396e-09,113
+type_exact_overlap,def,1vs2,242,1889,190,114,191,Estimated,extension_inches,0.29903313373427687,0.12117478660004466,0.05896402646600554,0.5391022410025482,0.015094143123477614,113
+type_exact_overlap,def,1vs2,242,1889,190,114,191,Estimated,haa_arm_side,-0.04994501060518095,0.04375159033542204,-0.1366248020708754,0.036734780860513495,0.2560508164970766,113
+type_exact_overlap,def,1vs2,242,1889,190,114,191,Estimated,vaa_deg,0.05807952913060406,0.0432080508692892,-0.027523412620221274,0.14368247088142938,0.18158163352370102,113
+inning_exact_overlap,def,1vs2,12,79,12,12,12,Point only; fewer than 20 game or pitcher clusters,outside2,-0.047645226314825,,,,,11
+inning_exact_overlap,def,1vs2,12,79,12,12,12,Point only; fewer than 20 game or pitcher clusters,in_zone,0.10445299615173172,,,,,11
+inning_exact_overlap,def,1vs2,12,79,12,12,12,Point only; fewer than 20 game or pitcher clusters,fastball,-0.015942825728422205,,,,,11
+inning_exact_overlap,def,1vs2,12,79,12,12,12,Point only; fewer than 20 game or pitcher clusters,breaking,0.052043247205424234,,,,,11
+inning_exact_overlap,def,1vs2,12,79,12,12,12,Point only; fewer than 20 game or pitcher clusters,offspeed,-0.03610042147700203,,,,,11
+inning_exact_overlap,def,1vs2,12,79,12,12,12,Point only; fewer than 20 game or pitcher clusters,speed,0.24256917720359142,,,,,11
+inning_exact_overlap,def,1vs2,12,79,12,12,12,Point only; fewer than 20 game or pitcher clusters,spin,64.22594832325454,,,,,11
+inning_exact_overlap,def,1vs2,12,79,12,12,12,Point only; fewer than 20 game or pitcher clusters,arm_side_move,-0.6125783397471137,,,,,11
+inning_exact_overlap,def,1vs2,12,79,12,12,12,Point only; fewer than 20 game or pitcher clusters,vertical_move,-1.567300714678395,,,,,11
+exact_overlap,def,0vs2,127,1266,66,55,66,Estimated,outside2,-0.06029068258102948,0.019800601346895694,-0.0999884981150892,-0.02059286704696977,0.0035938284681562285,54
+exact_overlap,def,0vs2,127,1266,66,55,66,Estimated,in_zone,0.02489699534145732,0.037307629724763834,-0.04990029878511077,0.09969428946802542,0.5073948175235792,54
+exact_overlap,def,0vs2,127,1266,66,55,66,Estimated,fastball,-0.06028237770715998,0.029406681543680428,-0.11923922446842686,-0.0013255309458931122,0.04523764477922157,54
+exact_overlap,def,0vs2,127,1266,66,55,66,Estimated,breaking,0.02342668619335242,0.03068163461352228,-0.03808628757105216,0.084939659957757,0.4484640171650872,54
+exact_overlap,def,0vs2,127,1266,66,55,66,Estimated,offspeed,0.03685569151380754,0.02154989712670767,-0.006349250898111974,0.08006063392572706,0.09296025981424316,54
+exact_overlap,def,0vs2,127,1266,66,55,66,Estimated,speed,-0.9866507690028194,0.3400891833541397,-1.6684885288463245,-0.30481300915931453,0.005369426384631141,54
+exact_overlap,def,0vs2,127,1266,66,55,66,Estimated,spin,-8.84549504628756,22.082324532960072,-53.117890137466205,35.426900044891084,0.6903179122945415,54
+exact_overlap,def,0vs2,127,1266,66,55,66,Estimated,arm_side_move,-0.8184660480299402,0.7673511577696291,-2.3569124910093953,0.7199803949495149,0.2908926344660918,54
+exact_overlap,def,0vs2,127,1266,66,55,66,Estimated,vertical_move,-0.5901720775473467,0.6640098603610268,-1.9214316937378129,0.7410875386431195,0.37805270595134394,54
+type_exact_overlap,def,0vs2,22,168,19,18,19,Point only; fewer than 20 game or pitcher clusters,outside2,-0.10832734774141163,,,,,17
+type_exact_overlap,def,0vs2,22,168,19,18,19,Point only; fewer than 20 game or pitcher clusters,edge2,-0.038302681394977854,,,,,17
+type_exact_overlap,def,0vs2,22,168,19,18,19,Point only; fewer than 20 game or pitcher clusters,in_zone,0.009231179631744146,,,,,17
+type_exact_overlap,def,0vs2,22,168,19,18,19,Point only; fewer than 20 game or pitcher clusters,heart,-0.024982674077084807,,,,,17
+type_exact_overlap,def,0vs2,22,168,19,18,19,Point only; fewer than 20 game or pitcher clusters,far_outside,0.003667057495027537,,,,,17
+type_exact_overlap,def,0vs2,22,168,19,18,19,Point only; fewer than 20 game or pitcher clusters,abs_x_inches,-0.1565260314929552,,,,,17
+type_exact_overlap,def,0vs2,22,168,19,18,19,Point only; fewer than 20 game or pitcher clusters,x_batter_in,-1.1889471655061858,,,,,17
+type_exact_overlap,def,0vs2,22,168,19,18,19,Point only; fewer than 20 game or pitcher clusters,z_center_inches,-1.2888378947911963,,,,,17
+type_exact_overlap,def,0vs2,22,168,19,18,19,Point only; fewer than 20 game or pitcher clusters,low,0.03551971910826247,,,,,17
+type_exact_overlap,def,0vs2,22,168,19,18,19,Point only; fewer than 20 game or pitcher clusters,high,0.008468748901640127,,,,,17
+type_exact_overlap,def,0vs2,22,168,19,18,19,Point only; fewer than 20 game or pitcher clusters,speed,-0.09099358422651617,,,,,17
+type_exact_overlap,def,0vs2,22,168,19,18,19,Point only; fewer than 20 game or pitcher clusters,spin,21.936709237217798,,,,,17
+type_exact_overlap,def,0vs2,22,168,19,18,19,Point only; fewer than 20 game or pitcher clusters,arm_side_move,0.11375801746380926,,,,,17
+type_exact_overlap,def,0vs2,22,168,19,18,19,Point only; fewer than 20 game or pitcher clusters,vertical_move,0.07210453411967643,,,,,17
+type_exact_overlap,def,0vs2,22,168,19,18,19,Point only; fewer than 20 game or pitcher clusters,release_arm_side,0.3784464978204033,,,,,17
+type_exact_overlap,def,0vs2,22,168,19,18,19,Point only; fewer than 20 game or pitcher clusters,release_height,-0.6993781413092358,,,,,17
+type_exact_overlap,def,0vs2,22,168,19,18,19,Point only; fewer than 20 game or pitcher clusters,extension_inches,0.3455833541364554,,,,,17
+type_exact_overlap,def,0vs2,22,168,19,18,19,Point only; fewer than 20 game or pitcher clusters,haa_arm_side,0.07134866174903774,,,,,17
+type_exact_overlap,def,0vs2,22,168,19,18,19,Point only; fewer than 20 game or pitcher clusters,vaa_deg,-0.05604544071256957,,,,,17

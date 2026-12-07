@@ -1,0 +1,13 @@
+split,role,inventory,adverse_takes,requests,observed_overturns,official_review_outcome_missing,geometry_missing
+exploration,Batter,0,4324,0,0,4324,0
+exploration,Batter,1,16612,756,353,15856,3
+exploration,Batter,2,42008,1849,942,40159,26
+exploration,Defense,0,10000,0,0,10000,4
+exploration,Defense,1,37438,746,435,36692,11
+exploration,Defense,2,92662,2357,1364,90305,63
+training,Batter,0,1989,0,0,1989,0
+training,Batter,1,7461,317,141,7144,3
+training,Batter,2,18648,784,373,17864,1
+training,Defense,0,4599,0,0,4599,0
+training,Defense,1,17263,353,211,16910,7
+training,Defense,2,41178,1084,643,40094,1

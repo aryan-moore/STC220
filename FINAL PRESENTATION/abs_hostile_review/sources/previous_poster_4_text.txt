@@ -1,0 +1,180 @@
+The Last Challenge
+Aryan Moore   Princeton University   STC 220
+How challenge availability and comparable situations change the ABS comparison
+Comparable situations retain 88.5% of defensive opportunities, but only 11.0% of successful challenges.
+1  What changes with one left?
+Automated Ball-Strike System (ABS)
+Two challenges, shared by batting and defense.
+Success
+Correct the call; keep the challenge
+Failure
+Original call stands; lose one
+Hypothesis: teams may become more selective with only
+one challenge remaining.
+2026 regulation: 1,339 explored games
+188,289 eligible tracked called pitches
+58,503 batting; 129,786 defense
+Fewer reviews and successful challenges
+Adjusted rates: higher defensive success among reviews.
+Two left
+One left
+Challenge requests
+per 1,000 opportunities
+Batting
+58.2
+42.3
+Change −15.87 [−20.22, −11.51]
+Defense
+33.0
+18.5
+Change −14.48 [−16.56, −12.41]
+Success rate
+% of requested reviews
+Batting
+44.5%
+46.8%
+Change +2.27 pp [−2.08, +6.63]
+Defense
+49.4%
+58.8%
+Change +9.41 pp [+5.37, +13.46]
+Successful challenges
+per 1,000 opportunities
+Batting
+25.9
+19.8
+Change −6.10 [−8.85, −3.36]
+Defense
+16.3
+10.9
+Change −5.41 [−6.78, −4.04]
+Adjusted rates are point estimates. Changes are one minus two with
+95% clustered intervals. Success changes use percentage points.
+Batting success remains uncertain.
+Opportunity: eligible tracked called strike (batting) or called ball
+(defense). Success: official overturn. Overlap weights emphasize
+situations represented in both groups [4].
+483 games reserved for validation remain excluded.
+2  Which situations remain comparable?
+To compare similar situations, pitches must share inning, count and batter stance, with
+similar score differences and distances from the estimated strike zone. A situation stays
+only if both challenge groups have at least 5 opportunities from at least 3 games.
+Most opportunities survive. Most successes do not.
+Defense: share retained by the reference comparison rule
+0%
+50%
+100%
+88.5%
+Eligible
+opportunities
+114,908 / 129,786
+25.7%
+Requests
+for review
+797 / 3,103
+11.0%
+Successful
+challenges
+198 / 1,799
+A large retained pitch sample can contain very few of the successful
+challenges.
+First-pitch successes survive far more often
+% retained within each count; kept / original successful challenges
+0 strikes
+1 strike
+2 strikes
+0 balls
+37.6%
+181 / 482
+3.1%
+7 / 224
+0.0%
+0 / 111
+1 ball
+6.3%
+10 / 159
+0.0%
+0 / 178
+0.0%
+0 / 146
+2 balls
+0.0%
+0 / 65
+0.0%
+0 / 96
+0.0%
+0 / 134
+3 balls
+0.0%
+0 / 23
+0.0%
+0 / 58
+0.0%
+0 / 123
+0%
+20%
+40%
+Retained
+0–0: 181/482 successes retained (37.6%). All other counts: 17/1,317 retained
+(1.3%).
+The 0–0 share of successes rises from 26.8% before restriction to 91.4% after. This is a change
+in event composition.
+3  How does the estimate change?
+Same model, much smaller estimated difference
+Defense, one minus two: successful challenges per 1,000 opportunities.
+95% CIs.
+−8
+−6
+−4
+−2
+0
+Before restriction
+All pitches, weighted
+−5.41
+After restriction
+Comparable situations
+−0.44
+91.9% smaller estimated gap
+Paired change +4.97 [3.66, 6.28]
+Original weighting model held fixed
+Supporting weights on comparable pitches
+Refitted model: −0.63 [−1.18, −0.08]
+Cell weights: −0.69 [−1.24, −0.13]
+Nine rules give estimates closer to zero
+Original weighting model; 95% intervals
+−6
+−4
+−2
+0
+Min 5 / group (reference)
+−0.44
+Min 3 / group
+−1.39
+Min 10 / group
++0.02
+Wider bins; min 3
+−1.90
+Wider bins; min 5
+−0.93
+Wider bins; min 10
+−0.35
+Innings grouped
+−1.92
+Score bands pooled
+−1.48
+Bins + innings grouped
+−2.75
+Gray band: before restriction
+Successful challenges / 1,000 opportunities
+Minimums are pitches per situation in each group; all require ≥3 games. Wider bins
+merge half-inch bands. Innings group 1–3, 4–6, 7–9. Score pooling ignores score
+bands.
+All nine point estimates are closer to zero. A zero association is
+not established.
+Each estimate describes a different comparison population. Restriction
+changes the question; it does not automatically invalidate either estimate.
+Exploratory associations. Prior failures determine challenges remaining; causal scarcity effects are unidentified. Eligibility and geometry use proxies. CIs condition on support and preprocessing.
+[1] Prior conservation: Lee et al. (2026), §6.3.3. arxiv.org/html/2609.25525v1
+[2] Challenge policy: Pipping-Gamón et al. (2026), §5.2. arxiv.org/html/2610.39452
+[3] MLB Baseball Savant. baseballsavant.mlb.com/abs-metrics-documentation
+[4] Li, Morgan & Zaslavsky (2018), JASA. doi.org/10.1080/01621459.2016.1260466

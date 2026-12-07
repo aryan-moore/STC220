@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="12.4722in" height="11.8056in" viewBox="0 0 898 850" role="img" aria-labelledby="title description">
+<title id="title">The Last Challenge</title>
+<desc id="description">Three questions: how challenge availability relates to review decisions, which successful challenges survive a comparable-situation restriction, and how changing the comparison population changes the estimated association.</desc>
+<rect x="0" y="0" width="898" height="850" fill="#FAFAF7" stroke="none" stroke-width="1"/>
+<g id="figure-6-retention-versus-association">
+<text x="26" y="50.3" font-family="Arial" font-size="30" font-weight="700" fill="#14263D">More corrections retained, larger gaps.</text>
+<text x="26" y="87.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">All nine existing rules; same fitted function, 95% intervals</text>
+<line x1="118.0" y1="139" x2="118.0" y2="489" stroke="#DCE0E3" stroke-width="1"/>
+<text x="111.604248046875" y="520.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">0</text>
+<line x1="286.57142857142856" y1="139" x2="286.57142857142856" y2="489" stroke="#DCE0E3" stroke-width="1"/>
+<text x="273.77992466517856" y="520.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">25</text>
+<line x1="455.1428571428571" y1="139" x2="455.1428571428571" y2="489" stroke="#DCE0E3" stroke-width="1"/>
+<text x="442.3513532366071" y="520.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">50</text>
+<line x1="623.7142857142858" y1="139" x2="623.7142857142858" y2="489" stroke="#DCE0E3" stroke-width="1"/>
+<text x="610.9227818080358" y="520.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">75</text>
+<line x1="792.2857142857142" y1="139" x2="792.2857142857142" y2="489" stroke="#DCE0E3" stroke-width="1"/>
+<text x="773.0984584263392" y="520.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">100</text>
+<line x1="118" y1="489.0" x2="826" y2="489.0" stroke="#DCE0E3" stroke-width="1"/>
+<text x="76.77685546875" y="497.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">−8</text>
+<line x1="118" y1="411.22222222222223" x2="826" y2="411.22222222222223" stroke="#DCE0E3" stroke-width="1"/>
+<text x="76.77685546875" y="419.8522222222222" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">−6</text>
+<line x1="118" y1="333.44444444444446" x2="826" y2="333.44444444444446" stroke="#DCE0E3" stroke-width="1"/>
+<text x="76.77685546875" y="342.07444444444445" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">−4</text>
+<line x1="118" y1="255.66666666666666" x2="826" y2="255.66666666666666" stroke="#DCE0E3" stroke-width="1"/>
+<text x="76.77685546875" y="264.2966666666667" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">−2</text>
+<line x1="118" y1="177.88888888888889" x2="826" y2="177.88888888888889" stroke="#64748B" stroke-width="1"/>
+<text x="90.20849609375" y="186.51888888888888" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">0</text>
+<line x1="192.21265782577623" y1="219.58617851764376" x2="192.21265782577623" y2="170.3995862240532" stroke="#B33A3A" stroke-width="2"/>
+<line x1="187.21265782577623" y1="219.58617851764376" x2="197.21265782577623" y2="219.58617851764376" stroke="#B33A3A" stroke-width="1.5"/>
+<line x1="187.21265782577623" y1="170.3995862240532" x2="197.21265782577623" y2="170.3995862240532" stroke="#B33A3A" stroke-width="1.5"/>
+<polygon points="192.21265782577623,187.99288237084846 199.21265782577623,194.99288237084846 192.21265782577623,201.99288237084846 185.21265782577623,194.99288237084846" fill="#B33A3A" stroke="#B33A3A" stroke-width="2"/>
+<text x="207.21265782577623" y="220.62288237084846" font-family="Arial" font-size="23" font-weight="700" fill="#B33A3A">1</text>
+<line x1="272.42229810212024" y1="267.07167312933706" x2="272.42229810212024" y2="196.57364764277398" stroke="#14263D" stroke-width="2"/>
+<line x1="267.42229810212024" y1="267.07167312933706" x2="277.42229810212024" y2="267.07167312933706" stroke="#14263D" stroke-width="1.5"/>
+<line x1="267.42229810212024" y1="196.57364764277398" x2="277.42229810212024" y2="196.57364764277398" stroke="#14263D" stroke-width="1.5"/>
+<circle cx="272.42229810212024" cy="231.82266038605553" r="7" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="249.42229810212024" y="275.4526603860555" font-family="Arial" font-size="23" font-weight="700" fill="#14263D">2</text>
+<line x1="130.36877630429603" y1="188.76168254967186" x2="130.36877630429603" y2="165.66115930469925" stroke="#14263D" stroke-width="2"/>
+<line x1="125.36877630429603" y1="188.76168254967186" x2="135.36877630429603" y2="188.76168254967186" stroke="#14263D" stroke-width="1.5"/>
+<line x1="125.36877630429603" y1="165.66115930469925" x2="135.36877630429603" y2="165.66115930469925" stroke="#14263D" stroke-width="1.5"/>
+<circle cx="130.36877630429603" cy="177.21142092718557" r="7" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="142.36877630429603" y="167.84142092718557" font-family="Arial" font-size="23" font-weight="700" fill="#14263D">3</text>
+<line x1="334.26617962360046" y1="295.7092228347355" x2="334.26617962360046" y2="207.5151506154152" stroke="#14263D" stroke-width="2"/>
+<line x1="329.26617962360046" y1="295.7092228347355" x2="339.26617962360046" y2="295.7092228347355" stroke="#14263D" stroke-width="1.5"/>
+<line x1="329.26617962360046" y1="207.5151506154152" x2="339.26617962360046" y2="207.5151506154152" stroke="#14263D" stroke-width="1.5"/>
+<circle cx="334.26617962360046" cy="251.61218672507533" r="7" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="302.26617962360046" y="300.2421867250753" font-family="Arial" font-size="23" font-weight="700" fill="#14263D">4</text>
+<line x1="241.31295163979988" y1="246.49345302332435" x2="241.31295163979988" y2="181.84764587255887" stroke="#14263D" stroke-width="2"/>
+<line x1="236.31295163979988" y1="246.49345302332435" x2="246.31295163979988" y2="246.49345302332435" stroke="#14263D" stroke-width="1.5"/>
+<line x1="236.31295163979988" y1="181.84764587255887" x2="246.31295163979988" y2="181.84764587255887" stroke="#14263D" stroke-width="1.5"/>
+<circle cx="241.31295163979988" cy="214.1705494479416" r="7" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<line x1="248.31295163979988" y1="207.1705494479416" x2="222.31295163979988" y2="180.1705494479416" stroke="#64748B" stroke-width="1"/>
+<text x="226.31295163979988" y="180.8005494479416" font-family="Arial" font-size="23" font-weight="700" fill="#14263D">5</text>
+<line x1="161.85293416977686" y1="210.1780187173825" x2="161.85293416977686" y2="172.72645600033124" stroke="#14263D" stroke-width="2"/>
+<line x1="156.85293416977686" y1="210.1780187173825" x2="166.85293416977686" y2="210.1780187173825" stroke="#14263D" stroke-width="1.5"/>
+<line x1="156.85293416977686" y1="172.72645600033124" x2="166.85293416977686" y2="172.72645600033124" stroke="#14263D" stroke-width="1.5"/>
+<circle cx="161.85293416977686" cy="191.45223735885688" r="7" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="161.85293416977686" y="170.08223735885687" font-family="Arial" font-size="23" font-weight="700" fill="#14263D">6</text>
+<line x1="356.00524100690865" y1="294.9706748126938" x2="356.00524100690865" y2="210.37283030000987" stroke="#14263D" stroke-width="2"/>
+<line x1="351.00524100690865" y1="294.9706748126938" x2="361.00524100690865" y2="294.9706748126938" stroke="#14263D" stroke-width="1.5"/>
+<line x1="351.00524100690865" y1="210.37283030000987" x2="361.00524100690865" y2="210.37283030000987" stroke="#14263D" stroke-width="1.5"/>
+<circle cx="356.00524100690865" cy="252.67175255635186" r="7" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<line x1="363.00524100690865" y1="245.67175255635186" x2="407.00524100690865" y2="215.67175255635186" stroke="#64748B" stroke-width="1"/>
+<text x="411.00524100690865" y="216.30175255635186" font-family="Arial" font-size="23" font-weight="700" fill="#14263D">7</text>
+<line x1="291.9124910664655" y1="278.0732069175401" x2="291.9124910664655" y2="193.18383376216016" stroke="#14263D" stroke-width="2"/>
+<line x1="286.9124910664655" y1="278.0732069175401" x2="296.9124910664655" y2="278.0732069175401" stroke="#14263D" stroke-width="1.5"/>
+<line x1="286.9124910664655" y1="193.18383376216016" x2="296.9124910664655" y2="193.18383376216016" stroke="#14263D" stroke-width="1.5"/>
+<circle cx="291.9124910664655" cy="235.62852033985013" r="7" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="305.9124910664655" y="216.25852033985012" font-family="Arial" font-size="23" font-weight="700" fill="#14263D">8</text>
+<line x1="433.5912014611292" y1="333.37696307306703" x2="433.5912014611292" y2="236.3702489722459" stroke="#14263D" stroke-width="2"/>
+<line x1="428.5912014611292" y1="333.37696307306703" x2="438.5912014611292" y2="333.37696307306703" stroke="#14263D" stroke-width="1.5"/>
+<line x1="428.5912014611292" y1="236.3702489722459" x2="438.5912014611292" y2="236.3702489722459" stroke="#14263D" stroke-width="1.5"/>
+<circle cx="433.5912014611292" cy="284.8736060226564" r="7" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="448.5912014611292" y="300.5036060226564" font-family="Arial" font-size="23" font-weight="700" fill="#14263D">9</text>
+<line x1="792.2857142857142" y1="441.7387570259993" x2="792.2857142857142" y2="334.8066028176807" stroke="#64748B" stroke-width="2.4"/>
+<circle cx="792.2857142857142" cy="388.27267992184" r="8" fill="#FAFAF7" stroke="#64748B" stroke-width="2"/>
+<text x="702.2661830357142" y="366.71267992184" font-family="Arial" font-size="24" font-weight="700" fill="#64748B">Before</text>
+<text x="246.56640625" y="559.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">Successful defensive reviews retained (%)</text>
+<text x="26" y="595.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">Y: one minus two corrections / 1,000 opportunities</text>
+<text x="26" y="634.82" font-family="Arial" font-size="22" font-weight="400" fill="#20252B">1 Reference (red)  ·  2 Min 3  ·  3 Min 10</text>
+<text x="26" y="666.82" font-family="Arial" font-size="22" font-weight="400" fill="#20252B">4–6 Wider bands: min 3, 5, 10  ·  7 Inning groups</text>
+<text x="26" y="698.82" font-family="Arial" font-size="22" font-weight="400" fill="#20252B">8 Pool score  ·  9 Wider bands + inning groups</text>
+<text x="26" y="742.82" font-family="Arial" font-size="22" font-weight="400" fill="#64748B">All require ≥3 games per group. Min = opportunities per group; wider bands merge</text>
+<text x="26" y="770.5400000000001" font-family="Arial" font-size="22" font-weight="400" fill="#64748B">half-inch intervals. Rules reuse the same data. This relationship is not causal.</text>
+</g>
+</svg>

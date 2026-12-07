@@ -1,0 +1,535 @@
+{
+  "created_time": "2026-11-30T16:29:43.653Z",
+  "modified_time": "2026-12-04T16:02:56.618Z",
+  "range": "'Team Needs'!A1:Q85",
+  "majorDimension": "ROWS",
+  "values": [
+    [
+      "Top 5 projected incumbents per team • qualified Bat/Mix scores; other slots are draft needs"
+    ],
+    [
+      "Slot",
+      "Florida",
+      "LSU",
+      "Miss St.",
+      "Tennessee",
+      "TEXAS A&M",
+      "Vandy",
+      null,
+      "Team",
+      "Remaining NIL"
+    ],
+    [
+      "SP1",
+      "Aidan King",
+      "Cooper Moore",
+      "Tomas Valincius",
+      "Tegan Kuhns",
+      "Kade Anderson",
+      "Connor Hamilton",
+      null,
+      "Florida",
+      "$245,000"
+    ],
+    [
+      "SP2",
+      "Liam Peterson",
+      "Casan Evans",
+      "Ryan McPherson",
+      "Bo Rhudy",
+      "Gage Jump",
+      "Justin Lamkin",
+      null,
+      "LSU",
+      "$50,000"
+    ],
+    [
+      "SP3",
+      "Liam Doyle",
+      "Hagen Smith",
+      "Carter Holton",
+      "Nate Dohm",
+      "Zach Root",
+      "Javyn Pimental",
+      null,
+      "Miss St.",
+      "$245,000"
+    ],
+    [
+      "SP4",
+      "JD Thompson",
+      "Anthony Eyanson",
+      "Gage Wood",
+      "Aaron Combs",
+      "Aiden Sims",
+      "Ryan Prager",
+      null,
+      "Tennessee",
+      "$305,000"
+    ],
+    [
+      "CL",
+      "Ben Davis",
+      "Cam Tilly",
+      "Tyler Pitzer",
+      "Griffin Herring",
+      "Clayton Freshcorn",
+      "Brennan Seiber",
+      null,
+      "TEXAS A&M",
+      "$25,000"
+    ],
+    [
+      "RP1",
+      "Jackson Barberi",
+      "Ty Good",
+      "Chris Cortez",
+      "Tyler Davis",
+      "Chase Shores",
+      "Brady Frederick",
+      null,
+      "Vandy",
+      "$125,000"
+    ],
+    [
+      "RP2",
+      "Garrett Gainey",
+      "Brian Curley",
+      "Jake Clemente",
+      "Evan Aschenbeck",
+      null,
+      "Cal Higgins"
+    ],
+    [
+      "RP3",
+      "AJ Causey",
+      null,
+      "Tanner Franklin",
+      "Carson Myers"
+    ],
+    [
+      "RP4",
+      "Brandon Neely",
+      null,
+      "Mason Morris",
+      "Brooks Auger"
+    ],
+    [
+      "1B",
+      "Will Hodo",
+      "Ryan Nicholson",
+      null,
+      "Levi Clark",
+      "Andrew Fischer",
+      "Jac Caglianone"
+    ],
+    [
+      "2B",
+      "Émilien Pitre",
+      "Peyton Stovall",
+      "Christian Moore",
+      "Daniel Dickinson",
+      "Chris Hacopian",
+      "Mike Mancini"
+    ],
+    [
+      "3B",
+      null,
+      "Tommy White",
+      "Ace Reese",
+      "Henry Ford",
+      "Gavin Grahovac",
+      "Brodie Johnston"
+    ],
+    [
+      "SS",
+      "Brendan Lawson",
+      "Steven Milam",
+      null,
+      "David Mershon",
+      "Nico Partida",
+      "Ryan Kucherak"
+    ],
+    [
+      "LF",
+      "Blake Cyr",
+      "Dalton Bargo",
+      "Bryce Chance",
+      "Ryan Waldschmidt",
+      "Charles Davalan",
+      "Logan Johnstone"
+    ],
+    [
+      "CF",
+      "Kyle Jones",
+      "Derek Curiel",
+      "Noah Sullivan",
+      "Reese Champan",
+      "Hunter Ensley",
+      "Braden Holcomb"
+    ],
+    [
+      "RF",
+      "Dakota Jordan",
+      "Jake Brown",
+      "Jacob Parker",
+      "Dylan Goldstein",
+      "Kavares Tears",
+      "Max Belyeu"
+    ],
+    [
+      "C",
+      "Cole Messina",
+      "Cade Arrambide",
+      "Easton Carmichael",
+      "Garrett Wright",
+      "Luke Heyman",
+      "Bear Harrison"
+    ],
+    [
+      "DH",
+      "Caden McDonald",
+      null,
+      null,
+      null,
+      "Brody Donay"
+    ],
+    [],
+    [
+      "Budget cap",
+      "$3,000,000",
+      "$3,000,000",
+      "$3,000,000",
+      "$3,000,000",
+      "$3,000,000",
+      "$3,000,000"
+    ],
+    [
+      "Budget remaining",
+      "$245,000",
+      "$50,000",
+      "$245,000",
+      "$305,000",
+      "$25,000",
+      "$125,000"
+    ],
+    [
+      "Pre-draft NIL",
+      "$1,200,000",
+      "$395,000",
+      "$1,310,000",
+      "$500,000",
+      "$420,000",
+      "$485,000"
+    ],
+    [
+      "Draft NIL spent",
+      "$1,555,000",
+      "$2,555,000",
+      "$1,445,000",
+      "$2,195,000",
+      "$2,555,000",
+      "$2,390,000"
+    ],
+    [
+      "Draft picks",
+      "16",
+      "16",
+      "16",
+      "16",
+      "16",
+      "16"
+    ],
+    [
+      "Budget status",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+    ],
+    [
+      "Open lineup slots",
+      "1",
+      "3",
+      "3",
+      "1",
+      "3",
+      "3"
+    ],
+    [
+      "Bench • extra drafted players (not assigned to lineup)"
+    ],
+    [
+      "Bench slot",
+      "Florida",
+      "LSU",
+      "Miss St.",
+      "Tennessee",
+      "TEXAS A&M",
+      "Vandy"
+    ],
+    [
+      "Bench 1",
+      "Ben Hess",
+      "Samuel Dutton",
+      "Braden Montgomery",
+      "Corey Collins",
+      "Pico Kohn",
+      "Charlie Condon"
+    ],
+    [
+      "Bench 2",
+      "Jace Laviolette",
+      "Kyson Witherspoon",
+      "Ethan Petry",
+      "Gage Miller",
+      "Greg Farone",
+      "Dylan Dreiling"
+    ],
+    [
+      "Bench 3",
+      "Cam Appenzeller",
+      "Ike Irish",
+      "Bo Rhudy",
+      "Dillon Carter",
+      "Riley Quick",
+      "Kade Snell"
+    ],
+    [
+      "Bench 4",
+      "Dean Curley",
+      "Luke Holman",
+      "Joshua Whritenour",
+      "Rylan Galvan",
+      "Billy Amick",
+      "Gavin Kilen"
+    ],
+    [
+      "Bench 5",
+      "Fernando Gonzalez",
+      "Caden Sorrell",
+      "Kolten Smith",
+      "Zane Badmaev",
+      "Gavin Casas",
+      "Max Kaufer"
+    ],
+    [
+      "Bench 6",
+      "Will Gasparino",
+      "Riley Nelson",
+      "Nate Williams",
+      null,
+      "Wehiwa Aloy",
+      "Michael Anderson"
+    ],
+    [
+      "Bench 7",
+      null,
+      "Hudson White",
+      "Pierce Coppola",
+      null,
+      null,
+      "Paxton Kling"
+    ],
+    [
+      "Bench 8",
+      null,
+      null,
+      "Thomas Burns"
+    ],
+    [
+      "Bench 9"
+    ],
+    [
+      "Bench 10"
+    ],
+    [
+      "Bench 11"
+    ],
+    [
+      "Bench 12"
+    ],
+    [
+      "Bench 13"
+    ],
+    [
+      "Bench 14"
+    ],
+    [
+      "Bench 15"
+    ],
+    [
+      "Bench 16"
+    ],
+    [
+      "Bench 17"
+    ],
+    [
+      "Bench 18"
+    ],
+    [
+      "Bench 19"
+    ],
+    [
+      "Bench 20"
+    ],
+    [
+      "Drafted players (all picks; name / position / NIL)"
+    ],
+    [
+      null,
+      "Florida",
+      "LSU",
+      "Miss St.",
+      "Tennessee",
+      "TEXAS A&M",
+      "Vandy"
+    ],
+    [
+      null,
+      "Ben Davis | RP | $50,000",
+      "Hagen Smith | SP | $380,000",
+      "Braden Montgomery | RF | $375,000",
+      "Griffin Herring | RP | $215,000",
+      "Kade Anderson | SP | $250,000",
+      "Jac Caglianone | 1B | $740,000"
+    ],
+    [
+      null,
+      "Garrett Gainey | RP | $40,000",
+      "Ryan Nicholson | 1B | $170,000",
+      "Christian Moore | 2B | $390,000",
+      "Tyler Davis | RP | $50,000",
+      "Gage Jump | SP | $215,000",
+      "Charlie Condon | 3B | $715,000"
+    ],
+    [
+      null,
+      "Liam Doyle | SP | $360,000",
+      "Anthony Eyanson | SP | $325,000",
+      "Carter Holton | SP | $35,000",
+      "Corey Collins | 1B | $325,000",
+      "Zach Root | SP | $265,000",
+      "Justin Lamkin | SP | $150,000"
+    ],
+    [
+      null,
+      "JD Thompson | SP | $50,000",
+      "Samuel Dutton | SP | $150,000",
+      "Gage Wood | SP | $110,000",
+      "Evan Aschenbeck | RP | $350,000",
+      "Chase Shores | SP | $45,000",
+      "Dylan Dreiling | LF | $245,000"
+    ],
+    [
+      null,
+      "AJ Causey | RP | $145,000",
+      "Tommy White | 3B | $140,000",
+      "Chris Cortez | RP | $65,000",
+      "Carson Myers | RP | $140,000",
+      "Andrew Fischer | 1B | $380,000",
+      "Kade Snell | LF | $90,000"
+    ],
+    [
+      null,
+      "Brandon Neely | RP | $10,000",
+      "Kyson Witherspoon | SP | $205,000",
+      "Jake Clemente | RP | $160,000",
+      "Nate Dohm | SP | $50,000",
+      "Pico Kohn | SP | $55,000",
+      "Gavin Kilen | 2B | $200,000"
+    ],
+    [
+      null,
+      "Cole Messina | C | $210,000",
+      "Ike Irish | RF | $505,000",
+      "Tanner Franklin | RP | $10,000",
+      "Ryan Waldschmidt | LF | $170,000",
+      "Greg Farone | SP | $20,000",
+      "Max Belyeu | RF | $85,000"
+    ],
+    [
+      null,
+      "Ben Hess | SP | $55,000",
+      "Luke Holman | SP | $300,000",
+      "Mason Morris | RP | $40,000",
+      "Aaron Combs | RP | $65,000",
+      "Riley Quick | SP | $50,000",
+      "Bear Harrison | C | $120,000"
+    ],
+    [
+      null,
+      "Jace Laviolette | CF | $130,000",
+      "Caden Sorrell | CF | $190,000",
+      "Ethan Petry | RF | $75,000",
+      "Gage Miller | 3B | $155,000",
+      "Billy Amick | 3B | $170,000",
+      "Brady Frederick | RP | $5,000"
+    ],
+    [
+      null,
+      "Cam Appenzeller | RP | $55,000",
+      "Riley Nelson | 1B | $90,000",
+      "Easton Carmichael | C | $90,000",
+      "Dillon Carter | CF | $50,000",
+      "Kavares Tears | RF | $250,000",
+      "Cal Higgins | RP | $0"
+    ],
+    [
+      null,
+      "Will Hodo | 1B | $35,000",
+      "Peyton Stovall | 2B | $0",
+      "Bo Rhudy | RP | $25,000",
+      "Rylan Galvan | C | $170,000",
+      "Gavin Casas | 1B | $0",
+      "Javyn Pimental | SP | $5,000"
+    ],
+    [
+      null,
+      "Émilien Pitre | 2B | $160,000",
+      "Dalton Bargo | LF | $0",
+      "Joshua Whritenour | RP | $5,000",
+      "Brooks Auger | RP | $75,000",
+      "Wehiwa Aloy | SS | $375,000",
+      "Max Kaufer | C | $0"
+    ],
+    [
+      null,
+      "Dean Curley | 2B | $115,000",
+      "Brian Curley | SP | $80,000",
+      "Kolten Smith | SP | $0",
+      "Daniel Dickinson | 2B | $60,000",
+      "Luke Heyman | C | $95,000",
+      "Michael Anderson | 1B | $0"
+    ],
+    [
+      null,
+      "Dakota Jordan | RF | $140,000",
+      "Cam Tilly | SP | $10,000",
+      "Nate Williams | RP | $35,000",
+      "David Mershon | SS | $175,000",
+      "Brody Donay | DH | $150,000",
+      "Paxton Kling | CF | $0"
+    ],
+    [
+      null,
+      "Fernando Gonzalez | C | $0",
+      "Hudson White | C | $0",
+      "Pierce Coppola | SP | $20,000",
+      "Dylan Goldstein | RF | $110,000",
+      "Charles Davalan | LF | $170,000",
+      "Ryan Kucherak | SS | $0"
+    ],
+    [
+      null,
+      "Will Gasparino | CF | $0",
+      "Ty Good | RP | $10,000",
+      "Thomas Burns | RP | $10,000",
+      "Zane Badmaev | RP | $35,000",
+      "Hunter Ensley | CF | $65,000",
+      "Ryan Prager | SP | $35,000"
+    ]
+  ]
+}

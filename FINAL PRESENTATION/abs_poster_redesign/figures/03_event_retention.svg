@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="13.7778in" height="7.68056in" viewBox="0 0 992 553" role="img" aria-labelledby="title description">
+<title id="title">The Last Challenge</title>
+<desc id="description">Read each column top to bottom, then move right. Compare ABS inventory associations, audit retained correction events, and examine count composition and support sensitivity.</desc>
+<rect x="0" y="0" width="992" height="553" fill="#FAFAF7" stroke="none" stroke-width="1"/>
+<g id="figure-3-event-retention">
+<text x="26" y="50.3" font-family="Arial" font-size="30" font-weight="700" fill="#14263D">The reference rule retains pitches, loses events</text>
+<text x="26" y="138.87" font-family="Arial" font-size="27" font-weight="700" fill="#64748B">Opportunities</text>
+<rect x="281" y="116" width="533" height="38" fill="#E6E8E8" stroke="none" stroke-width="1"/>
+<rect x="281" y="116" width="471.8996193734301" height="38" fill="#64748B" stroke="none" stroke-width="1"/>
+<text x="824.2275390625" y="146.5" font-family="Arial" font-size="50" font-weight="700" fill="#64748B">88.5%</text>
+<text x="281" y="186.25" font-family="Arial" font-size="25" font-weight="400" fill="#64748B">114,908 / 129,786</text>
+<text x="26" y="260.87" font-family="Arial" font-size="27" font-weight="700" fill="#14263D">Review requests</text>
+<rect x="281" y="238" width="533" height="38" fill="#E6E8E8" stroke="none" stroke-width="1"/>
+<rect x="281" y="238" width="136.90009668063166" height="38" fill="#14263D" stroke="none" stroke-width="1"/>
+<text x="824.2275390625" y="268.5" font-family="Arial" font-size="50" font-weight="700" fill="#14263D">25.7%</text>
+<text x="281" y="308.25" font-family="Arial" font-size="25" font-weight="400" fill="#64748B">797 / 3,103</text>
+<text x="26" y="382.87" font-family="Arial" font-size="27" font-weight="700" fill="#B33A3A">Corrections</text>
+<rect x="281" y="360" width="533" height="38" fill="#E6E8E8" stroke="none" stroke-width="1"/>
+<rect x="281" y="360" width="58.662590327959975" height="38" fill="#B33A3A" stroke="none" stroke-width="1"/>
+<text x="824.2275390625" y="390.5" font-family="Arial" font-size="50" font-weight="700" fill="#B33A3A">11.0%</text>
+<text x="281" y="430.25" font-family="Arial" font-size="25" font-weight="400" fill="#64748B">198 / 1,799</text>
+<text x="264.37890625" y="455.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">0%</text>
+<text x="524.483154296875" y="455.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">50%</text>
+<text x="784.58740234375" y="455.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">100%</text>
+<text x="358.04296875" y="493.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">Share of each original total retained</text>
+</g>
+</svg>

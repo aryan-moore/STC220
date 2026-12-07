@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="15.6111in" height="11.5278in" viewBox="0 0 1124 830" role="img" aria-labelledby="title description">
+<title id="title">The Last Challenge</title>
+<desc id="description">Three questions: how challenge availability relates to review decisions, which successful challenges survive a comparable-situation restriction, and how changing the comparison population changes the estimated association.</desc>
+<rect x="0" y="0" width="1124" height="830" fill="#FAFAF7" stroke="none" stroke-width="1"/>
+<g id="figure-4-opportunity-vs-correction-counts">
+<text x="26" y="50.3" font-family="Arial" font-size="30" font-weight="700" fill="#14263D">Later counts keep pitches, but lose overturns.</text>
+<text x="26" y="88.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">In each count: % retained; successful reviews kept / original</text>
+<text x="253.46354166666663" y="136.44" font-family="Arial" font-size="24" font-weight="700" fill="#20252B">0 strikes</text>
+<text x="578.470703125" y="136.44" font-family="Arial" font-size="24" font-weight="700" fill="#20252B">1 strike</text>
+<text x="890.1302083333333" y="136.44" font-family="Arial" font-size="24" font-weight="700" fill="#20252B">2 strikes</text>
+<text x="26" y="210.25" font-family="Arial" font-size="25" font-weight="700" fill="#20252B">0 balls</text>
+<rect x="143.0" y="154" width="313.3333333333333" height="102" fill="#F0F2F0" stroke="#DCE0E3" stroke-width="0.6"/>
+<text x="156.0" y="184.25" font-family="Arial" font-size="25" font-weight="700" fill="#14263D">Pitches 94.1%</text>
+<text x="156.0" y="218.25" font-family="Arial" font-size="25" font-weight="700" fill="#B33A3A">Successes 37.6%</text>
+<text x="156.0" y="248.82" font-family="Arial" font-size="22" font-weight="400" fill="#64748B">181 / 482 corrections</text>
+<rect x="461.3333333333333" y="154" width="313.3333333333333" height="102" fill="#F0F2F0" stroke="#DCE0E3" stroke-width="0.6"/>
+<text x="474.3333333333333" y="184.25" font-family="Arial" font-size="25" font-weight="700" fill="#14263D">Pitches 88.8%</text>
+<text x="474.3333333333333" y="218.25" font-family="Arial" font-size="25" font-weight="700" fill="#B33A3A">Successes 3.1%</text>
+<text x="474.3333333333333" y="248.82" font-family="Arial" font-size="22" font-weight="400" fill="#64748B">7 / 224 corrections</text>
+<rect x="779.6666666666666" y="154" width="313.3333333333333" height="102" fill="#F0F2F0" stroke="#DCE0E3" stroke-width="0.6"/>
+<text x="792.6666666666666" y="184.25" font-family="Arial" font-size="25" font-weight="700" fill="#14263D">Pitches 91.5%</text>
+<text x="792.6666666666666" y="218.25" font-family="Arial" font-size="25" font-weight="700" fill="#B33A3A">Successes 0.0%</text>
+<text x="792.6666666666666" y="248.82" font-family="Arial" font-size="22" font-weight="400" fill="#64748B">0 / 111 corrections</text>
+<text x="26" y="317.25" font-family="Arial" font-size="25" font-weight="700" fill="#20252B">1 ball</text>
+<rect x="143.0" y="261" width="313.3333333333333" height="102" fill="#F0F2F0" stroke="#DCE0E3" stroke-width="0.6"/>
+<text x="156.0" y="291.25" font-family="Arial" font-size="25" font-weight="700" fill="#14263D">Pitches 87.8%</text>
+<text x="156.0" y="325.25" font-family="Arial" font-size="25" font-weight="700" fill="#B33A3A">Successes 6.3%</text>
+<text x="156.0" y="355.82" font-family="Arial" font-size="22" font-weight="400" fill="#64748B">10 / 159 corrections</text>
+<rect x="461.3333333333333" y="261" width="313.3333333333333" height="102" fill="#F0F2F0" stroke="#DCE0E3" stroke-width="0.6"/>
+<text x="474.3333333333333" y="291.25" font-family="Arial" font-size="25" font-weight="700" fill="#14263D">Pitches 88.7%</text>
+<text x="474.3333333333333" y="325.25" font-family="Arial" font-size="25" font-weight="700" fill="#B33A3A">Successes 0.0%</text>
+<text x="474.3333333333333" y="355.82" font-family="Arial" font-size="22" font-weight="400" fill="#64748B">0 / 178 corrections</text>
+<rect x="779.6666666666666" y="261" width="313.3333333333333" height="102" fill="#F0F2F0" stroke="#DCE0E3" stroke-width="0.6"/>
+<text x="792.6666666666666" y="291.25" font-family="Arial" font-size="25" font-weight="700" fill="#14263D">Pitches 91.6%</text>
+<text x="792.6666666666666" y="325.25" font-family="Arial" font-size="25" font-weight="700" fill="#B33A3A">Successes 0.0%</text>
+<text x="792.6666666666666" y="355.82" font-family="Arial" font-size="22" font-weight="400" fill="#64748B">0 / 146 corrections</text>
+<text x="26" y="424.25" font-family="Arial" font-size="25" font-weight="700" fill="#20252B">2 balls</text>
+<rect x="143.0" y="368" width="313.3333333333333" height="102" fill="#F0F2F0" stroke="#DCE0E3" stroke-width="0.6"/>
+<text x="156.0" y="398.25" font-family="Arial" font-size="25" font-weight="700" fill="#14263D">Pitches 72.5%</text>
+<text x="156.0" y="432.25" font-family="Arial" font-size="25" font-weight="700" fill="#B33A3A">Successes 0.0%</text>
+<text x="156.0" y="462.82" font-family="Arial" font-size="22" font-weight="400" fill="#64748B">0 / 65 corrections</text>
+<rect x="461.3333333333333" y="368" width="313.3333333333333" height="102" fill="#F0F2F0" stroke="#DCE0E3" stroke-width="0.6"/>
+<text x="474.3333333333333" y="398.25" font-family="Arial" font-size="25" font-weight="700" fill="#14263D">Pitches 80.5%</text>
+<text x="474.3333333333333" y="432.25" font-family="Arial" font-size="25" font-weight="700" fill="#B33A3A">Successes 0.0%</text>
+<text x="474.3333333333333" y="462.82" font-family="Arial" font-size="22" font-weight="400" fill="#64748B">0 / 96 corrections</text>
+<rect x="779.6666666666666" y="368" width="313.3333333333333" height="102" fill="#F0F2F0" stroke="#DCE0E3" stroke-width="0.6"/>
+<text x="792.6666666666666" y="398.25" font-family="Arial" font-size="25" font-weight="700" fill="#14263D">Pitches 89.0%</text>
+<text x="792.6666666666666" y="432.25" font-family="Arial" font-size="25" font-weight="700" fill="#B33A3A">Successes 0.0%</text>
+<text x="792.6666666666666" y="462.82" font-family="Arial" font-size="22" font-weight="400" fill="#64748B">0 / 134 corrections</text>
+<text x="26" y="531.25" font-family="Arial" font-size="25" font-weight="700" fill="#20252B">3 balls</text>
+<rect x="143.0" y="475" width="313.3333333333333" height="102" fill="#F0F2F0" stroke="#DCE0E3" stroke-width="0.6"/>
+<text x="156.0" y="505.25" font-family="Arial" font-size="25" font-weight="700" fill="#14263D">Pitches 28.5%</text>
+<text x="156.0" y="539.25" font-family="Arial" font-size="25" font-weight="700" fill="#B33A3A">Successes 0.0%</text>
+<text x="156.0" y="569.82" font-family="Arial" font-size="22" font-weight="400" fill="#64748B">0 / 23 corrections</text>
+<rect x="461.3333333333333" y="475" width="313.3333333333333" height="102" fill="#F0F2F0" stroke="#DCE0E3" stroke-width="0.6"/>
+<text x="474.3333333333333" y="505.25" font-family="Arial" font-size="25" font-weight="700" fill="#14263D">Pitches 62.7%</text>
+<text x="474.3333333333333" y="539.25" font-family="Arial" font-size="25" font-weight="700" fill="#B33A3A">Successes 0.0%</text>
+<text x="474.3333333333333" y="569.82" font-family="Arial" font-size="22" font-weight="400" fill="#64748B">0 / 58 corrections</text>
+<rect x="779.6666666666666" y="475" width="313.3333333333333" height="102" fill="#F0F2F0" stroke="#DCE0E3" stroke-width="0.6"/>
+<text x="792.6666666666666" y="505.25" font-family="Arial" font-size="25" font-weight="700" fill="#14263D">Pitches 81.4%</text>
+<text x="792.6666666666666" y="539.25" font-family="Arial" font-size="25" font-weight="700" fill="#B33A3A">Successes 0.0%</text>
+<text x="792.6666666666666" y="569.82" font-family="Arial" font-size="22" font-weight="400" fill="#64748B">0 / 123 corrections</text>
+<text x="26" y="627.25" font-family="Arial" font-size="25" font-weight="700" fill="#20252B">Nine counts retain no overturn-favoring called balls—and therefore no corrections. At</text>
+<text x="26" y="658.75" font-family="Arial" font-size="25" font-weight="700" fill="#20252B">0–0, 181/482 corrections survive; at all other counts combined, 17/1,317 survive.</text>
+<text x="26" y="741.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">91.4% of retained corrections occur at 0–0. This is a consequence of the selected sample, not</text>
+<text x="26" y="771.6800000000001" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">evidence that first-pitch reviews work better.</text>
+</g>
+</svg>

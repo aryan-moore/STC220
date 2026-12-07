@@ -1,0 +1,17 @@
+{
+  "iterations": 11,
+  "warnings": [],
+  "optimizer": "Newton same fixed C1 objective",
+  "objective_gradient_max": 8.545896383049811e-07,
+  "features": 1805,
+  "hessian_solve_error": 7.849623728795052e-17,
+  "gradient_check_error": 1.0553862471451847e-13,
+  "weight_min": 0.00011269445544822047,
+  "weight_max": 0.9941731326131069,
+  "e_min": 0.00011269445544822047,
+  "e_max": 0.981278587407705,
+  "outside_05_95_fraction": 0.12981832163798904,
+  "max_abs_smd_before": 0.6006472445557871,
+  "max_abs_smd_after": 0.02790373639788984,
+  "note": "Ridge propensity,approximate balance;fixed preprocessing;first-order fit+empirical sandwich,shrinkage bias excluded"
+}

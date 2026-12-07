@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="12.0556in" height="8.19444in" viewBox="0 0 868 590" role="img" aria-labelledby="title description">
+<title id="title">The Last Challenge</title>
+<desc id="description">Three questions: how challenge availability relates to review decisions, which successful challenges survive a comparable-situation restriction, and how changing the comparison population changes the estimated association.</desc>
+<rect x="0" y="0" width="868" height="590" fill="#FAFAF7" stroke="none" stroke-width="1"/>
+<g id="figure-5-nine-comparison-rules">
+<text x="26" y="49.49" font-family="Arial" font-size="29" font-weight="700" fill="#14263D">Nine rules give estimates closer to zero</text>
+<text x="26" y="88.25" font-family="Arial" font-size="25" font-weight="400" fill="#64748B">Original weighting model; 95% intervals</text>
+<rect x="328.8409007775153" y="137" width="151.23261809462207" height="316" fill="#E4E7E9" stroke="none" stroke-width="1"/>
+<line x1="404.4572098248263" y1="137" x2="404.4572098248263" y2="453" stroke="#64748B" stroke-width="1.5" stroke-dasharray="5,4"/>
+<line x1="372.0" y1="137" x2="372.0" y2="453" stroke="#DCE0E3" stroke-width="1"/>
+<text x="359.45849609375" y="487.82" font-family="Arial" font-size="22" font-weight="400" fill="#64748B">−6</text>
+<line x1="482.0" y1="137" x2="482.0" y2="453" stroke="#DCE0E3" stroke-width="1"/>
+<text x="469.45849609375" y="487.82" font-family="Arial" font-size="22" font-weight="400" fill="#64748B">−4</text>
+<line x1="592.0" y1="137" x2="592.0" y2="453" stroke="#DCE0E3" stroke-width="1"/>
+<text x="579.45849609375" y="487.82" font-family="Arial" font-size="22" font-weight="400" fill="#64748B">−2</text>
+<line x1="702.0" y1="137" x2="702.0" y2="453" stroke="#64748B" stroke-width="1"/>
+<text x="695.88232421875" y="487.82" font-family="Arial" font-size="22" font-weight="400" fill="#64748B">0</text>
+<text x="26" y="160.82" font-family="Arial" font-size="22" font-weight="700" fill="#B33A3A">Min 5 / group (reference)</text>
+<line x1="643.0281189536181" y1="154" x2="712.592013768839" y2="154" stroke="#B33A3A" stroke-width="3.2"/>
+<line x1="643.0281189536181" y1="147" x2="643.0281189536181" y2="161" stroke="#B33A3A" stroke-width="2.3"/>
+<line x1="712.592013768839" y1="147" x2="712.592013768839" y2="161" stroke="#B33A3A" stroke-width="2.3"/>
+<polygon points="677.8100663612286,145 686.8100663612286,154 677.8100663612286,163 668.8100663612286,154" fill="#B33A3A" stroke="#B33A3A" stroke-width="2"/>
+<text x="781.2734375" y="161.44" font-family="Arial" font-size="24" font-weight="700" fill="#B33A3A">−0.44</text>
+<text x="26" y="195.82" font-family="Arial" font-size="22" font-weight="400" fill="#14263D">Min 3 / group</text>
+<line x1="575.870062288509" y1="189" x2="675.5744126195054" y2="189" stroke="#14263D" stroke-width="3.2"/>
+<line x1="575.870062288509" y1="182" x2="575.870062288509" y2="196" stroke="#14263D" stroke-width="2.3"/>
+<line x1="675.5744126195054" y1="182" x2="675.5744126195054" y2="196" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="625.7222374540072" cy="189" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="781.2734375" y="196.44" font-family="Arial" font-size="24" font-weight="400" fill="#14263D">−1.39</text>
+<text x="26" y="230.82" font-family="Arial" font-size="22" font-weight="400" fill="#14263D">Min 10 / group</text>
+<line x1="686.6227632511784" y1="224" x2="719.2935032690682" y2="224" stroke="#14263D" stroke-width="3.2"/>
+<line x1="686.6227632511784" y1="217" x2="686.6227632511784" y2="231" stroke="#14263D" stroke-width="2.3"/>
+<line x1="719.2935032690682" y1="217" x2="719.2935032690682" y2="231" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="702.9581332601233" cy="224" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="781.2734375" y="231.44" font-family="Arial" font-size="24" font-weight="400" fill="#14263D">+0.02</text>
+<text x="26" y="265.82" font-family="Arial" font-size="22" font-weight="400" fill="#14263D">Wider bins; min 3</text>
+<line x1="535.368384848017" y1="259" x2="660.1000012724842" y2="259" stroke="#14263D" stroke-width="3.2"/>
+<line x1="535.368384848017" y1="252" x2="535.368384848017" y2="266" stroke="#14263D" stroke-width="2.3"/>
+<line x1="660.1000012724842" y1="252" x2="660.1000012724842" y2="266" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="597.7341930602506" cy="259" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="781.2734375" y="266.44" font-family="Arial" font-size="24" font-weight="400" fill="#14263D">−1.90</text>
+<text x="26" y="300.82" font-family="Arial" font-size="22" font-weight="400" fill="#14263D">Wider bins; min 5</text>
+<line x1="604.9735450098698" y1="294" x2="696.4011865516667" y2="294" stroke="#14263D" stroke-width="3.2"/>
+<line x1="604.9735450098698" y1="287" x2="604.9735450098698" y2="301" stroke="#14263D" stroke-width="2.3"/>
+<line x1="696.4011865516667" y1="287" x2="696.4011865516667" y2="301" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="650.6873657807682" cy="294" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="781.2734375" y="301.44" font-family="Arial" font-size="24" font-weight="400" fill="#14263D">−0.93</text>
+<text x="26" y="335.82" font-family="Arial" font-size="22" font-weight="400" fill="#14263D">Wider bins; min 10</text>
+<line x1="656.3339449568448" y1="329" x2="709.3011550852457" y2="329" stroke="#14263D" stroke-width="3.2"/>
+<line x1="656.3339449568448" y1="322" x2="656.3339449568448" y2="336" stroke="#14263D" stroke-width="2.3"/>
+<line x1="709.3011550852457" y1="322" x2="709.3011550852457" y2="336" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="682.8175500210452" cy="329" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="781.2734375" y="336.44" font-family="Arial" font-size="24" font-weight="400" fill="#14263D">−0.35</text>
+<text x="26" y="370.82" font-family="Arial" font-size="22" font-weight="400" fill="#14263D">Innings grouped</text>
+<line x1="536.4129027649044" y1="364" x2="656.0584257185574" y2="364" stroke="#14263D" stroke-width="3.2"/>
+<line x1="536.4129027649044" y1="357" x2="536.4129027649044" y2="371" stroke="#14263D" stroke-width="2.3"/>
+<line x1="656.0584257185574" y1="357" x2="656.0584257185574" y2="371" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="596.235664241731" cy="364" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="781.2734375" y="371.44" font-family="Arial" font-size="24" font-weight="400" fill="#14263D">−1.92</text>
+<text x="26" y="405.82" font-family="Arial" font-size="22" font-weight="400" fill="#14263D">Score bands pooled</text>
+<line x1="560.3107502166217" y1="399" x2="680.368577964945" y2="399" stroke="#14263D" stroke-width="3.2"/>
+<line x1="560.3107502166217" y1="392" x2="560.3107502166217" y2="406" stroke="#14263D" stroke-width="2.3"/>
+<line x1="680.368577964945" y1="392" x2="680.368577964945" y2="406" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="620.3396640907833" cy="399" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="781.2734375" y="406.44" font-family="Arial" font-size="24" font-weight="400" fill="#14263D">−1.48</text>
+<text x="26" y="440.82" font-family="Arial" font-size="22" font-weight="400" fill="#14263D">Bins + innings grouped</text>
+<line x1="482.09543793951957" y1="434" x2="619.2906478821094" y2="434" stroke="#14263D" stroke-width="3.2"/>
+<line x1="482.09543793951957" y1="427" x2="482.09543793951957" y2="441" stroke="#14263D" stroke-width="2.3"/>
+<line x1="619.2906478821094" y1="427" x2="619.2906478821094" y2="441" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="550.6930429108145" cy="434" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="781.2734375" y="441.44" font-family="Arial" font-size="24" font-weight="400" fill="#14263D">−2.75</text>
+<rect x="26" y="113" width="19" height="14" fill="#E4E7E9" stroke="none" stroke-width="1"/>
+<text x="55" y="124.82" font-family="Arial" font-size="22" font-weight="400" fill="#64748B">Gray band: before restriction</text>
+<text x="325.421875" y="525.82" font-family="Arial" font-size="22" font-weight="400" fill="#64748B">Successful challenges / 1,000 opportunities</text>
+</g>
+</svg>

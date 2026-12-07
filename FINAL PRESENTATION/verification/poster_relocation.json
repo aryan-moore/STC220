@@ -1,0 +1,23 @@
+[
+  {
+    "original": "abs_poster_final/poster_print.pdf",
+    "current": "FINAL PRESENTATION/poster/poster_print.pdf",
+    "original_path_is_compatibility_symlink": true,
+    "sha256_before": "4add9dcfbfcadfe158390915c935285b6baae6985d7459dd1835cd78246fb9fe",
+    "sha256_after": "4add9dcfbfcadfe158390915c935285b6baae6985d7459dd1835cd78246fb9fe"
+  },
+  {
+    "original": "abs_poster_final/poster_editable.pptx",
+    "current": "FINAL PRESENTATION/poster/poster_editable.pptx",
+    "original_path_is_compatibility_symlink": true,
+    "sha256_before": "a6daff5db66722e7f01ac482c84a25393c8ff03fb3cca069e43d5a5ec3e8a9f0",
+    "sha256_after": "a6daff5db66722e7f01ac482c84a25393c8ff03fb3cca069e43d5a5ec3e8a9f0"
+  },
+  {
+    "original": "abs_poster_final/poster_preview.png",
+    "current": "FINAL PRESENTATION/poster/poster_preview.png",
+    "original_path_is_compatibility_symlink": true,
+    "sha256_before": "efeb6fe93f94953b94092756ba148b7d0e964c00a8921a29d318333f0463217b",
+    "sha256_after": "efeb6fe93f94953b94092756ba148b7d0e964c00a8921a29d318333f0463217b"
+  }
+]

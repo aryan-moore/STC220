@@ -1,0 +1,18 @@
+Resuming after complete, source-checked score models.
+Half table columns ['person_id', 'opportunities_early', 'challenges_early', 'overturns_early', 'opportunities_late', 'challenges_late', 'overturns_late', 'early_raw', 'late_raw', 'early_EB', 'early_EB_low', 'early_EB_high', 'early_reliability', 'late_EB', 'late_EB_low', 'late_EB_high', 'role']
+Rank columns ['person_id', 'opportunities', 'challenges', 'overturns', 'raw_rate', 'EB_mean', 'EB_low', 'EB_high', 'EB_reliability', 'raw_rank', 'EB_rank', 'role']
+   role                     specification target      n  model_n  attempts  estimate       se    ci_low   ci_high  game_only_se  two_way_variance  mde80_pp  leading_standardized  trailing_standardized
+ Batter                               raw    all  58620    58620      2605 -0.004809 0.002034 -0.008796 -0.000822      0.001974      4.137293e-06  0.569855              0.045067               0.049877
+ Batter                      context_team    all  58620    58620      2605 -0.003561 0.001912 -0.007309  0.000187      0.001940      3.655841e-06  0.535673              0.043291               0.046852
+ Batter                     geometry_team    all  58620    58620      2605 -0.003625 0.001743 -0.007041 -0.000209      0.001804      3.037368e-06  0.488264              0.042930               0.046555
+ Batter                  geometry_players    all  58620    58620      2605 -0.003131 0.001713 -0.006490  0.000227      0.001760      2.935923e-06  0.480041              0.043493               0.046624
+ Batter         geometry_players_penalty5    all  58620    58620      2605 -0.003360 0.001663 -0.006619 -0.000101      0.001724      2.764747e-06  0.465837              0.043207               0.046567
+ Batter        geometry_players_magnitude    all  58620    58620      2605 -0.003861 0.001924 -0.007633 -0.000090      0.001902      3.703149e-06  0.539128              0.044152               0.048013
+ Batter geometry_players_score_consistent    all  57363    57363      2533 -0.003267 0.001753 -0.006703  0.000169      0.001765      3.072563e-06  0.491085              0.043092               0.046359
+Defense                               raw    all 130100   130100      3103  0.005007 0.001018  0.003012  0.007002      0.000976      1.036455e-06  0.285221              0.027359               0.022352
+Defense                      context_team    all 130100   130100      3103  0.003088 0.001105  0.000922  0.005254      0.001009      1.221620e-06  0.309652              0.025496               0.022407
+Defense                     geometry_team    all 130100   130100      3103  0.002912 0.000906  0.001137  0.004688      0.000857      8.208738e-07  0.253831              0.025462               0.022550
+Defense                  geometry_players    all 130100   130100      3103  0.002564 0.000880  0.000841  0.004288      0.000850      7.735721e-07  0.246409              0.025327               0.022763
+Defense         geometry_players_penalty5    all 130100   130100      3103  0.002752 0.000878  0.001031  0.004472      0.000835      7.705138e-07  0.245921              0.025406               0.022654
+Defense        geometry_players_magnitude    all 130100   130100      3103  0.002200 0.000956  0.000326  0.004073      0.000925      9.138342e-07  0.267818              0.025454               0.023255
+Defense geometry_players_score_consistent    all 127395   127395      3033  0.002408 0.000901  0.000642  0.004175      0.000856      8.123346e-07  0.252507              0.025210               0.022802

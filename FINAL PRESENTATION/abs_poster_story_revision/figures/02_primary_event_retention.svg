@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="15.7222in" height="7.95833in" viewBox="0 0 1132 573" role="img" aria-labelledby="title description">
+<title id="title">The Last Challenge</title>
+<desc id="description">Three questions: how challenge availability relates to review decisions, which successful challenges survive a comparable-situation restriction, and how changing the comparison population changes the estimated association.</desc>
+<rect x="0" y="0" width="1132" height="573" fill="#FAFAF7" stroke="none" stroke-width="1"/>
+<g id="figure-2-primary-event-retention">
+<text x="26" y="51.92" font-family="Arial" font-size="32" font-weight="700" fill="#14263D">Most opportunities survive. Most successes do not.</text>
+<text x="26" y="94.87" font-family="Arial" font-size="27" font-weight="400" fill="#64748B">Defense: share retained by the reference comparison rule</text>
+<text x="25.7578125" y="479.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">0%</text>
+<line x1="83" y1="472.0" x2="1106" y2="472.0" stroke="#DCE0E3" stroke-width="1"/>
+<text x="12.96630859375" y="393.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">50%</text>
+<line x1="83" y1="386.0" x2="1106" y2="386.0" stroke="#DCE0E3" stroke-width="1"/>
+<text x="0.1748046875" y="307.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">100%</text>
+<line x1="83" y1="300.0" x2="1106" y2="300.0" stroke="#DCE0E3" stroke-width="1"/>
+<text x="89.74658203125" y="186.42000000000002" font-family="Arial" font-size="82" font-weight="700" fill="#14263D">88.5%</text>
+<text x="154.435791015625" y="242.49" font-family="Arial" font-size="29" font-weight="700" fill="#14263D">Eligible</text>
+<text x="113.371337890625" y="276.49" font-family="Arial" font-size="29" font-weight="700" fill="#14263D">opportunities</text>
+<rect x="105.0" y="319.7171959995685" width="202" height="152.28280400043147" fill="#14263D" stroke="none" stroke-width="1"/>
+<text x="101.18115234374999" y="517.06" font-family="Arial" font-size="26" font-weight="400" fill="#64748B">114,908 / 129,786</text>
+<text x="449.74658203125" y="186.42000000000002" font-family="Arial" font-size="82" font-weight="700" fill="#64748B">25.7%</text>
+<text x="500.728759765625" y="242.49" font-family="Arial" font-size="29" font-weight="700" fill="#64748B">Requests</text>
+<text x="497.500244140625" y="276.49" font-family="Arial" font-size="29" font-weight="700" fill="#64748B">for review</text>
+<rect x="465.0" y="427.82210763776993" width="202" height="44.1778923622301" fill="#64748B" stroke="none" stroke-width="1"/>
+<text x="500.94287109375" y="517.06" font-family="Arial" font-size="26" font-weight="400" fill="#64748B">797 / 3,103</text>
+<text x="809.74658203125" y="186.42000000000002" font-family="Arial" font-size="82" font-weight="700" fill="#B33A3A">11.0%</text>
+<text x="849.43603515625" y="242.49" font-family="Arial" font-size="29" font-weight="700" fill="#B33A3A">Successful</text>
+<text x="851.05029296875" y="276.49" font-family="Arial" font-size="29" font-weight="700" fill="#B33A3A">challenges</text>
+<rect x="825.0" y="453.0694830461367" width="202" height="18.930516953863258" fill="#B33A3A" stroke="none" stroke-width="1"/>
+<text x="860.94287109375" y="517.06" font-family="Arial" font-size="26" font-weight="400" fill="#64748B">198 / 1,799</text>
+</g>
+</svg>

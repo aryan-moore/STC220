@@ -1,0 +1,16 @@
+{
+  "inputs": {
+    "results/exploratory_directions/game_split.csv": "7f746f81b561b01f72cc0376e262485612f592390aa0ce7a7d72ef8d82d378a9",
+    "results/abs_inventory_pitch_behavior_2026_12_01/authorized_events.pkl.gz": "5d1f2db742abf5f6332caf15db59e13964089dfee5a468cdd70110f42faf7d2c",
+    "abs_poster_final/logs/final_verification.json": "abd4bf060c9729cda99f5070689928e161d1bf9148b0e856ab76eb3033796df2",
+    "abs_poster_final/poster_print.pdf": "4add9dcfbfcadfe158390915c935285b6baae6985d7459dd1835cd78246fb9fe",
+    "abs_poster_final/poster_editable.pptx": "a6daff5db66722e7f01ac482c84a25393c8ff03fb3cca069e43d5a5ec3e8a9f0",
+    "abs_poster_final/poster_preview.png": "efeb6fe93f94953b94092756ba148b7d0e964c00a8921a29d318333f0463217b",
+    "abs_poster_final/logs/course_requirements.json": "2e361348d255f39d535cddec415ebaeac66653ce0f227ca1f79beefeda1157e6"
+  },
+  "database_stat": [
+    4124635136,
+    1793888904332896548
+  ],
+  "prior_files": 3243
+}

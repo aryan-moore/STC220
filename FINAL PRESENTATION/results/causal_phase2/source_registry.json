@@ -1,0 +1,45 @@
+{
+  "verified_sources": [
+    {
+      "url": "https://www.mlb.com/news/abs-challenge-system-mlb-2026",
+      "section": "Extra innings questions",
+      "verified": "Conditional replenishment; no bonus for positive-bank entrants"
+    },
+    {
+      "url": "https://www.mlb.com/glossary/rules/designated-runner",
+      "section": "Definition",
+      "verified": "Regular-season automatic runner"
+    },
+    {
+      "url": "https://baseballsavant.mlb.com/csv-docs",
+      "section": "plate_x/plate_z/sz_top/sz_bot",
+      "verified": "2026 ABS-aligned definitions"
+    },
+    {
+      "url": "https://arxiv.org/html/2609.25525v1",
+      "section": "RQ1/RQ3 and4.2",
+      "verified": "Feedback and challenge-choice scope"
+    },
+    {
+      "url": "https://arxiv.org/html/2610.39452",
+      "section": "2.1/2.2 and3/4",
+      "verified": "Reconstruction, unreviewed uncertainty, extra restoration and policy simulation scope"
+    },
+    {
+      "url": "https://web.stanford.edu/~leinav/pubs/IER2012.pdf",
+      "section": "Abstract/introduction",
+      "verified": "Earlier scarce-review dynamic modeling"
+    },
+    {
+      "url": "https://arxiv.org/abs/1704.00211",
+      "section": "Abstract",
+      "verified": "Incremental interventions and identifying conditions"
+    },
+    {
+      "url": "https://miguelhernan.org/whatifbook",
+      "section": "Author page and longitudinal framework",
+      "verified": "Book provenance; consistency/exchangeability/support framework"
+    }
+  ],
+  "priority_verified": false
+}

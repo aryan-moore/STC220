@@ -1,0 +1,26 @@
+[
+  {
+    "figure": "01_extra_entry_inventory",
+    "caption": "171 permitted extra-inning games; 112 recipient team-games occur in 92 games. Shared offensive/defensive bank.\nGrants are replayed under the verified rule, not independently randomized assignments."
+  },
+  {
+    "figure": "02_extra_opportunity_accounting",
+    "caption": "112 recipients remain in the main sample, including two with no tenth-inning adverse take. Thresholds are diagnostics only.\nPositive bank plus adverse take is an eligibility proxy. End-nine grouping selects on past decisions; these are not causal pre-trends."
+  },
+  {
+    "figure": "03_rd_support_and_provenance",
+    "caption": "Outlier: game 825000, PA 31, pitch 3. Both margins are reconstructed; neither is a verified official signed assignment score.\nThe official feed confirms the existing failed-review label. No outcome-signed running variable or outcome RD was used."
+  },
+  {
+    "figure": "04_sequential_outcome_observation",
+    "caption": "8,246 reviews have official outcomes. Unreviewed review-mediated correction counts are zero; success under a hypothetical request is unknown.\nG-methods could infer missing potential verdicts under exchangeability/support; those causal assumptions are not established here."
+  },
+  {
+    "figure": "05_extra_boundary_context",
+    "caption": "First complete pitch record of each half-inning; missing baserunners remain missing, not filled from later pitches.\nThis state change obstructs a smooth-time scarcity comparison; no causal request-rate discontinuity is estimated."
+  },
+  {
+    "figure": "06_known_zero_access_accounting",
+    "caption": "112 recipient team-games in 92 games: 36 requests and 17 successful corrections. No-grant own-request count is zero by rule.\nWorking game/team-cluster 95% sampling intervals; not randomized-policy uncertainty, a scarcity-rate effect or a run/win benefit."
+  }
+]

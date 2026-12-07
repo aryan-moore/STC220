@@ -1,0 +1,16 @@
+[
+  {
+    "role": "Batter",
+    "rules": 9,
+    "pearson_r": -0.4002046263208692,
+    "spearman_rho": -0.3,
+    "interpretation": "Descriptive relationship among dependent rules; no correlation p-value or causal interpretation."
+  },
+  {
+    "role": "Defense",
+    "rules": 9,
+    "pearson_r": -0.9960246290359092,
+    "spearman_rho": -1.0,
+    "interpretation": "Descriptive relationship among dependent rules; no correlation p-value or causal interpretation."
+  }
+]

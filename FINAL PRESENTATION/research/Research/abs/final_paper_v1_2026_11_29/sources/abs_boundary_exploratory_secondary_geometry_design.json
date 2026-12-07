@@ -1,0 +1,7 @@
+{
+  "status": "Secondary exploratory geometry audit added after primary results",
+  "purpose": "Apply the complete requested geometric uncertainty grid to the detailed decomposition as well",
+  "specification": "Same 12 radius/buffer values; same symmetric decomposition; same >=10 errors and >=3 games per extreme group; recompute shared cells with first distance-bin lower endpoint equal to the buffer; report every variant, never select a result.",
+  "uncertainty": "Same game/batter clustered delta method; cell support conditional in each variant.",
+  "restrictions": "No additional games, source, model selection, confirmatory evaluation or primary-specification change."
+}

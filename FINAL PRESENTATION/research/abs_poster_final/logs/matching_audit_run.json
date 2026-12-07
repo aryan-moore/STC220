@@ -1,0 +1,21 @@
+{
+  "new_propensity_fits": 2,
+  "full_model_recovery": [
+    {
+      "role": "Batter",
+      "recovered_weight_max_difference": 0.0,
+      "solve_error": 6.722053469410127e-17,
+      "full_model_refitted": false
+    },
+    {
+      "role": "Defense",
+      "recovered_weight_max_difference": 0.0,
+      "solve_error": 6.661744723565621e-17,
+      "full_model_refitted": false
+    }
+  ],
+  "original_matching_keys_exactly_reproduced": true,
+  "code_error_found": false,
+  "protected_outcomes_accessed": false,
+  "prior_files_preserved": 3162
+}

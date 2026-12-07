@@ -1,0 +1,11 @@
+field,missing,n
+game_pk,0,1942
+game_date,0,1942
+game_type,0,1942
+venue_id,0,1942
+venue_name,0,1942
+temperature,0,1942
+condition,0,1942
+wind_speed,0,1942
+day_night,0,1942
+is_dome_closed,0,1942

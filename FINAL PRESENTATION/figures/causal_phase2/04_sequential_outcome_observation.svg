@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="792pt" height="331.2pt" viewBox="0 0 792 331.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-03T07:45:12.326623</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 331.2 
+L 792 331.2 
+L 792 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 71.28 238.464 
+L 768.24 238.464 
+L 768.24 99.36 
+L 71.28 99.36 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 71.28 232.141091 
+L 91.309492 232.141091 
+L 91.309492 105.682909 
+L 71.28 105.682909 
+z
+" clip-path="url(#p5bbb82db90)" style="fill: #d96810"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 91.309492 232.141091 
+L 735.051429 232.141091 
+L 735.051429 105.682909 
+L 91.309492 105.682909 
+z
+" clip-path="url(#p5bbb82db90)" style="fill: #23647d"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m34ec235ac1" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m34ec235ac1" x="71.28" y="238.464" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="71.28" y="254.581187" transform="rotate(-0 71.28 254.581187)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m34ec235ac1" x="192.729744" y="238.464" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="192.729744" y="254.581187" transform="rotate(-0 192.729744 254.581187)">50000</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m34ec235ac1" x="314.179487" y="238.464" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="314.179487" y="254.581187" transform="rotate(-0 314.179487 254.581187)">100000</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m34ec235ac1" x="435.629231" y="238.464" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="435.629231" y="254.581187" transform="rotate(-0 435.629231 254.581187)">150000</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m34ec235ac1" x="557.078974" y="238.464" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="557.078974" y="254.581187" transform="rotate(-0 557.078974 254.581187)">200000</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m34ec235ac1" x="678.528718" y="238.464" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="678.528718" y="254.581187" transform="rotate(-0 678.528718 254.581187)">250000</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle" x="419.76" y="270.582125" transform="rotate(-0 419.76 270.582125)">Inventory-supported regulation adverse takes</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="patch_5">
+    <path d="M 71.28 238.464 
+L 71.28 99.36 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 71.28 238.464 
+L 768.24 238.464 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="413.18046" y="172.029656" transform="rotate(-0 413.18046 172.029656)">265,024 unchosen verdicts unknown</text>
+   </g>
+  </g>
+  <g id="text_9">
+   <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle" x="396" y="18.021656" transform="rotate(-0 396 18.021656)">273,270 observed decision opportunities do not supply all potential verdicts</text>
+  </g>
+  <g id="text_10">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #444444" transform="translate(19.8 310.710551)">8,246 reviews have official outcomes. Unreviewed review-mediated correction counts are zero; success under a hypothetical request is unknown.</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #444444" transform="translate(19.8 321.513012)">G-methods could infer missing potential verdicts under exchangeability/support; those causal assumptions are not established here.</text>
+  </g>
+  <g id="legend_1">
+   <g id="patch_7">
+    <path d="M 180.746719 54.682594 
+L 198.746719 54.682594 
+L 198.746719 48.382594 
+L 180.746719 48.382594 
+z
+" style="fill: #d96810"/>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="205.946719" y="54.682594" transform="rotate(-0 205.946719 54.682594)">Reviewed: official result observed</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 375.782344 54.682594 
+L 393.782344 54.682594 
+L 393.782344 48.382594 
+L 375.782344 48.382594 
+z
+" style="fill: #23647d"/>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="400.982344" y="54.682594" transform="rotate(-0 400.982344 54.682594)">Not reviewed: potential review result unknown</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p5bbb82db90">
+   <rect x="71.28" y="99.36" width="696.96" height="139.104"/>
+  </clipPath>
+ </defs>
+</svg>

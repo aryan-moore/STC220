@@ -1,0 +1,17 @@
+# Reference verification
+
+Checked November 29, 2026 against primary publisher, author, arXiv, and MLB pages. This is a bounded audit of cited material, not a new hypothesis search or an exhaustive priority review. No external pitch tables enter the study. Full-season statistics appearing in literature are not used as this paper's empirical sample or independent confirmation.
+
+| Reference | Verification and scope |
+|---|---|
+| Kitagawa (1955) | Indexed Taylor & Francis publisher metadata and the publisher's JASA 50(272) contents verify author, title, pages 1168-1194, year and DOI. Direct full text returned 403; no claim is made to have read it in this audit. The displayed symmetric identity is independently checked algebraically and numerically. |
+| Lee et al. (2026) | arXiv 2609.25525 verifies all four authors, exact title, version 1 and September 22 date. Abstract and the earlier verified methods record support the contextual literature description. Cited as a preprint, not a verified journal article. |
+| MLB (2026) | The official page heading is 'Everything you need to know about the new ABS Challenge System,' dated April 13, 2026. The browser/search title differs ('MLB to use ABS Challenge System starting in 2026'); the final bibliography uses the displayed article heading. The two-challenge/retention rule is verified in its rules section. |
+| MLB ABS Metrics Documentation | Official Challenge Opportunity requirements distinguish called pitches, adverse original call and positive inventory from outages and position-player-pitching exclusions. These support the legal-eligibility caveat; the paper does not claim all positive-inventory rows are legally eligible. |
+| MLB CSV Documentation | Official plate-coordinate and zone-bound definitions identify the 2026 midplate and ABS-bound conventions. They do not independently authenticate physical player height. |
+| Merry (2026a) | Main article verifies author, title, September 2026 date, standardized upper/lower pattern and its interpretive limits. The methodology appendix verifies distinct legal/all-called-strike and reconstructed-incorrect populations, initial-call treatment, geometry and conditioning. The final paper attributes the asymmetry and funnel precedent; it does not use the article's external sample as confirmation. Public research article; peer review not established. |
+| Merry (2026b) | Primary article verifies author/title and September 11, 2026 date and describes the error-to-availability-to-challenge funnel. Used only as prior art. |
+| Pathak (2026) | Actual 28-page PDF verifies Poshak Pathak, full title and October 2026 date. The abstract and earlier verified methods discuss scarce-option policy under noise; the paper cites only this adjacent objective. No journal, DOI, or ordinary arXiv ID is invented. |
+| Pipping-Gamón et al. (2026) | arXiv 2610.39452 verifies all four authors, title, October 29 version 1 date, and the dynamic correction-value objective. Used to distinguish policy value from observed group-rate accounting. No policy result or external numerical gain is imported into this study. |
+
+The complete URLs are in `../bibliography.md` and `../references.bib`. Author-year entries match the manuscript. Source claims are paraphrased narrowly; no long copyrighted excerpts are reproduced. The course schedule is cited separately in the requirements review and is not research literature.

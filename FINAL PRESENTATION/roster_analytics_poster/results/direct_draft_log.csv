@@ -1,0 +1,97 @@
+order,player,team,position,nil,source_row
+1,Cole Messina,Florida,C,210000,5
+2,Christian Moore,Miss St.,2B,390000,6
+3,Hagen Smith,LSU,SP,380000,7
+4,Corey Collins,Tennessee,1B,325000,8
+5,Kade Anderson,TEXAS A&M,SP,250000,9
+6,Jac Caglianone,Vandy,1B,740000,10
+7,Charlie Condon,Vandy,3B,715000,11
+8,Gage Jump,TEXAS A&M,SP,215000,12
+9,Ryan Waldschmidt,Tennessee,LF,170000,13
+10,Kyson Witherspoon,LSU,SP,205000,14
+11,Gage Wood,Miss St.,SP,110000,15
+12,Jace Laviolette,Florida,CF,130000,16
+13,Liam Doyle,Florida,SP,360000,17
+14,Braden Montgomery,Miss St.,RF,375000,18
+15,Ike Irish,LSU,RF,505000,19
+16,Nate Dohm,Tennessee,SP,50000,20
+17,Andrew Fischer,TEXAS A&M,1B,380000,21
+18,Bear Harrison,Vandy,C,120000,22
+19,Ryan Prager,Vandy,SP,35000,23
+20,Zach Root,TEXAS A&M,SP,265000,24
+21,Rylan Galvan,Tennessee,C,170000,25
+22,Anthony Eyanson,LSU,SP,325000,26
+23,Easton Carmichael,Miss St.,C,90000,27
+24,JD Thompson,Florida,SP,50000,28
+25,Dakota Jordan,Florida,RF,140000,29
+26,Ethan Petry,Miss St.,RF,75000,30
+27,Ryan Nicholson,LSU,1B,170000,31
+28,Zane Badmaev,Tennessee,RP,35000,32
+29,Kavares Tears,TEXAS A&M,RF,250000,33
+30,Kade Snell,Vandy,LF,90000,34
+31,Justin Lamkin,Vandy,SP,150000,35
+32,Luke Heyman,TEXAS A&M,C,95000,36
+33,Griffin Herring,Tennessee,RP,215000,37
+34,Tommy White,LSU,3B,140000,38
+35,Bo Rhudy,Miss St.,RP,25000,39
+36,Will Hodo,Florida,1B,35000,40
+37,AJ Causey,Florida,RP,145000,41
+38,Chris Cortez,Miss St.,RP,65000,42
+39,Caden Sorrell,LSU,CF,190000,43
+40,Evan Aschenbeck,Tennessee,RP,350000,44
+41,Chase Shores,TEXAS A&M,SP,45000,45
+42,Paxton Kling,Vandy,CF,0,46
+43,Ryan Kucherak,Vandy,SS,0,47
+44,Billy Amick,TEXAS A&M,3B,170000,48
+45,Daniel Dickinson,Tennessee,2B,60000,49
+46,Brian Curley,LSU,SP,80000,50
+47,Kolten Smith,Miss St.,SP,0,51
+48,Émilien Pitre,Florida,2B,160000,52
+49,Will Gasparino,Florida,CF,0,53
+50,Thomas Burns,Miss St.,RP,10000,54
+51,Hudson White,LSU,C,0,55
+52,Aaron Combs,Tennessee,RP,65000,56
+53,Pico Kohn,TEXAS A&M,SP,55000,57
+54,Dylan Dreiling,Vandy,LF,245000,58
+55,Max Kaufer,Vandy,C,0,59
+56,Greg Farone,TEXAS A&M,SP,20000,60
+57,Gage Miller,Tennessee,3B,155000,61
+58,Peyton Stovall,LSU,2B,0,62
+59,Tanner Franklin,Miss St.,RP,10000,63
+60,Ben Davis,Florida,RP,50000,64
+61,Fernando Gonzalez,Florida,C,0,65
+62,Joshua Whritenour,Miss St.,RP,5000,66
+63,Samuel Dutton,LSU,SP,150000,67
+64,Carson Myers,Tennessee,RP,140000,68
+65,Charles Davalan,TEXAS A&M,LF,170000,69
+66,Michael Anderson,Vandy,1B,0,70
+67,Javyn Pimental,Vandy,SP,5000,71
+68,Hunter Ensley,TEXAS A&M,CF,65000,72
+69,Dillon Carter,Tennessee,CF,50000,73
+70,Ty Good,LSU,RP,10000,74
+71,Jake Clemente,Miss St.,RP,160000,75
+72,Brandon Neely,Florida,RP,10000,76
+73,Cam Appenzeller,Florida,RP,55000,77
+74,Pierce Coppola,Miss St.,SP,20000,78
+75,Luke Holman,LSU,SP,300000,79
+76,Tyler Davis,Tennessee,RP,50000,80
+77,Brody Donay,TEXAS A&M,DH,150000,81
+78,Cal Higgins,Vandy,RP,0,82
+79,Gavin Kilen,Vandy,2B,200000,83
+80,Wehiwa Aloy,TEXAS A&M,SS,375000,84
+81,David Mershon,Tennessee,SS,175000,85
+82,Cam Tilly,LSU,SP,10000,86
+83,Mason Morris,Miss St.,RP,40000,87
+84,Ben Hess,Florida,SP,55000,88
+85,Garrett Gainey,Florida,RP,40000,89
+86,Carter Holton,Miss St.,SP,35000,90
+87,Dalton Bargo,LSU,LF,0,91
+88,Brooks Auger,Tennessee,RP,75000,92
+89,Riley Quick,TEXAS A&M,SP,50000,93
+90,Max Belyeu,Vandy,RF,85000,94
+91,Brady Frederick,Vandy,RP,5000,95
+92,Gavin Casas,TEXAS A&M,1B,0,96
+93,Dylan Goldstein,Tennessee,RF,110000,97
+94,Riley Nelson,LSU,1B,90000,98
+95,Nate Williams,Miss St.,RP,35000,99
+96,Dean Curley,Florida,2B,115000,100

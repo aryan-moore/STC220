@@ -1,0 +1,11 @@
+{
+  "inspected": "All six final scientific plots visually inspected; labels, legends, captions and uncertainty limits legible; no overlap or clipping observed.",
+  "sha256": {
+    "figures/01_extra_entry_inventory.png": "13d4aedc13a20bd4b0e304de665ef0d4193eb0f86e0ee209782a60691871d270",
+    "figures/02_extra_opportunity_accounting.png": "93bbfb2c108b9bf750459a1ccdbc63b1fd54eff8e824074610ff87389f14ef5c",
+    "figures/03_rd_support_and_provenance.png": "efa51c58fa45fe378a826e5cfc3c5e418710d9c9a5ffbe4e7e2c5aace945403c",
+    "figures/04_sequential_outcome_observation.png": "eee9ed05037c48c4bfb341c9e24e676af31eb0a8ce5240bb8321b264142388fd",
+    "figures/05_extra_boundary_context.png": "a62ce2eddd48b4ae8d06b2fa86c5e5c9e49fa99c7b6ab5d121140936a1273fe7",
+    "figures/06_known_zero_access_accounting.png": "326e13ab66b2b7a724cef4d35c22ab89195be654a31ad9075413b842c7b2f076"
+  }
+}

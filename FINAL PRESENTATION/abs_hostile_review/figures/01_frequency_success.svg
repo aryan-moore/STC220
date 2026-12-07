@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="10.9722in" height="15.1389in" viewBox="0 0 790 1090" role="img" aria-labelledby="title description">
+<title id="title">The Last Challenge</title>
+<desc id="description">Three questions: how challenge availability relates to review decisions, which successful challenges survive a comparable-situation restriction, and how changing the comparison population changes the estimated association.</desc>
+<rect x="0" y="0" width="790" height="1090" fill="#FAFAF7" stroke="none" stroke-width="1"/>
+<g id="figure-1-frequency-success-corrections">
+<text x="26" y="51.11" font-family="Arial" font-size="31" font-weight="700" fill="#14263D">Fewer reviews outweigh higher success</text>
+<text x="26" y="88.25" font-family="Arial" font-size="25" font-weight="400" fill="#64748B">Adjusted defensive rates: two challenges → one</text>
+<text x="26" y="143.25" font-family="Arial" font-size="25" font-weight="700" fill="#20252B">Reviews / 1,000 called balls</text>
+<text x="339.5244140625" y="195.07" font-family="Arial" font-size="47" font-weight="700" fill="#14263D">33.0</text>
+<line x1="451" y1="181" x2="511" y2="181" stroke="#64748B" stroke-width="1.8"/>
+<polygon points="511,181 499,174 499,188" fill="#64748B" stroke="none" stroke-width="1"/>
+<text x="672.5244140625" y="195.07" font-family="Arial" font-size="47" font-weight="700" fill="#B33A3A">18.5</text>
+<text x="26" y="233.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">Difference −14.48 [−16.56, −12.41]</text>
+<text x="26" y="273.25" font-family="Arial" font-size="25" font-weight="700" fill="#20252B">Overturns / 100 reviews</text>
+<text x="297.73388671875" y="325.07" font-family="Arial" font-size="47" font-weight="700" fill="#14263D">49.4%</text>
+<line x1="451" y1="311" x2="511" y2="311" stroke="#64748B" stroke-width="1.8"/>
+<polygon points="511,311 499,304 499,318" fill="#64748B" stroke="none" stroke-width="1"/>
+<text x="630.73388671875" y="325.07" font-family="Arial" font-size="47" font-weight="700" fill="#B33A3A">58.8%</text>
+<text x="26" y="363.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">Difference +9.41 pp [+5.37, +13.46]</text>
+<text x="26" y="403.25" font-family="Arial" font-size="25" font-weight="700" fill="#20252B">Corrections / 1,000 called balls</text>
+<text x="339.5244140625" y="455.07" font-family="Arial" font-size="47" font-weight="700" fill="#14263D">16.3</text>
+<line x1="451" y1="441" x2="511" y2="441" stroke="#64748B" stroke-width="1.8"/>
+<polygon points="511,441 499,434 499,448" fill="#64748B" stroke="none" stroke-width="1"/>
+<text x="672.5244140625" y="455.07" font-family="Arial" font-size="47" font-weight="700" fill="#B33A3A">10.9</text>
+<text x="26" y="493.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">Difference −5.41 [−6.78, −4.04]</text>
+<text x="26" y="546.25" font-family="Arial" font-size="25" font-weight="700" fill="#20252B">Same pitch weights: correction rate = review rate × success</text>
+<text x="26" y="577.75" font-family="Arial" font-size="25" font-weight="700" fill="#20252B">fraction. Example: 18.55 × 0.5882 = 10.91 per 1,000.</text>
+<text x="26" y="635.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">These describe a weighted population of pitches. They do not show</text>
+<text x="26" y="665.6800000000001" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">that having one left causes better decisions.</text>
+<text x="26" y="690.01" font-family="Arial" font-size="21" font-weight="400" fill="#64748B">Brackets: 95% CIs; pp = percentage points.</text>
+<text x="26" y="726.25" font-family="Arial" font-size="25" font-weight="700" fill="#14263D">Batting: same accounting, less certain success</text>
+<text x="26" y="762.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">Two → one; difference with 95% interval</text>
+<text x="26" y="801.63" font-family="Arial" font-size="23" font-weight="400" fill="#20252B">Reviews / 1,000</text>
+<text x="616.8974609375" y="804.87" font-family="Arial" font-size="27" font-weight="700" fill="#14263D">58.2 → 42.3</text>
+<text x="26" y="831.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">−15.87 [−20.22, −11.51]</text>
+<text x="26" y="858.63" font-family="Arial" font-size="23" font-weight="400" fill="#20252B">Success / 100 reviews</text>
+<text x="568.8828125" y="861.87" font-family="Arial" font-size="27" font-weight="700" fill="#14263D">44.5% → 46.8%</text>
+<text x="26" y="888.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">+2.27 pp [−2.08, +6.63]</text>
+<text x="26" y="915.63" font-family="Arial" font-size="23" font-weight="400" fill="#20252B">Corrections / 1,000</text>
+<text x="616.8974609375" y="918.87" font-family="Arial" font-size="27" font-weight="700" fill="#14263D">25.9 → 19.8</text>
+<text x="26" y="945.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">−6.10 [−8.85, −3.36]</text>
+</g>
+</svg>

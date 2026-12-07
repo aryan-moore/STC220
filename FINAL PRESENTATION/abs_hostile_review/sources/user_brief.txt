@@ -1,0 +1,355 @@
+# The Last Challenge — Final Hostile Academic and Layman Review
+
+Review poster_abs_story_revision.pdf and all underlying research materials as an extremely demanding Princeton science professor grading a final STC 220 research project.
+
+Simultaneously evaluate the poster from the perspective of an intelligent person who understands baseball but has no background in statistics, econometrics, propensity scores, or machine learning.
+
+The current poster has improved visually, but it still assumes that the reader already understands the research. That is unacceptable for an exceptional scientific poster.
+
+Do not simply make aesthetic adjustments. Critically evaluate the scientific argument, investigate unresolved findings, and improve the poster until its conclusions are both rigorous and immediately understandable.
+
+## 1. Apply the layman comprehension test
+
+Assume the reader has never seen our code, research paper, previous poster, or methodology.
+
+After looking at the poster for 30 seconds, they should understand:
+
+- What ABS does.
+- How teams can lose or preserve challenges.
+- Why teams might behave differently with one challenge remaining.
+- What our research investigates.
+- What we found.
+- Why comparing similar game situations is important.
+- What unexpectedly happened when we restricted the comparison.
+- Why that unexpected result matters.
+
+After two minutes, they should also understand how we performed the comparison and what limitations prevent us from making causal claims.
+
+Read every title, subtitle, figure heading, caption, and paragraph independently.
+
+Identify every instance where the reader must understand an unexplained technical term before they can understand a finding.
+
+Do not excuse unclear writing on the grounds that the presenter can explain it verbally. A research poster must communicate independently.
+
+## 2. Rewrite the title hierarchy
+
+Keep "The Last Challenge."
+
+The current subtitle, "How challenge availability and comparable situations change the ABS comparison," is abstract and unengaging.
+
+Consider replacing it with:
+
+"How Teams Use Their Last ABS Challenge—and Why Measuring Its Impact Is Difficult"
+
+Develop an even stronger subtitle if appropriate.
+
+Rewrite the primary takeaway so someone unfamiliar with the analysis can understand it.
+
+Consider:
+
+"Comparing similar baseball situations removes only 11.5% of eligible defensive pitches—but 89% of successful challenges."
+
+Follow this with a concise explanation of why the finding matters.
+
+Avoid introducing undefined terminology in the most prominent text on the poster.
+
+## 3. Make the baseball question compelling
+
+Explicitly explain ABS before explaining challenge mechanics.
+
+Use a concrete baseball example to establish the research question.
+
+For example, a catcher with two challenges remaining might approach a borderline called ball differently from a catcher with only one remaining.
+
+This is a hypothesis, not an established causal effect.
+
+Explain the potential trade-off:
+
+Teams with one challenge remaining request fewer reviews, but defensive reviews are more likely to succeed. The reduction in frequency nevertheless outweighs the increase in success rate, resulting in fewer successful corrections per opportunity.
+
+Make this trade-off visually apparent rather than expecting readers to infer it from six separate numerical comparisons.
+
+Keep the batting results and their uncertainty, but emphasize the strongest defensible result.
+
+## 4. Explain why comparable situations matter
+
+The current poster explains how observations are restricted but not sufficiently why they are restricted.
+
+Include a compact, intuitive example contrasting two hypothetical baseball situations:
+
+- Two challenges remaining, early inning, 0–0 count, tied game.
+- One challenge remaining, ninth inning, 3–2 count, close game.
+
+Explain why directly comparing these situations could mix differences related to challenge availability with differences related to the game situation.
+
+Then explain how we attempt to compare pitches in similar circumstances.
+
+Use a small diagram or concise worked example.
+
+Only introduce the technical comparison rule after establishing this motivation.
+
+Do not imply that matching on measured characteristics eliminates all confounding or identifies a causal effect.
+
+## 5. Investigate the most suspicious result
+
+The current heatmap reveals that successful defensive challenges survive in only three of twelve possible ball-strike counts.
+
+Approximately 37.6% of 0–0 corrections survive, compared with approximately 1.3% of corrections at other counts.
+
+Nine counts retain zero successful corrections.
+
+This is extraordinary and requires a convincing explanation.
+
+Do not move on until you have investigated it thoroughly.
+
+Audit:
+
+- Pitch-count encoding.
+- Challenge-event joins.
+- Duplicate observations.
+- Missing values.
+- Eligibility definitions.
+- Challenge availability reconstruction.
+- Game exclusions.
+- Exact filtering and grouping implementation.
+- Whether support requirements are applied identically to opportunities and successful challenges.
+
+Independently reproduce the retention calculations.
+
+Then investigate the contribution of each restriction variable:
+
+- Inning.
+- Ball-strike count.
+- Batter stance.
+- Score differential.
+- Strike-zone geometry.
+- Minimum opportunities per group.
+- Minimum games per group.
+
+Consider systematically removing individual restrictions or varying their granularity to determine which requirements are most strongly associated with the loss of successful challenges.
+
+Clearly acknowledge that these restrictions interact and that individual effects may depend on which other restrictions are present.
+
+Compare retained and excluded successful challenges across important baseball characteristics.
+
+Determine whether this striking result reflects actual patterns in baseball, extremely granular comparison rules, or a data-processing issue.
+
+If an error is discovered, correct the analysis and regenerate all affected figures. Do not preserve a dramatic conclusion at the expense of correctness.
+
+If the underlying mechanism remains uncertain, explicitly state that uncertainty.
+
+## 6. Improve the pitch-count figure
+
+The current pitch-count heatmap is effective and should be retained unless a better visualization is identified.
+
+Improve its explanatory value by investigating whether the concentration of retained corrections at 0–0 reflects:
+
+- Greater support among eligible pitches.
+- Differences in challenge availability across counts.
+- Differences in the distribution of corrections.
+- Particular combinations of inning, geometry, score, and count.
+
+Consider comparing opportunity retention and correction retention by count.
+
+A figure explaining the disparity is more valuable than another figure merely displaying it.
+
+Show appropriate denominators and sample sizes.
+
+Explain why a first-pitch correction is different from a correction later in the count where relevant, without inventing behavioral explanations.
+
+## 7. Reassess the sensitivity analysis
+
+The nine-rule sensitivity forest plot is technically informative but difficult for a layman to understand.
+
+Investigate replacing or supplementing it with a figure showing:
+
+- Horizontal axis: percentage of successful corrections retained.
+- Vertical axis: estimated difference in successful defensive challenges per 1,000 opportunities.
+- One labeled point per comparison rule.
+- Unrestricted analysis and reference rule clearly identified.
+- Appropriate uncertainty intervals.
+
+Determine whether the extent of correction retention is systematically related to the change in the estimated association.
+
+Do not imply that event retention causally determines the estimate.
+
+If the relationship is weak or inconsistent, report that honestly.
+
+Select whichever visualization best communicates the scientific insight rather than automatically retaining every existing figure.
+
+## 8. Make the estimated difference understandable
+
+The current section titled "How does the estimate change?" introduces numbers without sufficient explanation of what they mean.
+
+Explicitly define the quantity being estimated.
+
+For example:
+
+"How many fewer successful defensive challenges occur per 1,000 opportunities when only one challenge remains?"
+
+Communicate that the estimated difference changes from 5.41 fewer successful challenges to 0.44 fewer after restricting the comparison population while holding the original fitted weighting function fixed.
+
+The magnitude decreases by approximately 91.9%.
+
+Preserve uncertainty intervals and explain that the restricted interval includes zero, which does not establish that the true association is zero.
+
+Explain in plain language what happened:
+
+"We changed which pitches were being studied, without changing the fitted weighting model."
+
+Then provide the technically precise explanation.
+
+Do not equate the unrestricted estimate with ground truth or interpret the smaller estimate as proof of bias.
+
+Give the refitted and cell-weight estimates less visual prominence.
+
+## 9. Critique statistical validity
+
+Perform a genuine methodological review, not just an editorial review.
+
+Verify:
+
+- The definition of every denominator.
+- Whether reconstructed challenge availability is accurate.
+- The observational unit and sample population.
+- Whether covariate balance improves with overlap weighting.
+- Effective sample sizes.
+- The distribution of weights.
+- The appropriateness of clustered confidence intervals.
+- Whether uncertainty calculations account for the relevant modeling and preprocessing steps.
+- The rationale for each comparison rule.
+- The consequences of excluding 483 validation games.
+- Whether the exploratory analysis is clearly distinguished from any independent validation.
+
+Preserve the distinction between association and causation.
+
+Do not use the reserved validation games merely to search for more impressive results. Maintain the intended separation between exploratory work and validation.
+
+## 10. Demand an original scientific contribution
+
+Review the cited literature and identify precisely what previous researchers have already established.
+
+Do not present known challenge-conservation behavior as a novel discovery unless our analysis adds something genuinely new.
+
+Explain whether our main contribution is:
+
+- Evidence of specific challenge behavior.
+- A methodological investigation of comparison populations.
+- A finding about event retention and baseball situations.
+- A combination of these.
+
+Establish why our contribution matters to future ABS research.
+
+If the result amounts to an artifact of an overly restrictive comparison rule, investigate and explain that rather than misrepresenting it as a discovery about player behavior.
+
+## 11. Rewrite the conclusion
+
+The current conclusion is technically cautious but insufficiently compelling.
+
+Do not end the poster with only a methodological disclaimer.
+
+Write a conclusion that tells readers what we learned, why it matters, and what remains unresolved.
+
+Consider the central insight:
+
+"Retaining most eligible pitches does not guarantee that an analysis retains a representative set of successful challenges. Comparison rules can substantially alter the baseball situations represented and the resulting estimated association."
+
+Explain the practical implication for sports analytics researchers.
+
+Clearly identify the limits of the result.
+
+## 12. Apply ruthless figure selection
+
+Every figure must earn its place.
+
+For each figure, determine:
+
+- What question does it answer?
+- Does it contribute new information?
+- Can a layman understand the takeaway?
+- Can a researcher assess the evidence?
+- Does the caption explain its significance?
+- Does it support the central research narrative?
+
+Remove figures or statistical details that distract from more important findings.
+
+Do not increase the poster's density simply because additional analyses are available.
+
+Aim for four to six excellent, complementary figures rather than an exhaustive collection of statistical outputs.
+
+Consider adding a baseball strike-zone visualization only if it directly helps explain the correction-retention pattern.
+
+## 13. Improve the physical poster design
+
+Follow Princeton's poster design guidelines:
+
+https://libguides.princeton.edu/posters
+
+The existing poster is visually consistent but text-heavy, with insufficient variation in visual hierarchy.
+
+Improve:
+
+- Figure scale.
+- Section hierarchy.
+- Reading order.
+- Whitespace.
+- Font sizes.
+- Figure captions.
+- Accessibility.
+- Contrast.
+
+Use the retention figure as the central visual finding.
+
+Avoid making the poster resemble a statistical report printed in three columns.
+
+Preserve the underlying research and required poster dimensions.
+
+Do not sacrifice precision merely to make the graphics look attractive.
+
+## 14. Simulate an extremely demanding professor's oral examination
+
+After revising the poster, answer:
+
+1. What is your research question in one sentence?
+2. What did you find that we did not already know?
+3. Why is the result important to baseball?
+4. Why did you choose this comparison methodology?
+5. Why are nine pitch counts entirely missing from the retained correction sample?
+6. How do you know this is not a coding error?
+7. Why should I trust your weighting procedure?
+8. Are you measuring player behavior or a change in the comparison population?
+9. Why does the estimated association change so dramatically?
+10. What do your confidence intervals actually establish?
+11. What alternative explanations have you investigated?
+12. What is the most important limitation?
+13. What should future researchers do differently?
+14. Can you explain the entire project to someone who has never taken statistics?
+
+Do not provide superficial answers. If an important question cannot be answered, investigate it further using the available data and code.
+
+## 15. Final deliverables and acceptance criteria
+
+Produce:
+
+- A ruthless academic critique of the current poster.
+- A layman comprehension audit.
+- Additional analyses resolving the most important scientific weaknesses where feasible.
+- A fully revised poster PDF and editable source.
+- A verification report for all major numerical claims.
+- A concise oral defense and anticipated questions.
+
+Preserve the original files.
+
+Render and inspect every revised version.
+
+Evaluate the final poster using three tests:
+
+**Five-second test:** The reader understands the subject and recognizes the most important finding.
+
+**Thirty-second test:** A baseball fan understands the central research story without requiring a statistics background.
+
+**Five-minute test:** A skeptical researcher can understand the methodology, evaluate the evidence, and identify the limitations.
+
+Do not stop until the revised poster passes all three tests, or explicitly identify anything preventing it from doing so.
+
+Be ruthless but scientifically fair. The goal is not to make the research appear impressive. The goal is to make it genuinely impressive.

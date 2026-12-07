@@ -1,0 +1,14 @@
+{
+  "decision": "GO",
+  "scope": "Exploratory STC220 replication-and-extension paper",
+  "recorded_before_full_draft": true,
+  "analysis_verification_status": "PASS",
+  "analysis_checks": 457,
+  "empirical_basis": "Coherent common-weight three-outcome estimates show higher selected defensive success but lower realized correction yield; raw batting request direction differs from adjusted direction; strict support retains88.5% of defensive opportunities but only11.0% of observed corrections,and yields a much smaller absolute contrast.",
+  "additional_contribution": "Audited role-specific standardized accounting and explicit target-population/selection sensitivity,including compatible denominators and joint uncertainty. Mathematical identity and broad inventory-conservation premise are established prior art.",
+  "novelty": "Primarily conceptual replication plus narrow empirical/methodological extension;exact priority unverified;no new metric or first scarcity-effect claim",
+  "limitations_required_in_draft": ["All observations already explored and selected after extensive screening","No causal separation of inventory from prior failure,feedback,confidence or game history","Opportunity legality is a proxy","Weighting/matching target sensitivity and residual imbalance","Realized corrections are not the fraction of all incorrect calls fixed","No policy,run-value or season-causal forecast"],
+  "no_more_model_search": true,
+  "protected_games": 483,
+  "protected_outcomes_accessed": false
+}

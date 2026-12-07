@@ -1,0 +1,5 @@
+role,inventory,challenges,overturns,mean_stake,corrected_run_units,limitation
+Batter,1,609,282,0.17919173376852798,43.11670840759348,Observed official corrections valued by fixed training run-expectancy ruler; excludes future inventory cost and is not causal runs gained
+Batter,2,1500,784,0.18578503990007644,121.71651816243507,Observed official corrections valued by fixed training run-expectancy ruler; excludes future inventory cost and is not causal runs gained
+Defense,1,608,354,0.17195736117920268,57.51248150105859,Observed official corrections valued by fixed training run-expectancy ruler; excludes future inventory cost and is not causal runs gained
+Defense,2,1954,1129,0.16895479939494415,174.15144254003,Observed official corrections valued by fixed training run-expectancy ruler; excludes future inventory cost and is not causal runs gained

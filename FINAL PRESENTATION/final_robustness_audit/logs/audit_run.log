@@ -1,0 +1,25 @@
+Recover original fit Batter
+Solve original Hessian Batter (58503, 1813)
+rule  opportunity_retention  correction_retention  contrast  paired_change
+  F5               0.711280              0.137558 -1.082257       5.022270
+  F3               0.804967              0.229521 -0.306917       5.797611
+ F10               0.578569              0.043277 -0.199759       5.904768
+  M3               0.833906              0.290572 -0.403262       5.701266
+  M5               0.738013              0.194745 -1.310571       4.793956
+ M10               0.608020              0.078825 -1.445180       4.659347
+  I5               0.884878              0.370943 -0.927178       5.177349
+  S5               0.832111              0.307573 -1.172065       4.932462
+ IM5               0.914210              0.452859 -2.020446       4.084081
+Recover original fit Defense
+Solve original Hessian Defense (129786, 1829)
+rule  opportunity_retention  correction_retention  contrast  paired_change
+  F5               0.885365              0.110061 -0.439817       4.970052
+  F3               0.918897              0.229016 -1.386868       4.023001
+ F10               0.820805              0.018344  0.017421       5.427290
+  M3               0.933899              0.320734 -1.895742       3.514127
+  M5               0.901615              0.182879 -0.932957       4.476912
+ M10               0.830868              0.065036 -0.348772       5.061097
+  I5               0.951312              0.352974 -1.922988       3.486881
+  S5               0.932304              0.257921 -1.484733       3.925136
+ IM5               0.967315              0.468038 -2.751036       2.658833
+Completed all nine rules, cluster deletion diagnostics, and exact reweighting decompositions.

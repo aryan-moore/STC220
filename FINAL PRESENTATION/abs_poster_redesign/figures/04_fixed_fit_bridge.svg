@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="13.7778in" height="8.22222in" viewBox="0 0 992 592" role="img" aria-labelledby="title description">
+<title id="title">The Last Challenge</title>
+<desc id="description">Read each column top to bottom, then move right. Compare ABS inventory associations, audit retained correction events, and examine count composition and support sensitivity.</desc>
+<rect x="0" y="0" width="992" height="592" fill="#FAFAF7" stroke="none" stroke-width="1"/>
+<g id="figure-4-fixed-fit-bridge">
+<text x="26" y="50.3" font-family="Arial" font-size="30" font-weight="700" fill="#14263D">The estimate changes before refitting</text>
+<text x="26" y="91.06" font-family="Arial" font-size="26" font-weight="400" fill="#64748B">Defensive correction yield: one minus two</text>
+<line x1="316.0" y1="127" x2="316.0" y2="457" stroke="#DCE0E3" stroke-width="1"/>
+<text x="302.318359375" y="492.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">−8</text>
+<line x1="434.22222222222223" y1="127" x2="434.22222222222223" y2="457" stroke="#DCE0E3" stroke-width="1"/>
+<text x="420.54058159722223" y="492.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">−6</text>
+<line x1="552.4444444444445" y1="127" x2="552.4444444444445" y2="457" stroke="#DCE0E3" stroke-width="1"/>
+<text x="538.7628038194445" y="492.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">−4</text>
+<line x1="670.6666666666666" y1="127" x2="670.6666666666666" y2="457" stroke="#DCE0E3" stroke-width="1"/>
+<text x="656.9850260416666" y="492.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">−2</text>
+<line x1="788.8888888888889" y1="127" x2="788.8888888888889" y2="457" stroke="#DCE0E3" stroke-width="1"/>
+<text x="782.2150607638889" y="492.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">0</text>
+<line x1="788.8888888888889" y1="127" x2="788.8888888888889" y2="457" stroke="#64748B" stroke-width="1.6"/>
+<text x="394.55859375" y="531.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">Corrections per 1,000 opportunities</text>
+<text x="26" y="154.25" font-family="Arial" font-size="25" font-weight="400" fill="#14263D">All rows</text>
+<text x="26" y="185.25" font-family="Arial" font-size="25" font-weight="400" fill="#14263D">overlap weights</text>
+<line x1="387.8370893204811" y1="162" x2="550.3739637171254" y2="162" stroke="#14263D" stroke-width="3.2"/>
+<line x1="387.8370893204811" y1="155" x2="387.8370893204811" y2="169" stroke="#14263D" stroke-width="2.3"/>
+<line x1="550.3739637171254" y1="155" x2="550.3739637171254" y2="169" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="469.10552651880323" cy="162" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="890.091796875" y="170.3" font-family="Arial" font-size="30" font-weight="700" fill="#14263D">−5.41</text>
+<text x="26" y="238.25" font-family="Arial" font-size="25" font-weight="700" fill="#B33A3A">Shared rows</text>
+<text x="26" y="269.25" font-family="Arial" font-size="25" font-weight="700" fill="#B33A3A">same fitted function</text>
+<line x1="725.5090086531811" y1="246" x2="800.2726289394395" y2="246" stroke="#B33A3A" stroke-width="3.2"/>
+<line x1="725.5090086531811" y1="239" x2="725.5090086531811" y2="253" stroke="#B33A3A" stroke-width="2.3"/>
+<line x1="800.2726289394395" y1="239" x2="800.2726289394395" y2="253" stroke="#B33A3A" stroke-width="2.3"/>
+<polygon points="762.8908187963103,237 771.8908187963103,246 762.8908187963103,255 753.8908187963103,246" fill="#B33A3A" stroke="#B33A3A" stroke-width="2"/>
+<text x="890.091796875" y="254.3" font-family="Arial" font-size="30" font-weight="700" fill="#B33A3A">−0.44</text>
+<text x="26" y="322.25" font-family="Arial" font-size="25" font-weight="400" fill="#64748B">Shared rows</text>
+<text x="26" y="353.25" font-family="Arial" font-size="25" font-weight="400" fill="#64748B">refitted overlap</text>
+<line x1="719.0072183000073" y1="330" x2="784.0185705884325" y2="330" stroke="#64748B" stroke-width="3.2"/>
+<line x1="719.0072183000073" y1="323" x2="719.0072183000073" y2="337" stroke="#64748B" stroke-width="2.3"/>
+<line x1="784.0185705884325" y1="323" x2="784.0185705884325" y2="337" stroke="#64748B" stroke-width="2.3"/>
+<circle cx="751.5128944442199" cy="330" r="9" fill="#FAFAF7" stroke="#64748B" stroke-width="2"/>
+<text x="890.091796875" y="338.3" font-family="Arial" font-size="30" font-weight="700" fill="#64748B">−0.63</text>
+<text x="26" y="406.25" font-family="Arial" font-size="25" font-weight="400" fill="#64748B">Shared rows</text>
+<text x="26" y="437.25" font-family="Arial" font-size="25" font-weight="400" fill="#64748B">cell weights</text>
+<line x1="715.3957711440635" y1="414" x2="781.0223027716868" y2="414" stroke="#64748B" stroke-width="3.2"/>
+<line x1="715.3957711440635" y1="407" x2="715.3957711440635" y2="421" stroke="#64748B" stroke-width="2.3"/>
+<line x1="781.0223027716868" y1="407" x2="781.0223027716868" y2="421" stroke="#64748B" stroke-width="2.3"/>
+<circle cx="748.2090369578752" cy="414" r="9" fill="#FAFAF7" stroke="#64748B" stroke-width="2"/>
+<text x="890.091796875" y="422.3" font-family="Arial" font-size="30" font-weight="700" fill="#64748B">−0.69</text>
+</g>
+</svg>

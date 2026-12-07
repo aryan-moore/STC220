@@ -1,0 +1,15 @@
+{
+  "source_hashes_unchanged": true,
+  "original_files_hashed": 48,
+  "all_six_official_rosters_verified": true,
+  "all_six_payroll_sums_verified": true,
+  "tamu_roster_and_costs_crosschecked": true,
+  "rh_and_lh_lineup_unique_orders_eligible": true,
+  "direct_first_four_draft_entries_checked": true,
+  "no_database_opened": true,
+  "no_models_fit": true,
+  "protected_abs_games_accessed": false,
+  "missing_official_role": [
+    "Backup reliever 3"
+  ]
+}

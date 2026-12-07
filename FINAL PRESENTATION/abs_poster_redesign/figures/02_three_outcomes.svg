@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="12.1111in" height="13.0417in" viewBox="0 0 872 939" role="img" aria-labelledby="title description">
+<title id="title">The Last Challenge</title>
+<desc id="description">Read each column top to bottom, then move right. Compare ABS inventory associations, audit retained correction events, and examine count composition and support sensitivity.</desc>
+<rect x="0" y="0" width="872" height="939" fill="#FAFAF7" stroke="none" stroke-width="1"/>
+<g id="figure-2-three-outcomes">
+<text x="26" y="49.49" font-family="Arial" font-size="29" font-weight="700" fill="#20252B">One remaining minus two remaining</text>
+<text x="26" y="90.06" font-family="Arial" font-size="26" font-weight="400" fill="#64748B">Overlap-weighted differences, 95% intervals</text>
+<text x="26" y="160.49" font-family="Arial" font-size="29" font-weight="700" fill="#20252B">Challenge requests</text>
+<line x1="242.84615384615384" y1="188" x2="242.84615384615384" y2="300" stroke="#DCE0E3" stroke-width="1"/>
+<text x="223.33882962740384" y="334.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">−20</text>
+<line x1="449.0" y1="188" x2="449.0" y2="300" stroke="#DCE0E3" stroke-width="1"/>
+<text x="429.49267578125" y="334.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">−10</text>
+<line x1="655.1538461538462" y1="188" x2="655.1538461538462" y2="300" stroke="#DCE0E3" stroke-width="1"/>
+<text x="648.7580942007212" y="334.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">0</text>
+<line x1="655.1538461538462" y1="188" x2="655.1538461538462" y2="300" stroke="#64748B" stroke-width="1.6"/>
+<text x="279.582763671875" y="373.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">Requests per 1,000 opportunities</text>
+<text x="26" y="219.87" font-family="Arial" font-size="27" font-weight="400" fill="#14263D">Batting</text>
+<line x1="238.33330320540014" y1="211" x2="417.8154044093661" y2="211" stroke="#14263D" stroke-width="3.2"/>
+<line x1="238.33330320540014" y1="204" x2="238.33330320540014" y2="218" stroke="#14263D" stroke-width="2.3"/>
+<line x1="417.8154044093661" y1="204" x2="417.8154044093661" y2="218" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="328.0743538073831" cy="211" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="756.49365234375" y="218.49" font-family="Arial" font-size="29" font-weight="700" fill="#14263D">−15.87</text>
+<text x="26" y="280.87" font-family="Arial" font-size="27" font-weight="700" fill="#B33A3A">Defense</text>
+<line x1="313.7388079273911" y1="272" x2="399.36946044540196" y2="272" stroke="#B33A3A" stroke-width="3.2"/>
+<line x1="313.7388079273911" y1="265" x2="313.7388079273911" y2="279" stroke="#B33A3A" stroke-width="2.3"/>
+<line x1="399.36946044540196" y1="265" x2="399.36946044540196" y2="279" stroke="#B33A3A" stroke-width="2.3"/>
+<polygon points="356.55413418639654,263 365.55413418639654,272 356.55413418639654,281 347.55413418639654,272" fill="#B33A3A" stroke="#B33A3A" stroke-width="2"/>
+<text x="756.49365234375" y="279.49" font-family="Arial" font-size="29" font-weight="700" fill="#B33A3A">−14.48</text>
+<text x="26" y="411.49" font-family="Arial" font-size="29" font-weight="700" fill="#20252B">Success among requests</text>
+<line x1="302.8181818181818" y1="439" x2="302.8181818181818" y2="551" stroke="#DCE0E3" stroke-width="1"/>
+<text x="296.4224298650568" y="585.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">0</text>
+<line x1="424.6363636363636" y1="439" x2="424.6363636363636" y2="551" stroke="#DCE0E3" stroke-width="1"/>
+<text x="418.2406116832386" y="585.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">5</text>
+<line x1="546.4545454545455" y1="439" x2="546.4545454545455" y2="551" stroke="#DCE0E3" stroke-width="1"/>
+<text x="533.6630415482955" y="585.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">10</text>
+<line x1="668.2727272727273" y1="439" x2="668.2727272727273" y2="551" stroke="#DCE0E3" stroke-width="1"/>
+<text x="655.4812233664773" y="585.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">15</text>
+<line x1="302.8181818181818" y1="439" x2="302.8181818181818" y2="551" stroke="#64748B" stroke-width="1.6"/>
+<text x="356.298095703125" y="624.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">Percentage points</text>
+<text x="26" y="470.87" font-family="Arial" font-size="27" font-weight="400" fill="#14263D">Batting</text>
+<line x1="252.06256430015594" y1="462" x2="464.28203534404287" y2="462" stroke="#14263D" stroke-width="3.2"/>
+<line x1="252.06256430015594" y1="455" x2="252.06256430015594" y2="469" stroke="#14263D" stroke-width="2.3"/>
+<line x1="464.28203534404287" y1="455" x2="464.28203534404287" y2="469" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="358.17229982209943" cy="462" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="772.6220703125" y="469.49" font-family="Arial" font-size="29" font-weight="700" fill="#14263D">+2.27</text>
+<text x="26" y="531.87" font-family="Arial" font-size="27" font-weight="700" fill="#B33A3A">Defense</text>
+<line x1="433.5598535415306" y1="523" x2="630.825107782083" y2="523" stroke="#B33A3A" stroke-width="3.2"/>
+<line x1="433.5598535415306" y1="516" x2="433.5598535415306" y2="530" stroke="#B33A3A" stroke-width="2.3"/>
+<line x1="630.825107782083" y1="516" x2="630.825107782083" y2="530" stroke="#B33A3A" stroke-width="2.3"/>
+<polygon points="532.1924806618067,514 541.1924806618067,523 532.1924806618067,532 523.1924806618067,523" fill="#B33A3A" stroke="#B33A3A" stroke-width="2"/>
+<text x="772.6220703125" y="530.49" font-family="Arial" font-size="29" font-weight="700" fill="#B33A3A">+9.41</text>
+<text x="26" y="662.49" font-family="Arial" font-size="29" font-weight="700" fill="#20252B">Successful corrections</text>
+<line x1="270.3333333333333" y1="690" x2="270.3333333333333" y2="802" stroke="#DCE0E3" stroke-width="1"/>
+<text x="257.2217610677083" y="836.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">−8</text>
+<line x1="449.0" y1="690" x2="449.0" y2="802" stroke="#DCE0E3" stroke-width="1"/>
+<text x="435.888427734375" y="836.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">−4</text>
+<line x1="627.6666666666667" y1="690" x2="627.6666666666667" y2="802" stroke="#DCE0E3" stroke-width="1"/>
+<text x="621.2709147135417" y="836.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">0</text>
+<line x1="627.6666666666667" y1="690" x2="627.6666666666667" y2="802" stroke="#64748B" stroke-width="1.6"/>
+<text x="269.36865234375" y="875.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">Corrections per 1,000 opportunities</text>
+<text x="26" y="721.87" font-family="Arial" font-size="27" font-weight="400" fill="#14263D">Batting</text>
+<line x1="232.3341253216927" y1="713" x2="477.6614534484579" y2="713" stroke="#14263D" stroke-width="3.2"/>
+<line x1="232.3341253216927" y1="706" x2="232.3341253216927" y2="720" stroke="#14263D" stroke-width="2.3"/>
+<line x1="477.6614534484579" y1="706" x2="477.6614534484579" y2="720" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="354.9977893850753" cy="713" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="772.6220703125" y="720.49" font-family="Arial" font-size="29" font-weight="700" fill="#14263D">−6.10</text>
+<text x="26" y="782.87" font-family="Arial" font-size="27" font-weight="700" fill="#B33A3A">Defense</text>
+<line x1="324.61624669204286" y1="774" x2="447.4354638113117" y2="774" stroke="#B33A3A" stroke-width="3.2"/>
+<line x1="324.61624669204286" y1="767" x2="324.61624669204286" y2="781" stroke="#B33A3A" stroke-width="2.3"/>
+<line x1="447.4354638113117" y1="767" x2="447.4354638113117" y2="781" stroke="#B33A3A" stroke-width="2.3"/>
+<polygon points="386.0258552516773,765 395.0258552516773,774 386.0258552516773,783 377.0258552516773,774" fill="#B33A3A" stroke="#B33A3A" stroke-width="2"/>
+<text x="772.6220703125" y="781.49" font-family="Arial" font-size="29" font-weight="700" fill="#B33A3A">−5.41</text>
+</g>
+</svg>

@@ -1,0 +1,42 @@
+{
+  "checks": [
+    {
+      "role": "Batter",
+      "check": "independent contrast covariance",
+      "max_error": 3.774758283725532e-15
+    },
+    {
+      "role": "Batter",
+      "check": "independent paired covariance",
+      "max_error": 3.774758283725532e-15
+    },
+    {
+      "role": "Batter",
+      "check": "alternative-mask derivative finite differences",
+      "max_error": 1.124353110615317e-10
+    },
+    {
+      "role": "Defense",
+      "check": "independent contrast covariance",
+      "max_error": 6.661338147750939e-16
+    },
+    {
+      "role": "Defense",
+      "check": "independent paired covariance",
+      "max_error": 1.5543122344752192e-15
+    },
+    {
+      "role": "Defense",
+      "check": "alternative-mask derivative finite differences",
+      "max_error": 7.723782724511352e-11
+    }
+  ],
+  "composition_max_identity_error": 1.9539925233402755e-14,
+  "all_18_rules_reported": true,
+  "all_prespecified_rules_used": true,
+  "new_models_fit": 0,
+  "prior_files_preserved": 6287,
+  "poster_files_content_verified": 4,
+  "protected_games": 483,
+  "protected_outcomes_opened": false
+}

@@ -1,0 +1,19 @@
+role,event,reason,count,denominator,percent
+Batter,opportunities,Retained shared cells,41612,58503,71.12797634309351
+Batter,requests,Retained shared cells,639,2604,24.53917050691244
+Batter,corrections,Retained shared cells,178,1294,13.75579598145286
+Batter,opportunities,Fewer than 5 per bank,12805,58503,21.887766439327898
+Batter,requests,Fewer than 5 per bank,1236,2604,47.465437788018434
+Batter,corrections,Fewer than 5 per bank,622,1294,48.068006182380216
+Batter,opportunities,No opposite-bank row,4086,58503,6.984257217578587
+Batter,requests,No opposite-bank row,729,2604,27.99539170506912
+Batter,corrections,No opposite-bank row,494,1294,38.17619783616693
+Defense,opportunities,Retained shared cells,114908,129786,88.53651395373923
+Defense,requests,Retained shared cells,797,3103,25.684821140831453
+Defense,corrections,Retained shared cells,198,1799,11.006114508060033
+Defense,opportunities,Fewer than 5 per bank,11402,129786,8.78523107268889
+Defense,requests,Fewer than 5 per bank,1461,3103,47.0834676119884
+Defense,corrections,Fewer than 5 per bank,939,1799,52.195664257921074
+Defense,opportunities,No opposite-bank row,3476,129786,2.67825497357188
+Defense,requests,No opposite-bank row,845,3103,27.231711247180147
+Defense,corrections,No opposite-bank row,662,1799,36.798221234018904

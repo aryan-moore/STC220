@@ -1,0 +1,5 @@
+path,pages,width_inches,height_inches,words,sha256,contains_reference_retention,contains_count_retention
+FINAL PRESENTATION/poster/poster_print.pdf,1,40.0,30.0,544,4add9dcfbfcadfe158390915c935285b6baae6985d7459dd1835cd78246fb9fe,True,False
+FINAL PRESENTATION/final_robustness_audit/poster_revised.pdf,1,40.0,30.0,567,4f83f5c0d77778014aa1f782466a0d368e9e2b4ec51e9927a3fc4c532bdfac4c,True,False
+FINAL PRESENTATION/abs_poster_redesign/poster_abs_redesigned.pdf,1,40.0,30.0,528,b298310ef42e478a7416997f2715f31064f8af875390f58abfdf05f58d86e953,True,False
+FINAL PRESENTATION/abs_poster_story_revision/poster_abs_story_revision.pdf,1,40.0,30.0,673,9449f985e61db4dfab8e91cf01d20b054d052b7493640d570dceac290f5596d7,True,True

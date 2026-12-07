@@ -1,0 +1,4 @@
+population,batters,calls,varying_top,varying_bot,varying_zone,crossing_groups,max_top_range_in,max_bot_range_in,max_zone_range_in
+training,633,91126,0,0,0,0,0.0,0.0,0.0
+exploration,651,202937,2,2,2,1,0.6150393599999955,0.31039370400000177,0.3046456559999946
+combined,658,294063,2,2,2,1,0.6150393599999955,0.31039370400000177,0.3046456559999946

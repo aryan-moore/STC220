@@ -1,0 +1,19 @@
+model,role,contrast,cells,pitches,games,pitchers,pitcher_games,status
+exact_overlap,bat,0vs1,151,1431,84,71,84,Estimated
+type_exact_overlap,bat,0vs1,16,125,14,14,14,Point only; fewer than 20 game or pitcher clusters
+inning_exact_overlap,bat,0vs1,4,27,4,4,4,Point only; fewer than 20 game or pitcher clusters
+exact_overlap,bat,1vs2,1449,15385,542,233,586,Estimated
+type_exact_overlap,bat,1vs2,262,2116,208,127,210,Estimated
+inning_exact_overlap,bat,1vs2,10,61,10,10,10,Point only; fewer than 20 game or pitcher clusters
+exact_overlap,bat,0vs2,151,1540,67,52,67,Estimated
+type_exact_overlap,bat,0vs2,23,184,19,17,19,Point only; fewer than 20 game or pitcher clusters
+inning_exact_overlap,bat,0vs2,1,6,1,1,1,Insufficient clusters for uncertainty
+exact_overlap,def,0vs1,157,1441,90,83,91,Estimated
+type_exact_overlap,def,0vs1,18,133,17,16,17,Point only; fewer than 20 game or pitcher clusters
+inning_exact_overlap,def,0vs1,2,12,2,2,2,Point only; fewer than 20 game or pitcher clusters
+exact_overlap,def,1vs2,1603,16615,580,239,628,Estimated
+type_exact_overlap,def,1vs2,242,1889,190,114,191,Estimated
+inning_exact_overlap,def,1vs2,12,79,12,12,12,Point only; fewer than 20 game or pitcher clusters
+exact_overlap,def,0vs2,127,1266,66,55,66,Estimated
+type_exact_overlap,def,0vs2,22,168,19,18,19,Point only; fewer than 20 game or pitcher clusters
+inning_exact_overlap,def,0vs2,0,0,0,0,0,Insufficient clusters for uncertainty

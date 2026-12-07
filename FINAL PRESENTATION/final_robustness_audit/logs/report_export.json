@@ -1,0 +1,25 @@
+{
+  "reports": [
+    "claims_and_limitations.md",
+    "matching_sensitivity.md",
+    "final_decision.md",
+    "poster_revised_content.md",
+    "README.md",
+    "presentation_defense.md",
+    "poster_revision_recommendations.md",
+    "influence_audit.md",
+    "raw_vs_adjusted_explanation.md",
+    "protocol.md"
+  ],
+  "hashes": {
+    "claims_and_limitations.md": "498c01f29ed9883ba0693141c239cba924fdba44daebfc89f9e6b5d897fa52d0",
+    "matching_sensitivity.md": "ae5be627565d1a2f66ea03448f2eaf52b309b65782f04595a029e7a20c70caef",
+    "final_decision.md": "118c93d70d94281ab5f3d4d944f7320454f41e576c489a983df698a015c9492b",
+    "poster_revised_content.md": "bd610b56d8d3dffa1ee25037029a9705c58145bc5d17e962a6dc9a48fee80723",
+    "README.md": "6d4e9f1c42ff1a71b21799d39c3ba80e34113bd7ade89bc7a94972954f00b9d5",
+    "presentation_defense.md": "ed15f2d669b2f6c334b118698113ffc74aba8a288069880cc6c1266f2f1794ee",
+    "poster_revision_recommendations.md": "5b7de466e75cfbb718fffd8cb99caf804c6aa6e24be5acf211ea8669d9b64113",
+    "influence_audit.md": "c3eef826c4c7d887621225b329aaf9286041aa9f52ce44bf058a4a32871bb961",
+    "raw_vs_adjusted_explanation.md": "f744d9804a0d01b117dbef31b23e19e29e86d9c68db6f3a67cdf2f1dcd6eb47c"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "source_size": 4124635136,
+  "source_mtime_ns": 1793888904332896548,
+  "queries": [
+    {
+      "sql": "SELECT game_pk,inning,inning_topbot,balls,strikes,outs_when_up,bat_score,post_bat_score,home_score,away_score,post_home_score,post_away_score,CASE WHEN on_1b IS NULL THEN 0 ELSE 1 END+CASE WHEN on_2b IS NULL THEN 0 ELSE 2 END+CASE WHEN on_3b IS NULL THEN 0 ELSE 4 END AS bases FROM pitches WHERE year=? AND game_type='R'",
+      "year": 2021,
+      "rows": 712320
+    },
+    {
+      "sql": "SELECT game_pk,inning,inning_topbot,balls,strikes,outs_when_up,bat_score,post_bat_score,home_score,away_score,post_home_score,post_away_score,CASE WHEN on_1b IS NULL THEN 0 ELSE 1 END+CASE WHEN on_2b IS NULL THEN 0 ELSE 2 END+CASE WHEN on_3b IS NULL THEN 0 ELSE 4 END AS bases FROM pitches WHERE year=? AND game_type='R'",
+      "year": 2022,
+      "rows": 708540
+    },
+    {
+      "sql": "SELECT game_pk,inning,inning_topbot,balls,strikes,outs_when_up,bat_score,post_bat_score,home_score,away_score,post_home_score,post_away_score,CASE WHEN on_1b IS NULL THEN 0 ELSE 1 END+CASE WHEN on_2b IS NULL THEN 0 ELSE 2 END+CASE WHEN on_3b IS NULL THEN 0 ELSE 4 END AS bases FROM pitches WHERE year=? AND game_type='R'",
+      "year": 2023,
+      "rows": 717969
+    },
+    {
+      "sql": "SELECT game_pk,inning,inning_topbot,balls,strikes,outs_when_up,bat_score,post_bat_score,home_score,away_score,post_home_score,post_away_score,CASE WHEN on_1b IS NULL THEN 0 ELSE 1 END+CASE WHEN on_2b IS NULL THEN 0 ELSE 2 END+CASE WHEN on_3b IS NULL THEN 0 ELSE 4 END AS bases FROM pitches WHERE year=? AND game_type='R'",
+      "year": 2024,
+      "rows": 711898
+    },
+    {
+      "sql": "SELECT game_pk,inning,inning_topbot,balls,strikes,outs_when_up,bat_score,post_bat_score,home_score,away_score,post_home_score,post_away_score,CASE WHEN on_1b IS NULL THEN 0 ELSE 1 END+CASE WHEN on_2b IS NULL THEN 0 ELSE 2 END+CASE WHEN on_3b IS NULL THEN 0 ELSE 4 END AS bases FROM pitches WHERE year=? AND game_type='R'",
+      "year": 2025,
+      "rows": 712528
+    }
+  ],
+  "training_years": [
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "validation_year": 2025,
+  "tied_extra_home_wp": 0.48998822143698467,
+  "tied_extra_games": 849,
+  "negative_RE_stake_states": 2,
+  "reserved_records_accessed": false,
+  "source_unchanged": true
+}

@@ -1,0 +1,43 @@
+[
+  {
+    "file": "reports/previous_literature.pdf",
+    "pages": [
+      {
+        "page": 1,
+        "words": 525
+      }
+    ],
+    "sha256": "62a1881eecbf09d9bbf0b7ed3a93a2ae41653299163dbc80b53d0088f4041805",
+    "source_sha256": "03783165b7e26214e45a1c74266d27fe69889823591089c6d45a3c7c763aec57"
+  },
+  {
+    "file": "reports/our_contribution.pdf",
+    "pages": [
+      {
+        "page": 1,
+        "words": 508
+      }
+    ],
+    "sha256": "d96e707d6b5aefc087ab20eefe5991614ccd014197ead5d437a1a05a9cbce819",
+    "source_sha256": "135ae6ddd16cc1d95d771cc1d3451552e1acedf4117be32da9ba4334cbd56a42"
+  },
+  {
+    "file": "reports/statistical_methods.pdf",
+    "pages": [
+      {
+        "page": 1,
+        "words": 483
+      },
+      {
+        "page": 2,
+        "words": 549
+      },
+      {
+        "page": 3,
+        "words": 511
+      }
+    ],
+    "sha256": "8fb347cfdea0065ff6617679bebc760fe0b9ddac87e27b9fbb601fcba5297798",
+    "source_sha256": "30c7def4dd95bcde59b74e87fba4bebb767942371d1ecc0949df0104b1d227c7"
+  }
+]

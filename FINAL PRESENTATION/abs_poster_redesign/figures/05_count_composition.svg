@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="13in" height="6.22222in" viewBox="0 0 936 448" role="img" aria-labelledby="title description">
+<title id="title">The Last Challenge</title>
+<desc id="description">Read each column top to bottom, then move right. Compare ABS inventory associations, audit retained correction events, and examine count composition and support sensitivity.</desc>
+<rect x="0" y="0" width="936" height="448" fill="#FAFAF7" stroke="none" stroke-width="1"/>
+<g id="figure-5-count-composition">
+<text x="26" y="50.3" font-family="Arial" font-size="30" font-weight="700" fill="#14263D">Retained corrections cluster at 0–0</text>
+<text x="26" y="131.87" font-family="Arial" font-size="27" font-weight="400" fill="#20252B">All defensive</text>
+<text x="26" y="163.87" font-family="Arial" font-size="27" font-weight="400" fill="#20252B">corrections</text>
+<rect x="261" y="117" width="168.52584769316286" height="55" fill="#B33A3A" stroke="none" stroke-width="1"/>
+<rect x="429.52584769316286" y="117" width="460.4741523068372" height="55" fill="#14263D" stroke="none" stroke-width="1"/>
+<text x="301.31346095595643" y="151.11" font-family="Arial" font-size="31" font-weight="700" fill="#FFFFFF">26.8%</text>
+<text x="261" y="205.25" font-family="Arial" font-size="25" font-weight="400" fill="#64748B">0–0 count: 482 / 1,799</text>
+<text x="26" y="259.87" font-family="Arial" font-size="27" font-weight="700" fill="#20252B">Retained</text>
+<text x="26" y="291.87" font-family="Arial" font-size="27" font-weight="700" fill="#20252B">corrections</text>
+<rect x="261" y="245" width="574.9949494949494" height="55" fill="#B33A3A" stroke="none" stroke-width="1"/>
+<rect x="835.9949494949494" y="245" width="54.005050505050505" height="55" fill="#14263D" stroke="none" stroke-width="1"/>
+<text x="504.5480118568497" y="279.11" font-family="Arial" font-size="31" font-weight="700" fill="#FFFFFF">91.4%</text>
+<text x="261" y="333.25" font-family="Arial" font-size="25" font-weight="400" fill="#64748B">0–0 count: 181 / 198</text>
+<rect x="262" y="367" width="22" height="18" fill="#B33A3A" stroke="none" stroke-width="1"/>
+<text x="296" y="381.25" font-family="Arial" font-size="25" font-weight="400" fill="#20252B">0–0 count</text>
+<rect x="516" y="367" width="22" height="18" fill="#14263D" stroke="none" stroke-width="1"/>
+<text x="550" y="381.25" font-family="Arial" font-size="25" font-weight="400" fill="#20252B">Other counts</text>
+</g>
+</svg>

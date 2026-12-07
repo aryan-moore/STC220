@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "training_cutoff": "2026-05-01",
+  "evaluation": "May\u2013September exploration only; challenge-conditioned early1\u20133 versus late7\u20139",
+  "groups": [
+    "location",
+    "inventory",
+    "count",
+    "game_state"
+  ],
+  "method": "Shapley allocation across all16 subsets of fixed working success models, averaging24 inclusion orders; predictions differ because measured composition differs. Not causal mediation.",
+  "penalty": 5,
+  "uncertainty": "Joint nuisance-fit and target-distribution influence, game/actor clustered; conditional on historical rulers and ridge penalty; shrinkage bias not covered",
+  "reserved_records_accessed": false,
+  "script_sha256": "ff10ab84b65d7023b283f405721eedca8962ac2f2c00f8e5759d427841ee61f6"
+}

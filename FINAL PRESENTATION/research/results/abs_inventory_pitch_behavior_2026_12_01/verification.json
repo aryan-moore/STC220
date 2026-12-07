@@ -1,0 +1,143 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "Database source metadata unchanged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Frozen split unchanged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Protocol unchanged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "No protected or unknown records",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "No duplicate pitch keys",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Cache digest matches",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Review anchors agree with official authorized logs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Independent sequential pre-pitch inventory replay",
+      "passed": true,
+      "detail": "573061 authorized event rows"
+    },
+    {
+      "check": "Review exclusion uses delivered slots",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Common complete-physical sample",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All declared contrasts and outcomes retained",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Holm family reconciles 116",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Conservative SE dominates both cluster dimensions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Holm family reconciles 76",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Conservative SE dominates both cluster dimensions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Redundant contrasts reconcile",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Genuine-data explicit dummy fit agrees",
+      "passed": true,
+      "detail": "3535 pitches in 12 games; 2 outcomes and all 6 contrasts"
+    },
+    {
+      "check": "Saved main cluster scores reconcile",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Prediction paired loss differences reconcile",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Physical simultaneous bounds hold for both exhaustion contrasts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Prior artifacts preserved",
+      "passed": true,
+      "detail": "2679 existing files"
+    },
+    {
+      "check": "Source still unchanged",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "protected_outcomes_accessed": false,
+  "code_sha256": {
+    "test_methods.py": "09145f73d10cdc92c761e19606b34c7a2a55e50a1643bd8507802e02d14580a1",
+    "methods.py": "f9dd4c3d8c0211a2014c680689d7f6c667c0f87203f1f7455a04eb334e6313c3",
+    "events.py": "58a568fcebf9d35a82529085441a6e3cdd513afba3def5ee78ccdd0727e14cc6",
+    "diagnostics.py": "75d93c70a90627a29c724fd27211d76a88ee852ac47d04bba077ea381db8a0a1",
+    "prediction.py": "4f2eabf80d0053a3f01bcbbb39d569c28acba7d89ac3fbfc85bb6e0aa4df074a",
+    "heterogeneity_selection_check.py": "32ee7066bb2cd70f4b4e34be0b5f136fe926c5c1883e7783be1c76435cdba0eb",
+    "common.py": "f40c98e11d9a1f9d49a8bd70170d813181e2e7f6a0a70a0bca6db33690ab3df0",
+    "selection_audit.py": "3896be4b3fea7a9e224a1ef6bace3cf5f739e3dbf6f8372b43dd3c492a518ef5",
+    "heterogeneity.py": "bc86f41f7ed91e044eeb8566560580478126fc9aea33b266a8da6aa53c6e305a",
+    "verify.py": "f8c23289876c860aded195ed36418307f7cd154dd1bb915d7c4f8e8c92449c4a",
+    "report.py": "a6363708c2f695a9d6dcfcb493f9f2e08351ec3d5affbf1eab71b3d35a25b5b8",
+    "prepare.py": "d88a06cd3b6e0cf7f433c706d3acef6f1c0630cc8b5932c4910bb408b91dc2a8",
+    "qa.py": "6b14b5225b1ecd07af8e525448a8684fcc25d06fcea793639cc9980d49bae701",
+    "analyze.py": "aa4b4a29c8d3358c4249e51cbea0a123bf78e8cd003944d946236a8d64300e36"
+  },
+  "source_manifest_sha256": "f0d1b8020e1266f088a95f88595718204b425a10dfa24d472bb47fd694c78d06",
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "reportlab": "5.1.0",
+    "PyMuPDF": "2.1"
+  }
+}

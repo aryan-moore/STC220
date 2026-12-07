@@ -1,0 +1,58 @@
+{
+  "all_checks_passed": true,
+  "original_files_metadata_verified": 6554,
+  "poster_artifact_hashes_verified": 84,
+  "protected_games": 483,
+  "protected_outcomes_accessed": false,
+  "primary_games": 1339,
+  "primary_opportunities": 188289,
+  "independent_raw_keys_and_labels_match": true,
+  "prior_count_anomaly_disclosed": true,
+  "new_propensity_models_fitted": 0,
+  "raw_null_hypothesis_tests_added": 0,
+  "relaxations_including_reference": 9,
+  "retention_partition_subsets_per_role": 32,
+  "game_resamples_per_role": 500,
+  "bootstrap_variants": [
+    "fixed_mask",
+    "rebuilt_mask"
+  ],
+  "bootstrap_refits_propensity": false,
+  "numerical_claims": 115,
+  "main_figures": 6,
+  "supporting_figures": 4,
+  "poster_dimensions_inches": [
+    40,
+    30
+  ],
+  "preview_pixels": [
+    8000,
+    6000
+  ],
+  "embedded_fonts": true,
+  "vector_pdf": true,
+  "editable_svg_texts": 178,
+  "text_overlaps": 0,
+  "native_design_application_tested": false,
+  "actual_human_comprehension_tested": false,
+  "original_rate_and_ci_checks": [
+    {
+      "role": "Batter",
+      "all_original_values_and_intervals_recalculated": true,
+      "product_identity_error": 0.0,
+      "decomposition_error": 8.881784197001252e-16
+    },
+    {
+      "role": "Defense",
+      "all_original_values_and_intervals_recalculated": true,
+      "product_identity_error": 0.0,
+      "decomposition_error": 8.881784197001252e-16
+    }
+  ],
+  "artifacts": {
+    "poster_abs_final_review.pdf": "3a12a3128ddab1730818c94d6515f83a449896de4b0fcee79dfd7e031cb23659",
+    "poster_abs_final_review.svg": "efd47dfed0e13eb81e972dfd70a0a2efbe0d7a68139a9567857e9d264a198f97",
+    "poster_abs_final_review_preview.png": "7e7e49480e32d47bae7b82c9f50f739006e06a576dbd0f581c2dee33b50154c0",
+    "oral_defense.pdf": "3f57b090a356063f419cbc9309eae2a2a7085b071117e177873930ba42aebd2c"
+  }
+}

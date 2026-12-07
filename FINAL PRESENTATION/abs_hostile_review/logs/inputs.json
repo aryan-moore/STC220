@@ -1,0 +1,22 @@
+{
+  "results/exploratory_directions/game_split.csv": "7f746f81b561b01f72cc0376e262485612f592390aa0ce7a7d72ef8d82d378a9",
+  "abs_poster_final/logs/audited_rows_Defense.pkl.gz": "a9053501f5c6c44fe442e1e0640f770b8aec3760842d9ab7a2073f9728171168",
+  "abs_poster_final/logs/audited_rows_Batter.pkl.gz": "d0c879010d72833617a6a77834092d94cd693e75cef0b13a0fe7c57fe79bfde9",
+  "abs_inventory_paper/logs/analysis_rows.pkl.gz": "6cc520a60c0e5ae38be38383fb6b24b88d39232c44b376c77d9fecc62ce3a608",
+  "abs_inventory_paper/tables/unified_outcomes.csv": "cfcc4d73e8ec4f82d751caff6d7ee1afae233cda20200aa164dc8661fef84eb1",
+  "abs_inventory_paper/tables/raw_counts_rates.csv": "8159b77993227e4dc38ee46978615c31d530e6800641e7c0abb5c12dc4279e67",
+  "abs_poster_final/tables/bridge_results.csv": "44fa3d72343cdfc21e298c35f7d2884ac1736cdf959a4e2eabafa69e6b578089",
+  "abs_methods_extension/results/selection_bridge_changes.csv": "6784000447272dfd3e3df6fcfef59b5429a2649047bdbf3949c0fb7797edc9d0",
+  "FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv": "226c8d5d7bf1f427870bffd46f684cc7785c85f7b9c0f702ee793b1dd0ac4ba2",
+  "FINAL PRESENTATION/final_robustness_audit/results/effective_sample_sizes.csv": "0171db7f2ff5a04fec973f628d4200f9a4cd53fdee30f94d2a62c64c259200aa",
+  "FINAL PRESENTATION/abs_poster_story_revision/poster_abs_story_revision.pdf": "9449f985e61db4dfab8e91cf01d20b054d052b7493640d570dceac290f5596d7",
+  "FINAL PRESENTATION/abs_poster_story_revision/poster_abs_story_revision.svg": "e352e86f112cd7470bd61e90bedee0b7ea6eed278c5b5d7e6c6ee556cab1a918",
+  "abs_poster_final/logs/course_requirements.json": "2e361348d255f39d535cddec415ebaeac66653ce0f227ca1f79beefeda1157e6",
+  "abs_inventory_paper/logs/model_overlap_geometry_Batter.json": "94bb7819ac842281b0640b97d34c7f4c0367bfff632cbc4273d540fcc4ccd853",
+  "abs_inventory_paper/logs/weights_overlap_geometry_Batter.pkl.gz": "cc3ac5c04569b584f1f9f04f344ccd88dbcd8a21c79c8a57d4306a6d7cf06402",
+  "abs_inventory_paper/tables/balance_overlap_geometry_Batter.csv": "69368f63237761561ca34ce853063452ef0361e3110c2fe198f2969411071b61",
+  "abs_inventory_paper/logs/model_overlap_geometry_Defense.json": "e45b0469bbe2cbec161bfa3c59f79e0fb4cc131497e7cff9292d2b0d148000b7",
+  "abs_inventory_paper/logs/weights_overlap_geometry_Defense.pkl.gz": "670844578461e21e7755dbffa1c3061ef90b4e60d7b1e170c3f244384a97670b",
+  "abs_inventory_paper/tables/balance_overlap_geometry_Defense.csv": "92badd92d4f253f1ceaa234ae974764623f95a0310f9af90d0426d722f3236e4",
+  "protocol.md": "bc94b4ad1fab1af89656f7bbd99ce9ca8eb92ac8b29d5663860b749e9faeb600"
+}

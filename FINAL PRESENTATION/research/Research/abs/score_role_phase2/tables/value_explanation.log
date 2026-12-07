@@ -1,0 +1,17 @@
+   role  phase   status  pre_own_wp  wp_stake  run_stake  target_n  mean_held_vs_consistent_WP_gap  fraction_WP_discrepancy_gt10pp
+ Batter      0 Trailing    0.309305  0.011881   0.121530     29942                        0.270232                        0.630872
+ Batter      0  Leading    0.731221  0.009881   0.121530     29942                        0.289480                        0.653496
+ Batter      1 Trailing    0.262049  0.013012   0.121530     29942                        0.282817                        0.563140
+ Batter      1  Leading    0.783103  0.009986   0.121530     29942                        0.307222                        0.573974
+ Batter      2 Trailing    0.175234  0.017091   0.121530     29942                        0.340483                        0.674023
+ Batter      2  Leading    0.874106  0.010113   0.121530     29942                        0.372896                        0.718085
+Defense      0 Trailing    0.269796  0.012556   0.156628     67034                        0.276684                        0.630775
+Defense      0  Leading    0.691625  0.015777   0.156628     67034                        0.280508                        0.644625
+Defense      1 Trailing    0.217940  0.012645   0.156628     67034                        0.292660                        0.546902
+Defense      1  Leading    0.738875  0.017484   0.156628     67034                        0.294601                        0.580376
+Defense      2 Trailing    0.127101  0.012426   0.156628     67034                        0.357640                        0.703039
+Defense      2  Leading    0.825694  0.023098   0.156628     67034                        0.354446                        0.690743
+ estimate       se    ci_low   ci_high  p_exploratory  three_way_se  three_way_variance                  model                 role                   contrast             kind  target_n
+-0.012279 0.004781 -0.021649 -0.002908   1.021973e-02      0.004979            0.000025 M1_common_actor_target               Batter late_minus_early_score_gap  risk_difference     21755
+ 0.010802 0.001845  0.007187  0.014418   4.727970e-09      0.002033            0.000004 M1_common_actor_target              Defense late_minus_early_score_gap  risk_difference     65278
+ 0.023081 0.005200  0.012889  0.033273   9.057338e-06      0.005508            0.000030 M1_common_actor_target Defense_minus_Batter late_minus_early_score_gap role_interaction    188720

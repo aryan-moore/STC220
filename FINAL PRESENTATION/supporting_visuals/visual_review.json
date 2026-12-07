@@ -1,0 +1,29 @@
+{
+  "reviewed_pdf_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "reviewed_contact_sheet": true,
+  "reviewed_individual_pngs": 4,
+  "reviewed_existing_companions": [
+    "poster/04_geometry_and_retention",
+    "poster/01_challenge_rates",
+    "methods_extension/02_balance"
+  ],
+  "result": "Readable text; no clipping, overlaps, missing glyphs, or ambiguous arrow crossings in the final exports.",
+  "formats": [
+    "300 dpi PNG",
+    "vector PDF",
+    "SVG with text"
+  ],
+  "artifacts": {
+    "supporting_figures.pdf": "cf8682e19bbdc5548deb9159b3e941a45dd18a5eb0dbdf6238f3653d0a7e6095",
+    "contact_sheet.png": "8f7a6b712ffd9d48b07f46ebe4991b8d5fa6af9d3b87da26616ff4dcd36a9528",
+    "README.md": "56e62348a3081bb116b1e53608889a747029d34181e8072761df9bcd5d23ea55",
+    "build.py": "1993137ce67439e0cd4d3b64e779b30ff10dac77ed17ba808637e6fea43cea4f"
+  },
+  "poster_modified": false,
+  "new_statistical_models_fit": 0
+}

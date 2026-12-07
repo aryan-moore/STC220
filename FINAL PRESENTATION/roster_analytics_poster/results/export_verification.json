@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-06",
+  "pdf_pages": 1,
+  "dimensions_inches": [
+    40,
+    30
+  ],
+  "preview_pixels": [
+    8000,
+    6000
+  ],
+  "preview_dpi": 200,
+  "vector_figures": 5,
+  "all_pdf_fonts_embedded": [
+    {
+      "name": "AAAAAA+Arial-BoldMT",
+      "embedded_bytes": 41008
+    },
+    {
+      "name": "AAAAAA+ArialMT",
+      "embedded_bytes": 45456
+    }
+  ],
+  "svg_editable_text_objects": 170,
+  "svg_has_raster_images": false,
+  "measured_text_collisions": 0,
+  "body_words_excluding_headings_and_chart_labels": 303,
+  "source_hashes_verified": 48,
+  "accounting_and_plot_ranges_verified": true,
+  "all_roster_costs_and_lineups_verified": true,
+  "protected_abs_games_accessed": false,
+  "native_design_application_tested": false,
+  "final_competitive_outcomes_available": false,
+  "remaining_source_action": "Name Backup reliever 3 in the official depth chart",
+  "artifacts": {
+    "poster_roster_analytics.pdf": "59172ddaf19e1f8db5c598f78c48b503cfbf016df867404e7f17a4c06aba713b",
+    "poster_roster_analytics.svg": "09af5067377060dd8a1ae6a4625911ea637654f7f75aa3b9578a372c7715c3ce",
+    "poster_roster_analytics_preview.png": "69c772bb870c1e0843412dd2de34315cb4612289aa3f877c3e95b02d872f7c33"
+  }
+}

@@ -1,0 +1,2 @@
+game_pk,at_bat_number,pitch_number,description,balls,strikes,original_call,final_call,is_overturned,next_balls,next_strikes,expected_balls,expected_strikes
+824212,43,3,swinging_strike,0,2,,,,0.0,2.0,0,3

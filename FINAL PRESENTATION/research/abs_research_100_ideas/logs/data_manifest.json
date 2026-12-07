@@ -1,0 +1,19 @@
+{
+  "canonical_counts": {
+    "opportunities": 273270,
+    "challenges": 8246,
+    "overturns": 4462,
+    "games": 1942
+  },
+  "analysis_opportunities": 293591,
+  "source_cache_sha256": "cd75fcd0aec5eaee659410c09a0db45428ced6a263cecb51066070cceb573cf4",
+  "analysis_cache_sha256": "77eaf00a22326d5367098acee1b2eca6a0245dadbf26ba5fa6ef222f9217222f",
+  "database_size": 4124635136,
+  "database_mtime_ns": 1793888904332896548,
+  "split_sha256": "7f746f81b561b01f72cc0376e262485612f592390aa0ce7a7d72ef8d82d378a9",
+  "protected_games_excluded": 483,
+  "protected_outcomes_accessed": false,
+  "prior_files_preserved": 2831,
+  "metadata_rows": 1942,
+  "postseason_review_rows": 452
+}

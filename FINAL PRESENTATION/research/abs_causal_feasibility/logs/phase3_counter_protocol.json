@@ -1,0 +1,16 @@
+{
+  "reason": "Availability inspection discovered official gameData.absChallenges counters; use the same fixed 168 Friday games to audit totals and avoid silently relying on incomplete pitch-review extraction.",
+  "selection_changed": false,
+  "new_outcome_hypotheses": false,
+  "summary_records": 168,
+  "source_fields": [
+    "usedSuccessful",
+    "usedFailed",
+    "remaining",
+    "hasChallenges"
+  ],
+  "zero_request_games_retained": true,
+  "extra_inning_games_retained_in_main_comparison": true,
+  "uncertainty": "One treated and one control league: descriptive contrasts only; no assignment-valid causal inference claimed.",
+  "additional_analysis": "Same-nonextra-game arithmetic comparison of both record representations, no model search."
+}

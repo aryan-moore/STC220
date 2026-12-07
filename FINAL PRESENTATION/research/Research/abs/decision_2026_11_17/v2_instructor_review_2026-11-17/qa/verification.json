@@ -1,0 +1,52 @@
+{
+  "status": "passed",
+  "timestamp_utc": "2026-11-17T20:53:24.678753+00:00",
+  "checks": {
+    "preservation": {
+      "prior_files_checked": 1077,
+      "content_hashes_checked": 390,
+      "changed_files": [],
+      "database_check": "metadata only; no database open"
+    },
+    "figures": {
+      "original_figures": 3,
+      "unchanged_png_svg_copies": 6
+    },
+    "essential_diagnostics": {
+      "status": "passed",
+      "permitted_cache_reads_for_diagnostic": 1,
+      "source_games": 1942,
+      "new_fits": 0,
+      "new_specification_searches": 0,
+      "reserved_records_accessed": false,
+      "database_opened": false
+    },
+    "pdfs": [
+      {
+        "file": "proposal_v2.pdf",
+        "pages": 2,
+        "embedded_figures": 0,
+        "all_pages_rendered": true,
+        "visual_review": "complete; affected pages reinspected after final formatting changes"
+      },
+      {
+        "file": "executive_summary_v2.pdf",
+        "pages": 1,
+        "embedded_figures": 0,
+        "all_pages_rendered": true,
+        "visual_review": "complete; affected pages reinspected after final formatting changes"
+      },
+      {
+        "file": "paper_v2.pdf",
+        "pages": 9,
+        "embedded_figures": 3,
+        "all_pages_rendered": true,
+        "visual_review": "complete; affected pages reinspected after final formatting changes"
+      }
+    ],
+    "document_links": {
+      "broken_local_links": []
+    },
+    "aggregate_reconciliation": "Counts and both fixed decomposition identities reproduced in essential audit to 1e-12 probability tolerance."
+  }
+}

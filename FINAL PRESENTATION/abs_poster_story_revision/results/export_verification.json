@@ -1,0 +1,36 @@
+{
+  "dimensions_inches": [
+    40,
+    30
+  ],
+  "pages": 1,
+  "preview_pixels": [
+    8000,
+    6000
+  ],
+  "preview_dpi": 200,
+  "embedded_fonts": [
+    "AAAAAA+Arial-BoldMT",
+    "AAAAAA+ArialMT"
+  ],
+  "editable_text_objects": 181,
+  "main_numerical_figures": 5,
+  "compact_mechanics_diagram": true,
+  "geometry_diagnostic_events": 1799,
+  "count_cells": 12,
+  "text_intersections": 0,
+  "original_file_hashes_verified": 19,
+  "protected_games_accessed": false,
+  "new_models_or_statistical_tests": 0,
+  "count_retention_00": 37.551867219917014,
+  "count_retention_other": 1.2908124525436597,
+  "point_magnitude_reduction_pct": 91.87009921345096,
+  "absolute_rates_shown": 12,
+  "difference_intervals_shown": 6,
+  "native_design_application_tested": false,
+  "artifacts": {
+    "poster_abs_story_revision.pdf": "9449f985e61db4dfab8e91cf01d20b054d052b7493640d570dceac290f5596d7",
+    "poster_abs_story_revision.svg": "e352e86f112cd7470bd61e90bedee0b7ea6eed278c5b5d7e6c6ee556cab1a918",
+    "poster_abs_story_revision_preview.png": "181cab70763d9bab94b05f18d68e9f604779b97a025606e8868566a6d8b328ff"
+  }
+}

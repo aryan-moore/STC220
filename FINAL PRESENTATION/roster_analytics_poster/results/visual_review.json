@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-06",
+  "full_poster_inspected": true,
+  "actual_size_column_crops_inspected": [
+    "left",
+    "center",
+    "right"
+  ],
+  "five_standalone_figures_inspected": true,
+  "final_changes": "Removed an unnecessary crowded comparison label, separated depth notes from conclusions, increased gray mark contrast and cleared annotation backgrounds.",
+  "clipping_or_text_collisions_observed": false,
+  "pdf_sha256": "59172ddaf19e1f8db5c598f78c48b503cfbf016df867404e7f17a4c06aba713b",
+  "svg_sha256": "09af5067377060dd8a1ae6a4625911ea637654f7f75aa3b9578a372c7715c3ce",
+  "native_application_tested": false
+}

@@ -1,0 +1,16 @@
+height_group,boundary,errors,corrections
+Large,Corner,118,40
+Large,Inside,211,44
+Large,Lower,547,147
+Large,Outside,564,100
+Large,Upper,221,37
+Middle,Corner,103,27
+Middle,Inside,160,25
+Middle,Lower,351,101
+Middle,Outside,607,113
+Middle,Upper,361,60
+Small,Corner,93,18
+Small,Inside,160,23
+Small,Lower,265,73
+Small,Outside,486,85
+Small,Upper,571,93

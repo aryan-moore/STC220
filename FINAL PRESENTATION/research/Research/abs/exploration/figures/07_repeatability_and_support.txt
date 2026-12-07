@@ -1,0 +1,1 @@
+Correlation intervals resample player aggregates and omit cross-player game dependence. All fixed thresholds are shown; tighter thresholds select different players. Individual challenge samples are sparse, especially for pitchers.

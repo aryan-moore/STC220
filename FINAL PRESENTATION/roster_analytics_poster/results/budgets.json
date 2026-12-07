@@ -1,0 +1,44 @@
+[
+  {
+    "team": "Florida",
+    "retained": 1200000,
+    "drafted": 1555000,
+    "remaining": 245000,
+    "total": 2755000
+  },
+  {
+    "team": "LSU",
+    "retained": 395000,
+    "drafted": 2555000,
+    "remaining": 50000,
+    "total": 2950000
+  },
+  {
+    "team": "Mississippi State",
+    "retained": 1310000,
+    "drafted": 1445000,
+    "remaining": 245000,
+    "total": 2755000
+  },
+  {
+    "team": "Tennessee",
+    "retained": 500000,
+    "drafted": 2195000,
+    "remaining": 305000,
+    "total": 2695000
+  },
+  {
+    "team": "Texas A&M",
+    "retained": 420000,
+    "drafted": 2555000,
+    "remaining": 25000,
+    "total": 2975000
+  },
+  {
+    "team": "Vanderbilt",
+    "retained": 485000,
+    "drafted": 2390000,
+    "remaining": 125000,
+    "total": 2875000
+  }
+]

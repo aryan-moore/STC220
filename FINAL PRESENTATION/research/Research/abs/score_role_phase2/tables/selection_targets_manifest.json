@@ -1,0 +1,6 @@
+{
+  "status": "completed",
+  "reserved_records_accessed": false,
+  "script_sha256": "059c97bf19cb213507731157efebe6269a767148ef200f4d063d22c1743b3c70",
+  "specification": "Same M1 parameters; secondary target strata fixed at[-3,-0.5),[-0.5,0.5],(0.5,3] inches. No official ABS outcomes assigned to unreviewed calls."
+}

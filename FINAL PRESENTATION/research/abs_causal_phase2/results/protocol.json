@@ -1,0 +1,18 @@
+{
+  "scope": "Final identification gates for RD, extra-inning replenishment, sequential policy methods and IV; preserve fallback",
+  "RD": "Reuse all previous independent geometry diagnostics; further trace source fields/docs/static code and at most one permitted outlier feed. No outcome RD without verified independent signed assignment variable.",
+  "extras": "Independently replay all authorized games from two initial challenges; losses after pitch; at each new extra inning replace zero with one, otherwise retain. Count all eligible team-innings and zeros; end9 group is pre10 classification. Fixed inning windows8,9,10,11+, availability thresholds1,5,10 diagnostics only; do not survivor-filter main cohort.",
+  "sequential": "Specify observable-history stochastic action policies; audit unknown unchosen review outcomes and empirical support, no causal fitting if exchangeability fails. No RL/DP project.",
+  "IV": "Assess relevance/exclusion/independence/monotonicity/power, no 2SLS unless gate passes.",
+  "scoring": {
+    "identification": 0.3,
+    "originality": 0.25,
+    "data_power": 0.2,
+    "baseball": 0.15,
+    "poster": 0.1,
+    "hard_gate": "Identification cannot be overridden by score"
+  },
+  "protected_games": 483,
+  "new_causal_models_only_after_gate": true,
+  "network_cap": "One authorized outlier MLB feed plus one static public leaderboard JS; no season-wide MLB outcome request"
+}

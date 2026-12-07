@@ -1,0 +1,6 @@
+{
+  "max_symmetric_decomposition_error": 2.220446049250313e-15,
+  "all_state_probabilities_valid": true,
+  "target_compatibility": "Same opportunity weights for request and correction;conditional success is their ratio",
+  "preserved_files": 3063
+}

@@ -1,0 +1,101 @@
+[
+  {
+    "position": "C",
+    "starter": "Luke Heyman",
+    "order": 8,
+    "backup1": "Brody Donay",
+    "backup2": "Blake LaBuda",
+    "backup3": null,
+    "lhp_starter": null,
+    "lhp_order": null,
+    "acquisition": "Drafted"
+  },
+  {
+    "position": "1B",
+    "starter": "Andrew Fischer",
+    "order": 3,
+    "backup1": "Brody Donay",
+    "backup2": "Billy Amick",
+    "backup3": "Gavin Casas",
+    "lhp_starter": null,
+    "lhp_order": null,
+    "acquisition": "Drafted"
+  },
+  {
+    "position": "2B",
+    "starter": "Gavin Grahovac",
+    "order": 2,
+    "backup1": "Billy Amick",
+    "backup2": "Gavin Casas",
+    "backup3": "Nico Partida",
+    "lhp_starter": "Billy Amick",
+    "lhp_order": "4",
+    "acquisition": "Retained"
+  },
+  {
+    "position": "3B",
+    "starter": "Chris Hacopian",
+    "order": 7,
+    "backup1": "Billy Amick",
+    "backup2": "Gavin Casas",
+    "backup3": "Nico Partida",
+    "lhp_starter": null,
+    "lhp_order": "1",
+    "acquisition": "Retained"
+  },
+  {
+    "position": "SS",
+    "starter": "Wehiwa Aloy",
+    "order": 5,
+    "backup1": "Chris Hacopian",
+    "backup2": "Boston Kellner",
+    "backup3": "Luke Billings",
+    "lhp_starter": null,
+    "lhp_order": "5",
+    "acquisition": "Drafted"
+  },
+  {
+    "position": "LF",
+    "starter": "Charles Davalan",
+    "order": 1,
+    "backup1": "Gavin Grahovac",
+    "backup2": "Jake Duer",
+    "backup3": "Luke Billings",
+    "lhp_starter": null,
+    "lhp_order": "9",
+    "acquisition": "Drafted"
+  },
+  {
+    "position": "CF",
+    "starter": "Hunter Ensley",
+    "order": 9,
+    "backup1": "Kavares Tears",
+    "backup2": "Charles Davalan",
+    "backup3": "Luke Billings",
+    "lhp_starter": null,
+    "lhp_order": "7",
+    "acquisition": "Drafted"
+  },
+  {
+    "position": "RF",
+    "starter": "Kavares Tears",
+    "order": 6,
+    "backup1": "Gavin Grahovac",
+    "backup2": "Jake Duer",
+    "backup3": "Luke Billings",
+    "lhp_starter": "Gavin Grahovac",
+    "lhp_order": "2",
+    "acquisition": "Drafted"
+  },
+  {
+    "position": "DH",
+    "starter": "Billy Amick",
+    "order": 4,
+    "backup1": "Brody Donay",
+    "backup2": "Gavin Casas",
+    "backup3": "Nico Partida",
+    "lhp_starter": "Brody Donay",
+    "lhp_order": "6",
+    "acquisition": "Drafted"
+  }
+]

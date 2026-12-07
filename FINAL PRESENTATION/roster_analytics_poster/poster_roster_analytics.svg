@@ -1,0 +1,442 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40in" height="30in" viewBox="0 0 2880 2160" role="img" aria-labelledby="poster-title poster-description">
+<title id="poster-title">Building a rotation under a $3M cap</title>
+<desc id="poster-description">Texas A&amp;M acquired three of its four top-ranked pitchers and completed a 34-player roster under the course NIL cap. Descriptive evidence from a semi-fictional SEC draft.</desc>
+<rect x="0" y="0" width="2880" height="2160" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="72" y="55" width="12" height="39" fill="#632537" stroke="none" stroke-width="1"/>
+<text x="104" y="80.44" font-family="Arial" font-size="24" font-weight="700" font-style="normal" fill="#632537">PRINCETON UNIVERSITY   STC 220</text>
+<text x="72" y="190.28" font-family="Arial" font-size="88" font-weight="700" font-style="normal" fill="#19252D">Building a rotation under a $3M cap</text>
+<text x="76" y="255.73" font-family="Arial" font-size="33" font-weight="400" font-style="normal" fill="#59656D">Quantitative player evaluation and NIL allocation in a semi-fictional SEC draft</text>
+<text x="76" y="312.11" font-family="Arial" font-size="31" font-weight="700" font-style="normal" fill="#19252D">Caleb Rosenfeld and Aryan Moore</text>
+<line x1="72" y1="347" x2="2808" y2="347" stroke="#19252D" stroke-width="2"/>
+<text x="76" y="408.83" font-family="Arial" font-size="43" font-weight="700" font-style="normal" fill="#632537">Texas A&amp;M acquired three of our four top-ranked pitchers</text>
+<text x="76" y="465.83" font-family="Arial" font-size="43" font-weight="700" font-style="normal" fill="#632537">and completed a 34-player roster $25K under budget.</text>
+<text x="72" y="563.92" font-family="Arial" font-size="32" font-weight="700" font-style="normal" fill="#19252D">Choose a flexible starting point</text>
+<line x1="72" y1="586" x2="768" y2="586" stroke="#CCD2D5" stroke-width="1.3"/>
+<text x="72" y="627.06" font-family="Arial" font-size="26" font-weight="400" font-style="normal" fill="#19252D">Could an affordable core fund an elite rotation? We</text>
+<text x="72" y="660.8599999999999" font-family="Arial" font-size="26" font-weight="400" font-style="normal" fill="#19252D">screened 16 SEC rosters and chose Texas A&amp;M first. The</text>
+<text x="72" y="694.6599999999999" font-family="Arial" font-size="26" font-weight="400" font-style="normal" fill="#19252D">draft required 34 players under a $3M name, image and</text>
+<text x="72" y="728.4599999999998" font-family="Arial" font-size="26" font-weight="400" font-style="normal" fill="#19252D">likeness (NIL) cap.</text>
+<text x="72" y="794.0199999999999" font-family="Arial" font-size="22" font-weight="700" font-style="normal" fill="#632537">01  Starting point</text>
+<text x="136" y="836.0199999999999" font-family="Arial" font-size="22" font-weight="400" font-style="normal" fill="#59656D">All-game winning percentage</text>
+<line x1="136" y1="1077.1999999999998" x2="737" y2="1077.1999999999998" stroke="#E7EBED" stroke-width="1"/>
+<text x="77.96923828125" y="1084.2099999999998" font-family="Arial" font-size="21" font-weight="400" font-style="normal" fill="#59656D">40%</text>
+<line x1="136" y1="987.1999999999998" x2="737" y2="987.1999999999998" stroke="#E7EBED" stroke-width="1"/>
+<text x="77.96923828125" y="994.2099999999998" font-family="Arial" font-size="21" font-weight="400" font-style="normal" fill="#59656D">60%</text>
+<line x1="136" y1="897.1999999999998" x2="737" y2="897.1999999999998" stroke="#E7EBED" stroke-width="1"/>
+<text x="77.96923828125" y="904.2099999999998" font-family="Arial" font-size="21" font-weight="400" font-style="normal" fill="#59656D">80%</text>
+<line x1="136.0" y1="1122.1999999999998" x2="136.0" y2="1129.1999999999998" stroke="#CCD2D5" stroke-width="1.2"/>
+<text x="124.32080078125" y="1156.2099999999998" font-family="Arial" font-size="21" font-weight="400" font-style="normal" fill="#59656D">$0</text>
+<line x1="326.7936507936508" y1="1122.1999999999998" x2="326.7936507936508" y2="1129.1999999999998" stroke="#CCD2D5" stroke-width="1.2"/>
+<text x="306.3678695436508" y="1156.2099999999998" font-family="Arial" font-size="21" font-weight="400" font-style="normal" fill="#59656D">$1M</text>
+<line x1="517.5873015873016" y1="1122.1999999999998" x2="517.5873015873016" y2="1129.1999999999998" stroke="#CCD2D5" stroke-width="1.2"/>
+<text x="497.16152033730157" y="1156.2099999999998" font-family="Arial" font-size="21" font-weight="400" font-style="normal" fill="#59656D">$2M</text>
+<line x1="708.3809523809523" y1="1122.1999999999998" x2="708.3809523809523" y2="1129.1999999999998" stroke="#CCD2D5" stroke-width="1.2"/>
+<text x="687.9551711309523" y="1156.2099999999998" font-family="Arial" font-size="21" font-weight="400" font-style="normal" fill="#59656D">$3M</text>
+<line x1="136" y1="1122.1999999999998" x2="737" y2="1122.1999999999998" stroke="#19252D" stroke-width="1.1"/>
+<text x="297.72705078125" y="1193.0199999999998" font-family="Arial" font-size="22" font-weight="400" font-style="normal" fill="#59656D">2026 roster NIL commitment</text>
+<circle cx="421.2365079365079" cy="961.8874999999998" r="5.5" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="213.27142857142854" cy="1024.4413793103447" r="5.5" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="426.0063492063492" cy="945.1032258064514" r="5.5" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="283.8650793650794" cy="933.515789473684" r="8" fill="#632537" stroke="#19252D" stroke-width="1"/>
+<circle cx="214.22539682539684" cy="957.1999999999998" r="5.5" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="316.29999999999995" cy="964.3428571428569" r="5.5" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="380.21587301587306" cy="959.6193548387096" r="5.5" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="708.3809523809523" cy="901.2298507462685" r="5.5" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="243.7984126984127" cy="992.0214285714284" r="5.5" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="324.88571428571424" cy="968.9187499999998" r="5.5" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="212.3174603174603" cy="1060.8363636363636" r="5.5" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="244.75238095238095" cy="964.0181818181816" r="5.5" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="212.3174603174603" cy="1083.515789473684" r="5.5" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="260.015873015873" cy="972.1999999999998" r="5.5" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="633.9714285714285" cy="917.8557377049178" r="5.5" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="252.384126984127" cy="1001.1655172413791" r="5.5" fill="#8C969D" stroke="none" stroke-width="1"/>
+<line x1="283.8650793650794" y1="933.515789473684" x2="298.2650793650794" y2="911.515789473684" stroke="#632537" stroke-width="0.8"/>
+<text x="301.8650793650794" y="920.335789473684" font-family="Arial" font-size="22" font-weight="700" font-style="normal" fill="#632537">Texas A&amp;M</text>
+<line x1="708.3809523809523" y1="901.2298507462685" x2="698.7809523809523" y2="882.2298507462685" stroke="#59656D" stroke-width="0.8"/>
+<text x="618.1133742559523" y="891.0498507462686" font-family="Arial" font-size="22" font-weight="400" font-style="normal" fill="#59656D">Georgia</text>
+<text x="72" y="1226.4499999999998" font-family="Arial" font-size="25" font-weight="400" font-style="normal" fill="#19252D">Texas A&amp;M started at 41-16 with $775K committed. That</text>
+<text x="72" y="1258.9499999999998" font-family="Arial" font-size="25" font-weight="400" font-style="normal" fill="#19252D">combination supported our choice. Spending and wins are</text>
+<text x="72" y="1291.4499999999998" font-family="Arial" font-size="25" font-weight="400" font-style="normal" fill="#19252D">descriptive, with no causal interpretation. Records include all</text>
+<text x="72" y="1323.9499999999998" font-family="Arial" font-size="25" font-weight="400" font-style="normal" fill="#19252D">games, not only SEC play.</text>
+<text x="72" y="1406.12" font-family="Arial" font-size="32" font-weight="700" font-style="normal" fill="#19252D">Evaluate talent, then price</text>
+<line x1="72" y1="1428.1999999999998" x2="768" y2="1428.1999999999998" stroke="#CCD2D5" stroke-width="1.3"/>
+<text x="72" y="1470.0699999999997" font-family="Arial" font-size="27" font-weight="700" font-style="normal" fill="#19252D">Initial screen</text>
+<text x="72" y="1508.4499999999998" font-family="Arial" font-size="25" font-weight="400" font-style="normal" fill="#19252D">Early scores used OPS, power, ERA, WHIP and K/BB.</text>
+<text x="72" y="1540.9499999999998" font-family="Arial" font-size="25" font-weight="400" font-style="normal" fill="#19252D">Qualification required 100 AB for hitters or 30 IP for pitchers.</text>
+<text x="72" y="1592.0699999999997" font-family="Arial" font-size="27" font-weight="700" font-style="normal" fill="#19252D">Draft-day rankings</text>
+<text x="72" y="1630.4499999999998" font-family="Arial" font-size="25" font-weight="400" font-style="normal" fill="#19252D">Bat blended expected total bases per PA (xTB/PA) and HR/PA</text>
+<text x="72" y="1662.9499999999998" font-family="Arial" font-size="25" font-weight="400" font-style="normal" fill="#19252D">at 82/18. Mix blended a pitch-based estimate with xTB/PA at</text>
+<text x="72" y="1695.4499999999998" font-family="Arial" font-size="25" font-weight="400" font-style="normal" fill="#19252D">68/32.</text>
+<text x="72" y="1746.5699999999997" font-family="Arial" font-size="27" font-weight="700" font-style="normal" fill="#19252D">Pitch context and reliability</text>
+<text x="72" y="1784.9499999999998" font-family="Arial" font-size="25" font-weight="400" font-style="normal" fill="#19252D">Group pitches by type, speed and location, then shrink using</text>
+<text x="72" y="1817.4499999999998" font-family="Arial" font-size="25" font-weight="400" font-style="normal" fill="#19252D">n/(n + 150). The final board flags qualified samples at 80 PA or</text>
+<text x="72" y="1849.9499999999998" font-family="Arial" font-size="25" font-weight="400" font-style="normal" fill="#19252D">15 IP.</text>
+<text x="72" y="1901.0699999999997" font-family="Arial" font-size="27" font-weight="700" font-style="normal" fill="#19252D">Decision rule</text>
+<text x="72" y="1939.4499999999998" font-family="Arial" font-size="25" font-weight="400" font-style="normal" fill="#19252D">Prioritize two elite starters early, then catching and outfield</text>
+<text x="72" y="1971.9499999999998" font-family="Arial" font-size="25" font-weight="400" font-style="normal" fill="#19252D">talent. Fielding served as a tiebreaker. Internal rankings are</text>
+<text x="72" y="2004.4499999999998" font-family="Arial" font-size="25" font-weight="400" font-style="normal" fill="#19252D">not projected wins.</text>
+<text x="828" y="563.92" font-family="Arial" font-size="32" font-weight="700" font-style="normal" fill="#19252D">Buy pitching across the price range</text>
+<line x1="828" y1="586" x2="1908" y2="586" stroke="#CCD2D5" stroke-width="1.3"/>
+<text x="828" y="627.87" font-family="Arial" font-size="27" font-weight="400" font-style="normal" fill="#19252D">Anderson, Jump and Root cost $730K combined. Four other drafted pitchers cost $170K.</text>
+<text x="828" y="662.97" font-family="Arial" font-size="27" font-weight="400" font-style="normal" fill="#19252D">Seven pitching additions used $900K of the $2.555M draft spend.</text>
+<text x="828" y="723.0200000000001" font-family="Arial" font-size="22" font-weight="700" font-style="normal" fill="#632537">02  Pitching acquisitions</text>
+<text x="1631.89306640625" y="722.21" font-family="Arial" font-size="21" font-weight="400" font-style="normal" fill="#59656D">n = 74 qualified board players</text>
+<text x="894" y="769.0200000000001" font-family="Arial" font-size="22" font-weight="400" font-style="normal" fill="#59656D">Internal Mix score (higher ranks better)</text>
+<line x1="894" y1="1155.2" x2="1869" y2="1155.2" stroke="#E7EBED" stroke-width="1"/>
+<text x="866.32080078125" y="1162.21" font-family="Arial" font-size="21" font-weight="400" font-style="normal" fill="#59656D">0</text>
+<line x1="894" y1="1075.6301075268818" x2="1869" y2="1075.6301075268818" stroke="#E7EBED" stroke-width="1"/>
+<text x="866.32080078125" y="1082.6401075268818" font-family="Arial" font-size="21" font-weight="400" font-style="normal" fill="#59656D">1</text>
+<line x1="894" y1="996.0602150537635" x2="1869" y2="996.0602150537635" stroke="#E7EBED" stroke-width="1"/>
+<text x="866.32080078125" y="1003.0702150537635" font-family="Arial" font-size="21" font-weight="400" font-style="normal" fill="#59656D">2</text>
+<line x1="894" y1="916.4903225806452" x2="1869" y2="916.4903225806452" stroke="#E7EBED" stroke-width="1"/>
+<text x="866.32080078125" y="923.5003225806452" font-family="Arial" font-size="21" font-weight="400" font-style="normal" fill="#59656D">3</text>
+<line x1="894" y1="836.920430107527" x2="1869" y2="836.920430107527" stroke="#E7EBED" stroke-width="1"/>
+<text x="866.32080078125" y="843.930430107527" font-family="Arial" font-size="21" font-weight="400" font-style="normal" fill="#59656D">4</text>
+<line x1="894.0" y1="1155.2" x2="894.0" y2="1162.2" stroke="#CCD2D5" stroke-width="1.2"/>
+<text x="882.32080078125" y="1189.21" font-family="Arial" font-size="21" font-weight="400" font-style="normal" fill="#59656D">$0</text>
+<line x1="1126.142857142857" y1="1155.2" x2="1126.142857142857" y2="1162.2" stroke="#CCD2D5" stroke-width="1.2"/>
+<text x="1095.781040736607" y="1189.21" font-family="Arial" font-size="21" font-weight="400" font-style="normal" fill="#59656D">$100K</text>
+<line x1="1358.2857142857142" y1="1155.2" x2="1358.2857142857142" y2="1162.2" stroke="#CCD2D5" stroke-width="1.2"/>
+<text x="1327.9238978794642" y="1189.21" font-family="Arial" font-size="21" font-weight="400" font-style="normal" fill="#59656D">$200K</text>
+<line x1="1590.4285714285716" y1="1155.2" x2="1590.4285714285716" y2="1162.2" stroke="#CCD2D5" stroke-width="1.2"/>
+<text x="1560.0667550223216" y="1189.21" font-family="Arial" font-size="21" font-weight="400" font-style="normal" fill="#59656D">$300K</text>
+<line x1="1822.5714285714284" y1="1155.2" x2="1822.5714285714284" y2="1162.2" stroke="#CCD2D5" stroke-width="1.2"/>
+<text x="1792.2096121651784" y="1189.21" font-family="Arial" font-size="21" font-weight="400" font-style="normal" fill="#59656D">$400K</text>
+<line x1="894" y1="1155.2" x2="1869" y2="1155.2" stroke="#19252D" stroke-width="1.1"/>
+<text x="1267.1923828125" y="1226.02" font-family="Arial" font-size="22" font-weight="400" font-style="normal" fill="#59656D">Player NIL commitment</text>
+<circle cx="1776.142857142857" cy="828.3268817204303" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1393.107142857143" cy="872.6473118279571" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1219.0" cy="886.6516129032259" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1010.0714285714286" cy="900.2580645161291" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1010.0714285714286" cy="909.4881720430108" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="986.8571428571429" cy="910.3634408602152" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1729.7142857142858" cy="916.0924731182797" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="975.25" cy="925.4817204301075" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1706.5" cy="927.1526881720431" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1010.0714285714286" cy="932.1655913978495" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1242.2142857142858" cy="934.1548387096775" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1219.0" cy="936.4623655913979" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1648.4642857142858" cy="945.294623655914" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1068.107142857143" cy="945.8516129032259" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1010.0714285714286" cy="949.0344086021505" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1230.607142857143" cy="949.6709677419356" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1532.392857142857" cy="953.331182795699" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1242.2142857142858" cy="956.1956989247312" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="917.2142857142857" cy="960.9698924731183" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1044.892857142857" cy="961.2086021505377" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="905.6071428571429" cy="962.6408602150539" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1369.892857142857" cy="967.1763440860216" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="928.8214285714286" cy="967.8924731182797" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="894.0" cy="970.2" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="894.0" cy="971.1548387096775" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1149.357142857143" cy="972.2688172043012" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1044.892857142857" cy="974.9741935483871" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="905.6071428571429" cy="976.5655913978495" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="894.0" cy="976.9634408602151" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1021.6785714285714" cy="977.0430107526882" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="894.0" cy="980.941935483871" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="917.2142857142857" cy="981.3397849462366" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="894.0" cy="983.4881720430108" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="894.0" cy="984.6021505376344" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1265.4285714285713" cy="985.0000000000001" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1149.357142857143" cy="986.6709677419356" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1033.2857142857142" cy="988.7397849462366" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="928.8214285714286" cy="991.4451612903226" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1149.357142857143" cy="993.036559139785" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="917.2142857142857" cy="995.025806451613" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="975.25" cy="995.6623655913979" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="894.0" cy="997.2537634408602" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="998.4642857142857" cy="997.4129032258065" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1044.892857142857" cy="999.4021505376345" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1021.6785714285714" cy="1000.9935483870968" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="952.0357142857143" cy="1001.4709677419355" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="917.2142857142857" cy="1002.425806451613" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="894.0" cy="1002.505376344086" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="963.6428571428571" cy="1002.505376344086" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="963.6428571428571" cy="1002.9827956989247" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="986.8571428571429" cy="1003.5397849462366" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="928.8214285714286" cy="1005.2903225806452" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1044.892857142857" cy="1005.5290322580646" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1044.892857142857" cy="1006.5634408602151" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="975.25" cy="1006.8817204301076" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="894.0" cy="1007.2795698924732" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="894.0" cy="1007.3591397849463" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="975.25" cy="1007.836559139785" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="894.0" cy="1008.3139784946237" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="905.6071428571429" cy="1012.610752688172" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="917.2142857142857" cy="1016.2709677419356" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1044.892857142857" cy="1017.1462365591399" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="894.0" cy="1018.578494623656" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1590.4285714285716" cy="1019.3741935483872" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="905.6071428571429" cy="1020.9655913978495" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="894.0" cy="1026.058064516129" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="986.8571428571429" cy="1027.1720430107528" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1474.357142857143" cy="829.1225806451614" r="9" fill="#632537" stroke="#19252D" stroke-width="1"/>
+<circle cx="1393.107142857143" cy="829.7591397849462" r="9" fill="#632537" stroke="#19252D" stroke-width="1"/>
+<circle cx="1509.1785714285716" cy="857.9268817204302" r="9" fill="#632537" stroke="#19252D" stroke-width="1"/>
+<circle cx="998.4642857142857" cy="883.0709677419356" r="9" fill="#632537" stroke="#19252D" stroke-width="1"/>
+<circle cx="1021.6785714285714" cy="913.3870967741937" r="9" fill="#632537" stroke="#19252D" stroke-width="1"/>
+<circle cx="940.4285714285714" cy="928.9827956989247" r="9" fill="#632537" stroke="#19252D" stroke-width="1"/>
+<circle cx="1010.0714285714286" cy="973.9397849462366" r="9" fill="#632537" stroke="#19252D" stroke-width="1"/>
+<line x1="1474.357142857143" y1="829.1225806451614" x2="1486.257142857143" y2="787.1225806451614" stroke="#632537" stroke-width="0.9"/>
+<rect x="1488.357142857143" y="774.1225806451614" width="175.97314453125" height="27" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1491.357142857143" y="794.7525806451614" font-family="Arial" font-size="23" font-weight="700" font-style="normal" fill="#632537">Kade Anderson</text>
+<line x1="1393.107142857143" y1="829.7591397849462" x2="1379.107142857143" y2="814.7591397849462" stroke="#632537" stroke-width="0.9"/>
+<rect x="1244.853724888393" y="801.7591397849462" width="131.25341796875" height="27" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1247.853724888393" y="822.3891397849462" font-family="Arial" font-size="23" font-weight="700" font-style="normal" fill="#632537">Gage Jump</text>
+<line x1="1509.1785714285716" y1="857.9268817204302" x2="1523.1785714285716" y2="863.9268817204302" stroke="#632537" stroke-width="0.9"/>
+<rect x="1526.1785714285716" y="850.9268817204302" width="118.439453125" height="27" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1529.1785714285716" y="871.5568817204302" font-family="Arial" font-size="23" font-weight="700" font-style="normal" fill="#632537">Zach Root</text>
+<line x1="998.4642857142857" y1="883.0709677419356" x2="1011.7642857142856" y2="871.0709677419356" stroke="#632537" stroke-width="0.9"/>
+<rect x="1014.4642857142857" y="858.0709677419356" width="159.39697265625" height="27" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1017.4642857142857" y="878.7009677419356" font-family="Arial" font-size="23" font-weight="700" font-style="normal" fill="#632537">Chase Shores</text>
+<line x1="1021.6785714285714" y1="913.3870967741937" x2="1034.2785714285715" y2="916.3870967741937" stroke="#632537" stroke-width="0.9"/>
+<rect x="1036.6785714285716" y="903.3870967741937" width="119.7197265625" height="27" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1039.6785714285716" y="924.0170967741936" font-family="Arial" font-size="23" font-weight="700" font-style="normal" fill="#632537">Pico Kohn</text>
+<line x1="940.4285714285714" y1="928.9827956989247" x2="953.0285714285715" y2="956.9827956989247" stroke="#632537" stroke-width="0.9"/>
+<rect x="955.4285714285714" y="943.9827956989247" width="142.75341796875" height="27" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="958.4285714285714" y="964.6127956989247" font-family="Arial" font-size="23" font-weight="700" font-style="normal" fill="#632537">Greg Farone</text>
+<line x1="1010.0714285714286" y1="973.9397849462366" x2="1022.6714285714286" y2="998.9397849462366" stroke="#632537" stroke-width="0.9"/>
+<rect x="1025.0714285714284" y="985.9397849462366" width="131.27587890625" height="27" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1028.0714285714284" y="1006.5697849462366" font-family="Arial" font-size="23" font-weight="700" font-style="normal" fill="#632537">Riley Quick</text>
+<circle cx="1543" cy="745.2" r="7" fill="#632537" stroke="#19252D" stroke-width="1"/>
+<text x="1558" y="750.4000000000001" font-family="Arial" font-size="20" font-weight="400" font-style="normal" fill="#632537">Texas A&amp;M drafted</text>
+<circle cx="1796" cy="745.2" r="4.8" fill="#8C969D" stroke="none" stroke-width="1"/>
+<text x="1810" y="750.4000000000001" font-family="Arial" font-size="20" font-weight="400" font-style="normal" fill="#59656D">Others</text>
+<text x="828" y="1286.45" font-family="Arial" font-size="25" font-weight="400" font-style="normal" fill="#19252D">The direct draft log records pitchers in three of our first four selections. Scores and prices guided</text>
+<text x="828" y="1318.95" font-family="Arial" font-size="25" font-weight="400" font-style="normal" fill="#19252D">choices, while opponent selections and positional needs constrained availability.</text>
+<text x="828" y="1427.02" font-family="Arial" font-size="22" font-weight="700" font-style="normal" fill="#632537">03  Hitting acquisitions</text>
+<text x="1631.89306640625" y="1426.21" font-family="Arial" font-size="21" font-weight="400" font-style="normal" fill="#59656D">n = 72 qualified board players</text>
+<text x="894" y="1473.02" font-family="Arial" font-size="22" font-weight="400" font-style="normal" fill="#59656D">Internal Bat score (higher ranks better)</text>
+<line x1="894" y1="1774.2" x2="1869" y2="1774.2" stroke="#E7EBED" stroke-width="1"/>
+<text x="866.32080078125" y="1781.21" font-family="Arial" font-size="21" font-weight="400" font-style="normal" fill="#59656D">0</text>
+<line x1="894" y1="1706.3428571428572" x2="1869" y2="1706.3428571428572" stroke="#E7EBED" stroke-width="1"/>
+<text x="866.32080078125" y="1713.3528571428571" font-family="Arial" font-size="21" font-weight="400" font-style="normal" fill="#59656D">1</text>
+<line x1="894" y1="1638.4857142857143" x2="1869" y2="1638.4857142857143" stroke="#E7EBED" stroke-width="1"/>
+<text x="866.32080078125" y="1645.4957142857143" font-family="Arial" font-size="21" font-weight="400" font-style="normal" fill="#59656D">2</text>
+<line x1="894" y1="1570.6285714285714" x2="1869" y2="1570.6285714285714" stroke="#E7EBED" stroke-width="1"/>
+<text x="866.32080078125" y="1577.6385714285714" font-family="Arial" font-size="21" font-weight="400" font-style="normal" fill="#59656D">3</text>
+<line x1="894" y1="1502.7714285714287" x2="1869" y2="1502.7714285714287" stroke="#E7EBED" stroke-width="1"/>
+<text x="866.32080078125" y="1509.7814285714287" font-family="Arial" font-size="21" font-weight="400" font-style="normal" fill="#59656D">4</text>
+<line x1="894.0" y1="1774.2" x2="894.0" y2="1781.2" stroke="#CCD2D5" stroke-width="1.2"/>
+<text x="882.32080078125" y="1808.21" font-family="Arial" font-size="21" font-weight="400" font-style="normal" fill="#59656D">$0</text>
+<line x1="1144.0" y1="1774.2" x2="1144.0" y2="1781.2" stroke="#CCD2D5" stroke-width="1.2"/>
+<text x="1113.63818359375" y="1808.21" font-family="Arial" font-size="21" font-weight="400" font-style="normal" fill="#59656D">$200K</text>
+<line x1="1394.0" y1="1774.2" x2="1394.0" y2="1781.2" stroke="#CCD2D5" stroke-width="1.2"/>
+<text x="1363.63818359375" y="1808.21" font-family="Arial" font-size="21" font-weight="400" font-style="normal" fill="#59656D">$400K</text>
+<line x1="1644.0" y1="1774.2" x2="1644.0" y2="1781.2" stroke="#CCD2D5" stroke-width="1.2"/>
+<text x="1613.63818359375" y="1808.21" font-family="Arial" font-size="21" font-weight="400" font-style="normal" fill="#59656D">$600K</text>
+<line x1="894" y1="1774.2" x2="1869" y2="1774.2" stroke="#19252D" stroke-width="1.1"/>
+<text x="1267.1923828125" y="1845.02" font-family="Arial" font-size="22" font-weight="400" font-style="normal" fill="#59656D">Player NIL commitment</text>
+<circle cx="1819.0" cy="1535.75" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1787.75" cy="1544.3" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1362.75" cy="1555.0892857142858" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1300.25" cy="1568.3892857142857" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1381.5" cy="1568.932142857143" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1106.5" cy="1588.0678571428573" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1069.0" cy="1606.7964285714286" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1106.5" cy="1616.1607142857142" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1156.5" cy="1618.4678571428572" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1056.5" cy="1633.9392857142857" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1281.5" cy="1641.2" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="937.75" cy="1643.0321428571428" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1287.75" cy="1647.7821428571428" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1200.25" cy="1651.0392857142858" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1525.25" cy="1651.175" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1056.5" cy="1651.4464285714287" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1087.75" cy="1660.2" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1094.0" cy="1662.8464285714285" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1000.25" cy="1663.1857142857143" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1294.0" cy="1667.1892857142857" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1006.5" cy="1668.5464285714286" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="987.75" cy="1670.3107142857143" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1131.5" cy="1671.125" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="969.0" cy="1671.3285714285714" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="956.5" cy="1673.1607142857142" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1287.75" cy="1676.4857142857143" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1050.25" cy="1678.6571428571428" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1144.0" cy="1678.7928571428572" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1044.0" cy="1679.8107142857143" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1062.75" cy="1681.4392857142857" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1106.5" cy="1684.7642857142857" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1419.0" cy="1684.832142857143" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="919.0" cy="1685.375" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="956.5" cy="1689.107142857143" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="925.25" cy="1689.7178571428572" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1112.75" cy="1691.6857142857143" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1100.25" cy="1697.9285714285716" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="912.75" cy="1700.3714285714286" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1000.25" cy="1700.982142857143" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="950.25" cy="1701.3892857142857" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="919.0" cy="1701.932142857143" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="931.5" cy="1702.6785714285716" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="925.25" cy="1702.95" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1006.5" cy="1703.7642857142857" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="894.0" cy="1704.375" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1006.5" cy="1707.3607142857143" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="900.25" cy="1707.5642857142857" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1056.5" cy="1708.5142857142857" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="975.25" cy="1709.1928571428573" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="925.25" cy="1709.9392857142857" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1019.0" cy="1713.1285714285714" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1169.0" cy="1713.1964285714287" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="919.0" cy="1713.1964285714287" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1006.5" cy="1713.9428571428573" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="894.0" cy="1714.6892857142857" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="894.0" cy="1716.1142857142859" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="912.75" cy="1716.25" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1037.75" cy="1717.0642857142857" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="937.75" cy="1719.1000000000001" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="894.0" cy="1719.1678571428572" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="894.0" cy="1719.9142857142858" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1069.0" cy="1723.7142857142858" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="969.0" cy="1725.0714285714287" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="962.75" cy="1732.807142857143" r="5.3" fill="#8C969D" stroke="none" stroke-width="1"/>
+<circle cx="1369.0" cy="1547.4892857142859" r="9" fill="#632537" stroke="#19252D" stroke-width="1"/>
+<circle cx="1106.5" cy="1621.6571428571428" r="9" fill="#632537" stroke="#19252D" stroke-width="1"/>
+<circle cx="1206.5" cy="1638.9607142857144" r="9" fill="#632537" stroke="#19252D" stroke-width="1"/>
+<circle cx="894.0" cy="1642.4892857142859" r="9" fill="#632537" stroke="#19252D" stroke-width="1"/>
+<circle cx="1362.75" cy="1665.2892857142858" r="9" fill="#632537" stroke="#19252D" stroke-width="1"/>
+<circle cx="1012.75" cy="1681.7785714285715" r="9" fill="#632537" stroke="#19252D" stroke-width="1"/>
+<circle cx="1081.5" cy="1681.7785714285715" r="9" fill="#632537" stroke="#19252D" stroke-width="1"/>
+<circle cx="1106.5" cy="1704.9857142857143" r="9" fill="#632537" stroke="#19252D" stroke-width="1"/>
+<line x1="1369.0" y1="1547.4892857142859" x2="1381.6" y2="1532.4892857142859" stroke="#632537" stroke-width="0.9"/>
+<rect x="1384.0" y="1519.4892857142859" width="178.544921875" height="27" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1387.0" y="1540.119285714286" font-family="Arial" font-size="23" font-weight="700" font-style="normal" fill="#632537">Andrew Fischer</text>
+<line x1="894.0" y1="1642.4892857142859" x2="908.0" y2="1645.4892857142859" stroke="#632537" stroke-width="0.9"/>
+<rect x="911.0" y="1632.4892857142859" width="144.07861328125" height="27" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="914.0" y="1653.119285714286" font-family="Arial" font-size="23" font-weight="700" font-style="normal" fill="#632537">Gavin Casas</text>
+<line x1="1362.75" y1="1665.2892857142858" x2="1375.35" y2="1690.2892857142858" stroke="#632537" stroke-width="0.9"/>
+<rect x="1377.75" y="1677.2892857142858" width="147.85205078125" height="27" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1380.75" y="1697.919285714286" font-family="Arial" font-size="23" font-weight="700" font-style="normal" fill="#632537">Wehiwa Aloy</text>
+<line x1="1106.5" y1="1621.6571428571428" x2="1119.1" y2="1595.6571428571428" stroke="#632537" stroke-width="0.9"/>
+<rect x="1121.5" y="1582.6571428571428" width="129.99560546875" height="27" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1124.5" y="1603.287142857143" font-family="Arial" font-size="23" font-weight="700" font-style="normal" fill="#632537">Billy Amick</text>
+<circle cx="1543" cy="1449.2" r="7" fill="#632537" stroke="#19252D" stroke-width="1"/>
+<text x="1558" y="1454.4" font-family="Arial" font-size="20" font-weight="400" font-style="normal" fill="#632537">Texas A&amp;M drafted</text>
+<circle cx="1796" cy="1449.2" r="4.8" fill="#8C969D" stroke="none" stroke-width="1"/>
+<text x="1810" y="1454.4" font-family="Arial" font-size="20" font-weight="400" font-style="normal" fill="#59656D">Others</text>
+<text x="828" y="1901.45" font-family="Arial" font-size="25" font-weight="400" font-style="normal" fill="#19252D">Nine drafted hitters cost $1.655M. Gavin Casas supplied a qualified bat at $0 NIL. Hunter Ensley</text>
+<text x="828" y="1933.95" font-family="Arial" font-size="25" font-weight="400" font-style="normal" fill="#19252D">had no board score, so he remains in the roster and payroll but is absent from this plot.</text>
+<text x="1968" y="563.92" font-family="Arial" font-size="32" font-weight="700" font-style="normal" fill="#19252D">Spend to complete the roster</text>
+<line x1="1968" y1="586" x2="2808" y2="586" stroke="#CCD2D5" stroke-width="1.3"/>
+<text x="1968" y="623.82" font-family="Arial" font-size="22" font-weight="700" font-style="normal" fill="#632537">04  Six teams, one $3M cap</text>
+<rect x="1968" y="653" width="20" height="18" fill="#8C969D" stroke="none" stroke-width="1"/>
+<text x="1998" y="667.2" font-family="Arial" font-size="20" font-weight="400" font-style="normal" fill="#59656D">Retained</text>
+<rect x="2148" y="653" width="20" height="18" fill="#632537" stroke="none" stroke-width="1"/>
+<text x="2178" y="667.2" font-family="Arial" font-size="20" font-weight="400" font-style="normal" fill="#59656D">Drafted</text>
+<rect x="2328" y="653" width="20" height="18" fill="#FFFFFF" stroke="#19252D" stroke-width="1"/>
+<text x="2358" y="667.2" font-family="Arial" font-size="20" font-weight="400" font-style="normal" fill="#59656D">Unspent</text>
+<text x="2031.40625" y="726.82" font-family="Arial" font-size="22" font-weight="700" font-style="normal" fill="#632537">Texas A&amp;M</text>
+<rect x="2168" y="706" width="75.60000000000001" height="28" fill="#8C969D" stroke="none" stroke-width="1"/>
+<rect x="2243.6" y="706" width="459.90000000000003" height="28" fill="#632537" stroke="none" stroke-width="1"/>
+<rect x="2703.5" y="706" width="4.5" height="28" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="2168" y="706" width="540" height="28" fill="none" stroke="#19252D" stroke-width="1.4"/>
+<text x="2722" y="726.2" font-family="Arial" font-size="20" font-weight="700" font-style="normal" fill="#632537">$25K</text>
+<text x="2107.203125" y="773.82" font-family="Arial" font-size="22" font-weight="400" font-style="normal" fill="#19252D">LSU</text>
+<rect x="2168" y="753" width="71.1" height="28" fill="#8C969D" stroke="none" stroke-width="1"/>
+<rect x="2239.1" y="753" width="459.90000000000003" height="28" fill="#632537" stroke="none" stroke-width="1"/>
+<rect x="2699.0" y="753" width="9.0" height="28" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="2168" y="753" width="540" height="28" fill="none" stroke="#CCD2D5" stroke-width="0.7"/>
+<text x="2722" y="773.2" font-family="Arial" font-size="20" font-weight="400" font-style="normal" fill="#59656D">$50K</text>
+<text x="2050.935546875" y="820.82" font-family="Arial" font-size="22" font-weight="400" font-style="normal" fill="#19252D">Vanderbilt</text>
+<rect x="2168" y="800" width="87.3" height="28" fill="#8C969D" stroke="none" stroke-width="1"/>
+<rect x="2255.3" y="800" width="430.2" height="28" fill="#632537" stroke="none" stroke-width="1"/>
+<rect x="2685.5" y="800" width="22.5" height="28" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="2168" y="800" width="540" height="28" fill="none" stroke="#CCD2D5" stroke-width="0.7"/>
+<text x="2722" y="820.2" font-family="Arial" font-size="20" font-weight="400" font-style="normal" fill="#59656D">$125K</text>
+<text x="2082.75390625" y="867.82" font-family="Arial" font-size="22" font-weight="400" font-style="normal" fill="#19252D">Florida</text>
+<rect x="2168" y="847" width="216.0" height="28" fill="#8C969D" stroke="none" stroke-width="1"/>
+<rect x="2384.0" y="847" width="279.9" height="28" fill="#632537" stroke="none" stroke-width="1"/>
+<rect x="2663.9" y="847" width="44.1" height="28" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="2168" y="847" width="540" height="28" fill="none" stroke="#CCD2D5" stroke-width="0.7"/>
+<text x="2722" y="867.2" font-family="Arial" font-size="20" font-weight="400" font-style="normal" fill="#59656D">$245K</text>
+<text x="1986.1708984375" y="914.82" font-family="Arial" font-size="22" font-weight="400" font-style="normal" fill="#19252D">Mississippi State</text>
+<rect x="2168" y="894" width="235.79999999999998" height="28" fill="#8C969D" stroke="none" stroke-width="1"/>
+<rect x="2403.8" y="894" width="260.1" height="28" fill="#632537" stroke="none" stroke-width="1"/>
+<rect x="2663.9" y="894" width="44.1" height="28" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="2168" y="894" width="540" height="28" fill="none" stroke="#CCD2D5" stroke-width="0.7"/>
+<text x="2722" y="914.2" font-family="Arial" font-size="20" font-weight="400" font-style="normal" fill="#59656D">$245K</text>
+<text x="2041.1494140625" y="961.82" font-family="Arial" font-size="22" font-weight="400" font-style="normal" fill="#19252D">Tennessee</text>
+<rect x="2168" y="941" width="90.0" height="28" fill="#8C969D" stroke="none" stroke-width="1"/>
+<rect x="2258.0" y="941" width="395.1" height="28" fill="#632537" stroke="none" stroke-width="1"/>
+<rect x="2653.1" y="941" width="54.9" height="28" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="2168" y="941" width="540" height="28" fill="none" stroke="#CCD2D5" stroke-width="0.7"/>
+<text x="2722" y="961.2" font-family="Arial" font-size="20" font-weight="400" font-style="normal" fill="#59656D">$305K</text>
+<text x="2156.876953125" y="1006.2" font-family="Arial" font-size="20" font-weight="400" font-style="normal" fill="#59656D">$0</text>
+<text x="2328.546875" y="1006.2" font-family="Arial" font-size="20" font-weight="400" font-style="normal" fill="#59656D">$1M</text>
+<text x="2508.546875" y="1006.2" font-family="Arial" font-size="20" font-weight="400" font-style="normal" fill="#59656D">$2M</text>
+<text x="2688.546875" y="1006.2" font-family="Arial" font-size="20" font-weight="400" font-style="normal" fill="#59656D">$3M</text>
+<text x="2718" y="688.2" font-family="Arial" font-size="20" font-weight="400" font-style="normal" fill="#59656D">Left</text>
+<text x="1968" y="1062.25" font-family="Arial" font-size="25" font-weight="400" font-style="normal" fill="#19252D">We retained 18 players at $420K and added 16 at $2.555M. The completed</text>
+<text x="1968" y="1094.75" font-family="Arial" font-size="25" font-weight="400" font-style="normal" fill="#19252D">roster uses 99.2% of the cap. Only $25K remains for later adjustments.</text>
+<text x="1968" y="1154.82" font-family="Arial" font-size="22" font-weight="700" font-style="normal" fill="#632537">05  Submitted lineup and pitching roles</text>
+<text x="1968" y="1196.01" font-family="Arial" font-size="21" font-weight="400" font-style="normal" fill="#59656D">Position / role</text>
+<text x="2193" y="1196.01" font-family="Arial" font-size="21" font-weight="400" font-style="normal" fill="#59656D">Player</text>
+<text x="2752.16552734375" y="1196.01" font-family="Arial" font-size="21" font-weight="400" font-style="normal" fill="#59656D">R / D</text>
+<line x1="1968" y1="1211.0" x2="2808" y2="1211.0" stroke="#CCD2D5" stroke-width="0.6"/>
+<text x="1968" y="1236.44" font-family="Arial" font-size="24" font-weight="400" font-style="normal" fill="#59656D">C</text>
+<text x="2193" y="1237.25" font-family="Arial" font-size="25" font-weight="700" font-style="normal" fill="#632537">Luke Heyman</text>
+<text x="2779.39013671875" y="1235.63" font-family="Arial" font-size="23" font-weight="400" font-style="normal" fill="#59656D">D</text>
+<line x1="1968" y1="1247.0" x2="2808" y2="1247.0" stroke="#CCD2D5" stroke-width="0.6"/>
+<text x="1968" y="1272.44" font-family="Arial" font-size="24" font-weight="400" font-style="normal" fill="#59656D">1B</text>
+<text x="2193" y="1273.25" font-family="Arial" font-size="25" font-weight="700" font-style="normal" fill="#632537">Andrew Fischer</text>
+<text x="2779.39013671875" y="1271.63" font-family="Arial" font-size="23" font-weight="400" font-style="normal" fill="#59656D">D</text>
+<line x1="1968" y1="1283.0" x2="2808" y2="1283.0" stroke="#CCD2D5" stroke-width="0.6"/>
+<text x="1968" y="1308.44" font-family="Arial" font-size="24" font-weight="400" font-style="normal" fill="#59656D">2B</text>
+<text x="2193" y="1309.25" font-family="Arial" font-size="25" font-weight="400" font-style="normal" fill="#19252D">Gavin Grahovac</text>
+<text x="2779.39013671875" y="1307.63" font-family="Arial" font-size="23" font-weight="400" font-style="normal" fill="#59656D">R</text>
+<line x1="1968" y1="1319.0" x2="2808" y2="1319.0" stroke="#CCD2D5" stroke-width="0.6"/>
+<text x="1968" y="1344.44" font-family="Arial" font-size="24" font-weight="400" font-style="normal" fill="#59656D">3B</text>
+<text x="2193" y="1345.25" font-family="Arial" font-size="25" font-weight="400" font-style="normal" fill="#19252D">Chris Hacopian</text>
+<text x="2779.39013671875" y="1343.63" font-family="Arial" font-size="23" font-weight="400" font-style="normal" fill="#59656D">R</text>
+<line x1="1968" y1="1355.0" x2="2808" y2="1355.0" stroke="#CCD2D5" stroke-width="0.6"/>
+<text x="1968" y="1380.44" font-family="Arial" font-size="24" font-weight="400" font-style="normal" fill="#59656D">SS</text>
+<text x="2193" y="1381.25" font-family="Arial" font-size="25" font-weight="700" font-style="normal" fill="#632537">Wehiwa Aloy</text>
+<text x="2779.39013671875" y="1379.63" font-family="Arial" font-size="23" font-weight="400" font-style="normal" fill="#59656D">D</text>
+<line x1="1968" y1="1391.0" x2="2808" y2="1391.0" stroke="#CCD2D5" stroke-width="0.6"/>
+<text x="1968" y="1416.44" font-family="Arial" font-size="24" font-weight="400" font-style="normal" fill="#59656D">LF</text>
+<text x="2193" y="1417.25" font-family="Arial" font-size="25" font-weight="700" font-style="normal" fill="#632537">Charles Davalan</text>
+<text x="2779.39013671875" y="1415.63" font-family="Arial" font-size="23" font-weight="400" font-style="normal" fill="#59656D">D</text>
+<line x1="1968" y1="1427.0" x2="2808" y2="1427.0" stroke="#CCD2D5" stroke-width="0.6"/>
+<text x="1968" y="1452.44" font-family="Arial" font-size="24" font-weight="400" font-style="normal" fill="#59656D">CF</text>
+<text x="2193" y="1453.25" font-family="Arial" font-size="25" font-weight="700" font-style="normal" fill="#632537">Hunter Ensley</text>
+<text x="2779.39013671875" y="1451.63" font-family="Arial" font-size="23" font-weight="400" font-style="normal" fill="#59656D">D</text>
+<line x1="1968" y1="1463.0" x2="2808" y2="1463.0" stroke="#CCD2D5" stroke-width="0.6"/>
+<text x="1968" y="1488.44" font-family="Arial" font-size="24" font-weight="400" font-style="normal" fill="#59656D">RF</text>
+<text x="2193" y="1489.25" font-family="Arial" font-size="25" font-weight="700" font-style="normal" fill="#632537">Kavares Tears</text>
+<text x="2779.39013671875" y="1487.63" font-family="Arial" font-size="23" font-weight="400" font-style="normal" fill="#59656D">D</text>
+<line x1="1968" y1="1499.0" x2="2808" y2="1499.0" stroke="#CCD2D5" stroke-width="0.6"/>
+<text x="1968" y="1524.44" font-family="Arial" font-size="24" font-weight="400" font-style="normal" fill="#59656D">DH</text>
+<text x="2193" y="1525.25" font-family="Arial" font-size="25" font-weight="700" font-style="normal" fill="#632537">Billy Amick</text>
+<text x="2779.39013671875" y="1523.63" font-family="Arial" font-size="23" font-weight="400" font-style="normal" fill="#59656D">D</text>
+<line x1="1968" y1="1552.0" x2="2808" y2="1552.0" stroke="#CCD2D5" stroke-width="0.6"/>
+<text x="1968" y="1577.44" font-family="Arial" font-size="24" font-weight="400" font-style="normal" fill="#59656D">Friday</text>
+<text x="2193" y="1578.25" font-family="Arial" font-size="25" font-weight="700" font-style="normal" fill="#632537">Kade Anderson</text>
+<text x="2779.39013671875" y="1576.63" font-family="Arial" font-size="23" font-weight="400" font-style="normal" fill="#59656D">D</text>
+<line x1="1968" y1="1588.0" x2="2808" y2="1588.0" stroke="#CCD2D5" stroke-width="0.6"/>
+<text x="1968" y="1613.44" font-family="Arial" font-size="24" font-weight="400" font-style="normal" fill="#59656D">Saturday</text>
+<text x="2193" y="1614.25" font-family="Arial" font-size="25" font-weight="700" font-style="normal" fill="#632537">Gage Jump</text>
+<text x="2779.39013671875" y="1612.63" font-family="Arial" font-size="23" font-weight="400" font-style="normal" fill="#59656D">D</text>
+<line x1="1968" y1="1624.0" x2="2808" y2="1624.0" stroke="#CCD2D5" stroke-width="0.6"/>
+<text x="1968" y="1649.44" font-family="Arial" font-size="24" font-weight="400" font-style="normal" fill="#59656D">Sunday</text>
+<text x="2193" y="1650.25" font-family="Arial" font-size="25" font-weight="700" font-style="normal" fill="#632537">Zach Root</text>
+<text x="2779.39013671875" y="1648.63" font-family="Arial" font-size="23" font-weight="400" font-style="normal" fill="#59656D">D</text>
+<line x1="1968" y1="1660.0" x2="2808" y2="1660.0" stroke="#CCD2D5" stroke-width="0.6"/>
+<text x="1968" y="1685.44" font-family="Arial" font-size="24" font-weight="400" font-style="normal" fill="#59656D">Midweek</text>
+<text x="2193" y="1686.25" font-family="Arial" font-size="25" font-weight="700" font-style="normal" fill="#632537">Riley Quick</text>
+<text x="2779.39013671875" y="1684.63" font-family="Arial" font-size="23" font-weight="400" font-style="normal" fill="#59656D">D</text>
+<line x1="1968" y1="1696.0" x2="2808" y2="1696.0" stroke="#CCD2D5" stroke-width="0.6"/>
+<text x="1968" y="1721.44" font-family="Arial" font-size="24" font-weight="400" font-style="normal" fill="#59656D">Closer</text>
+<text x="2193" y="1722.25" font-family="Arial" font-size="25" font-weight="400" font-style="normal" fill="#19252D">Clayton Freshcorn</text>
+<text x="2779.39013671875" y="1720.63" font-family="Arial" font-size="23" font-weight="400" font-style="normal" fill="#59656D">R</text>
+<text x="1968" y="1760.01" font-family="Arial" font-size="21" font-weight="400" font-style="normal" fill="#59656D">R = retained. D = drafted. Lineup shown vs right-handers.</text>
+<text x="1968" y="1789.01" font-family="Arial" font-size="21" font-weight="400" font-style="normal" fill="#59656D">Platoon and backup assignments remain in the source chart.</text>
+<text x="1968" y="1845.49" font-family="Arial" font-size="29" font-weight="700" font-style="normal" fill="#19252D">What this establishes</text>
+<text x="1968" y="1885.25" font-family="Arial" font-size="25" font-weight="400" font-style="normal" fill="#19252D">We executed the pitching priority and filled every starting position.</text>
+<text x="1968" y="1917.75" font-family="Arial" font-size="25" font-weight="400" font-style="normal" fill="#19252D">Competitive success awaits simulation. Scores omit some players and do</text>
+<text x="1968" y="1950.25" font-family="Arial" font-size="25" font-weight="400" font-style="normal" fill="#19252D">not prove future value. One backup-reliever slot remains unnamed.</text>
+<line x1="72" y1="2050" x2="2808" y2="2050" stroke="#19252D" stroke-width="1.2"/>
+<text x="72" y="2086.58" font-family="Arial" font-size="18" font-weight="400" font-style="normal" fill="#59656D">Sources: FictionalSEC2026 course workbook; Team Proposal; Nov. 30 Draft Plan; internal Big Board and official STC220 Depth Charts, Dec. 6 snapshot.</text>
+<text x="72" y="2121.58" font-family="Arial" font-size="18" font-weight="400" font-style="normal" fill="#59656D">Scope: 16 historical teams, 789 draft-board entries and six final 34-player rosters. Prices and rosters belong to a semi-fictional teaching exercise.</text>
+</svg>

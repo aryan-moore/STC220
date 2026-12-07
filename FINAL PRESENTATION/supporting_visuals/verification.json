@@ -1,0 +1,77 @@
+{
+  "prior_files_preserved": 4628,
+  "copied_files_hash_verified": 1604,
+  "copied_bytes": 683029694,
+  "poster_package_hashes_verified": 81,
+  "protected_games": 483,
+  "protected_outcomes_opened": false,
+  "new_statistical_models_fit": 0,
+  "primary_rows": 188289,
+  "primary_games": 1339,
+  "report_pages": {
+    "previous_literature": 1,
+    "our_contribution": 1,
+    "statistical_methods": 3
+  },
+  "new_supporting_figures": 4,
+  "new_models_fit": 0,
+  "inputs": {
+    "research/abs_poster_final/poster_content.md": "bb2149fe64c6af6472409309b813f4b39bd4dd49c061b96403df59de1368576e",
+    "results/paper/denominator_flow.csv": "7368c9f4cb9fe5a2c98ef81423592fb99c075e900957de57fc77d72f2f4e20bb",
+    "results/poster/selection_reasons.csv": "6220b2797c29ddf97008b0726aec6f8b7b46069ecdcafe8cd9dac7acbcc7fdc4",
+    "results/poster/retention_totals.csv": "f0399bea02aa7e705b81bec93d9e4bfe9a7a4583443d2e21b5ea0c207d617c9e",
+    "results/methods_extension/selection_bridge_changes.csv": "6784000447272dfd3e3df6fcfef59b5429a2649047bdbf3949c0fb7797edc9d0"
+  },
+  "exports": [
+    {
+      "file": "figures/01_shared_bank_diagram.png",
+      "sha256": "5482a7fd9c72fbb1410badcd84b50ba2441fc227b58ba7137671483f470a0f15"
+    },
+    {
+      "file": "figures/01_shared_bank_diagram.pdf",
+      "sha256": "35c9ea4d666f5a2f8aca4b19774dbb675d5008d7bd9a017ffc754820fb04966f"
+    },
+    {
+      "file": "figures/01_shared_bank_diagram.svg",
+      "sha256": "31de97e4bd26d6895bbb22648c1a60b0b8c049ff6eaa1aadc728e93b6d267f89"
+    },
+    {
+      "file": "figures/02_analysis_sample_flow.png",
+      "sha256": "3efa3c87a916bce91aad66b362cfe02af9c06d9afeef6428e39e62ff3a62a9ad"
+    },
+    {
+      "file": "figures/02_analysis_sample_flow.pdf",
+      "sha256": "12d120e15d8f225905c3b4873be28db66cafe8d002669a13addd0476886ff287"
+    },
+    {
+      "file": "figures/02_analysis_sample_flow.svg",
+      "sha256": "96b0417fbf8db841f0c51db5371fb6ccd7ffc97ed1a8f7cf8fdef1e0714411a1"
+    },
+    {
+      "file": "figures/03_event_retention_by_exclusion.png",
+      "sha256": "b02131d0d3b3de4b42d5a0587fa89fcc700ff258c34c30715dd4c5b3348fc1eb"
+    },
+    {
+      "file": "figures/03_event_retention_by_exclusion.pdf",
+      "sha256": "bea6c4fac416a92330ab6752dcedd0b4fe062307c4ef928ca16c30c33d5b2c71"
+    },
+    {
+      "file": "figures/03_event_retention_by_exclusion.svg",
+      "sha256": "c8a501ff984cfadda34cc324927ec3f3ed6450216df874d1770abb582099819a"
+    },
+    {
+      "file": "figures/04_paired_population_bridge.png",
+      "sha256": "c6da04a058b52ce3884fa33d6777c6339a10364517d9ba011b8634a877faca3f"
+    },
+    {
+      "file": "figures/04_paired_population_bridge.pdf",
+      "sha256": "6593e928514920bb6809d24e3609b8c901937bdfba136152e92ff92a4c22b597"
+    },
+    {
+      "file": "figures/04_paired_population_bridge.svg",
+      "sha256": "03bbe73f323fbb2d2e234188224affb1407bf40559eb058570d0af81305e5be2"
+    }
+  ],
+  "diagram_is_schematic": true,
+  "statistical_figures_use_existing_tables_only": true
+}

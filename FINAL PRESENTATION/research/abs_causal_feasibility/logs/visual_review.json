@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "method": "All six diagnostic PNGs inspected using view_image; final pretrend labels and measurement legend repaired and reinspected. Four unchanged PNGs additionally hash-match the earlier inspected exports.",
+  "artifact_sha256": {
+    "figures/01_did_weekly_trends.png": "38070221cabb0276eb0b9887686a1bb946ee44644ca4cfde446d51705711c2e6",
+    "figures/02_did_pretrend_gaps.png": "db2fb05162ed259bbd76891505a22a2ef0680c16204dc5653d0b594e4a39cd57",
+    "figures/03_did_measurement_audit.png": "272f9a4f28d323f3e8ac94b65c3bb171e0ddf63a0a5a7227e48b9b1db0f85450",
+    "figures/04_policy_design.png": "d4765485d031a4faf66b7177265719e33d583cec263e9d9d3b3ddbdf54c15fdb",
+    "figures/05_rd_margin_diagnostics.png": "a913e2db7f97b811d0e982bdff496c23d5c602f5bc583ea3776f113b48be02b3",
+    "figures/06_rd_covariate_diagnostics.png": "e914ba7037f98bcd2d9ada78a2fa234a26cf2b54d13aa8aa5f208a8f69895f95"
+  },
+  "notes": [
+    "Legible axes, captions, legends and intervals; no clipping observed.",
+    "Pretrend intervals explicitly labeled working diagnostics, not assignment-valid causal intervals.",
+    "RD proxy independence and unverified exact measurement stated.",
+    "Figures are new feasibility artifacts; fallback poster unchanged."
+  ]
+}

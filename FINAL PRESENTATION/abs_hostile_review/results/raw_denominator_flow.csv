@@ -1,0 +1,11 @@
+role,stage,n,games,reviews,corrections
+Batter,all_source,395843,1339,2605,1295
+Batter,adverse_original,63638,1339,2605,1295
+Batter,ordinary_regulation,62832,1339,2605,1295
+Batter,valid_geometry,62803,1339,2604,1294
+Batter,positive_availability,58503,1339,2604,1294
+Defense,all_source,395843,1339,3103,1799
+Defense,adverse_original,141892,1339,3103,1799
+Defense,ordinary_regulation,139804,1339,3103,1799
+Defense,valid_geometry,139730,1339,3103,1799
+Defense,positive_availability,129786,1339,3103,1799

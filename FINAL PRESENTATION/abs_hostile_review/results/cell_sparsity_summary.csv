@@ -1,0 +1,13 @@
+role,side,reason,cells,n1_median,n2_median,n1_max,n2_max,corrections
+Batter,original_favoring,insufficient_opportunities,945,2.0,4.0,12,152,0
+Batter,original_favoring,no_opposite_group,705,0.0,1.0,6,71,0
+Batter,original_favoring,retained,589,11.0,18.0,195,909,0
+Batter,overturn_favoring,insufficient_opportunities,531,1.0,2.0,13,59,622
+Batter,overturn_favoring,no_opposite_group,864,0.0,1.0,6,16,494
+Batter,overturn_favoring,retained,72,8.0,11.5,20,57,178
+Defense,original_favoring,insufficient_opportunities,814,2.0,4.0,9,154,0
+Defense,original_favoring,no_opposite_group,601,0.0,1.0,4,38,0
+Defense,original_favoring,retained,876,18.0,43.0,340,1436,0
+Defense,overturn_favoring,insufficient_opportunities,529,1.0,2.0,8,62,939
+Defense,overturn_favoring,no_opposite_group,847,0.0,1.0,4,25,662
+Defense,overturn_favoring,retained,40,7.0,12.0,13,33,198

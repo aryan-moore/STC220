@@ -1,0 +1,300 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40in" height="30in" viewBox="0 0 2880 2160" role="img" aria-labelledby="title description">
+<title id="title">The Last Challenge</title>
+<desc id="description">Read each column top to bottom, then move right. Compare ABS inventory associations, audit retained correction events, and examine count composition and support sensitivity.</desc>
+<rect x="0" y="0" width="2880" height="2160" fill="#FAFAF7" stroke="none" stroke-width="1"/>
+<g id="header">
+<text x="64" y="104.94" font-family="Arial" font-size="74" font-weight="700" fill="#14263D">The Last Challenge</text>
+<text x="64" y="167.35" font-family="Arial" font-size="35" font-weight="400" fill="#20252B">Review success, correction yield and the pitches we compare</text>
+<text x="64" y="226.68" font-family="Arial" font-size="28" font-weight="700" fill="#20252B">Aryan Moore</text>
+<text x="2446.859375" y="226.87" font-family="Arial" font-size="27" font-weight="400" fill="#64748B">Princeton University   STC 220</text>
+<line x1="64" y1="262" x2="2816" y2="262" stroke="#14263D" stroke-width="2.3"/>
+</g>
+<g id="column-1-read-top-to-bottom">
+<text x="64" y="331.54" font-family="Arial" font-size="34" font-weight="700" fill="#14263D">1  Compare one versus two left</text>
+<line x1="64" y1="355" x2="884" y2="355" stroke="#14263D" stroke-width="1.7"/>
+<text x="64" y="406.49" font-family="Arial" font-size="29" font-weight="400" fill="#20252B">How do request frequency, review success and actual</text>
+<text x="64" y="443.03000000000003" font-family="Arial" font-size="29" font-weight="400" fill="#20252B">corrections differ with one versus two challenges remaining?</text>
+<g id="figure-1-shared-bank">
+<text x="64" y="528.49" font-family="Arial" font-size="29" font-weight="700" fill="#20252B">Automated Ball-Strike System (ABS)</text>
+<text x="64" y="569.87" font-family="Arial" font-size="27" font-weight="400" fill="#20252B">Teams start with two, shared by batting and defense.</text>
+<circle cx="147" cy="641" r="41" fill="#FAFAF7" stroke="#14263D" stroke-width="2"/>
+<text x="131.427734375" y="659.36" font-family="Arial" font-size="56" font-weight="700" fill="#14263D">2</text>
+<circle cx="801" cy="641" r="41" fill="#FAFAF7" stroke="#B33A3A" stroke-width="2"/>
+<text x="785.427734375" y="659.36" font-family="Arial" font-size="56" font-weight="700" fill="#B33A3A">1</text>
+<line x1="209" y1="641" x2="739" y2="641" stroke="#B33A3A" stroke-width="3"/>
+<polygon points="739,641 727,634 727,648" fill="#B33A3A" stroke="none" stroke-width="1"/>
+<text x="389.209716796875" y="617.87" font-family="Arial" font-size="27" font-weight="700" fill="#B33A3A">Failed review</text>
+<text x="421.23828125" y="681.06" font-family="Arial" font-size="26" font-weight="400" fill="#B33A3A">uses one</text>
+<text x="64" y="736.87" font-family="Arial" font-size="27" font-weight="400" fill="#20252B">An overturn preserves the current balance.</text>
+</g>
+<text x="64" y="813.54" font-family="Arial" font-size="34" font-weight="700" fill="#14263D">1,339 games. 188,289 opportunities.</text>
+<text x="64" y="855.68" font-family="Arial" font-size="28" font-weight="400" fill="#64748B">58,503 batting. 129,786 defense.</text>
+<text x="64" y="901.87" font-family="Arial" font-size="27" font-weight="400" fill="#20252B">2026 regulation. Batting opportunities are adverse called strikes;</text>
+<text x="64" y="935.89" font-family="Arial" font-size="27" font-weight="400" fill="#20252B">defensive opportunities are called balls. Corrections count official</text>
+<text x="64" y="969.91" font-family="Arial" font-size="27" font-weight="400" fill="#20252B">overturns.</text>
+<g id="figure-2-three-outcomes">
+<text x="64" y="1043.49" font-family="Arial" font-size="29" font-weight="700" fill="#20252B">One remaining minus two remaining</text>
+<text x="64" y="1084.06" font-family="Arial" font-size="26" font-weight="400" fill="#64748B">Overlap-weighted differences, 95% intervals</text>
+<text x="64" y="1154.49" font-family="Arial" font-size="29" font-weight="700" fill="#20252B">Challenge requests</text>
+<line x1="280.84615384615387" y1="1182" x2="280.84615384615387" y2="1294" stroke="#DCE0E3" stroke-width="1"/>
+<text x="261.33882962740387" y="1328.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">−20</text>
+<line x1="487.0" y1="1182" x2="487.0" y2="1294" stroke="#DCE0E3" stroke-width="1"/>
+<text x="467.49267578125" y="1328.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">−10</text>
+<line x1="693.1538461538462" y1="1182" x2="693.1538461538462" y2="1294" stroke="#DCE0E3" stroke-width="1"/>
+<text x="686.7580942007212" y="1328.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">0</text>
+<line x1="693.1538461538462" y1="1182" x2="693.1538461538462" y2="1294" stroke="#64748B" stroke-width="1.6"/>
+<text x="317.582763671875" y="1367.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">Requests per 1,000 opportunities</text>
+<text x="64" y="1213.87" font-family="Arial" font-size="27" font-weight="400" fill="#14263D">Batting</text>
+<line x1="276.33330320540017" y1="1205" x2="455.8154044093661" y2="1205" stroke="#14263D" stroke-width="3.2"/>
+<line x1="276.33330320540017" y1="1198" x2="276.33330320540017" y2="1212" stroke="#14263D" stroke-width="2.3"/>
+<line x1="455.8154044093661" y1="1198" x2="455.8154044093661" y2="1212" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="366.0743538073831" cy="1205" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="794.49365234375" y="1212.49" font-family="Arial" font-size="29" font-weight="700" fill="#14263D">−15.87</text>
+<text x="64" y="1274.87" font-family="Arial" font-size="27" font-weight="700" fill="#B33A3A">Defense</text>
+<line x1="351.7388079273911" y1="1266" x2="437.36946044540196" y2="1266" stroke="#B33A3A" stroke-width="3.2"/>
+<line x1="351.7388079273911" y1="1259" x2="351.7388079273911" y2="1273" stroke="#B33A3A" stroke-width="2.3"/>
+<line x1="437.36946044540196" y1="1259" x2="437.36946044540196" y2="1273" stroke="#B33A3A" stroke-width="2.3"/>
+<polygon points="394.55413418639654,1257 403.55413418639654,1266 394.55413418639654,1275 385.55413418639654,1266" fill="#B33A3A" stroke="#B33A3A" stroke-width="2"/>
+<text x="794.49365234375" y="1273.49" font-family="Arial" font-size="29" font-weight="700" fill="#B33A3A">−14.48</text>
+<text x="64" y="1405.49" font-family="Arial" font-size="29" font-weight="700" fill="#20252B">Success among requests</text>
+<line x1="340.8181818181818" y1="1433" x2="340.8181818181818" y2="1545" stroke="#DCE0E3" stroke-width="1"/>
+<text x="334.4224298650568" y="1579.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">0</text>
+<line x1="462.6363636363636" y1="1433" x2="462.6363636363636" y2="1545" stroke="#DCE0E3" stroke-width="1"/>
+<text x="456.2406116832386" y="1579.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">5</text>
+<line x1="584.4545454545455" y1="1433" x2="584.4545454545455" y2="1545" stroke="#DCE0E3" stroke-width="1"/>
+<text x="571.6630415482955" y="1579.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">10</text>
+<line x1="706.2727272727273" y1="1433" x2="706.2727272727273" y2="1545" stroke="#DCE0E3" stroke-width="1"/>
+<text x="693.4812233664773" y="1579.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">15</text>
+<line x1="340.8181818181818" y1="1433" x2="340.8181818181818" y2="1545" stroke="#64748B" stroke-width="1.6"/>
+<text x="394.298095703125" y="1618.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">Percentage points</text>
+<text x="64" y="1464.87" font-family="Arial" font-size="27" font-weight="400" fill="#14263D">Batting</text>
+<line x1="290.06256430015594" y1="1456" x2="502.28203534404287" y2="1456" stroke="#14263D" stroke-width="3.2"/>
+<line x1="290.06256430015594" y1="1449" x2="290.06256430015594" y2="1463" stroke="#14263D" stroke-width="2.3"/>
+<line x1="502.28203534404287" y1="1449" x2="502.28203534404287" y2="1463" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="396.17229982209943" cy="1456" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="810.6220703125" y="1463.49" font-family="Arial" font-size="29" font-weight="700" fill="#14263D">+2.27</text>
+<text x="64" y="1525.87" font-family="Arial" font-size="27" font-weight="700" fill="#B33A3A">Defense</text>
+<line x1="471.5598535415306" y1="1517" x2="668.825107782083" y2="1517" stroke="#B33A3A" stroke-width="3.2"/>
+<line x1="471.5598535415306" y1="1510" x2="471.5598535415306" y2="1524" stroke="#B33A3A" stroke-width="2.3"/>
+<line x1="668.825107782083" y1="1510" x2="668.825107782083" y2="1524" stroke="#B33A3A" stroke-width="2.3"/>
+<polygon points="570.1924806618067,1508 579.1924806618067,1517 570.1924806618067,1526 561.1924806618067,1517" fill="#B33A3A" stroke="#B33A3A" stroke-width="2"/>
+<text x="810.6220703125" y="1524.49" font-family="Arial" font-size="29" font-weight="700" fill="#B33A3A">+9.41</text>
+<text x="64" y="1656.49" font-family="Arial" font-size="29" font-weight="700" fill="#20252B">Successful corrections</text>
+<line x1="308.3333333333333" y1="1684" x2="308.3333333333333" y2="1796" stroke="#DCE0E3" stroke-width="1"/>
+<text x="295.2217610677083" y="1830.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">−8</text>
+<line x1="487.0" y1="1684" x2="487.0" y2="1796" stroke="#DCE0E3" stroke-width="1"/>
+<text x="473.888427734375" y="1830.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">−4</text>
+<line x1="665.6666666666667" y1="1684" x2="665.6666666666667" y2="1796" stroke="#DCE0E3" stroke-width="1"/>
+<text x="659.2709147135417" y="1830.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">0</text>
+<line x1="665.6666666666667" y1="1684" x2="665.6666666666667" y2="1796" stroke="#64748B" stroke-width="1.6"/>
+<text x="307.36865234375" y="1869.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">Corrections per 1,000 opportunities</text>
+<text x="64" y="1715.87" font-family="Arial" font-size="27" font-weight="400" fill="#14263D">Batting</text>
+<line x1="270.3341253216927" y1="1707" x2="515.6614534484579" y2="1707" stroke="#14263D" stroke-width="3.2"/>
+<line x1="270.3341253216927" y1="1700" x2="270.3341253216927" y2="1714" stroke="#14263D" stroke-width="2.3"/>
+<line x1="515.6614534484579" y1="1700" x2="515.6614534484579" y2="1714" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="392.9977893850753" cy="1707" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="810.6220703125" y="1714.49" font-family="Arial" font-size="29" font-weight="700" fill="#14263D">−6.10</text>
+<text x="64" y="1776.87" font-family="Arial" font-size="27" font-weight="700" fill="#B33A3A">Defense</text>
+<line x1="362.61624669204286" y1="1768" x2="485.4354638113117" y2="1768" stroke="#B33A3A" stroke-width="3.2"/>
+<line x1="362.61624669204286" y1="1761" x2="362.61624669204286" y2="1775" stroke="#B33A3A" stroke-width="2.3"/>
+<line x1="485.4354638113117" y1="1761" x2="485.4354638113117" y2="1775" stroke="#B33A3A" stroke-width="2.3"/>
+<polygon points="424.0258552516773,1759 433.0258552516773,1768 424.0258552516773,1777 415.0258552516773,1768" fill="#B33A3A" stroke="#B33A3A" stroke-width="2"/>
+<text x="810.6220703125" y="1775.49" font-family="Arial" font-size="29" font-weight="700" fill="#B33A3A">−5.41</text>
+</g>
+<text x="64" y="1923.49" font-family="Arial" font-size="29" font-weight="700" fill="#14263D">Within each bank: yield = frequency × success</text>
+<text x="64" y="1970.06" font-family="Arial" font-size="26" font-weight="400" fill="#20252B">Overlap weights reweight measured geometry and game/player</text>
+<text x="64" y="2002.82" font-family="Arial" font-size="26" font-weight="400" fill="#20252B">context [4]. These estimates describe an overlap target.</text>
+</g>
+<g id="column-2-read-top-to-bottom">
+<text x="938" y="331.54" font-family="Arial" font-size="34" font-weight="700" fill="#14263D">2  Audit the pitches we retain</text>
+<line x1="938" y1="355" x2="1878" y2="355" stroke="#14263D" stroke-width="1.7"/>
+<text x="938" y="405.68" font-family="Arial" font-size="28" font-weight="400" fill="#64748B">Reference shared-cell rule (F5), defense</text>
+<g id="figure-3-event-retention">
+<text x="938" y="462.3" font-family="Arial" font-size="30" font-weight="700" fill="#14263D">The reference rule retains pitches, loses events</text>
+<text x="938" y="550.87" font-family="Arial" font-size="27" font-weight="700" fill="#64748B">Opportunities</text>
+<rect x="1193" y="528" width="533" height="38" fill="#E6E8E8" stroke="none" stroke-width="1"/>
+<rect x="1193" y="528" width="471.8996193734301" height="38" fill="#64748B" stroke="none" stroke-width="1"/>
+<text x="1736.2275390625" y="558.5" font-family="Arial" font-size="50" font-weight="700" fill="#64748B">88.5%</text>
+<text x="1193" y="598.25" font-family="Arial" font-size="25" font-weight="400" fill="#64748B">114,908 / 129,786</text>
+<text x="938" y="672.87" font-family="Arial" font-size="27" font-weight="700" fill="#14263D">Review requests</text>
+<rect x="1193" y="650" width="533" height="38" fill="#E6E8E8" stroke="none" stroke-width="1"/>
+<rect x="1193" y="650" width="136.90009668063166" height="38" fill="#14263D" stroke="none" stroke-width="1"/>
+<text x="1736.2275390625" y="680.5" font-family="Arial" font-size="50" font-weight="700" fill="#14263D">25.7%</text>
+<text x="1193" y="720.25" font-family="Arial" font-size="25" font-weight="400" fill="#64748B">797 / 3,103</text>
+<text x="938" y="794.87" font-family="Arial" font-size="27" font-weight="700" fill="#B33A3A">Corrections</text>
+<rect x="1193" y="772" width="533" height="38" fill="#E6E8E8" stroke="none" stroke-width="1"/>
+<rect x="1193" y="772" width="58.662590327959975" height="38" fill="#B33A3A" stroke="none" stroke-width="1"/>
+<text x="1736.2275390625" y="802.5" font-family="Arial" font-size="50" font-weight="700" fill="#B33A3A">11.0%</text>
+<text x="1193" y="842.25" font-family="Arial" font-size="25" font-weight="400" fill="#64748B">198 / 1,799</text>
+<text x="1176.37890625" y="867.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">0%</text>
+<text x="1436.483154296875" y="867.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">50%</text>
+<text x="1696.58740234375" y="867.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">100%</text>
+<text x="1270.04296875" y="905.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">Share of each original total retained</text>
+</g>
+<text x="938" y="991.87" font-family="Arial" font-size="27" font-weight="400" fill="#20252B">Cells share inning, count/stance, zone-margin bin and score band. Require at</text>
+<text x="938" y="1025.8899999999999" font-family="Arial" font-size="27" font-weight="400" fill="#20252B">least 5 opportunities and 3 games in each bank. The rule uses support, not</text>
+<text x="938" y="1059.9099999999999" font-family="Arial" font-size="27" font-weight="400" fill="#20252B">review outcomes.</text>
+<text x="938" y="1102.69" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">Margin cutpoints (in): −3, −1, −0.5, 0, 0.5, 1, 3. Score bands: below −2, −2 to +2, above +2.</text>
+<g id="figure-4-fixed-fit-bridge">
+<text x="938" y="1214.3" font-family="Arial" font-size="30" font-weight="700" fill="#14263D">The estimate changes before refitting</text>
+<text x="938" y="1255.06" font-family="Arial" font-size="26" font-weight="400" fill="#64748B">Defensive correction yield: one minus two</text>
+<line x1="1228.0" y1="1291" x2="1228.0" y2="1621" stroke="#DCE0E3" stroke-width="1"/>
+<text x="1214.318359375" y="1656.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">−8</text>
+<line x1="1346.2222222222222" y1="1291" x2="1346.2222222222222" y2="1621" stroke="#DCE0E3" stroke-width="1"/>
+<text x="1332.5405815972222" y="1656.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">−6</text>
+<line x1="1464.4444444444443" y1="1291" x2="1464.4444444444443" y2="1621" stroke="#DCE0E3" stroke-width="1"/>
+<text x="1450.7628038194443" y="1656.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">−4</text>
+<line x1="1582.6666666666665" y1="1291" x2="1582.6666666666665" y2="1621" stroke="#DCE0E3" stroke-width="1"/>
+<text x="1568.9850260416665" y="1656.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">−2</text>
+<line x1="1700.888888888889" y1="1291" x2="1700.888888888889" y2="1621" stroke="#DCE0E3" stroke-width="1"/>
+<text x="1694.215060763889" y="1656.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">0</text>
+<line x1="1700.888888888889" y1="1291" x2="1700.888888888889" y2="1621" stroke="#64748B" stroke-width="1.6"/>
+<text x="1306.55859375" y="1695.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">Corrections per 1,000 opportunities</text>
+<text x="938" y="1318.25" font-family="Arial" font-size="25" font-weight="400" fill="#14263D">All rows</text>
+<text x="938" y="1349.25" font-family="Arial" font-size="25" font-weight="400" fill="#14263D">overlap weights</text>
+<line x1="1299.837089320481" y1="1326" x2="1462.3739637171254" y2="1326" stroke="#14263D" stroke-width="3.2"/>
+<line x1="1299.837089320481" y1="1319" x2="1299.837089320481" y2="1333" stroke="#14263D" stroke-width="2.3"/>
+<line x1="1462.3739637171254" y1="1319" x2="1462.3739637171254" y2="1333" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="1381.1055265188033" cy="1326" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="1802.091796875" y="1334.3" font-family="Arial" font-size="30" font-weight="700" fill="#14263D">−5.41</text>
+<text x="938" y="1402.25" font-family="Arial" font-size="25" font-weight="700" fill="#B33A3A">Shared rows</text>
+<text x="938" y="1433.25" font-family="Arial" font-size="25" font-weight="700" fill="#B33A3A">same fitted function</text>
+<line x1="1637.5090086531811" y1="1410" x2="1712.2726289394395" y2="1410" stroke="#B33A3A" stroke-width="3.2"/>
+<line x1="1637.5090086531811" y1="1403" x2="1637.5090086531811" y2="1417" stroke="#B33A3A" stroke-width="2.3"/>
+<line x1="1712.2726289394395" y1="1403" x2="1712.2726289394395" y2="1417" stroke="#B33A3A" stroke-width="2.3"/>
+<polygon points="1674.8908187963102,1401 1683.8908187963102,1410 1674.8908187963102,1419 1665.8908187963102,1410" fill="#B33A3A" stroke="#B33A3A" stroke-width="2"/>
+<text x="1802.091796875" y="1418.3" font-family="Arial" font-size="30" font-weight="700" fill="#B33A3A">−0.44</text>
+<text x="938" y="1486.25" font-family="Arial" font-size="25" font-weight="400" fill="#64748B">Shared rows</text>
+<text x="938" y="1517.25" font-family="Arial" font-size="25" font-weight="400" fill="#64748B">refitted overlap</text>
+<line x1="1631.0072183000073" y1="1494" x2="1696.0185705884323" y2="1494" stroke="#64748B" stroke-width="3.2"/>
+<line x1="1631.0072183000073" y1="1487" x2="1631.0072183000073" y2="1501" stroke="#64748B" stroke-width="2.3"/>
+<line x1="1696.0185705884323" y1="1487" x2="1696.0185705884323" y2="1501" stroke="#64748B" stroke-width="2.3"/>
+<circle cx="1663.51289444422" cy="1494" r="9" fill="#FAFAF7" stroke="#64748B" stroke-width="2"/>
+<text x="1802.091796875" y="1502.3" font-family="Arial" font-size="30" font-weight="700" fill="#64748B">−0.63</text>
+<text x="938" y="1570.25" font-family="Arial" font-size="25" font-weight="400" fill="#64748B">Shared rows</text>
+<text x="938" y="1601.25" font-family="Arial" font-size="25" font-weight="400" fill="#64748B">cell weights</text>
+<line x1="1627.3957711440635" y1="1578" x2="1693.0223027716868" y2="1578" stroke="#64748B" stroke-width="3.2"/>
+<line x1="1627.3957711440635" y1="1571" x2="1627.3957711440635" y2="1585" stroke="#64748B" stroke-width="2.3"/>
+<line x1="1693.0223027716868" y1="1571" x2="1693.0223027716868" y2="1585" stroke="#64748B" stroke-width="2.3"/>
+<circle cx="1660.2090369578752" cy="1578" r="9" fill="#FAFAF7" stroke="#64748B" stroke-width="2"/>
+<text x="1802.091796875" y="1586.3" font-family="Arial" font-size="30" font-weight="700" fill="#64748B">−0.69</text>
+</g>
+<text x="938" y="1801.59" font-family="Arial" font-size="39" font-weight="700" fill="#B33A3A">Paired change +4.97 [3.66, 6.28]</text>
+<text x="938" y="1855.68" font-family="Arial" font-size="28" font-weight="400" fill="#20252B">Corrections per 1,000 opportunities. Restriction changes the target before</text>
+<text x="938" y="1890.96" font-family="Arial" font-size="28" font-weight="400" fill="#20252B">refitting the weighting function.</text>
+<text x="938" y="1951.06" font-family="Arial" font-size="26" font-weight="400" fill="#64748B">95% working clustered intervals. The restricted CI [−1.07, +0.19] does not</text>
+<text x="938" y="1983.82" font-family="Arial" font-size="26" font-weight="400" fill="#64748B">establish a zero association.</text>
+</g>
+<g id="column-3-read-top-to-bottom">
+<text x="1932" y="331.54" font-family="Arial" font-size="34" font-weight="700" fill="#14263D">3  Explain and test the change</text>
+<line x1="1932" y1="355" x2="2816" y2="355" stroke="#14263D" stroke-width="1.7"/>
+<g id="figure-5-count-composition">
+<text x="1932" y="429.3" font-family="Arial" font-size="30" font-weight="700" fill="#14263D">Retained corrections cluster at 0–0</text>
+<text x="1932" y="510.87" font-family="Arial" font-size="27" font-weight="400" fill="#20252B">All defensive</text>
+<text x="1932" y="542.87" font-family="Arial" font-size="27" font-weight="400" fill="#20252B">corrections</text>
+<rect x="2167" y="496" width="168.52584769316286" height="55" fill="#B33A3A" stroke="none" stroke-width="1"/>
+<rect x="2335.525847693163" y="496" width="460.4741523068372" height="55" fill="#14263D" stroke="none" stroke-width="1"/>
+<text x="2207.3134609559565" y="530.11" font-family="Arial" font-size="31" font-weight="700" fill="#FFFFFF">26.8%</text>
+<text x="2167" y="584.25" font-family="Arial" font-size="25" font-weight="400" fill="#64748B">0–0 count: 482 / 1,799</text>
+<text x="1932" y="638.87" font-family="Arial" font-size="27" font-weight="700" fill="#20252B">Retained</text>
+<text x="1932" y="670.87" font-family="Arial" font-size="27" font-weight="700" fill="#20252B">corrections</text>
+<rect x="2167" y="624" width="574.9949494949494" height="55" fill="#B33A3A" stroke="none" stroke-width="1"/>
+<rect x="2741.9949494949497" y="624" width="54.005050505050505" height="55" fill="#14263D" stroke="none" stroke-width="1"/>
+<text x="2410.54801185685" y="658.11" font-family="Arial" font-size="31" font-weight="700" fill="#FFFFFF">91.4%</text>
+<text x="2167" y="712.25" font-family="Arial" font-size="25" font-weight="400" fill="#64748B">0–0 count: 181 / 198</text>
+<rect x="2168" y="746" width="22" height="18" fill="#B33A3A" stroke="none" stroke-width="1"/>
+<text x="2202" y="760.25" font-family="Arial" font-size="25" font-weight="400" fill="#20252B">0–0 count</text>
+<rect x="2422" y="746" width="22" height="18" fill="#14263D" stroke="none" stroke-width="1"/>
+<text x="2456" y="760.25" font-family="Arial" font-size="25" font-weight="400" fill="#20252B">Other counts</text>
+</g>
+<text x="1932" y="830.87" font-family="Arial" font-size="27" font-weight="400" fill="#20252B">This shift describes which correction events survive the restriction, not a</text>
+<text x="1932" y="864.89" font-family="Arial" font-size="27" font-weight="400" fill="#20252B">newly established change in player behavior.</text>
+<g id="figure-6-support-sensitivity">
+<text x="1932" y="992.3" font-family="Arial" font-size="30" font-weight="700" fill="#14263D">Attenuation persists across nine rules</text>
+<text x="1932" y="1031.25" font-family="Arial" font-size="25" font-weight="400" fill="#64748B">Same fitted function; restricted defensive targets</text>
+<rect x="2222.6589339903257" y="1094" width="169.8911878595427" height="450" fill="#E5E7E8" stroke="none" stroke-width="1"/>
+<line x1="2307.604527920097" y1="1094" x2="2307.604527920097" y2="1544" stroke="#64748B" stroke-width="1.7" stroke-dasharray="6,5"/>
+<line x1="2271.1428571428573" y1="1094" x2="2271.1428571428573" y2="1544" stroke="#DCE0E3" stroke-width="1.2"/>
+<text x="2257.4612165178573" y="1580.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">−6</text>
+<line x1="2394.714285714286" y1="1094" x2="2394.714285714286" y2="1544" stroke="#DCE0E3" stroke-width="1.2"/>
+<text x="2381.032645089286" y="1580.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">−4</text>
+<line x1="2518.285714285714" y1="1094" x2="2518.285714285714" y2="1544" stroke="#DCE0E3" stroke-width="1.2"/>
+<text x="2504.604073660714" y="1580.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">−2</text>
+<line x1="2641.8571428571427" y1="1094" x2="2641.8571428571427" y2="1544" stroke="#64748B" stroke-width="1.2"/>
+<text x="2635.1833147321427" y="1580.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">0</text>
+<text x="1932" y="1120.25" font-family="Arial" font-size="25" font-weight="700" fill="#B33A3A">Original F5</text>
+<line x1="2575.6095102530903" y1="1112" x2="2653.75596351954" y2="1112" stroke="#B33A3A" stroke-width="3.2"/>
+<line x1="2575.6095102530903" y1="1105" x2="2575.6095102530903" y2="1119" stroke="#B33A3A" stroke-width="2.3"/>
+<line x1="2653.75596351954" y1="1105" x2="2653.75596351954" y2="1119" stroke="#B33A3A" stroke-width="2.3"/>
+<polygon points="2614.682736886315,1103 2623.682736886315,1112 2614.682736886315,1121 2605.682736886315,1112" fill="#B33A3A" stroke="#B33A3A" stroke-width="2"/>
+<text x="2750.212890625" y="1120.06" font-family="Arial" font-size="26" font-weight="700" fill="#B33A3A">−0.44</text>
+<text x="1932" y="1170.25" font-family="Arial" font-size="25" font-weight="400" fill="#14263D">Minimum 3</text>
+<line x1="2500.1657193241044" y1="1162" x2="2612.1712557348988" y2="1162" stroke="#14263D" stroke-width="3.2"/>
+<line x1="2500.1657193241044" y1="1155" x2="2500.1657193241044" y2="1169" stroke="#14263D" stroke-width="2.3"/>
+<line x1="2612.1712557348988" y1="1155" x2="2612.1712557348988" y2="1169" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="2556.1684875295014" cy="1162" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="2750.212890625" y="1170.06" font-family="Arial" font-size="26" font-weight="400" fill="#14263D">−1.39</text>
+<text x="1932" y="1220.25" font-family="Arial" font-size="25" font-weight="400" fill="#14263D">Minimum 10</text>
+<line x1="2624.5827145613885" y1="1212" x2="2661.2842601659013" y2="1212" stroke="#14263D" stroke-width="3.2"/>
+<line x1="2624.5827145613885" y1="1205" x2="2624.5827145613885" y2="1219" stroke="#14263D" stroke-width="2.3"/>
+<line x1="2661.2842601659013" y1="1205" x2="2661.2842601659013" y2="1219" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="2642.933487363645" cy="1212" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="2750.212890625" y="1220.06" font-family="Arial" font-size="26" font-weight="400" fill="#14263D">+0.02</text>
+<text x="1932" y="1270.25" font-family="Arial" font-size="25" font-weight="400" fill="#14263D">Wider bins, n=3</text>
+<line x1="2454.667081679915" y1="1262" x2="2594.7876637671416" y2="1262" stroke="#14263D" stroke-width="3.2"/>
+<line x1="2454.667081679915" y1="1255" x2="2454.667081679915" y2="1269" stroke="#14263D" stroke-width="2.3"/>
+<line x1="2594.7876637671416" y1="1255" x2="2594.7876637671416" y2="1269" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="2524.7273727235283" cy="1262" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="2750.212890625" y="1270.06" font-family="Arial" font-size="26" font-weight="400" fill="#14263D">−1.90</text>
+<text x="1932" y="1320.25" font-family="Arial" font-size="25" font-weight="400" fill="#14263D">Wider bins, n=5</text>
+<line x1="2532.8598914721265" y1="1312" x2="2635.5675667106384" y2="1312" stroke="#14263D" stroke-width="3.2"/>
+<line x1="2532.8598914721265" y1="1305" x2="2532.8598914721265" y2="1319" stroke="#14263D" stroke-width="2.3"/>
+<line x1="2635.5675667106384" y1="1305" x2="2635.5675667106384" y2="1319" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="2584.2137290913824" cy="1312" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="2750.212890625" y="1320.06" font-family="Arial" font-size="26" font-weight="400" fill="#14263D">−0.93</text>
+<text x="1932" y="1370.25" font-family="Arial" font-size="25" font-weight="400" fill="#14263D">Wider bins, n=10</text>
+<line x1="2590.556964139832" y1="1362" x2="2650.0590898035553" y2="1362" stroke="#14263D" stroke-width="3.2"/>
+<line x1="2590.556964139832" y1="1355" x2="2590.556964139832" y2="1369" stroke="#14263D" stroke-width="2.3"/>
+<line x1="2650.0590898035553" y1="1355" x2="2650.0590898035553" y2="1369" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="2620.308026971694" cy="1362" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="2750.212890625" y="1370.06" font-family="Arial" font-size="26" font-weight="400" fill="#14263D">−0.35</text>
+<text x="1932" y="1420.25" font-family="Arial" font-size="25" font-weight="400" fill="#14263D">Inning bands</text>
+<line x1="2455.8404686904446" y1="1412" x2="2590.2474522682496" y2="1412" stroke="#14263D" stroke-width="3.2"/>
+<line x1="2455.8404686904446" y1="1405" x2="2455.8404686904446" y2="1419" stroke="#14263D" stroke-width="2.3"/>
+<line x1="2590.2474522682496" y1="1405" x2="2590.2474522682496" y2="1419" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="2523.0439604793473" cy="1412" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="2750.212890625" y="1420.06" font-family="Arial" font-size="26" font-weight="400" fill="#14263D">−1.92</text>
+<text x="1932" y="1470.25" font-family="Arial" font-size="25" font-weight="400" fill="#14263D">Score pooled</text>
+<line x1="2482.6867518667245" y1="1462" x2="2617.556909012568" y2="1462" stroke="#14263D" stroke-width="3.2"/>
+<line x1="2482.6867518667245" y1="1455" x2="2482.6867518667245" y2="1469" stroke="#14263D" stroke-width="2.3"/>
+<line x1="2617.556909012568" y1="1455" x2="2617.556909012568" y2="1469" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="2550.121830439646" cy="1462" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="2750.212890625" y="1470.06" font-family="Arial" font-size="26" font-weight="400" fill="#14263D">−1.48</text>
+<text x="1932" y="1520.25" font-family="Arial" font-size="25" font-weight="400" fill="#14263D">Bins + inning bands</text>
+<line x1="2394.821498464525" y1="1512" x2="2548.943390153279" y2="1512" stroke="#14263D" stroke-width="3.2"/>
+<line x1="2394.821498464525" y1="1505" x2="2394.821498464525" y2="1519" stroke="#14263D" stroke-width="2.3"/>
+<line x1="2548.943390153279" y1="1505" x2="2548.943390153279" y2="1519" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="2471.882444308902" cy="1512" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="2750.212890625" y="1520.06" font-family="Arial" font-size="26" font-weight="400" fill="#14263D">−2.75</text>
+<text x="2269.05859375" y="1620.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">Corrections per 1,000 opportunities</text>
+<rect x="1932" y="1067" width="22" height="18" fill="#E5E7E8" stroke="none" stroke-width="1"/>
+<text x="1966" y="1080.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">Original overlap 95% CI</text>
+<text x="2524.681640625" y="1080.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">All rules: ≥3 games per bank</text>
+</g>
+<text x="1932" y="1666.68" font-family="Arial" font-size="28" font-weight="700" fill="#20252B">Across all nine rules, 82.1–96.7% of defensive opportunities</text>
+<text x="1932" y="1701.96" font-family="Arial" font-size="28" font-weight="700" fill="#20252B">survive versus 1.8–46.8% of corrections. The exact near-zero</text>
+<text x="1932" y="1737.24" font-family="Arial" font-size="28" font-weight="700" fill="#20252B">result depends on the rule.</text>
+<text x="1932" y="1846.11" font-family="Arial" font-size="31" font-weight="700" fill="#14263D">Report pitches and correction events retained</text>
+<text x="1932" y="1897.06" font-family="Arial" font-size="26" font-weight="400" fill="#20252B">Exploratory associations. Prior failures determine inventory, so causal</text>
+<text x="1932" y="1929.82" font-family="Arial" font-size="26" font-weight="400" fill="#20252B">scarcity effects remain unidentified. Geometry and eligibility use proxies. All</text>
+<text x="1932" y="1962.58" font-family="Arial" font-size="26" font-weight="400" fill="#20252B">483 protected games remain excluded.</text>
+</g>
+<g id="references">
+<line x1="64" y1="2030" x2="2816" y2="2030" stroke="#14263D" stroke-width="1.4"/>
+<text x="64" y="2065.2" font-family="Arial" font-size="20" font-weight="400" fill="#64748B">Prior work covers conservation [1,2]. Our contribution is the event-coverage audit. Intervals condition on support and preprocessing.</text>
+<text x="64" y="2096.77" font-family="Arial" font-size="17" font-weight="400" fill="#64748B">[1] Lee et al. (2026), §6.3.3. arxiv.org/html/2609.25525v1</text>
+<text x="64" y="2120.77" font-family="Arial" font-size="17" font-weight="400" fill="#64748B">[2] Pipping-Gamón et al. (2026), §5.2. arxiv.org/html/2610.39452</text>
+<text x="1510" y="2096.77" font-family="Arial" font-size="17" font-weight="400" fill="#64748B">[3] MLB Baseball Savant. baseballsavant.mlb.com/abs-metrics-documentation</text>
+<text x="1510" y="2120.77" font-family="Arial" font-size="17" font-weight="400" fill="#64748B">[4] Li, Morgan &amp; Zaslavsky (2018), JASA. doi.org/10.1080/01621459.2016.1260466</text>
+</g>
+</svg>

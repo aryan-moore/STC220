@@ -1,0 +1,5 @@
+league,post,team_games,counter_requests,parsed_requests,counter_corrections,parsed_corrections,mismatched_requests,mismatched_corrections
+112,False,76,230,214,102,89,14,12
+112,True,36,110,103,53,46,6,6
+117,False,142,398,357,179,156,35,21
+117,True,68,127,112,54,46,14,7

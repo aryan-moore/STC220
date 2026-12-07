@@ -1,0 +1,43 @@
+{
+  "ideas": 100,
+  "unique_ids": 100,
+  "ranking_rows": 100,
+  "evidence_counts": {
+    "reused": 43,
+    "support": 35,
+    "new": 11,
+    "blocked": 11
+  },
+  "final_triage": {
+    "YELLOW": 58,
+    "GREEN": 31,
+    "RED": 11
+  },
+  "top10_ids": [
+    19,
+    29,
+    46,
+    98,
+    3,
+    64,
+    96,
+    34,
+    1,
+    42
+  ],
+  "finalist_ids": [
+    19,
+    29,
+    46,
+    98,
+    3
+  ],
+  "recommended_gate_ids": [
+    19,
+    29,
+    46
+  ],
+  "protected_games": 483,
+  "protected_outcomes_accessed": false,
+  "preserved_files": 2831
+}

@@ -1,0 +1,25 @@
+{
+  "status": "completed",
+  "python": "3.14.2 (v3.14.2:df793163d58, Dec  5 2025, 12:18:06) [Clang 16.0.0 (clang-1600.0.26.6)]",
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "preserved_files": 926,
+  "reserved_records_accessed": false,
+  "final_confirmation_executed": false,
+  "source_size": 4124635136,
+  "source_mtime_ns": 1793888904332896548,
+  "script_hashes": {
+    "extras.py": "fe9155d9a85927344d3c3dedb8ef3f559a6186f880211ce3f686df1726de0e0a",
+    "analysis.py": "2f2445006c0d91f6a3b610024c18fa50de8fc5fa5abb9792ccede4c07508ccf7",
+    "value_explanation.py": "2f4a81eb1ce79bbc500bb489ad861a39e7c88cd2e8ee414dca2b68c77ca75097",
+    "historical.py": "eccbf1a99f44f8c7e68febeaefad0310323c60f7a32141826699b62c46001bfe",
+    "decomposition.py": "ff10ab84b65d7023b283f405721eedca8962ac2f2c00f8e5759d427841ee61f6",
+    "verify.py": "d15cc3b1083899066741579024ba7f0d2e41fabc7acb5014b032b38911e07f64",
+    "selection_targets.py": "059c97bf19cb213507731157efebe6269a767148ef200f4d063d22c1743b3c70",
+    "report.py": "3ea9dc201c5380ee668afcebe7d56557a5eaf1777efd67b8b155c5f95c42963f"
+  }
+}

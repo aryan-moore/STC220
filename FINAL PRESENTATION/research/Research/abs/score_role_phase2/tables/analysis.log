@@ -1,0 +1,30 @@
+Fitting M1_context Batter 58620
+Fitting M1_context Defense 130100
+Fitting M2_value Batter 58620
+Fitting M2_value Defense 130100
+Fitting M3_close_fit Batter 45740
+Fitting M3_close_fit Defense 102126
+Fitting M4_buffer_shrink Batter 53620
+Fitting M4_buffer_shrink Defense 125168
+Exact deletion own_team TEX
+Exact deletion own_team STL
+Exact deletion actor_id 671056
+ estimate       se    ci_low   ci_high  p_exploratory  three_way_se  three_way_variance                model                 role                   contrast             kind  target_n
+-0.012435 0.004846 -0.021932 -0.002937   1.028250e-02      0.005049            0.000025           M1_context               Batter late_minus_early_score_gap  risk_difference     29942
+ 0.010776 0.001845  0.007160  0.014391   5.163852e-09      0.002034            0.000004           M1_context              Defense late_minus_early_score_gap  risk_difference     67034
+ 0.023210 0.005264  0.012893  0.033527   1.036552e-05      0.005579            0.000031           M1_context Defense_minus_Batter late_minus_early_score_gap role_interaction    188720
+-0.011606 0.004667 -0.020753 -0.002459   1.289041e-02      0.004854            0.000024   M1_context_late7_8               Batter late_minus_early_score_gap  risk_difference     29942
+ 0.010152 0.001741  0.006741  0.013563   5.450681e-09      0.001916            0.000004   M1_context_late7_8              Defense late_minus_early_score_gap  risk_difference     67034
+ 0.021758 0.005055  0.011851  0.031665   1.672989e-05      0.005350            0.000029   M1_context_late7_8 Defense_minus_Batter late_minus_early_score_gap role_interaction    188720
+-0.014346 0.004831 -0.023815 -0.004876   2.985196e-03      0.004950            0.000025             M2_value               Batter late_minus_early_score_gap  risk_difference     29942
+ 0.012113 0.001837  0.008513  0.015713   4.232918e-11      0.001995            0.000004             M2_value              Defense late_minus_early_score_gap  risk_difference     67034
+ 0.026459 0.005234  0.016200  0.036717   4.298578e-07      0.005445            0.000030             M2_value Defense_minus_Batter late_minus_early_score_gap role_interaction    188720
+ 0.003334 0.011572 -0.019347  0.026015   7.732553e-01      0.012090            0.000146 M2_value_values_held               Batter late_minus_early_score_gap  risk_difference     29942
+-0.000832 0.005029 -0.010690  0.009026   8.685885e-01      0.005108            0.000026 M2_value_values_held              Defense late_minus_early_score_gap  risk_difference     67034
+-0.004166 0.012307 -0.028287  0.019955   7.349582e-01      0.013371            0.000179 M2_value_values_held Defense_minus_Batter late_minus_early_score_gap role_interaction    188720
+-0.017208 0.005374 -0.027742 -0.006674   1.365441e-03      0.005352            0.000029         M3_close_fit               Batter late_minus_early_score_gap  risk_difference     29942
+ 0.010957 0.002306  0.006436  0.015477   2.026603e-06      0.002511            0.000006         M3_close_fit              Defense late_minus_early_score_gap  risk_difference     67034
+ 0.028165 0.005849  0.016702  0.039628   1.467410e-06      0.005898            0.000035         M3_close_fit Defense_minus_Batter late_minus_early_score_gap role_interaction    147866
+-0.010239 0.004725 -0.019501 -0.000978   3.023665e-02      0.004689            0.000022     M4_buffer_shrink               Batter late_minus_early_score_gap  risk_difference     27356
+ 0.009819 0.002014  0.005872  0.013765   1.082999e-06      0.002062            0.000004     M4_buffer_shrink              Defense late_minus_early_score_gap  risk_difference     64460
+ 0.020058 0.005197  0.009872  0.030243   1.135058e-04      0.005255            0.000028     M4_buffer_shrink Defense_minus_Batter late_minus_early_score_gap role_interaction    178788

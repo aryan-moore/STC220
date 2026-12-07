@@ -1,0 +1,21 @@
+{
+  "abs_inventory_paper/tables/unified_outcomes.csv": "cfcc4d73e8ec4f82d751caff6d7ee1afae233cda20200aa164dc8661fef84eb1",
+  "abs_poster_final/tables/bridge_results.csv": "44fa3d72343cdfc21e298c35f7d2884ac1736cdf959a4e2eabafa69e6b578089",
+  "abs_poster_final/tables/retention_totals.csv": "f0399bea02aa7e705b81bec93d9e4bfe9a7a4583443d2e21b5ea0c207d617c9e",
+  "abs_poster_final/tables/profile_summary.csv": "6eb462629cba339155ea1f93438306ff7812911e7cc2720599a097562383daa8",
+  "abs_methods_extension/results/selection_bridge_changes.csv": "6784000447272dfd3e3df6fcfef59b5429a2649047bdbf3949c0fb7797edc9d0",
+  "FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv": "226c8d5d7bf1f427870bffd46f684cc7785c85f7b9c0f702ee793b1dd0ac4ba2",
+  "FINAL PRESENTATION/final_robustness_audit/protocol.md": "39f62d7e6374ab62fb5f1da6f20a4041d80c1c8513513d3ace235bc49f812f43",
+  "FINAL PRESENTATION/roster_analytics_poster/sources/schedule.json": "c8cda6a8ea1f5a1094de926d46f48475ccb3488e0c4bc0a6453073495f5d8f4c",
+  "abs_poster_final/logs/audited_rows_Defense.pkl.gz": "a9053501f5c6c44fe442e1e0640f770b8aec3760842d9ab7a2073f9728171168",
+  "results/exploratory_directions/game_split.csv": "7f746f81b561b01f72cc0376e262485612f592390aa0ce7a7d72ef8d82d378a9",
+  "FINAL PRESENTATION/poster/poster_print.pdf": "4add9dcfbfcadfe158390915c935285b6baae6985d7459dd1835cd78246fb9fe",
+  "FINAL PRESENTATION/poster/poster_preview.png": "efeb6fe93f94953b94092756ba148b7d0e964c00a8921a29d318333f0463217b",
+  "FINAL PRESENTATION/poster/poster_editable.pptx": "a6daff5db66722e7f01ac482c84a25393c8ff03fb3cca069e43d5a5ec3e8a9f0",
+  "FINAL PRESENTATION/abs_poster_redesign/poster_abs_redesigned.svg": "9ff601789d9153a4df6b82ab74d6ed01f6b924d3497009322d15d1a7c6b7a7be",
+  "FINAL PRESENTATION/abs_poster_redesign/poster_abs_redesigned.pdf": "b298310ef42e478a7416997f2715f31064f8af875390f58abfdf05f58d86e953",
+  "FINAL PRESENTATION/abs_poster_redesign/poster_abs_redesigned_preview.png": "44a374477e0ee10595c2a3fe9dd7e35b89e6c68593c9e8be9465f83b679c78a0",
+  "FINAL PRESENTATION/final_robustness_audit/poster_revised.pdf": "4f83f5c0d77778014aa1f782466a0d368e9e2b4ec51e9927a3fc4c532bdfac4c",
+  "FINAL PRESENTATION/final_robustness_audit/poster_revised_preview.png": "a44f22bc7c1083a13d996c4284a47dca1fc566035be7c8d960828e5f6aa47f64",
+  "FINAL PRESENTATION/final_robustness_audit/poster_revised.pptx": "8703b70114fa2424bcc3f9576559c6de3275884cca282c310aa9985a78fa72b8"
+}

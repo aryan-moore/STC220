@@ -1,0 +1,1 @@
+Standardized leading-minus-trailing associations; fixed status×phase and status×last-inventory interactions. Pointwise two-way game/actor 95% sandwich intervals, conditional on ridge penalties. Player models also include pitcher intercepts; inference is observational.

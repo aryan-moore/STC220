@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="15.6111in" height="7.22222in" viewBox="0 0 1124 520" role="img" aria-labelledby="title description">
+<title id="title">The Last Challenge</title>
+<desc id="description">Three questions: how challenge availability relates to review decisions, which successful challenges survive a comparable-situation restriction, and how changing the comparison population changes the estimated association.</desc>
+<rect x="0" y="0" width="1124" height="520" fill="#FAFAF7" stroke="none" stroke-width="1"/>
+<g id="figure-3-why-corrections-disappear">
+<text x="26" y="51.11" font-family="Arial" font-size="31" font-weight="700" fill="#14263D">Why? Fine geometry bands split rare calls.</text>
+<text x="26" y="91.25" font-family="Arial" font-size="25" font-weight="400" fill="#20252B">Only 4.4% of called balls favor an overturn in our zone reconstruction. Just 40 of their 1,416</text>
+<text x="26" y="122.75" font-family="Arial" font-size="25" font-weight="400" fill="#20252B">populated comparison cells pass the rule.</text>
+<text x="26" y="175.44" font-family="Arial" font-size="24" font-weight="700" fill="#20252B">Successful reviews retained when ONE partition is pooled</text>
+<text x="26" y="230.25" font-family="Arial" font-size="25" font-weight="700" fill="#B33A3A">Original strict rule</text>
+<rect x="362" y="211" width="71.42968315730963" height="26" fill="#B33A3A" stroke="none" stroke-width="1"/>
+<text x="1015.77197265625" y="230.49" font-family="Arial" font-size="29" font-weight="700" fill="#B33A3A">11.0%</text>
+<text x="26" y="279.25" font-family="Arial" font-size="25" font-weight="400" fill="#14263D">Pool innings</text>
+<rect x="362" y="260" width="465.73596442468033" height="26" fill="#14263D" stroke="none" stroke-width="1"/>
+<text x="1015.77197265625" y="279.49" font-family="Arial" font-size="29" font-weight="700" fill="#14263D">71.8%</text>
+<text x="26" y="328.25" font-family="Arial" font-size="25" font-weight="400" fill="#14263D">Pool counts</text>
+<rect x="362" y="309" width="498.20400222345756" height="26" fill="#14263D" stroke="none" stroke-width="1"/>
+<text x="1015.77197265625" y="328.49" font-family="Arial" font-size="29" font-weight="700" fill="#14263D">76.8%</text>
+<text x="26" y="377.25" font-family="Arial" font-size="25" font-weight="400" fill="#14263D">Pool geometry bands</text>
+<rect x="362" y="358" width="636.3735408560311" height="26" fill="#14263D" stroke="none" stroke-width="1"/>
+<text x="1015.77197265625" y="377.49" font-family="Arial" font-size="29" font-weight="700" fill="#14263D">98.1%</text>
+<text x="26" y="435.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">Pooling geometry retains 1,764/1,799 corrections. The original weighting model still adjusts for pitch</text>
+<text x="26" y="465.68" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">location. This is a check of grouping, not a preferred replacement estimate.</text>
+</g>
+</svg>

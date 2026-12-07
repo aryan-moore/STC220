@@ -1,0 +1,5 @@
+role,retained,n,missing_opposite_inning_count,median,p90,p99,note
+Batter,False,16891,126,0.4776505805952495,1.2960115638703578,2.6016218703597622,"Euclidean distance on pooled-standardized margin,x,z,within same inning/count-stance;not a positivity theorem"
+Batter,True,41612,0,0.16503818759342015,0.4623854967479129,0.8928256803075864,"Euclidean distance on pooled-standardized margin,x,z,within same inning/count-stance;not a positivity theorem"
+Defense,False,14878,0,0.21115437518020125,0.6011693898575862,1.3187593333887777,"Euclidean distance on pooled-standardized margin,x,z,within same inning/count-stance;not a positivity theorem"
+Defense,True,114908,0,0.14765658496557146,0.48374991673670426,1.3925094222652838,"Euclidean distance on pooled-standardized margin,x,z,within same inning/count-stance;not a positivity theorem"

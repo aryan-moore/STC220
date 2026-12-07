@@ -1,0 +1,1373 @@
+{
+  "dimensions_inches": [
+    40,
+    30
+  ],
+  "body_word_count": 303,
+  "text": [
+    {
+      "text": "PRINCETON UNIVERSITY   STC 220",
+      "x": 104,
+      "y": 61,
+      "width": 406.74609375,
+      "height": 24,
+      "font_size": 24
+    },
+    {
+      "text": "Building a rotation under a $3M cap",
+      "x": 72,
+      "y": 119,
+      "width": 1491.2734375,
+      "height": 88,
+      "font_size": 88
+    },
+    {
+      "text": "Quantitative player evaluation and NIL allocation in a semi-fictional SEC draft",
+      "x": 76,
+      "y": 229,
+      "width": 1124.43310546875,
+      "height": 33,
+      "font_size": 33
+    },
+    {
+      "text": "Caleb Rosenfeld and Aryan Moore",
+      "x": 76,
+      "y": 287,
+      "width": 504.70361328125,
+      "height": 31,
+      "font_size": 31
+    },
+    {
+      "text": "Texas A&M acquired three of our four top-ranked pitchers",
+      "x": 76,
+      "y": 374,
+      "width": 1182.68896484375,
+      "height": 43,
+      "font_size": 43
+    },
+    {
+      "text": "and completed a 34-player roster $25K under budget.",
+      "x": 76,
+      "y": 431,
+      "width": 1087.24072265625,
+      "height": 43,
+      "font_size": 43
+    },
+    {
+      "text": "Choose a flexible starting point",
+      "x": 72,
+      "y": 538,
+      "width": 476.5,
+      "height": 32,
+      "font_size": 32
+    },
+    {
+      "text": "Could an affordable core fund an elite rotation? We",
+      "x": 72,
+      "y": 606,
+      "width": 588.2626953125,
+      "height": 26,
+      "font_size": 26
+    },
+    {
+      "text": "screened 16 SEC rosters and chose Texas A&M first. The",
+      "x": 72,
+      "y": 639.8,
+      "width": 667.6210937500001,
+      "height": 26,
+      "font_size": 26
+    },
+    {
+      "text": "draft required 34 players under a $3M name, image and",
+      "x": 72,
+      "y": 673.5999999999999,
+      "width": 643.1572265625,
+      "height": 26,
+      "font_size": 26
+    },
+    {
+      "text": "likeness (NIL) cap.",
+      "x": 72,
+      "y": 707.3999999999999,
+      "width": 215.29980468750003,
+      "height": 26,
+      "font_size": 26
+    },
+    {
+      "text": "01  Starting point",
+      "x": 72,
+      "y": 776.1999999999998,
+      "width": 179.673828125,
+      "height": 22,
+      "font_size": 22
+    },
+    {
+      "text": "All-game winning percentage",
+      "x": 136,
+      "y": 818.1999999999998,
+      "width": 283.72265625,
+      "height": 22,
+      "font_size": 22
+    },
+    {
+      "text": "40%",
+      "x": 77.96923828125,
+      "y": 1067.1999999999998,
+      "width": 42.03076171875,
+      "height": 21,
+      "font_size": 21
+    },
+    {
+      "text": "60%",
+      "x": 77.96923828125,
+      "y": 977.1999999999998,
+      "width": 42.03076171875,
+      "height": 21,
+      "font_size": 21
+    },
+    {
+      "text": "80%",
+      "x": 77.96923828125,
+      "y": 887.1999999999998,
+      "width": 42.03076171875,
+      "height": 21,
+      "font_size": 21
+    },
+    {
+      "text": "$0",
+      "x": 124.32080078125,
+      "y": 1139.1999999999998,
+      "width": 23.3583984375,
+      "height": 21,
+      "font_size": 21
+    },
+    {
+      "text": "$1M",
+      "x": 306.3678695436508,
+      "y": 1139.1999999999998,
+      "width": 40.8515625,
+      "height": 21,
+      "font_size": 21
+    },
+    {
+      "text": "$2M",
+      "x": 497.16152033730157,
+      "y": 1139.1999999999998,
+      "width": 40.8515625,
+      "height": 21,
+      "font_size": 21
+    },
+    {
+      "text": "$3M",
+      "x": 687.9551711309523,
+      "y": 1139.1999999999998,
+      "width": 40.8515625,
+      "height": 21,
+      "font_size": 21
+    },
+    {
+      "text": "2026 roster NIL commitment",
+      "x": 297.72705078125,
+      "y": 1175.1999999999998,
+      "width": 277.5458984375,
+      "height": 22,
+      "font_size": 22
+    },
+    {
+      "text": "Texas A&M",
+      "x": 301.8650793650794,
+      "y": 902.515789473684,
+      "width": 118.59375,
+      "height": 22,
+      "font_size": 22
+    },
+    {
+      "text": "Georgia",
+      "x": 618.1133742559523,
+      "y": 873.2298507462685,
+      "width": 78.267578125,
+      "height": 22,
+      "font_size": 22
+    },
+    {
+      "text": "Texas A&M started at 41-16 with $775K committed. That",
+      "x": 72,
+      "y": 1206.1999999999998,
+      "width": 628.06396484375,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "combination supported our choice. Spending and wins are",
+      "x": 72,
+      "y": 1238.6999999999998,
+      "width": 643.46923828125,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "descriptive, with no causal interpretation. Records include all",
+      "x": 72,
+      "y": 1271.1999999999998,
+      "width": 669.78759765625,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "games, not only SEC play.",
+      "x": 72,
+      "y": 1303.6999999999998,
+      "width": 294.59228515625,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "Evaluate talent, then price",
+      "x": 72,
+      "y": 1380.1999999999998,
+      "width": 396.5625,
+      "height": 32,
+      "font_size": 32
+    },
+    {
+      "text": "Initial screen",
+      "x": 72,
+      "y": 1448.1999999999998,
+      "width": 165.07177734375,
+      "height": 27,
+      "font_size": 27
+    },
+    {
+      "text": "Early scores used OPS, power, ERA, WHIP and K/BB.",
+      "x": 72,
+      "y": 1488.1999999999998,
+      "width": 604.39453125,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "Qualification required 100 AB for hitters or 30 IP for pitchers.",
+      "x": 72,
+      "y": 1520.6999999999998,
+      "width": 668.3837890625,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "Draft-day rankings",
+      "x": 72,
+      "y": 1570.1999999999998,
+      "width": 238.55712890625,
+      "height": 27,
+      "font_size": 27
+    },
+    {
+      "text": "Bat blended expected total bases per PA (xTB/PA) and HR/PA",
+      "x": 72,
+      "y": 1610.1999999999998,
+      "width": 693.4326171875,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "at 82/18. Mix blended a pitch-based estimate with xTB/PA at",
+      "x": 72,
+      "y": 1642.6999999999998,
+      "width": 668.408203125,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "68/32.",
+      "x": 72,
+      "y": 1675.1999999999998,
+      "width": 69.5068359375,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "Pitch context and reliability",
+      "x": 72,
+      "y": 1724.6999999999998,
+      "width": 351.0791015625,
+      "height": 27,
+      "font_size": 27
+    },
+    {
+      "text": "Group pitches by type, speed and location, then shrink using",
+      "x": 72,
+      "y": 1764.6999999999998,
+      "width": 669.86083984375,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "n/(n + 150). The final board flags qualified samples at 80 PA or",
+      "x": 72,
+      "y": 1797.1999999999998,
+      "width": 694.15283203125,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "15 IP.",
+      "x": 72,
+      "y": 1829.6999999999998,
+      "width": 65.31982421875,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "Decision rule",
+      "x": 72,
+      "y": 1879.1999999999998,
+      "width": 169.55419921875,
+      "height": 27,
+      "font_size": 27
+    },
+    {
+      "text": "Prioritize two elite starters early, then catching and outfield",
+      "x": 72,
+      "y": 1919.1999999999998,
+      "width": 646.15478515625,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "talent. Fielding served as a tiebreaker. Internal rankings are",
+      "x": 72,
+      "y": 1951.6999999999998,
+      "width": 658.69140625,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "not projected wins.",
+      "x": 72,
+      "y": 1984.1999999999998,
+      "width": 208.447265625,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "Buy pitching across the price range",
+      "x": 828,
+      "y": 538,
+      "width": 544.140625,
+      "height": 32,
+      "font_size": 32
+    },
+    {
+      "text": "Anderson, Jump and Root cost $730K combined. Four other drafted pitchers cost $170K.",
+      "x": 828,
+      "y": 606,
+      "width": 1064.11376953125,
+      "height": 27,
+      "font_size": 27
+    },
+    {
+      "text": "Seven pitching additions used $900K of the $2.555M draft spend.",
+      "x": 828,
+      "y": 641.1,
+      "width": 782.05078125,
+      "height": 27,
+      "font_size": 27
+    },
+    {
+      "text": "02  Pitching acquisitions",
+      "x": 828,
+      "y": 705.2,
+      "width": 257.94140625,
+      "height": 22,
+      "font_size": 22
+    },
+    {
+      "text": "n = 74 qualified board players",
+      "x": 1631.89306640625,
+      "y": 705.2,
+      "width": 276.10693359375,
+      "height": 21,
+      "font_size": 21
+    },
+    {
+      "text": "Internal Mix score (higher ranks better)",
+      "x": 894,
+      "y": 751.2,
+      "width": 377.8134765625,
+      "height": 22,
+      "font_size": 22
+    },
+    {
+      "text": "0",
+      "x": 866.32080078125,
+      "y": 1145.2,
+      "width": 11.67919921875,
+      "height": 21,
+      "font_size": 21
+    },
+    {
+      "text": "1",
+      "x": 866.32080078125,
+      "y": 1065.6301075268818,
+      "width": 11.67919921875,
+      "height": 21,
+      "font_size": 21
+    },
+    {
+      "text": "2",
+      "x": 866.32080078125,
+      "y": 986.0602150537635,
+      "width": 11.67919921875,
+      "height": 21,
+      "font_size": 21
+    },
+    {
+      "text": "3",
+      "x": 866.32080078125,
+      "y": 906.4903225806452,
+      "width": 11.67919921875,
+      "height": 21,
+      "font_size": 21
+    },
+    {
+      "text": "4",
+      "x": 866.32080078125,
+      "y": 826.920430107527,
+      "width": 11.67919921875,
+      "height": 21,
+      "font_size": 21
+    },
+    {
+      "text": "$0",
+      "x": 882.32080078125,
+      "y": 1172.2,
+      "width": 23.3583984375,
+      "height": 21,
+      "font_size": 21
+    },
+    {
+      "text": "$100K",
+      "x": 1095.781040736607,
+      "y": 1172.2,
+      "width": 60.72363281250001,
+      "height": 21,
+      "font_size": 21
+    },
+    {
+      "text": "$200K",
+      "x": 1327.9238978794642,
+      "y": 1172.2,
+      "width": 60.72363281250001,
+      "height": 21,
+      "font_size": 21
+    },
+    {
+      "text": "$300K",
+      "x": 1560.0667550223216,
+      "y": 1172.2,
+      "width": 60.72363281250001,
+      "height": 21,
+      "font_size": 21
+    },
+    {
+      "text": "$400K",
+      "x": 1792.2096121651784,
+      "y": 1172.2,
+      "width": 60.72363281250001,
+      "height": 21,
+      "font_size": 21
+    },
+    {
+      "text": "Player NIL commitment",
+      "x": 1267.1923828125,
+      "y": 1208.2,
+      "width": 228.615234375,
+      "height": 22,
+      "font_size": 22
+    },
+    {
+      "text": "Kade Anderson",
+      "x": 1491.357142857143,
+      "y": 776.1225806451614,
+      "width": 169.97314453125,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "Gage Jump",
+      "x": 1247.853724888393,
+      "y": 803.7591397849462,
+      "width": 125.25341796875,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "Zach Root",
+      "x": 1529.1785714285716,
+      "y": 852.9268817204302,
+      "width": 112.439453125,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "Chase Shores",
+      "x": 1017.4642857142857,
+      "y": 860.0709677419356,
+      "width": 153.39697265625,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "Pico Kohn",
+      "x": 1039.6785714285716,
+      "y": 905.3870967741937,
+      "width": 113.7197265625,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "Greg Farone",
+      "x": 958.4285714285714,
+      "y": 945.9827956989247,
+      "width": 136.75341796875,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "Riley Quick",
+      "x": 1028.0714285714284,
+      "y": 987.9397849462366,
+      "width": 125.27587890625,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "Texas A&M drafted",
+      "x": 1558,
+      "y": 734.2,
+      "width": 171.181640625,
+      "height": 20,
+      "font_size": 20
+    },
+    {
+      "text": "Others",
+      "x": 1810,
+      "y": 734.2,
+      "width": 60.01953125,
+      "height": 20,
+      "font_size": 20
+    },
+    {
+      "text": "The direct draft log records pitchers in three of our first four selections. Scores and prices guided",
+      "x": 828,
+      "y": 1266.2,
+      "width": 1065.7958984375,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "choices, while opponent selections and positional needs constrained availability.",
+      "x": 828,
+      "y": 1298.7,
+      "width": 886.669921875,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "03  Hitting acquisitions",
+      "x": 828,
+      "y": 1409.2,
+      "width": 240.8076171875,
+      "height": 22,
+      "font_size": 22
+    },
+    {
+      "text": "n = 72 qualified board players",
+      "x": 1631.89306640625,
+      "y": 1409.2,
+      "width": 276.10693359375,
+      "height": 21,
+      "font_size": 21
+    },
+    {
+      "text": "Internal Bat score (higher ranks better)",
+      "x": 894,
+      "y": 1455.2,
+      "width": 376.62109375,
+      "height": 22,
+      "font_size": 22
+    },
+    {
+      "text": "0",
+      "x": 866.32080078125,
+      "y": 1764.2,
+      "width": 11.67919921875,
+      "height": 21,
+      "font_size": 21
+    },
+    {
+      "text": "1",
+      "x": 866.32080078125,
+      "y": 1696.3428571428572,
+      "width": 11.67919921875,
+      "height": 21,
+      "font_size": 21
+    },
+    {
+      "text": "2",
+      "x": 866.32080078125,
+      "y": 1628.4857142857143,
+      "width": 11.67919921875,
+      "height": 21,
+      "font_size": 21
+    },
+    {
+      "text": "3",
+      "x": 866.32080078125,
+      "y": 1560.6285714285714,
+      "width": 11.67919921875,
+      "height": 21,
+      "font_size": 21
+    },
+    {
+      "text": "4",
+      "x": 866.32080078125,
+      "y": 1492.7714285714287,
+      "width": 11.67919921875,
+      "height": 21,
+      "font_size": 21
+    },
+    {
+      "text": "$0",
+      "x": 882.32080078125,
+      "y": 1791.2,
+      "width": 23.3583984375,
+      "height": 21,
+      "font_size": 21
+    },
+    {
+      "text": "$200K",
+      "x": 1113.63818359375,
+      "y": 1791.2,
+      "width": 60.72363281250001,
+      "height": 21,
+      "font_size": 21
+    },
+    {
+      "text": "$400K",
+      "x": 1363.63818359375,
+      "y": 1791.2,
+      "width": 60.72363281250001,
+      "height": 21,
+      "font_size": 21
+    },
+    {
+      "text": "$600K",
+      "x": 1613.63818359375,
+      "y": 1791.2,
+      "width": 60.72363281250001,
+      "height": 21,
+      "font_size": 21
+    },
+    {
+      "text": "Player NIL commitment",
+      "x": 1267.1923828125,
+      "y": 1827.2,
+      "width": 228.615234375,
+      "height": 22,
+      "font_size": 22
+    },
+    {
+      "text": "Andrew Fischer",
+      "x": 1387.0,
+      "y": 1521.4892857142859,
+      "width": 172.544921875,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "Gavin Casas",
+      "x": 914.0,
+      "y": 1634.4892857142859,
+      "width": 138.07861328125,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "Wehiwa Aloy",
+      "x": 1380.75,
+      "y": 1679.2892857142858,
+      "width": 141.85205078125,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "Billy Amick",
+      "x": 1124.5,
+      "y": 1584.6571428571428,
+      "width": 123.99560546875,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "Texas A&M drafted",
+      "x": 1558,
+      "y": 1438.2,
+      "width": 171.181640625,
+      "height": 20,
+      "font_size": 20
+    },
+    {
+      "text": "Others",
+      "x": 1810,
+      "y": 1438.2,
+      "width": 60.01953125,
+      "height": 20,
+      "font_size": 20
+    },
+    {
+      "text": "Nine drafted hitters cost $1.655M. Gavin Casas supplied a qualified bat at $0 NIL. Hunter Ensley",
+      "x": 828,
+      "y": 1881.2,
+      "width": 1067.2607421875,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "had no board score, so he remains in the roster and payroll but is absent from this plot.",
+      "x": 828,
+      "y": 1913.7,
+      "width": 960.24169921875,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "Spend to complete the roster",
+      "x": 1968,
+      "y": 538,
+      "width": 442.734375,
+      "height": 32,
+      "font_size": 32
+    },
+    {
+      "text": "04  Six teams, one $3M cap",
+      "x": 1968,
+      "y": 606,
+      "width": 283.6904296875,
+      "height": 22,
+      "font_size": 22
+    },
+    {
+      "text": "Retained",
+      "x": 1998,
+      "y": 651,
+      "width": 80.05859375,
+      "height": 20,
+      "font_size": 20
+    },
+    {
+      "text": "Drafted",
+      "x": 2178,
+      "y": 651,
+      "width": 65.5859375,
+      "height": 20,
+      "font_size": 20
+    },
+    {
+      "text": "Unspent",
+      "x": 2358,
+      "y": 651,
+      "width": 74.4921875,
+      "height": 20,
+      "font_size": 20
+    },
+    {
+      "text": "Texas A&M",
+      "x": 2031.40625,
+      "y": 709,
+      "width": 118.59375,
+      "height": 22,
+      "font_size": 22
+    },
+    {
+      "text": "$25K",
+      "x": 2722,
+      "y": 710,
+      "width": 47.8125,
+      "height": 20,
+      "font_size": 20
+    },
+    {
+      "text": "LSU",
+      "x": 2107.203125,
+      "y": 756,
+      "width": 42.796875,
+      "height": 22,
+      "font_size": 22
+    },
+    {
+      "text": "$50K",
+      "x": 2722,
+      "y": 757,
+      "width": 46.708984375,
+      "height": 20,
+      "font_size": 20
+    },
+    {
+      "text": "Vanderbilt",
+      "x": 2050.935546875,
+      "y": 803,
+      "width": 99.064453125,
+      "height": 22,
+      "font_size": 22
+    },
+    {
+      "text": "$125K",
+      "x": 2722,
+      "y": 804,
+      "width": 57.83203125,
+      "height": 20,
+      "font_size": 20
+    },
+    {
+      "text": "Florida",
+      "x": 2082.75390625,
+      "y": 850,
+      "width": 67.24609375,
+      "height": 22,
+      "font_size": 22
+    },
+    {
+      "text": "$245K",
+      "x": 2722,
+      "y": 851,
+      "width": 57.83203125,
+      "height": 20,
+      "font_size": 20
+    },
+    {
+      "text": "Mississippi State",
+      "x": 1986.1708984375,
+      "y": 897,
+      "width": 163.8291015625,
+      "height": 22,
+      "font_size": 22
+    },
+    {
+      "text": "$245K",
+      "x": 2722,
+      "y": 898,
+      "width": 57.83203125,
+      "height": 20,
+      "font_size": 20
+    },
+    {
+      "text": "Tennessee",
+      "x": 2041.1494140625,
+      "y": 944,
+      "width": 108.8505859375,
+      "height": 22,
+      "font_size": 22
+    },
+    {
+      "text": "$305K",
+      "x": 2722,
+      "y": 945,
+      "width": 57.83203125,
+      "height": 20,
+      "font_size": 20
+    },
+    {
+      "text": "$0",
+      "x": 2156.876953125,
+      "y": 990,
+      "width": 22.24609375,
+      "height": 20,
+      "font_size": 20
+    },
+    {
+      "text": "$1M",
+      "x": 2328.546875,
+      "y": 990,
+      "width": 38.90625,
+      "height": 20,
+      "font_size": 20
+    },
+    {
+      "text": "$2M",
+      "x": 2508.546875,
+      "y": 990,
+      "width": 38.90625,
+      "height": 20,
+      "font_size": 20
+    },
+    {
+      "text": "$3M",
+      "x": 2688.546875,
+      "y": 990,
+      "width": 38.90625,
+      "height": 20,
+      "font_size": 20
+    },
+    {
+      "text": "Left",
+      "x": 2718,
+      "y": 672,
+      "width": 33.359375,
+      "height": 20,
+      "font_size": 20
+    },
+    {
+      "text": "We retained 18 players at $420K and added 16 at $2.555M. The completed",
+      "x": 1968,
+      "y": 1042,
+      "width": 835.2783203125,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "roster uses 99.2% of the cap. Only $25K remains for later adjustments.",
+      "x": 1968,
+      "y": 1074.5,
+      "width": 785.107421875,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "05  Submitted lineup and pitching roles",
+      "x": 1968,
+      "y": 1137.0,
+      "width": 410.7060546875,
+      "height": 22,
+      "font_size": 22
+    },
+    {
+      "text": "Position / role",
+      "x": 1968,
+      "y": 1179.0,
+      "width": 127.23046875000001,
+      "height": 21,
+      "font_size": 21
+    },
+    {
+      "text": "Player",
+      "x": 2193,
+      "y": 1179.0,
+      "width": 59.52392578125001,
+      "height": 21,
+      "font_size": 21
+    },
+    {
+      "text": "R / D",
+      "x": 2752.16552734375,
+      "y": 1179.0,
+      "width": 47.83447265625,
+      "height": 21,
+      "font_size": 21
+    },
+    {
+      "text": "C",
+      "x": 1968,
+      "y": 1217.0,
+      "width": 17.33203125,
+      "height": 24,
+      "font_size": 24
+    },
+    {
+      "text": "Luke Heyman",
+      "x": 2193,
+      "y": 1217.0,
+      "width": 162.56103515625,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "D",
+      "x": 2779.39013671875,
+      "y": 1217.0,
+      "width": 16.60986328125,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "1B",
+      "x": 1968,
+      "y": 1253.0,
+      "width": 29.35546875,
+      "height": 24,
+      "font_size": 24
+    },
+    {
+      "text": "Andrew Fischer",
+      "x": 2193,
+      "y": 1253.0,
+      "width": 187.548828125,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "D",
+      "x": 2779.39013671875,
+      "y": 1253.0,
+      "width": 16.60986328125,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "2B",
+      "x": 1968,
+      "y": 1289.0,
+      "width": 29.35546875,
+      "height": 24,
+      "font_size": 24
+    },
+    {
+      "text": "Gavin Grahovac",
+      "x": 2193,
+      "y": 1289.0,
+      "width": 180.6396484375,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "R",
+      "x": 2779.39013671875,
+      "y": 1289.0,
+      "width": 16.60986328125,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "3B",
+      "x": 1968,
+      "y": 1325.0,
+      "width": 29.35546875,
+      "height": 24,
+      "font_size": 24
+    },
+    {
+      "text": "Chris Hacopian",
+      "x": 2193,
+      "y": 1325.0,
+      "width": 170.91064453125,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "R",
+      "x": 2779.39013671875,
+      "y": 1325.0,
+      "width": 16.60986328125,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "SS",
+      "x": 1968,
+      "y": 1361.0,
+      "width": 32.015625,
+      "height": 24,
+      "font_size": 24
+    },
+    {
+      "text": "Wehiwa Aloy",
+      "x": 2193,
+      "y": 1361.0,
+      "width": 154.18701171875,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "D",
+      "x": 2779.39013671875,
+      "y": 1361.0,
+      "width": 16.60986328125,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "LF",
+      "x": 1968,
+      "y": 1397.0,
+      "width": 28.0078125,
+      "height": 24,
+      "font_size": 24
+    },
+    {
+      "text": "Charles Davalan",
+      "x": 2193,
+      "y": 1397.0,
+      "width": 194.54345703125,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "D",
+      "x": 2779.39013671875,
+      "y": 1397.0,
+      "width": 16.60986328125,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "CF",
+      "x": 1968,
+      "y": 1433.0,
+      "width": 31.9921875,
+      "height": 24,
+      "font_size": 24
+    },
+    {
+      "text": "Hunter Ensley",
+      "x": 2193,
+      "y": 1433.0,
+      "width": 168.10302734375,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "D",
+      "x": 2779.39013671875,
+      "y": 1433.0,
+      "width": 16.60986328125,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "RF",
+      "x": 1968,
+      "y": 1469.0,
+      "width": 31.9921875,
+      "height": 24,
+      "font_size": 24
+    },
+    {
+      "text": "Kavares Tears",
+      "x": 2193,
+      "y": 1469.0,
+      "width": 170.95947265625,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "D",
+      "x": 2779.39013671875,
+      "y": 1469.0,
+      "width": 16.60986328125,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "DH",
+      "x": 1968,
+      "y": 1505.0,
+      "width": 34.6640625,
+      "height": 24,
+      "font_size": 24
+    },
+    {
+      "text": "Billy Amick",
+      "x": 2193,
+      "y": 1505.0,
+      "width": 134.77783203125,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "D",
+      "x": 2779.39013671875,
+      "y": 1505.0,
+      "width": 16.60986328125,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "Friday",
+      "x": 1968,
+      "y": 1558.0,
+      "width": 66.6796875,
+      "height": 24,
+      "font_size": 24
+    },
+    {
+      "text": "Kade Anderson",
+      "x": 2193,
+      "y": 1558.0,
+      "width": 184.75341796875,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "D",
+      "x": 2779.39013671875,
+      "y": 1558.0,
+      "width": 16.60986328125,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "Saturday",
+      "x": 1968,
+      "y": 1594.0,
+      "width": 96.05859375,
+      "height": 24,
+      "font_size": 24
+    },
+    {
+      "text": "Gage Jump",
+      "x": 2193,
+      "y": 1594.0,
+      "width": 136.14501953125,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "D",
+      "x": 2779.39013671875,
+      "y": 1594.0,
+      "width": 16.60986328125,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "Sunday",
+      "x": 1968,
+      "y": 1630.0,
+      "width": 81.3984375,
+      "height": 24,
+      "font_size": 24
+    },
+    {
+      "text": "Zach Root",
+      "x": 2193,
+      "y": 1630.0,
+      "width": 122.216796875,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "D",
+      "x": 2779.39013671875,
+      "y": 1630.0,
+      "width": 16.60986328125,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "Midweek",
+      "x": 1968,
+      "y": 1666.0,
+      "width": 94.69921875,
+      "height": 24,
+      "font_size": 24
+    },
+    {
+      "text": "Riley Quick",
+      "x": 2193,
+      "y": 1666.0,
+      "width": 136.16943359375,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "D",
+      "x": 2779.39013671875,
+      "y": 1666.0,
+      "width": 16.60986328125,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "Closer",
+      "x": 1968,
+      "y": 1702.0,
+      "width": 69.3515625,
+      "height": 24,
+      "font_size": 24
+    },
+    {
+      "text": "Clayton Freshcorn",
+      "x": 2193,
+      "y": 1702.0,
+      "width": 204.248046875,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "R",
+      "x": 2779.39013671875,
+      "y": 1702.0,
+      "width": 16.60986328125,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "R = retained. D = drafted. Lineup shown vs right-handers.",
+      "x": 1968,
+      "y": 1743.0,
+      "width": 534.638671875,
+      "height": 21,
+      "font_size": 21
+    },
+    {
+      "text": "Platoon and backup assignments remain in the source chart.",
+      "x": 1968,
+      "y": 1772.0,
+      "width": 563.8212890625,
+      "height": 21,
+      "font_size": 21
+    },
+    {
+      "text": "What this establishes",
+      "x": 1968,
+      "y": 1822.0,
+      "width": 296.513671875,
+      "height": 29,
+      "font_size": 29
+    },
+    {
+      "text": "We executed the pitching priority and filled every starting position.",
+      "x": 1968,
+      "y": 1865.0,
+      "width": 726.77001953125,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "Competitive success awaits simulation. Scores omit some players and do",
+      "x": 1968,
+      "y": 1897.5,
+      "width": 811.4501953125,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "not prove future value. One backup-reliever slot remains unnamed.",
+      "x": 1968,
+      "y": 1930.0,
+      "width": 740.673828125,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "Sources: FictionalSEC2026 course workbook; Team Proposal; Nov. 30 Draft Plan; internal Big Board and official STC220 Depth Charts, Dec. 6 snapshot.",
+      "x": 72,
+      "y": 2072,
+      "width": 1221.6093750000002,
+      "height": 18,
+      "font_size": 18
+    },
+    {
+      "text": "Scope: 16 historical teams, 789 draft-board entries and six final 34-player rosters. Prices and rosters belong to a semi-fictional teaching exercise.",
+      "x": 72,
+      "y": 2107,
+      "width": 1152.5712890625002,
+      "height": 18,
+      "font_size": 18
+    }
+  ],
+  "figures": 5,
+  "all_vector": true,
+  "editable_svg_text": true,
+  "font": "Arial"
+}

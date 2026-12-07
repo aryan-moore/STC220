@@ -1,0 +1,6 @@
+{
+  "spaces_authoring_tools_available": false,
+  "artifact_tool_import": "Module not found: @oai/artifact-tool",
+  "pptx_fallback": "Local OpenXML copy reusing original theme and master, editable text, SVG graphics with PNG fallback",
+  "native_powerpoint_application_render_verified": false
+}

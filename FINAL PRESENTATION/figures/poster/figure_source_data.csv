@@ -1,0 +1,34 @@
+figure,panel,role,series,x,estimate,ci_low,ci_high,n,units,target,source
+1,request,Batter,one,1,42.346151934196165,38.13970902556265,46.55259484282968,58503,per1000_opportunities,Primary covariate overlap,abs_inventory_paper/tables/unified_outcomes.csv
+1,request,Batter,two,2,58.21194820473355,53.98820379102157,62.435692618445536,58503,per1000_opportunities,Primary covariate overlap,abs_inventory_paper/tables/unified_outcomes.csv
+1,request,Defense,one,1,18.547491111467927,16.530461055683844,20.56452116725201,129786,per1000_opportunities,Primary covariate overlap,abs_inventory_paper/tables/unified_outcomes.csv
+1,request,Defense,two,2,33.031805497948696,30.82417519280881,35.23943580308858,129786,per1000_opportunities,Primary covariate overlap,abs_inventory_paper/tables/unified_outcomes.csv
+2,request,Batter,one,1,42.346151934196165,38.13970902556265,46.55259484282968,58503,per1000_opportunities,Primary covariate overlap,abs_inventory_paper/tables/unified_outcomes.csv
+2,request,Batter,two,2,58.21194820473355,53.98820379102157,62.435692618445536,58503,per1000_opportunities,Primary covariate overlap,abs_inventory_paper/tables/unified_outcomes.csv
+2,request,Defense,one,1,18.547491111467927,16.530461055683844,20.56452116725201,129786,per1000_opportunities,Primary covariate overlap,abs_inventory_paper/tables/unified_outcomes.csv
+2,request,Defense,two,2,33.031805497948696,30.82417519280881,35.23943580308858,129786,per1000_opportunities,Primary covariate overlap,abs_inventory_paper/tables/unified_outcomes.csv
+2,success,Batter,one,1,46.81202831030232,43.06408057665073,50.5599760439539,58503,per100_challenges_or_percentage_points,Primary covariate overlap,abs_inventory_paper/tables/unified_outcomes.csv
+2,success,Batter,two,2,44.54003092954451,41.588303697110526,47.49175816197849,58503,per100_challenges_or_percentage_points,Primary covariate overlap,abs_inventory_paper/tables/unified_outcomes.csv
+2,success,Defense,one,1,58.82009031331922,54.84520295054889,62.79497767608955,129786,per100_challenges_or_percentage_points,Primary covariate overlap,abs_inventory_paper/tables/unified_outcomes.csv
+2,success,Defense,two,2,49.405473569737595,46.364376338887986,52.4465708005872,129786,per100_challenges_or_percentage_points,Primary covariate overlap,abs_inventory_paper/tables/unified_outcomes.csv
+2,yield,Batter,one,1,19.82309263175954,17.307219282693634,22.338965980825446,58503,per1000_opportunities,Primary covariate overlap,abs_inventory_paper/tables/unified_outcomes.csv
+2,yield,Batter,two,2,25.92761973507875,23.59300188122481,28.26223758893269,58503,per1000_opportunities,Primary covariate overlap,abs_inventory_paper/tables/unified_outcomes.csv
+2,yield,Defense,one,1,10.90965102262029,9.53028283104859,12.28901921419199,129786,per1000_opportunities,Primary covariate overlap,abs_inventory_paper/tables/unified_outcomes.csv
+2,yield,Defense,two,2,16.31951993489617,15.067699269133309,17.571340600659035,129786,per1000_opportunities,Primary covariate overlap,abs_inventory_paper/tables/unified_outcomes.csv
+3,yield_bridge,Defense,full_overlap,0,-5.409868912275885,-6.784710894954268,-4.035026929597503,129786,per1000_opportunities,full_overlap,abs_poster_final/tables/bridge_results.csv
+3,yield_bridge,Defense,full_fit_matched_target,1,-0.4398169752503893,-1.0722160190251309,0.19258206852435233,114908,per1000_opportunities,full_fit_matched_target,abs_poster_final/tables/bridge_results.csv
+3,yield_bridge,Defense,matched_refit_overlap,2,-0.632300657898536,-1.1822087129698016,-0.08239260282727034,114908,per1000_opportunities,matched_refit_overlap,abs_poster_final/tables/bridge_results.csv
+3,yield_bridge,Defense,strict_cell_weighting,3,-0.6881929837953451,-1.2433046235026843,-0.13308134408800587,114908,per1000_opportunities,strict_cell_weighting,abs_poster_final/tables/bridge_results.csv
+3,retention,Defense,Opportunities,0,88.53651395373923,,,129786,percent,Strict common support,abs_poster_final/tables/retention_totals.csv
+3,retention,Defense,Requests,1,25.684821140831453,,,3103,percent,Strict common support,abs_poster_final/tables/retention_totals.csv
+3,retention,Defense,Corrections,2,11.006114508060033,,,1799,percent,Strict common support,abs_poster_final/tables/retention_totals.csv
+4,population_share,Batter,Favors original call in reconstruction,0,88.69630617233304,,,51890,percent,Observed geometry groups,abs_poster_final/tables/geometry_selection.csv
+4,population_share,Batter,Favors overturn in reconstruction,1,11.303693827666956,,,6613,percent,Observed geometry groups,abs_poster_final/tables/geometry_selection.csv
+4,within_geometry_retention,Batter,Favors original call in reconstruction,0,76.77972634418964,,,51890,percent,Observed geometry groups,abs_poster_final/tables/geometry_selection.csv
+4,within_geometry_retention,Batter,Favors overturn in reconstruction,1,26.78058369877514,,,6613,percent,Observed geometry groups,abs_poster_final/tables/geometry_selection.csv
+4,population_share,Defense,Favors original call in reconstruction,0,95.64128642534634,,,124129,percent,Observed geometry groups,abs_poster_final/tables/geometry_selection.csv
+4,population_share,Defense,Favors overturn in reconstruction,1,4.358713574653661,,,5657,percent,Observed geometry groups,abs_poster_final/tables/geometry_selection.csv
+4,within_geometry_retention,Defense,Favors original call in reconstruction,0,91.88908313125862,,,124129,percent,Observed geometry groups,abs_poster_final/tables/geometry_selection.csv
+4,within_geometry_retention,Defense,Favors overturn in reconstruction,1,14.972600318189851,,,5657,percent,Observed geometry groups,abs_poster_final/tables/geometry_selection.csv
+5,count_composition,Defense,All observed corrections,0,26.79266259032796,,,1799,percent,Observed successful defensive reviews,abs_poster_final/tables/profile_summary.csv
+5,count_composition,Defense,Retained corrections,1,91.41414141414141,,,198,percent,Observed successful defensive reviews,abs_poster_final/tables/profile_summary.csv

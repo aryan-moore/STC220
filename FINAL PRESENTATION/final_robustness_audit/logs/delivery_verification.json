@@ -1,0 +1,24 @@
+{
+  "prior_files_preserved": 6287,
+  "poster_files_content_verified": 4,
+  "protected_games": 483,
+  "protected_outcomes_opened": false,
+  "all_requested_reports_present": true,
+  "all_18_rules_included": true,
+  "new_statistical_models_fit": 0,
+  "diagnostic_figures": 4,
+  "pdf_pages": 1,
+  "dimensions_inches": [
+    40,
+    30
+  ],
+  "native_editable_text": true,
+  "scientific_graphics": "vector SVG with PNG fallback, source tables and code",
+  "pdf_preview_pixel_match": true,
+  "original_master_theme_preserved": true,
+  "pptx_relationships_and_xml_valid": true,
+  "powerpoint_application_render_verified": false,
+  "identity_confirmation_pending": true,
+  "poster_visual_review_required": false,
+  "poster_visual_review_complete": true
+}

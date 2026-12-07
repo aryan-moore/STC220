@@ -1,0 +1,2 @@
+game_pk,at_bat_number,pitch_number,description,balls,strikes,geometry_valid,ordinary,is_overturned,role
+823597,45,1,ball,0,0,False,True,1.0,Batter

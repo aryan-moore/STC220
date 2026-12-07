@@ -1,0 +1,9 @@
+role,component,min,max
+Batter,count,0.43,1.8
+Batter,game_state,-3.28,-0.39
+Batter,inventory,-4.15,-1.89
+Batter,location,-7.95,-3.16
+Defense,count,-0.22,0.32
+Defense,game_state,-0.5,1.37
+Defense,inventory,1.02,3.09
+Defense,location,-19.22,-15.94

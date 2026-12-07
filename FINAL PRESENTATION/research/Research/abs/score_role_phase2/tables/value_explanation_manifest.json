@@ -1,0 +1,6 @@
+{
+  "status": "completed",
+  "reserved_records_accessed": false,
+  "common_actor_rule": "At least5 observed opportunities in each early/late \u00d7 leading/trailing cell, absolute margin1\u20133; target restriction only, same M1 fit",
+  "script_sha256": "2f4a81eb1ce79bbc500bb489ad861a39e7c88cd2e8ee414dca2b68c77ca75097"
+}

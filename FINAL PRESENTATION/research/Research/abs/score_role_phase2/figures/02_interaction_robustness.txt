@@ -1,0 +1,1 @@
+All estimates are exploratory with pointwise game/actor intervals, conditional on penalties and historical rulers. M4 has a different buffered target; M3 changes fitting sample. The unsupported values-held comparison is presented separately in results.md, not treated as the same estimand.

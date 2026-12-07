@@ -1,0 +1,1212 @@
+{
+  "dimensions_inches": [
+    40,
+    30
+  ],
+  "font": "Arial",
+  "text": [
+    {
+      "text": "The Last Challenge",
+      "x": 64,
+      "y": 45,
+      "width": 678.4658203125,
+      "height": 74,
+      "font_size": 74
+    },
+    {
+      "text": "Review success, correction yield and the pitches we compare",
+      "x": 64,
+      "y": 139,
+      "width": 953.2202148437501,
+      "height": 35,
+      "font_size": 35
+    },
+    {
+      "text": "Aryan Moore",
+      "x": 64,
+      "y": 204,
+      "width": 171.14453125,
+      "height": 28,
+      "font_size": 28
+    },
+    {
+      "text": "Princeton University   STC 220",
+      "x": 2446.859375,
+      "y": 205,
+      "width": 369.140625,
+      "height": 27,
+      "font_size": 27
+    },
+    {
+      "text": "1  Compare one versus two left",
+      "x": 64,
+      "y": 304,
+      "width": 502.57910156250006,
+      "height": 34,
+      "font_size": 34
+    },
+    {
+      "text": "How do request frequency, review success and actual",
+      "x": 64,
+      "y": 383,
+      "width": 693.1396484375,
+      "height": 29,
+      "font_size": 29
+    },
+    {
+      "text": "corrections differ with one versus two challenges remaining?",
+      "x": 64,
+      "y": 419.54,
+      "width": 775.3251953125,
+      "height": 29,
+      "font_size": 29
+    },
+    {
+      "text": "Automated Ball-Strike System (ABS)",
+      "x": 64,
+      "y": 505,
+      "width": 502.7705078125,
+      "height": 29,
+      "font_size": 29
+    },
+    {
+      "text": "Teams start with two, shared by batting and defense.",
+      "x": 64,
+      "y": 548,
+      "width": 633.33984375,
+      "height": 27,
+      "font_size": 27
+    },
+    {
+      "text": "2",
+      "x": 131.427734375,
+      "y": 614,
+      "width": 31.14453125,
+      "height": 56,
+      "font_size": 56
+    },
+    {
+      "text": "1",
+      "x": 785.427734375,
+      "y": 614,
+      "width": 31.14453125,
+      "height": 56,
+      "font_size": 56
+    },
+    {
+      "text": "Failed review",
+      "x": 389.209716796875,
+      "y": 596,
+      "width": 169.58056640625,
+      "height": 27,
+      "font_size": 27
+    },
+    {
+      "text": "uses one",
+      "x": 421.23828125,
+      "y": 660,
+      "width": 105.52343750000001,
+      "height": 26,
+      "font_size": 26
+    },
+    {
+      "text": "An overturn preserves the current balance.",
+      "x": 64,
+      "y": 715,
+      "width": 511.77392578125,
+      "height": 27,
+      "font_size": 27
+    },
+    {
+      "text": "1,339 games. 188,289 opportunities.",
+      "x": 64,
+      "y": 786,
+      "width": 580.1416015625,
+      "height": 34,
+      "font_size": 34
+    },
+    {
+      "text": "58,503 batting. 129,786 defense.",
+      "x": 64,
+      "y": 833,
+      "width": 409.458984375,
+      "height": 28,
+      "font_size": 28
+    },
+    {
+      "text": "2026 regulation. Batting opportunities are adverse called strikes;",
+      "x": 64,
+      "y": 880,
+      "width": 768.45849609375,
+      "height": 27,
+      "font_size": 27
+    },
+    {
+      "text": "defensive opportunities are called balls. Corrections count official",
+      "x": 64,
+      "y": 914.02,
+      "width": 775.92041015625,
+      "height": 27,
+      "font_size": 27
+    },
+    {
+      "text": "overturns.",
+      "x": 64,
+      "y": 948.04,
+      "width": 120.0498046875,
+      "height": 27,
+      "font_size": 27
+    },
+    {
+      "text": "One remaining minus two remaining",
+      "x": 64,
+      "y": 1020,
+      "width": 501.1279296875,
+      "height": 29,
+      "font_size": 29
+    },
+    {
+      "text": "Overlap-weighted differences, 95% intervals",
+      "x": 64,
+      "y": 1063,
+      "width": 508.70117187500006,
+      "height": 26,
+      "font_size": 26
+    },
+    {
+      "text": "Challenge requests",
+      "x": 64,
+      "y": 1131,
+      "width": 267.52783203125,
+      "height": 29,
+      "font_size": 29
+    },
+    {
+      "text": "\u221220",
+      "x": 261.33882962740387,
+      "y": 1310,
+      "width": 39.0146484375,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "\u221210",
+      "x": 467.49267578125,
+      "y": 1310,
+      "width": 39.0146484375,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "0",
+      "x": 686.7580942007212,
+      "y": 1310,
+      "width": 12.79150390625,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "Requests per 1,000 opportunities",
+      "x": 317.582763671875,
+      "y": 1349,
+      "width": 338.83447265625,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "Batting",
+      "x": 64,
+      "y": 1192,
+      "width": 84.05859375,
+      "height": 27,
+      "font_size": 27
+    },
+    {
+      "text": "\u221215.87",
+      "x": 794.49365234375,
+      "y": 1189,
+      "width": 89.50634765625,
+      "height": 29,
+      "font_size": 29
+    },
+    {
+      "text": "Defense",
+      "x": 64,
+      "y": 1253,
+      "width": 105.046875,
+      "height": 27,
+      "font_size": 27
+    },
+    {
+      "text": "\u221214.48",
+      "x": 794.49365234375,
+      "y": 1250,
+      "width": 89.50634765625,
+      "height": 29,
+      "font_size": 29
+    },
+    {
+      "text": "Success among requests",
+      "x": 64,
+      "y": 1382,
+      "width": 349.755859375,
+      "height": 29,
+      "font_size": 29
+    },
+    {
+      "text": "0",
+      "x": 334.4224298650568,
+      "y": 1561,
+      "width": 12.79150390625,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "5",
+      "x": 456.2406116832386,
+      "y": 1561,
+      "width": 12.79150390625,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "10",
+      "x": 571.6630415482955,
+      "y": 1561,
+      "width": 25.5830078125,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "15",
+      "x": 693.4812233664773,
+      "y": 1561,
+      "width": 25.5830078125,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "Percentage points",
+      "x": 394.298095703125,
+      "y": 1600,
+      "width": 185.40380859375,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "Batting",
+      "x": 64,
+      "y": 1443,
+      "width": 84.05859375,
+      "height": 27,
+      "font_size": 27
+    },
+    {
+      "text": "+2.27",
+      "x": 810.6220703125,
+      "y": 1440,
+      "width": 73.3779296875,
+      "height": 29,
+      "font_size": 29
+    },
+    {
+      "text": "Defense",
+      "x": 64,
+      "y": 1504,
+      "width": 105.046875,
+      "height": 27,
+      "font_size": 27
+    },
+    {
+      "text": "+9.41",
+      "x": 810.6220703125,
+      "y": 1501,
+      "width": 73.3779296875,
+      "height": 29,
+      "font_size": 29
+    },
+    {
+      "text": "Successful corrections",
+      "x": 64,
+      "y": 1633,
+      "width": 319.12744140625,
+      "height": 29,
+      "font_size": 29
+    },
+    {
+      "text": "\u22128",
+      "x": 295.2217610677083,
+      "y": 1812,
+      "width": 26.22314453125,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "\u22124",
+      "x": 473.888427734375,
+      "y": 1812,
+      "width": 26.22314453125,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "0",
+      "x": 659.2709147135417,
+      "y": 1812,
+      "width": 12.79150390625,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "Corrections per 1,000 opportunities",
+      "x": 307.36865234375,
+      "y": 1851,
+      "width": 359.2626953125,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "Batting",
+      "x": 64,
+      "y": 1694,
+      "width": 84.05859375,
+      "height": 27,
+      "font_size": 27
+    },
+    {
+      "text": "\u22126.10",
+      "x": 810.6220703125,
+      "y": 1691,
+      "width": 73.3779296875,
+      "height": 29,
+      "font_size": 29
+    },
+    {
+      "text": "Defense",
+      "x": 64,
+      "y": 1755,
+      "width": 105.046875,
+      "height": 27,
+      "font_size": 27
+    },
+    {
+      "text": "\u22125.41",
+      "x": 810.6220703125,
+      "y": 1752,
+      "width": 73.3779296875,
+      "height": 29,
+      "font_size": 29
+    },
+    {
+      "text": "Within each bank: yield = frequency \u00d7 success",
+      "x": 64,
+      "y": 1900,
+      "width": 641.455078125,
+      "height": 29,
+      "font_size": 29
+    },
+    {
+      "text": "Overlap weights reweight measured geometry and game/player",
+      "x": 64,
+      "y": 1949,
+      "width": 731.2626953125001,
+      "height": 26,
+      "font_size": 26
+    },
+    {
+      "text": "context [4]. These estimates describe an overlap target.",
+      "x": 64,
+      "y": 1981.76,
+      "width": 640.224609375,
+      "height": 26,
+      "font_size": 26
+    },
+    {
+      "text": "2  Audit the pitches we retain",
+      "x": 938,
+      "y": 304,
+      "width": 470.42187500000006,
+      "height": 34,
+      "font_size": 34
+    },
+    {
+      "text": "Reference shared-cell rule (F5), defense",
+      "x": 938,
+      "y": 383,
+      "width": 502.6875,
+      "height": 28,
+      "font_size": 28
+    },
+    {
+      "text": "The reference rule retains pitches, loses events",
+      "x": 938,
+      "y": 438,
+      "width": 676.962890625,
+      "height": 30,
+      "font_size": 30
+    },
+    {
+      "text": "Opportunities",
+      "x": 938,
+      "y": 529,
+      "width": 176.98974609375,
+      "height": 27,
+      "font_size": 27
+    },
+    {
+      "text": "88.5%",
+      "x": 1736.2275390625,
+      "y": 518,
+      "width": 141.7724609375,
+      "height": 50,
+      "font_size": 50
+    },
+    {
+      "text": "114,908 / 129,786",
+      "x": 1193,
+      "y": 578,
+      "width": 201.57470703125,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "Review requests",
+      "x": 938,
+      "y": 651,
+      "width": 213.099609375,
+      "height": 27,
+      "font_size": 27
+    },
+    {
+      "text": "25.7%",
+      "x": 1736.2275390625,
+      "y": 640,
+      "width": 141.7724609375,
+      "height": 50,
+      "font_size": 50
+    },
+    {
+      "text": "797 / 3,103",
+      "x": 1193,
+      "y": 700,
+      "width": 125.10986328125,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "Corrections",
+      "x": 938,
+      "y": 773,
+      "width": 151.5322265625,
+      "height": 27,
+      "font_size": 27
+    },
+    {
+      "text": "11.0%",
+      "x": 1736.2275390625,
+      "y": 762,
+      "width": 141.7724609375,
+      "height": 50,
+      "font_size": 50
+    },
+    {
+      "text": "198 / 1,799",
+      "x": 1193,
+      "y": 822,
+      "width": 125.10986328125,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "0%",
+      "x": 1176.37890625,
+      "y": 849,
+      "width": 33.2421875,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "50%",
+      "x": 1436.483154296875,
+      "y": 849,
+      "width": 46.03369140625,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "100%",
+      "x": 1696.58740234375,
+      "y": 849,
+      "width": 58.8251953125,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "Share of each original total retained",
+      "x": 1270.04296875,
+      "y": 886,
+      "width": 378.9140625,
+      "height": 24,
+      "font_size": 24
+    },
+    {
+      "text": "Cells share inning, count/stance, zone-margin bin and score band. Require at",
+      "x": 938,
+      "y": 970,
+      "width": 924.5390625,
+      "height": 27,
+      "font_size": 27
+    },
+    {
+      "text": "least 5 opportunities and 3 games in each bank. The rule uses support, not",
+      "x": 938,
+      "y": 1004.02,
+      "width": 894.5595703125,
+      "height": 27,
+      "font_size": 27
+    },
+    {
+      "text": "review outcomes.",
+      "x": 938,
+      "y": 1038.04,
+      "width": 210.08056640625,
+      "height": 27,
+      "font_size": 27
+    },
+    {
+      "text": "Margin cutpoints (in): \u22123, \u22121, \u22120.5, 0, 0.5, 1, 3. Score bands: below \u22122, \u22122 to +2, above +2.",
+      "x": 938,
+      "y": 1084.06,
+      "width": 925.06494140625,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "The estimate changes before refitting",
+      "x": 938,
+      "y": 1190,
+      "width": 533.4521484375,
+      "height": 30,
+      "font_size": 30
+    },
+    {
+      "text": "Defensive correction yield: one minus two",
+      "x": 938,
+      "y": 1234,
+      "width": 479.78125000000006,
+      "height": 26,
+      "font_size": 26
+    },
+    {
+      "text": "\u22128",
+      "x": 1214.318359375,
+      "y": 1637,
+      "width": 27.36328125,
+      "height": 24,
+      "font_size": 24
+    },
+    {
+      "text": "\u22126",
+      "x": 1332.5405815972222,
+      "y": 1637,
+      "width": 27.36328125,
+      "height": 24,
+      "font_size": 24
+    },
+    {
+      "text": "\u22124",
+      "x": 1450.7628038194443,
+      "y": 1637,
+      "width": 27.36328125,
+      "height": 24,
+      "font_size": 24
+    },
+    {
+      "text": "\u22122",
+      "x": 1568.9850260416665,
+      "y": 1637,
+      "width": 27.36328125,
+      "height": 24,
+      "font_size": 24
+    },
+    {
+      "text": "0",
+      "x": 1694.215060763889,
+      "y": 1637,
+      "width": 13.34765625,
+      "height": 24,
+      "font_size": 24
+    },
+    {
+      "text": "Corrections per 1,000 opportunities",
+      "x": 1306.55859375,
+      "y": 1676,
+      "width": 374.8828125,
+      "height": 24,
+      "font_size": 24
+    },
+    {
+      "text": "All rows",
+      "x": 938,
+      "y": 1298,
+      "width": 87.51220703125,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "overlap weights",
+      "x": 938,
+      "y": 1329,
+      "width": 173.7060546875,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "\u22125.41",
+      "x": 1802.091796875,
+      "y": 1310,
+      "width": 75.908203125,
+      "height": 30,
+      "font_size": 30
+    },
+    {
+      "text": "Shared rows",
+      "x": 938,
+      "y": 1382,
+      "width": 150.048828125,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "same fitted function",
+      "x": 938,
+      "y": 1413,
+      "width": 237.51220703125,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "\u22120.44",
+      "x": 1802.091796875,
+      "y": 1394,
+      "width": 75.908203125,
+      "height": 30,
+      "font_size": 30
+    },
+    {
+      "text": "Shared rows",
+      "x": 938,
+      "y": 1466,
+      "width": 140.34423828125,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "refitted overlap",
+      "x": 938,
+      "y": 1497,
+      "width": 165.36865234375,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "\u22120.63",
+      "x": 1802.091796875,
+      "y": 1478,
+      "width": 75.908203125,
+      "height": 30,
+      "font_size": 30
+    },
+    {
+      "text": "Shared rows",
+      "x": 938,
+      "y": 1550,
+      "width": 140.34423828125,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "cell weights",
+      "x": 938,
+      "y": 1581,
+      "width": 129.2236328125,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "\u22120.69",
+      "x": 1802.091796875,
+      "y": 1562,
+      "width": 75.908203125,
+      "height": 30,
+      "font_size": 30
+    },
+    {
+      "text": "Paired change +4.97 [3.66, 6.28]",
+      "x": 938,
+      "y": 1770,
+      "width": 586.4091796875,
+      "height": 39,
+      "font_size": 39
+    },
+    {
+      "text": "Corrections per 1,000 opportunities. Restriction changes the target before",
+      "x": 938,
+      "y": 1833,
+      "width": 912.078125,
+      "height": 28,
+      "font_size": 28
+    },
+    {
+      "text": "refitting the weighting function.",
+      "x": 938,
+      "y": 1868.28,
+      "width": 378.232421875,
+      "height": 28,
+      "font_size": 28
+    },
+    {
+      "text": "95% working clustered intervals. The restricted CI [\u22121.07, +0.19] does not",
+      "x": 938,
+      "y": 1930,
+      "width": 846.8916015625001,
+      "height": 26,
+      "font_size": 26
+    },
+    {
+      "text": "establish a zero association.",
+      "x": 938,
+      "y": 1962.76,
+      "width": 326.62500000000006,
+      "height": 26,
+      "font_size": 26
+    },
+    {
+      "text": "3  Explain and test the change",
+      "x": 1932,
+      "y": 304,
+      "width": 487.45507812500006,
+      "height": 34,
+      "font_size": 34
+    },
+    {
+      "text": "Retained corrections cluster at 0\u20130",
+      "x": 1932,
+      "y": 405,
+      "width": 498.5302734375,
+      "height": 30,
+      "font_size": 30
+    },
+    {
+      "text": "All defensive",
+      "x": 1932,
+      "y": 489,
+      "width": 153.087890625,
+      "height": 27,
+      "font_size": 27
+    },
+    {
+      "text": "corrections",
+      "x": 1932,
+      "y": 521,
+      "width": 132.046875,
+      "height": 27,
+      "font_size": 27
+    },
+    {
+      "text": "26.8%",
+      "x": 2207.3134609559565,
+      "y": 505,
+      "width": 87.89892578125,
+      "height": 31,
+      "font_size": 31
+    },
+    {
+      "text": "0\u20130 count: 482 / 1,799",
+      "x": 2167,
+      "y": 564,
+      "width": 248.81591796875,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "Retained",
+      "x": 1932,
+      "y": 617,
+      "width": 114.02490234375,
+      "height": 27,
+      "font_size": 27
+    },
+    {
+      "text": "corrections",
+      "x": 1932,
+      "y": 649,
+      "width": 147.0498046875,
+      "height": 27,
+      "font_size": 27
+    },
+    {
+      "text": "91.4%",
+      "x": 2410.54801185685,
+      "y": 633,
+      "width": 87.89892578125,
+      "height": 31,
+      "font_size": 31
+    },
+    {
+      "text": "0\u20130 count: 181 / 198",
+      "x": 2167,
+      "y": 692,
+      "width": 227.96630859375,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "0\u20130 count",
+      "x": 2202,
+      "y": 740,
+      "width": 109.814453125,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "Other counts",
+      "x": 2456,
+      "y": 740,
+      "width": 143.12744140625,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "This shift describes which correction events survive the restriction, not a",
+      "x": 1932,
+      "y": 809,
+      "width": 858.357421875,
+      "height": 27,
+      "font_size": 27
+    },
+    {
+      "text": "newly established change in player behavior.",
+      "x": 1932,
+      "y": 843.02,
+      "width": 537.3369140625,
+      "height": 27,
+      "font_size": 27
+    },
+    {
+      "text": "Attenuation persists across nine rules",
+      "x": 1932,
+      "y": 968,
+      "width": 545.15625,
+      "height": 30,
+      "font_size": 30
+    },
+    {
+      "text": "Same fitted function; restricted defensive targets",
+      "x": 1932,
+      "y": 1011,
+      "width": 534.99755859375,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "\u22126",
+      "x": 2257.4612165178573,
+      "y": 1561,
+      "width": 27.36328125,
+      "height": 24,
+      "font_size": 24
+    },
+    {
+      "text": "\u22124",
+      "x": 2381.032645089286,
+      "y": 1561,
+      "width": 27.36328125,
+      "height": 24,
+      "font_size": 24
+    },
+    {
+      "text": "\u22122",
+      "x": 2504.604073660714,
+      "y": 1561,
+      "width": 27.36328125,
+      "height": 24,
+      "font_size": 24
+    },
+    {
+      "text": "0",
+      "x": 2635.1833147321427,
+      "y": 1561,
+      "width": 13.34765625,
+      "height": 24,
+      "font_size": 24
+    },
+    {
+      "text": "Original F5",
+      "x": 1932,
+      "y": 1100,
+      "width": 130.57861328125,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "\u22120.44",
+      "x": 2750.212890625,
+      "y": 1099,
+      "width": 65.787109375,
+      "height": 26,
+      "font_size": 26
+    },
+    {
+      "text": "Minimum 3",
+      "x": 1932,
+      "y": 1150,
+      "width": 122.2412109375,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "\u22121.39",
+      "x": 2750.212890625,
+      "y": 1149,
+      "width": 65.787109375,
+      "height": 26,
+      "font_size": 26
+    },
+    {
+      "text": "Minimum 10",
+      "x": 1932,
+      "y": 1200,
+      "width": 136.14501953125,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "+0.02",
+      "x": 2750.212890625,
+      "y": 1199,
+      "width": 65.787109375,
+      "height": 26,
+      "font_size": 26
+    },
+    {
+      "text": "Wider bins, n=3",
+      "x": 1932,
+      "y": 1250,
+      "width": 174.3896484375,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "\u22121.90",
+      "x": 2750.212890625,
+      "y": 1249,
+      "width": 65.787109375,
+      "height": 26,
+      "font_size": 26
+    },
+    {
+      "text": "Wider bins, n=5",
+      "x": 1932,
+      "y": 1300,
+      "width": 174.3896484375,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "\u22120.93",
+      "x": 2750.212890625,
+      "y": 1299,
+      "width": 65.787109375,
+      "height": 26,
+      "font_size": 26
+    },
+    {
+      "text": "Wider bins, n=10",
+      "x": 1932,
+      "y": 1350,
+      "width": 188.29345703125,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "\u22120.35",
+      "x": 2750.212890625,
+      "y": 1349,
+      "width": 65.787109375,
+      "height": 26,
+      "font_size": 26
+    },
+    {
+      "text": "Inning bands",
+      "x": 1932,
+      "y": 1400,
+      "width": 143.17626953125,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "\u22121.92",
+      "x": 2750.212890625,
+      "y": 1399,
+      "width": 65.787109375,
+      "height": 26,
+      "font_size": 26
+    },
+    {
+      "text": "Score pooled",
+      "x": 1932,
+      "y": 1450,
+      "width": 147.32666015625,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "\u22121.48",
+      "x": 2750.212890625,
+      "y": 1449,
+      "width": 65.787109375,
+      "height": 26,
+      "font_size": 26
+    },
+    {
+      "text": "Bins + inning bands",
+      "x": 1932,
+      "y": 1500,
+      "width": 218.90869140625,
+      "height": 25,
+      "font_size": 25
+    },
+    {
+      "text": "\u22122.75",
+      "x": 2750.212890625,
+      "y": 1499,
+      "width": 65.787109375,
+      "height": 26,
+      "font_size": 26
+    },
+    {
+      "text": "Corrections per 1,000 opportunities",
+      "x": 2269.05859375,
+      "y": 1601,
+      "width": 374.8828125,
+      "height": 24,
+      "font_size": 24
+    },
+    {
+      "text": "Original overlap 95% CI",
+      "x": 1966,
+      "y": 1062,
+      "width": 242.892578125,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "All rules: \u22653 games per bank",
+      "x": 2524.681640625,
+      "y": 1062,
+      "width": 291.318359375,
+      "height": 23,
+      "font_size": 23
+    },
+    {
+      "text": "Across all nine rules, 82.1\u201396.7% of defensive opportunities",
+      "x": 1932,
+      "y": 1644,
+      "width": 796.71484375,
+      "height": 28,
+      "font_size": 28
+    },
+    {
+      "text": "survive versus 1.8\u201346.8% of corrections. The exact near-zero",
+      "x": 1932,
+      "y": 1679.28,
+      "width": 810.837890625,
+      "height": 28,
+      "font_size": 28
+    },
+    {
+      "text": "result depends on the rule.",
+      "x": 1932,
+      "y": 1714.56,
+      "width": 357.833984375,
+      "height": 28,
+      "font_size": 28
+    },
+    {
+      "text": "Report pitches and correction events retained",
+      "x": 1932,
+      "y": 1821,
+      "width": 677.0048828125,
+      "height": 31,
+      "font_size": 31
+    },
+    {
+      "text": "Exploratory associations. Prior failures determine inventory, so causal",
+      "x": 1932,
+      "y": 1876,
+      "width": 802.0263671875001,
+      "height": 26,
+      "font_size": 26
+    },
+    {
+      "text": "scarcity effects remain unidentified. Geometry and eligibility use proxies. All",
+      "x": 1932,
+      "y": 1908.76,
+      "width": 867.0517578125001,
+      "height": 26,
+      "font_size": 26
+    },
+    {
+      "text": "483 protected games remain excluded.",
+      "x": 1932,
+      "y": 1941.52,
+      "width": 449.49023437500006,
+      "height": 26,
+      "font_size": 26
+    },
+    {
+      "text": "Prior work covers conservation [1,2]. Our contribution is the event-coverage audit. Intervals condition on support and preprocessing.",
+      "x": 64,
+      "y": 2049,
+      "width": 1165.05859375,
+      "height": 20,
+      "font_size": 20
+    },
+    {
+      "text": "[1] Lee et al. (2026), \u00a76.3.3. arxiv.org/html/2609.25525v1",
+      "x": 64,
+      "y": 2083,
+      "width": 428.10449218750006,
+      "height": 17,
+      "font_size": 17
+    },
+    {
+      "text": "[2] Pipping-Gam\u00f3n et al. (2026), \u00a75.2. arxiv.org/html/2610.39452",
+      "x": 64,
+      "y": 2107,
+      "width": 485.72851562500006,
+      "height": 17,
+      "font_size": 17
+    },
+    {
+      "text": "[3] MLB Baseball Savant. baseballsavant.mlb.com/abs-metrics-documentation",
+      "x": 1510,
+      "y": 2083,
+      "width": 587.728515625,
+      "height": 17,
+      "font_size": 17
+    },
+    {
+      "text": "[4] Li, Morgan & Zaslavsky (2018), JASA. doi.org/10.1080/01621459.2016.1260466",
+      "x": 1510,
+      "y": 2107,
+      "width": 627.53076171875,
+      "height": 17,
+      "font_size": 17
+    }
+  ],
+  "body_words": 188,
+  "reading_order": "top left to bottom left, top middle to bottom middle, top right to bottom right",
+  "figures": 6
+}

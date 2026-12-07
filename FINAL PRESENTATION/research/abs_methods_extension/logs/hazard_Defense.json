@@ -1,0 +1,6 @@
+{
+  "converged": true,
+  "brier": 0.02413022056373763,
+  "deviance": 23117.6534822819,
+  "interpretation": "conditional descriptive discrete hazard; interaction explicitly allows bank association to vary over time; calibration in sample"
+}

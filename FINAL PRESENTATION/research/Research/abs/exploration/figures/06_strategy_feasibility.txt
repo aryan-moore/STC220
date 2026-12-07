@@ -1,0 +1,1 @@
+Run stakes are estimated from training games through April 30 and evaluated on May–September exploration opportunities. Shadow costs and private success probabilities are assumptions, not learned optimal-policy values. No measured strategy improvement is asserted.

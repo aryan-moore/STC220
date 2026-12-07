@@ -1,0 +1,17 @@
+{
+  "static_js_sha256": "13aadcdf7f3da19ea03f2f06fbc7229361c7f371732572b6b477c9f05c24520f",
+  "excerpts": {
+    "edge_dist_calc": "s_chal_percent`)},{name:`Edge<br />Dist.<br />(in.)`,field:`edge_dist_calc`,type:`number`,headerClass:`th-component-header align-center th-vertical-bottom border-right`,fieldClass:`tr-data align-center border-right`,defaultSortDir:`asc`,toolTip:`Red values are<br />are on overturns,<br />blue values",
+    "Math.abs(Number(e))": "br />on confirmed calls`,displayFn:(e,t)=>{let n;return n=o(Math.abs(Number(e)),`edge_dist`),Math.abs(Number(e))>3&&(n=`> 3`),n===`0.0`&&Number(e)!==0&&(n=`< 0.1`),`<span style=\"color: ${t.is_challengeABS_overturned?k:ye};\">${n}</span>`}},{name:`Chal.<br />Result`,field:`is_challengeABS_overturned`,",
+    "plate_X": "r(`opacity`,1).attr(`transform`,e=>{let{x:t,z:n}=u(Number(e.plate_X),Number(e.plate_Z),e.strikeZoneTop,e.strikeZoneBottom,e.widthinches);return`translate(${_(t)}, ${te(n)}) scale(1)`}),i},e=>e,e=>{e.transition().duration(200).ease(i).attr(`opacity`,0).remove()})}function le(){n(`.tooltip-zone`).remo",
+    "strikeZoneTop": "m`,e=>{let{x:t,z:n}=u(Number(e.plate_X),Number(e.plate_Z),e.strikeZoneTop,e.strikeZoneBottom,e.widthinches);return`translate(${_(t)}, ${te(n)}) scale(1)`}),i},e=>e,e=>{e.transition().duration(200).ease(i).attr(`opacity`,0).remove()})}function le(){n(`.tooltip-zone`).remove()}function ue(e,n,r){let i",
+    "re=2.9": ",total_pitches:0}],v=`#000`,y=`#399098`,ne=`#d82129`,b=s*12,re=2.9,ie=1,x,S,C;function ae(){S=`is_strikeout_overturn${x.includes(`against`)?`_against`:``}`,C=`is_walk_overturn${x.includes(`against`)?`_against`:``}`}function oe(e){return e.is_challengeABS_review===0?ne:e.is_challengeABS_overturned===",
+    "/leaderboard/services/abs/": "drawCallback=Me),Y=new e(l)}}}async function Fe(e,t){let n=`/leaderboard/services/abs/${t}`;e.toString().length>0&&(n+=`?${e.toString()}`);let{data:r}=await fetch(n).then(e=>e.json());return r}function Ie(e,t){let n=serverParams.challengeType===`team-summary`,r=`\n    <div class=\"drawer-tabs\">\n      "
+  },
+  "directly_verified": "UI calls the field edge_dist_calc, displays absolute magnitude, uses plate_X/plate_Z and zone bounds, and draws a 2.9-inch diameter ball.",
+  "not_verified": "Server-side edge-distance derivation, whether raw field is signed, its identity to the operational assignment variable, and uncertainty/precision guarantees.",
+  "protected_safe_scope": "Static script was discovered from an existing 2025 AAA HTML cache. No all-season 2026 ABS leaderboard data requested.",
+  "signed_by_review_outcome": false,
+  "independent_official_margin_verified": false,
+  "new_outcome_RD_models": 0
+}

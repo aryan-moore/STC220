@@ -1,0 +1,7 @@
+{
+  "primary_rows": 148,
+  "tested_rows": 148,
+  "fdr05": 24,
+  "holm05": 19,
+  "protected_outcomes_accessed": false
+}

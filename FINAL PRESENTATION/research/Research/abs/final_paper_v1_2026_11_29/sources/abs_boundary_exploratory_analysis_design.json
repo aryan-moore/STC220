@@ -1,0 +1,24 @@
+{
+  "status": "exploratory follow-up motivated by the completed equity analysis; no confirmatory test",
+  "created": "2026-11-13 before new adjusted boundary models and decompositions",
+  "data": "Hash-verified equity called_sample.pkl.gz only; 603 training games for nuisance encoding, 1339 exploration games for all reported contrasts; no database connection or reserved outcomes",
+  "population": "Regulation ordinary called strikes with validated original human strike and estimated ball beyond 0.5in using rounded rectangle and radius1.45in. Corners separate. Inside/outside batter-relative.",
+  "endpoints": [
+    "official overturns / all estimated adverse errors",
+    "official overturns / inventory-supported estimated adverse errors",
+    "batter attempts / inventory-supported estimated adverse errors",
+    "positive batting inventory / all estimated adverse errors"
+  ],
+  "focal_contrasts": [
+    "Lower minus Upper",
+    "Inside minus Outside"
+  ],
+  "models": "Report raw, distance-only, context, context holding inventory, inventory-supported context, within-batter FE, within-batter+pitcher FE, pair-only within-batter context. LPM focal coefficients and fixed ridge1 logistic standardized diagnostic. No significance-based selection.",
+  "controls": "Fixed piecewise-linear distance hinges1,2,3,6in; pitch type; velocity and missingness;12 counts; inning1-9; outs;base state; score margin clipped+-5; late-close; batting home; month; pitching hand; batting hand; zone height;starter proxy; batting-team effects. Inventory categorical0/1/2 when specified. Boundary-specific distance slopes sensitivity.",
+  "within_batter": "Absorb batter means; pair-only sample requires >=1 error at each compared boundary, additionally report >=3 support. Stable measured/unmeasured batter traits absorbed; time-varying cues remain unobserved.",
+  "decomposition": "Symmetric Kitagawa: Large-Small gap=sum(pL-pS)*(rL+rS)/2 + sum(pL+pS)/2*(rL-rS). First full five-boundary cells; second boundary*distance(.5,1,2,3,6,inf)*two-strike*inventory-available common cells requiring >=10 errors and>=3games per extreme group. Report retained-sample raw gap separately; no extrapolation to discarded cells.",
+  "uncertainty": "Analytic influence delta method including estimated cell shares and rates for decomposition. Game/batter two-way covariance with conservative maximum of two-way,game,batter marginal variances.95% pointwise intervals;97.5% intervals for two focal contrasts within a specification. Conditional on training encodings, cutoff and chosen common-support cells; no adjustment across exploratory model grid.",
+  "geometry": "Complete radius9/(2pi),1.45,9.25/(2pi) x buffer0,.25,.5,1in grid; report raw rates, focal full-context models, within-batter models and full-boundary decompositions for every variant. Corner reassignment sensitivity based on dominant rectangle-exceedance direction; exclude >6in tails sensitivity. No fitted geometric ruler or manually repaired disagreements.",
+  "recognition": "Challenge is observed behavior, not private perception. Report inventory-supported attempts; compare both sides of boundary in a fixed0.5-2in band as a threshold diagnostic; never infer eyesight from a coefficient.",
+  "restrictions": "Preserve all earlier files; no 483 reserved-game records; no final confirmatory test, p-value search, model selection or final protocol. Public source summaries only."
+}

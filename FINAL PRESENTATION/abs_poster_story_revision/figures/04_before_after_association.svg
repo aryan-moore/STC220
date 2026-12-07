@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="12.0556in" height="9.16667in" viewBox="0 0 868 660" role="img" aria-labelledby="title description">
+<title id="title">The Last Challenge</title>
+<desc id="description">Three questions: how challenge availability relates to review decisions, which successful challenges survive a comparable-situation restriction, and how changing the comparison population changes the estimated association.</desc>
+<rect x="0" y="0" width="868" height="660" fill="#FAFAF7" stroke="none" stroke-width="1"/>
+<g id="figure-4-change-in-estimated-association">
+<text x="26" y="50.3" font-family="Arial" font-size="30" font-weight="700" fill="#14263D">Same model, much smaller estimated difference</text>
+<text x="26" y="89.25" font-family="Arial" font-size="25" font-weight="400" fill="#64748B">Defense, one minus two: successful challenges per 1,000 opportunities.</text>
+<text x="26" y="120.75" font-family="Arial" font-size="25" font-weight="400" fill="#64748B">95% CIs.</text>
+<line x1="296.0" y1="167" x2="296.0" y2="377" stroke="#DCE0E3" stroke-width="1"/>
+<text x="282.888427734375" y="411.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">−8</text>
+<line x1="392.22222222222223" y1="167" x2="392.22222222222223" y2="377" stroke="#DCE0E3" stroke-width="1"/>
+<text x="379.11064995659723" y="411.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">−6</text>
+<line x1="488.44444444444446" y1="167" x2="488.44444444444446" y2="377" stroke="#DCE0E3" stroke-width="1"/>
+<text x="475.33287217881946" y="411.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">−4</text>
+<line x1="584.6666666666666" y1="167" x2="584.6666666666666" y2="377" stroke="#DCE0E3" stroke-width="1"/>
+<text x="571.5550944010416" y="411.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">−2</text>
+<line x1="680.8888888888889" y1="167" x2="680.8888888888889" y2="377" stroke="#DCE0E3" stroke-width="1"/>
+<text x="674.4931369357639" y="411.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">0</text>
+<line x1="680.8888888888889" y1="167" x2="680.8888888888889" y2="377" stroke="#64748B" stroke-width="1.6"/>
+<text x="512.5" y="450.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B"></text>
+<text x="26" y="199.87" font-family="Arial" font-size="27" font-weight="700" fill="#14263D">Before restriction</text>
+<text x="26" y="233.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">All pitches, weighted</text>
+<line x1="354.468909164978" y1="209" x2="486.7592599426979" y2="209" stroke="#14263D" stroke-width="3.2"/>
+<line x1="354.468909164978" y1="202" x2="354.468909164978" y2="216" stroke="#14263D" stroke-width="2.3"/>
+<line x1="486.7592599426979" y1="202" x2="486.7592599426979" y2="216" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="420.614084553838" cy="209" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="733.1982421875" y="220.83" font-family="Arial" font-size="43" font-weight="700" fill="#14263D">−5.41</text>
+<text x="26" y="322.87" font-family="Arial" font-size="27" font-weight="700" fill="#B33A3A">After restriction</text>
+<text x="26" y="356.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">Comparable situations</text>
+<line x1="629.3033848624576" y1="332" x2="690.1542261856716" y2="332" stroke="#B33A3A" stroke-width="3.2"/>
+<line x1="629.3033848624576" y1="325" x2="629.3033848624576" y2="339" stroke="#B33A3A" stroke-width="2.3"/>
+<line x1="690.1542261856716" y1="325" x2="690.1542261856716" y2="339" stroke="#B33A3A" stroke-width="2.3"/>
+<polygon points="659.7288055240647,323 668.7288055240647,332 659.7288055240647,341 650.7288055240647,332" fill="#B33A3A" stroke="#B33A3A" stroke-width="2"/>
+<text x="733.1982421875" y="343.83" font-family="Arial" font-size="43" font-weight="700" fill="#B33A3A">−0.44</text>
+<text x="26" y="484.4" font-family="Arial" font-size="40" font-weight="700" fill="#B33A3A">91.9% smaller estimated gap</text>
+<text x="26" y="536.3" font-family="Arial" font-size="30" font-weight="700" fill="#14263D">Paired change +4.97 [3.66, 6.28]</text>
+<text x="26" y="583.06" font-family="Arial" font-size="26" font-weight="700" fill="#20252B">Original weighting model held fixed</text>
+</g>
+</svg>

@@ -1,0 +1,50 @@
+[
+  {
+    "role": "Closer",
+    "player": "Clayton Freshcorn"
+  },
+  {
+    "role": "Reliever 1",
+    "player": "Chase Shores"
+  },
+  {
+    "role": "Reliever 2",
+    "player": "Pico Kohn"
+  },
+  {
+    "role": "Reliever 3",
+    "player": "Greg Farone"
+  },
+  {
+    "role": "Reliever 4",
+    "player": "Aiden Sims"
+  },
+  {
+    "role": "Reliever 5",
+    "player": "MJ Bollinger"
+  },
+  {
+    "role": "Reliever 6",
+    "player": "Weston Moss"
+  },
+  {
+    "role": "Reliever 7",
+    "player": "Juan Vargas"
+  },
+  {
+    "role": "Reliever 8",
+    "player": "David Ramirez"
+  },
+  {
+    "role": "Backup reliever 1",
+    "player": "Cooper Fulbright"
+  },
+  {
+    "role": "Backup reliever 2",
+    "player": "Luke Billings"
+  },
+  {
+    "role": "Backup reliever 3",
+    "player": null
+  }
+]

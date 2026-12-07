@@ -1,0 +1,153 @@
+{
+  "created_time": "2026-11-30T16:29:43.653Z",
+  "modified_time": "2026-12-04T16:02:56.618Z",
+  "spreadsheetId": "11-Zr3pXMOSkSDxSgG1jJp87cbM22SbPsSWH7WMU7e4A",
+  "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/11-Zr3pXMOSkSDxSgG1jJp87cbM22SbPsSWH7WMU7e4A/edit?ouid=104105340061423953727",
+  "properties": {
+    "title": "Caleb and Aryan Big Board for draft (INTERNAL)",
+    "locale": "en_US",
+    "timeZone": "America/New_York"
+  },
+  "sheets": [
+    {
+      "properties": {
+        "sheetId": 0,
+        "title": "Pre Draft Roster",
+        "index": 0,
+        "sheetType": "GRID",
+        "gridProperties": {
+          "rowCount": 1000,
+          "columnCount": 26
+        }
+      }
+    },
+    {
+      "properties": {
+        "sheetId": 2026120101,
+        "title": "Post Draft Roster",
+        "index": 1,
+        "sheetType": "GRID",
+        "gridProperties": {
+          "rowCount": 100,
+          "columnCount": 11,
+          "frozenRowCount": 5
+        }
+      }
+    },
+    {
+      "properties": {
+        "sheetId": 808354920,
+        "title": "Copy of Post Draft Roster",
+        "index": 2,
+        "sheetType": "GRID",
+        "gridProperties": {
+          "rowCount": 100,
+          "columnCount": 11,
+          "frozenRowCount": 5
+        }
+      }
+    },
+    {
+      "properties": {
+        "sheetId": 320843693,
+        "title": "Team Needs",
+        "index": 3,
+        "sheetType": "GRID",
+        "gridProperties": {
+          "rowCount": 1022,
+          "columnCount": 26
+        }
+      }
+    },
+    {
+      "properties": {
+        "sheetId": 1517014779,
+        "title": "Big Board",
+        "index": 4,
+        "sheetType": "GRID",
+        "gridProperties": {
+          "rowCount": 1000,
+          "columnCount": 502,
+          "frozenRowCount": 4,
+          "frozenColumnCount": 2
+        }
+      }
+    },
+    {
+      "properties": {
+        "sheetId": 2142284335,
+        "title": "Hitters",
+        "index": 5,
+        "sheetType": "GRID",
+        "gridProperties": {
+          "rowCount": 1000,
+          "columnCount": 26,
+          "frozenRowCount": 4
+        }
+      }
+    },
+    {
+      "properties": {
+        "sheetId": 858056586,
+        "title": "Pitchers",
+        "index": 6,
+        "sheetType": "GRID",
+        "gridProperties": {
+          "rowCount": 1000,
+          "columnCount": 26,
+          "frozenRowCount": 4
+        }
+      }
+    },
+    {
+      "properties": {
+        "sheetId": 1962026001,
+        "title": "Roster Reference",
+        "index": 7,
+        "sheetType": "GRID",
+        "gridProperties": {
+          "rowCount": 250,
+          "columnCount": 7,
+          "frozenRowCount": 1
+        }
+      }
+    },
+    {
+      "properties": {
+        "sheetId": 1962026002,
+        "title": "Round by Round",
+        "index": 8,
+        "sheetType": "GRID",
+        "gridProperties": {
+          "rowCount": 1000,
+          "columnCount": 14,
+          "frozenRowCount": 4
+        }
+      }
+    },
+    {
+      "properties": {
+        "sheetId": 1656269164,
+        "title": "CrossCheck Rankings, Hitter",
+        "index": 9,
+        "sheetType": "GRID",
+        "gridProperties": {
+          "rowCount": 1000,
+          "columnCount": 26
+        }
+      }
+    },
+    {
+      "properties": {
+        "sheetId": 1384682062,
+        "title": "CrossCheck Rankings, Pitchers",
+        "index": 10,
+        "sheetType": "GRID",
+        "gridProperties": {
+          "rowCount": 1000,
+          "columnCount": 26
+        }
+      }
+    }
+  ]
+}

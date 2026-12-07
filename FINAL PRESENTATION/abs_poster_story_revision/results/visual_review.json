@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-06",
+  "full_page_inspected": true,
+  "actual_size_columns_inspected": [
+    "left",
+    "center",
+    "right"
+  ],
+  "observed_location_diagnostic_inspected": true,
+  "editorial_perspectives": [
+    "baseball fan",
+    "sports analytics researcher",
+    "poster competition judge"
+  ],
+  "human_participant_testing_claimed": false,
+  "revisions": [
+    "Prominent central retention result and takeaway below title",
+    "Adjusted absolute rates with six original difference intervals",
+    "Verified twelve-count retention heatmap and denominators",
+    "Primary before/after comparison with point-magnitude reduction",
+    "Reduced prominence and explained labels for supporting specifications",
+    "Clarified units, weighting targets, scope and uncertainty",
+    "Moved references inside the bottom print margin"
+  ],
+  "observed_clipping_or_text_overlap": false,
+  "pdf_sha256": "9449f985e61db4dfab8e91cf01d20b054d052b7493640d570dceac290f5596d7",
+  "svg_sha256": "e352e86f112cd7470bd61e90bedee0b7ea6eed278c5b5d7e6c6ee556cab1a918",
+  "native_design_application_tested": false
+}

@@ -1,0 +1,21 @@
+{
+  "first_reviews": 3547,
+  "games": 1922,
+  "two_before_verified": true,
+  "unsigned_source_edge": true,
+  "source_edge_missing": 0,
+  "independent_proxy_available": true,
+  "proxy_signed_using_outcome": false,
+  "independent_official_signed_assignment_margin_verified": false,
+  "threshold_for_proxy": 0,
+  "geometry_outcome_disagreements": 1,
+  "max_abs_source_difference": 0.006000000000002004,
+  "median_abs_source_difference": 0.00033070800000079004,
+  "radius_140_sign_changes": 43,
+  "radius_150_sign_changes": 48,
+  "gate": "NO-GO for causal RD now: source edge unsigned/provenance unknown; coordinate/radius reconstruction is a proxy and not a verified exact assignment measure.",
+  "outcome_RD_models_fit": 0,
+  "inventory_IV_models_fit": 0,
+  "followup_outcome_effect_estimated": false,
+  "density_note": "Symmetric count test is only a bin-count diagnostic, not a valid McCrary/rddensity continuity test or evidence of randomization. Covariate intervals are descriptive and unadjusted for multiple comparisons."
+}

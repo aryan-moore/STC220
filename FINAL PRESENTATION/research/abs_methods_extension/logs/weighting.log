@@ -1,0 +1,11 @@
+Weighting Batter
+Batter 1 0 {'iterations': 18, 'max_gradient': 2.245003072331997e-10, 'events': 755, 'n': 16567}
+Batter 1 1 {'iterations': 17, 'max_gradient': 7.94441151752423e-10, 'events': 352, 'n': 16567}
+Batter 2 0 {'iterations': 20, 'max_gradient': 7.67954522640224e-07, 'events': 1849, 'n': 41936}
+Batter 2 1 {'iterations': 16, 'max_gradient': 3.905960273969944e-07, 'events': 942, 'n': 41936}
+Weighting Defense
+Defense 1 0 {'iterations': 17, 'max_gradient': 6.580002723244327e-09, 'events': 746, 'n': 37321}
+Defense 1 1 {'iterations': 17, 'max_gradient': 5.57611457008278e-10, 'events': 435, 'n': 37321}
+Defense 2 0 {'iterations': 31, 'max_gradient': 5.177395422106823e-10, 'events': 2357, 'n': 92465}
+Defense 2 1 {'iterations': 27, 'max_gradient': 2.8045794853159833e-12, 'events': 1364, 'n': 92465}
+Weighting complete

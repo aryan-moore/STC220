@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="11.2778in" height="12.8472in" viewBox="0 0 812 925" role="img" aria-labelledby="title description">
+<title id="title">The Last Challenge</title>
+<desc id="description">Three questions: how challenge availability relates to review decisions, which successful challenges survive a comparable-situation restriction, and how changing the comparison population changes the estimated association.</desc>
+<rect x="0" y="0" width="812" height="925" fill="#FAFAF7" stroke="none" stroke-width="1"/>
+<g id="figure-1-availability-and-three-outcomes">
+<text x="26" y="50.3" font-family="Arial" font-size="30" font-weight="700" fill="#14263D">Fewer reviews and successful challenges</text>
+<text x="26" y="88.25" font-family="Arial" font-size="25" font-weight="400" fill="#64748B">Adjusted rates: higher defensive success among reviews.</text>
+<text x="299.89453125" y="144.06" font-family="Arial" font-size="26" font-weight="700" fill="#14263D">Two left</text>
+<text x="565.60546875" y="144.06" font-family="Arial" font-size="26" font-weight="700" fill="#B33A3A">One left</text>
+<text x="26" y="197.68" font-family="Arial" font-size="28" font-weight="700" fill="#20252B">Challenge requests</text>
+<text x="550.7216796875" y="196.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">per 1,000 opportunities</text>
+<line x1="26" y1="214" x2="786" y2="214" stroke="#DCE0E3" stroke-width="1"/>
+<text x="26" y="258.06" font-family="Arial" font-size="26" font-weight="400" fill="#20252B">Batting</text>
+<text x="314.93994140625" y="262.35" font-family="Arial" font-size="35" font-weight="700" fill="#14263D">58.2</text>
+<line x1="432" y1="251" x2="521" y2="251" stroke="#64748B" stroke-width="1.7"/>
+<polygon points="521,251 509,244 509,258" fill="#64748B" stroke="none" stroke-width="1"/>
+<text x="579.93994140625" y="262.35" font-family="Arial" font-size="35" font-weight="700" fill="#B33A3A">42.3</text>
+<text x="202" y="295.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">Change −15.87 [−20.22, −11.51]</text>
+<text x="26" y="341.06" font-family="Arial" font-size="26" font-weight="700" fill="#20252B">Defense</text>
+<text x="314.93994140625" y="345.35" font-family="Arial" font-size="35" font-weight="700" fill="#14263D">33.0</text>
+<line x1="432" y1="334" x2="521" y2="334" stroke="#64748B" stroke-width="1.7"/>
+<polygon points="521,334 509,327 509,341" fill="#64748B" stroke="none" stroke-width="1"/>
+<text x="579.93994140625" y="345.35" font-family="Arial" font-size="35" font-weight="700" fill="#B33A3A">18.5</text>
+<text x="202" y="378.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">Change −14.48 [−16.56, −12.41]</text>
+<text x="26" y="440.68" font-family="Arial" font-size="28" font-weight="700" fill="#20252B">Success rate</text>
+<text x="546.93701171875" y="439.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">% of requested reviews</text>
+<line x1="26" y1="457" x2="786" y2="457" stroke="#DCE0E3" stroke-width="1"/>
+<text x="26" y="501.06" font-family="Arial" font-size="26" font-weight="400" fill="#20252B">Batting</text>
+<text x="299.379638671875" y="505.35" font-family="Arial" font-size="35" font-weight="700" fill="#14263D">44.5%</text>
+<line x1="432" y1="494" x2="521" y2="494" stroke="#64748B" stroke-width="1.7"/>
+<polygon points="521,494 509,487 509,501" fill="#64748B" stroke="none" stroke-width="1"/>
+<text x="564.379638671875" y="505.35" font-family="Arial" font-size="35" font-weight="700" fill="#B33A3A">46.8%</text>
+<text x="202" y="538.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">Change +2.27 pp [−2.08, +6.63]</text>
+<text x="26" y="584.06" font-family="Arial" font-size="26" font-weight="700" fill="#20252B">Defense</text>
+<text x="299.379638671875" y="588.35" font-family="Arial" font-size="35" font-weight="700" fill="#14263D">49.4%</text>
+<line x1="432" y1="577" x2="521" y2="577" stroke="#64748B" stroke-width="1.7"/>
+<polygon points="521,577 509,570 509,584" fill="#64748B" stroke="none" stroke-width="1"/>
+<text x="564.379638671875" y="588.35" font-family="Arial" font-size="35" font-weight="700" fill="#B33A3A">58.8%</text>
+<text x="202" y="621.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">Change +9.41 pp [+5.37, +13.46]</text>
+<text x="26" y="683.68" font-family="Arial" font-size="28" font-weight="700" fill="#20252B">Successful challenges</text>
+<text x="550.7216796875" y="682.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">per 1,000 opportunities</text>
+<line x1="26" y1="700" x2="786" y2="700" stroke="#DCE0E3" stroke-width="1"/>
+<text x="26" y="744.06" font-family="Arial" font-size="26" font-weight="400" fill="#20252B">Batting</text>
+<text x="314.93994140625" y="748.35" font-family="Arial" font-size="35" font-weight="700" fill="#14263D">25.9</text>
+<line x1="432" y1="737" x2="521" y2="737" stroke="#64748B" stroke-width="1.7"/>
+<polygon points="521,737 509,730 509,744" fill="#64748B" stroke="none" stroke-width="1"/>
+<text x="579.93994140625" y="748.35" font-family="Arial" font-size="35" font-weight="700" fill="#B33A3A">19.8</text>
+<text x="202" y="781.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">Change −6.10 [−8.85, −3.36]</text>
+<text x="26" y="827.06" font-family="Arial" font-size="26" font-weight="700" fill="#20252B">Defense</text>
+<text x="314.93994140625" y="831.35" font-family="Arial" font-size="35" font-weight="700" fill="#14263D">16.3</text>
+<line x1="432" y1="820" x2="521" y2="820" stroke="#64748B" stroke-width="1.7"/>
+<polygon points="521,820 509,813 509,827" fill="#64748B" stroke="none" stroke-width="1"/>
+<text x="579.93994140625" y="831.35" font-family="Arial" font-size="35" font-weight="700" fill="#B33A3A">10.9</text>
+<text x="202" y="864.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">Change −5.41 [−6.78, −4.04]</text>
+</g>
+</svg>

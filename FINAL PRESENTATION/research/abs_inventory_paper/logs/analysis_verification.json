@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "checks": 457,
+  "source_hashes_match": true,
+  "prior_files_preserved": 3063,
+  "protected_games": 483,
+  "protected_outcomes_accessed": false,
+  "accounting_and_uncertainty_independently_checked": true
+}

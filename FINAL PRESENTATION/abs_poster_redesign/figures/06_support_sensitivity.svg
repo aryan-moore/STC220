@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="13in" height="10.2778in" viewBox="0 0 936 740" role="img" aria-labelledby="title description">
+<title id="title">The Last Challenge</title>
+<desc id="description">Read each column top to bottom, then move right. Compare ABS inventory associations, audit retained correction events, and examine count composition and support sensitivity.</desc>
+<rect x="0" y="0" width="936" height="740" fill="#FAFAF7" stroke="none" stroke-width="1"/>
+<g id="figure-6-support-sensitivity">
+<text x="26" y="50.3" font-family="Arial" font-size="30" font-weight="700" fill="#14263D">Attenuation persists across nine rules</text>
+<text x="26" y="89.25" font-family="Arial" font-size="25" font-weight="400" fill="#64748B">Same fitted function; restricted defensive targets</text>
+<rect x="316.65893399032564" y="152" width="169.89118785954292" height="450" fill="#E5E7E8" stroke="none" stroke-width="1"/>
+<line x1="401.6045279200971" y1="152" x2="401.6045279200971" y2="602" stroke="#64748B" stroke-width="1.7" stroke-dasharray="6,5"/>
+<line x1="365.14285714285717" y1="152" x2="365.14285714285717" y2="602" stroke="#DCE0E3" stroke-width="1.2"/>
+<text x="351.46121651785717" y="638.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">−6</text>
+<line x1="488.71428571428567" y1="152" x2="488.71428571428567" y2="602" stroke="#DCE0E3" stroke-width="1.2"/>
+<text x="475.03264508928567" y="638.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">−4</text>
+<line x1="612.2857142857142" y1="152" x2="612.2857142857142" y2="602" stroke="#DCE0E3" stroke-width="1.2"/>
+<text x="598.6040736607142" y="638.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">−2</text>
+<line x1="735.8571428571429" y1="152" x2="735.8571428571429" y2="602" stroke="#64748B" stroke-width="1.2"/>
+<text x="729.1833147321429" y="638.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">0</text>
+<text x="26" y="178.25" font-family="Arial" font-size="25" font-weight="700" fill="#B33A3A">Original F5</text>
+<line x1="669.6095102530905" y1="170" x2="747.75596351954" y2="170" stroke="#B33A3A" stroke-width="3.2"/>
+<line x1="669.6095102530905" y1="163" x2="669.6095102530905" y2="177" stroke="#B33A3A" stroke-width="2.3"/>
+<line x1="747.75596351954" y1="163" x2="747.75596351954" y2="177" stroke="#B33A3A" stroke-width="2.3"/>
+<polygon points="708.6827368863153,161 717.6827368863153,170 708.6827368863153,179 699.6827368863153,170" fill="#B33A3A" stroke="#B33A3A" stroke-width="2"/>
+<text x="844.212890625" y="178.06" font-family="Arial" font-size="26" font-weight="700" fill="#B33A3A">−0.44</text>
+<text x="26" y="228.25" font-family="Arial" font-size="25" font-weight="400" fill="#14263D">Minimum 3</text>
+<line x1="594.1657193241042" y1="220" x2="706.171255734899" y2="220" stroke="#14263D" stroke-width="3.2"/>
+<line x1="594.1657193241042" y1="213" x2="594.1657193241042" y2="227" stroke="#14263D" stroke-width="2.3"/>
+<line x1="706.171255734899" y1="213" x2="706.171255734899" y2="227" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="650.1684875295016" cy="220" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="844.212890625" y="228.06" font-family="Arial" font-size="26" font-weight="400" fill="#14263D">−1.39</text>
+<text x="26" y="278.25" font-family="Arial" font-size="25" font-weight="400" fill="#14263D">Minimum 10</text>
+<line x1="718.5827145613887" y1="270" x2="755.2842601659013" y2="270" stroke="#14263D" stroke-width="3.2"/>
+<line x1="718.5827145613887" y1="263" x2="718.5827145613887" y2="277" stroke="#14263D" stroke-width="2.3"/>
+<line x1="755.2842601659013" y1="263" x2="755.2842601659013" y2="277" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="736.9334873636449" cy="270" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="844.212890625" y="278.06" font-family="Arial" font-size="26" font-weight="400" fill="#14263D">+0.02</text>
+<text x="26" y="328.25" font-family="Arial" font-size="25" font-weight="400" fill="#14263D">Wider bins, n=3</text>
+<line x1="548.6670816799151" y1="320" x2="688.7876637671413" y2="320" stroke="#14263D" stroke-width="3.2"/>
+<line x1="548.6670816799151" y1="313" x2="548.6670816799151" y2="327" stroke="#14263D" stroke-width="2.3"/>
+<line x1="688.7876637671413" y1="313" x2="688.7876637671413" y2="327" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="618.7273727235283" cy="320" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="844.212890625" y="328.06" font-family="Arial" font-size="26" font-weight="400" fill="#14263D">−1.90</text>
+<text x="26" y="378.25" font-family="Arial" font-size="25" font-weight="400" fill="#14263D">Wider bins, n=5</text>
+<line x1="626.8598914721265" y1="370" x2="729.5675667106386" y2="370" stroke="#14263D" stroke-width="3.2"/>
+<line x1="626.8598914721265" y1="363" x2="626.8598914721265" y2="377" stroke="#14263D" stroke-width="2.3"/>
+<line x1="729.5675667106386" y1="363" x2="729.5675667106386" y2="377" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="678.2137290913826" cy="370" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="844.212890625" y="378.06" font-family="Arial" font-size="26" font-weight="400" fill="#14263D">−0.93</text>
+<text x="26" y="428.25" font-family="Arial" font-size="25" font-weight="400" fill="#14263D">Wider bins, n=10</text>
+<line x1="684.5569641398322" y1="420" x2="744.0590898035553" y2="420" stroke="#14263D" stroke-width="3.2"/>
+<line x1="684.5569641398322" y1="413" x2="684.5569641398322" y2="427" stroke="#14263D" stroke-width="2.3"/>
+<line x1="744.0590898035553" y1="413" x2="744.0590898035553" y2="427" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="714.3080269716937" cy="420" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="844.212890625" y="428.06" font-family="Arial" font-size="26" font-weight="400" fill="#14263D">−0.35</text>
+<text x="26" y="478.25" font-family="Arial" font-size="25" font-weight="400" fill="#14263D">Inning bands</text>
+<line x1="549.8404686904446" y1="470" x2="684.2474522682496" y2="470" stroke="#14263D" stroke-width="3.2"/>
+<line x1="549.8404686904446" y1="463" x2="549.8404686904446" y2="477" stroke="#14263D" stroke-width="2.3"/>
+<line x1="684.2474522682496" y1="463" x2="684.2474522682496" y2="477" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="617.0439604793471" cy="470" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="844.212890625" y="478.06" font-family="Arial" font-size="26" font-weight="400" fill="#14263D">−1.92</text>
+<text x="26" y="528.25" font-family="Arial" font-size="25" font-weight="400" fill="#14263D">Score pooled</text>
+<line x1="576.6867518667245" y1="520" x2="711.556909012568" y2="520" stroke="#14263D" stroke-width="3.2"/>
+<line x1="576.6867518667245" y1="513" x2="576.6867518667245" y2="527" stroke="#14263D" stroke-width="2.3"/>
+<line x1="711.556909012568" y1="513" x2="711.556909012568" y2="527" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="644.1218304396461" cy="520" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="844.212890625" y="528.06" font-family="Arial" font-size="26" font-weight="400" fill="#14263D">−1.48</text>
+<text x="26" y="578.25" font-family="Arial" font-size="25" font-weight="400" fill="#14263D">Bins + inning bands</text>
+<line x1="488.82149846452523" y1="570" x2="642.9433901532786" y2="570" stroke="#14263D" stroke-width="3.2"/>
+<line x1="488.82149846452523" y1="563" x2="488.82149846452523" y2="577" stroke="#14263D" stroke-width="2.3"/>
+<line x1="642.9433901532786" y1="563" x2="642.9433901532786" y2="577" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="565.882444308902" cy="570" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="844.212890625" y="578.06" font-family="Arial" font-size="26" font-weight="400" fill="#14263D">−2.75</text>
+<text x="363.05859375" y="678.44" font-family="Arial" font-size="24" font-weight="400" fill="#64748B">Corrections per 1,000 opportunities</text>
+<rect x="26" y="125" width="22" height="18" fill="#E5E7E8" stroke="none" stroke-width="1"/>
+<text x="60" y="138.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">Original overlap 95% CI</text>
+<text x="618.681640625" y="138.63" font-family="Arial" font-size="23" font-weight="400" fill="#64748B">All rules: ≥3 games per bank</text>
+</g>
+</svg>

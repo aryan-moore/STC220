@@ -1,0 +1,12 @@
+{
+  "scope": "Four user-requested exploratory extensions; no broad hypothesis screen",
+  "new_models": "Eight fixed outcome logistic regressions and two fixed role-specific hazard regressions",
+  "reused_models": "Frozen full geometry propensity and earlier selected-target propensity refit",
+  "targets": "Full empirical role target; overlap; harmonic shared cells; post-request recurrent spells",
+  "uncertainty": "Fit-aware working multiway cluster t29 for weighting/decomposition; 500 game bootstrap for survival; game-cluster hazard",
+  "seed": 2201203,
+  "bootstrap_replicates": 500,
+  "poster_edits": false,
+  "protected_games": 483,
+  "protected_outcomes_accessed": false
+}

@@ -1,0 +1,23 @@
+check,passed,detail
+Database source metadata unchanged,True,
+Frozen split unchanged,True,
+Protocol unchanged,True,
+No protected or unknown records,True,
+No duplicate pitch keys,True,
+Cache digest matches,True,
+Review anchors agree with official authorized logs,True,
+Independent sequential pre-pitch inventory replay,True,573061 authorized event rows
+Review exclusion uses delivered slots,True,
+Common complete-physical sample,True,
+All declared contrasts and outcomes retained,True,
+Holm family reconciles 116,True,
+Conservative SE dominates both cluster dimensions,True,
+Holm family reconciles 76,True,
+Conservative SE dominates both cluster dimensions,True,
+Redundant contrasts reconcile,True,
+Genuine-data explicit dummy fit agrees,True,3535 pitches in 12 games; 2 outcomes and all 6 contrasts
+Saved main cluster scores reconcile,True,
+Prediction paired loss differences reconcile,True,
+Physical simultaneous bounds hold for both exhaustion contrasts,True,
+Prior artifacts preserved,True,2679 existing files
+Source still unchanged,True,

@@ -1,0 +1,822 @@
+{
+  "dimensions_inches": [
+    40,
+    30
+  ],
+  "text_and_rules": [
+    {
+      "kind": "text",
+      "x": 0.75,
+      "y": 0.45,
+      "w": 38.5,
+      "h": 1.3,
+      "size": 76,
+      "content": "The Last Challenge",
+      "font": "ArialBold",
+      "bold": true,
+      "color": "222222",
+      "lines": [
+        "The Last Challenge"
+      ],
+      "leading": 88.91999999999999
+    },
+    {
+      "kind": "text",
+      "x": 0.75,
+      "y": 1.85,
+      "w": 38.5,
+      "h": 0.8,
+      "size": 39,
+      "content": "Shared support retains most opportunities but excludes most corrections",
+      "font": "Arial",
+      "bold": false,
+      "color": "222222",
+      "lines": [
+        "Shared support retains most opportunities but excludes most corrections"
+      ],
+      "leading": 45.629999999999995
+    },
+    {
+      "kind": "text",
+      "x": 0.77,
+      "y": 2.78,
+      "w": 38.4,
+      "h": 0.45,
+      "size": 24,
+      "content": "Aryan Moore, STC 220",
+      "font": "Arial",
+      "bold": false,
+      "color": "555555",
+      "lines": [
+        "Aryan Moore, STC 220"
+      ],
+      "leading": 28.08
+    },
+    {
+      "kind": "line",
+      "x": 0.75,
+      "y": 3.45,
+      "w": 38.5,
+      "h": 0,
+      "color": "D96613",
+      "width": 5
+    },
+    {
+      "kind": "text",
+      "x": 0.75,
+      "y": 4.0,
+      "w": 9.35,
+      "h": 0.6,
+      "size": 31,
+      "content": "Research question",
+      "font": "ArialBold",
+      "bold": true,
+      "color": "222222",
+      "lines": [
+        "Research question"
+      ],
+      "leading": 36.269999999999996
+    },
+    {
+      "kind": "text",
+      "x": 0.75,
+      "y": 4.72,
+      "w": 9.35,
+      "h": 1.25,
+      "size": 24,
+      "content": "How much does shared support change the one-versus-two ABS correction comparison?",
+      "font": "Arial",
+      "bold": false,
+      "color": "222222",
+      "lines": [
+        "How much does shared support change the one-versus-two",
+        "ABS correction comparison?"
+      ],
+      "leading": 28.08
+    },
+    {
+      "kind": "text",
+      "x": 0.75,
+      "y": 6.2,
+      "w": 9.35,
+      "h": 0.6,
+      "size": 31,
+      "content": "How ABS works",
+      "font": "ArialBold",
+      "bold": true,
+      "color": "222222",
+      "lines": [
+        "How ABS works"
+      ],
+      "leading": 36.269999999999996
+    },
+    {
+      "kind": "text",
+      "x": 0.75,
+      "y": 6.93,
+      "w": 9.35,
+      "h": 1.6,
+      "size": 23,
+      "content": "Automated Ball-Strike review lets players dispute a call. Teams start regulation with two challenges. Failure uses one, an overturn retains it. Batting and defense share the bank.",
+      "font": "Arial",
+      "bold": false,
+      "color": "222222",
+      "lines": [
+        "Automated Ball-Strike review lets players dispute a call. Teams",
+        "start regulation with two challenges. Failure uses one, an overturn",
+        "retains it. Batting and defense share the bank."
+      ],
+      "leading": 26.909999999999997
+    },
+    {
+      "kind": "text",
+      "x": 0.75,
+      "y": 8.85,
+      "w": 9.35,
+      "h": 0.6,
+      "size": 31,
+      "content": "Data and outcomes",
+      "font": "ArialBold",
+      "bold": true,
+      "color": "222222",
+      "lines": [
+        "Data and outcomes"
+      ],
+      "leading": 36.269999999999996
+    },
+    {
+      "kind": "text",
+      "x": 0.75,
+      "y": 9.58,
+      "w": 9.35,
+      "h": 2.55,
+      "size": 22,
+      "content": "2026 regulation, 1,339 explored games.\n188,289 tracked adverse-call opportunities.\n58,503 batting and 129,786 defense.\n5,707 requests, 3,093 official corrections.\n483 protected games excluded.\nYield uses opportunities. Success uses requests.\nMLB pitch tracking and review records [3].",
+      "font": "Arial",
+      "bold": false,
+      "color": "222222",
+      "lines": [
+        "2026 regulation, 1,339 explored games.",
+        "188,289 tracked adverse-call opportunities.",
+        "58,503 batting and 129,786 defense.",
+        "5,707 requests, 3,093 official corrections.",
+        "483 protected games excluded.",
+        "Yield uses opportunities. Success uses requests.",
+        "MLB pitch tracking and review records [3]."
+      ],
+      "leading": 25.74
+    },
+    {
+      "kind": "text",
+      "x": 0.75,
+      "y": 12.45,
+      "w": 9.35,
+      "h": 0.6,
+      "size": 31,
+      "content": "Reference shared-cell rule",
+      "font": "ArialBold",
+      "bold": true,
+      "color": "222222",
+      "lines": [
+        "Reference shared-cell rule"
+      ],
+      "leading": 36.269999999999996
+    },
+    {
+      "kind": "text",
+      "x": 0.75,
+      "y": 13.18,
+      "w": 9.35,
+      "h": 2.55,
+      "size": 22,
+      "content": "Same inning, count/stance, margin bin and score band. Each cell needs at least 5 opportunities and 3 games per bank.\nMargin is signed distance from the reconstructed zone.\nMargin cutpoints (in): \u22123, \u22121, \u22120.5, 0, 0.5, 1, 3.\nScore bands: below \u22122, \u22122 to +2, above +2.",
+      "font": "Arial",
+      "bold": false,
+      "color": "222222",
+      "lines": [
+        "Same inning, count/stance, margin bin and score band. Each cell",
+        "needs at least 5 opportunities and 3 games per bank.",
+        "Margin is signed distance from the reconstructed zone.",
+        "Margin cutpoints (in): \u22123, \u22121, \u22120.5, 0, 0.5, 1, 3.",
+        "Score bands: below \u22122, \u22122 to +2, above +2."
+      ],
+      "leading": 25.74
+    },
+    {
+      "kind": "text",
+      "x": 0.75,
+      "y": 16.05,
+      "w": 9.35,
+      "h": 0.6,
+      "size": 30,
+      "content": "What weighting represents",
+      "font": "ArialBold",
+      "bold": true,
+      "color": "222222",
+      "lines": [
+        "What weighting represents"
+      ],
+      "leading": 35.099999999999994
+    },
+    {
+      "kind": "text",
+      "x": 0.75,
+      "y": 16.78,
+      "w": 9.35,
+      "h": 2.08,
+      "size": 22,
+      "content": "Overlap weights compare measured situations represented in both bank states [4].\nThis target differs from the unweighted league population. We weight actual requests and official corrections.",
+      "font": "Arial",
+      "bold": false,
+      "color": "222222",
+      "lines": [
+        "Overlap weights compare measured situations represented in both",
+        "bank states [4].",
+        "This target differs from the unweighted league population. We weight",
+        "actual requests and official corrections."
+      ],
+      "leading": 25.74
+    },
+    {
+      "kind": "text",
+      "x": 0.75,
+      "y": 19.2,
+      "w": 9.35,
+      "h": 0.6,
+      "size": 31,
+      "content": "Why events disappear",
+      "font": "ArialBold",
+      "bold": true,
+      "color": "222222",
+      "lines": [
+        "Why events disappear"
+      ],
+      "leading": 36.269999999999996
+    },
+    {
+      "kind": "text",
+      "x": 0.75,
+      "y": 19.93,
+      "w": 9.35,
+      "h": 2.32,
+      "size": 23,
+      "content": "Corrections occur on rare overturn-favoring geometry. Fine cells often lack enough opposite-bank counterparts.\nOf 198 retained defensive corrections, 181 occur at 0\u20130. Geometry is reconstructed, not an official unreviewed verdict.",
+      "font": "Arial",
+      "bold": false,
+      "color": "222222",
+      "lines": [
+        "Corrections occur on rare overturn-favoring geometry. Fine cells",
+        "often lack enough opposite-bank counterparts.",
+        "Of 198 retained defensive corrections, 181 occur at 0\u20130.",
+        "Geometry is reconstructed, not an official unreviewed verdict."
+      ],
+      "leading": 26.909999999999997
+    },
+    {
+      "kind": "text",
+      "x": 0.75,
+      "y": 22.7,
+      "w": 9.35,
+      "h": 0.6,
+      "size": 31,
+      "content": "Limits and contribution",
+      "font": "ArialBold",
+      "bold": true,
+      "color": "222222",
+      "lines": [
+        "Limits and contribution"
+      ],
+      "leading": 36.269999999999996
+    },
+    {
+      "kind": "text",
+      "x": 0.75,
+      "y": 23.43,
+      "w": 9.35,
+      "h": 2.8,
+      "size": 22,
+      "content": "Prior failure determines bank one.\nNo causal scarcity or strategy result.\nGeometry and eligibility use proxies.\nIntervals condition on support and preprocessing.\nAll results reuse explored data.\nConservation is prior work [1\u20133]. Our contribution is the event-coverage audit.",
+      "font": "Arial",
+      "bold": false,
+      "color": "222222",
+      "lines": [
+        "Prior failure determines bank one.",
+        "No causal scarcity or strategy result.",
+        "Geometry and eligibility use proxies.",
+        "Intervals condition on support and preprocessing.",
+        "All results reuse explored data.",
+        "Conservation is prior work [1\u20133]. Our contribution is the",
+        "event-coverage audit."
+      ],
+      "leading": 25.74
+    },
+    {
+      "kind": "text",
+      "x": 11.1,
+      "y": 4.0,
+      "w": 28.1,
+      "h": 0.65,
+      "size": 32,
+      "content": "Reference rule F5: row coverage hides correction-event loss",
+      "font": "ArialBold",
+      "bold": true,
+      "color": "222222",
+      "lines": [
+        "Reference rule F5: row coverage hides correction-event loss"
+      ],
+      "leading": 37.44
+    },
+    {
+      "kind": "text",
+      "x": 12.0,
+      "y": 4.85,
+      "w": 12.5,
+      "h": 1.6,
+      "size": 90,
+      "content": "88.5%",
+      "font": "ArialBold",
+      "bold": true,
+      "color": "555555",
+      "lines": [
+        "88.5%"
+      ],
+      "leading": 105.3
+    },
+    {
+      "kind": "text",
+      "x": 26.0,
+      "y": 4.85,
+      "w": 12.5,
+      "h": 1.6,
+      "size": 90,
+      "content": "11.0%",
+      "font": "ArialBold",
+      "bold": true,
+      "color": "D96613",
+      "lines": [
+        "11.0%"
+      ],
+      "leading": 105.3
+    },
+    {
+      "kind": "text",
+      "x": 12.0,
+      "y": 6.38,
+      "w": 12.5,
+      "h": 0.6,
+      "size": 27,
+      "content": "defensive opportunities retained",
+      "font": "Arial",
+      "bold": false,
+      "color": "222222",
+      "lines": [
+        "defensive opportunities retained"
+      ],
+      "leading": 31.589999999999996
+    },
+    {
+      "kind": "text",
+      "x": 26.0,
+      "y": 6.38,
+      "w": 12.5,
+      "h": 0.6,
+      "size": 27,
+      "content": "official corrections retained",
+      "font": "Arial",
+      "bold": false,
+      "color": "222222",
+      "lines": [
+        "official corrections retained"
+      ],
+      "leading": 31.589999999999996
+    },
+    {
+      "kind": "text",
+      "x": 12.0,
+      "y": 7.02,
+      "w": 12.5,
+      "h": 0.5,
+      "size": 24,
+      "content": "114,908 / 129,786",
+      "font": "Arial",
+      "bold": false,
+      "color": "222222",
+      "lines": [
+        "114,908 / 129,786"
+      ],
+      "leading": 28.08
+    },
+    {
+      "kind": "text",
+      "x": 26.0,
+      "y": 7.02,
+      "w": 12.5,
+      "h": 0.5,
+      "size": 24,
+      "content": "198 / 1,799",
+      "font": "Arial",
+      "bold": false,
+      "color": "222222",
+      "lines": [
+        "198 / 1,799"
+      ],
+      "leading": 28.08
+    },
+    {
+      "kind": "text",
+      "x": 11.2,
+      "y": 21.35,
+      "w": 27.7,
+      "h": 1.25,
+      "size": 27,
+      "content": "Across nine predefined rules: 82.1\u201396.7% of defensive opportunities survive, versus 1.8\u201346.8% of corrections. Restricted contrasts range from \u22122.75 to +0.02 per 1,000. The exact magnitude depends on the rule.",
+      "font": "ArialBold",
+      "bold": true,
+      "color": "222222",
+      "lines": [
+        "Across nine predefined rules: 82.1\u201396.7% of defensive opportunities survive, versus 1.8\u201346.8% of corrections. Restricted contrasts range from \u22122.75 to",
+        "+0.02 per 1,000. The exact magnitude depends on the rule."
+      ],
+      "leading": 31.589999999999996
+    },
+    {
+      "kind": "text",
+      "x": 11.2,
+      "y": 23.1,
+      "w": 13.5,
+      "h": 0.6,
+      "size": 31,
+      "content": "Same fitted function, different target",
+      "font": "ArialBold",
+      "bold": true,
+      "color": "222222",
+      "lines": [
+        "Same fitted function, different target"
+      ],
+      "leading": 36.269999999999996
+    },
+    {
+      "kind": "text",
+      "x": 11.2,
+      "y": 23.85,
+      "w": 13.5,
+      "h": 0.65,
+      "size": 36,
+      "content": "\u22125.41 to \u22120.44 per 1,000",
+      "font": "ArialBold",
+      "bold": true,
+      "color": "D96613",
+      "lines": [
+        "\u22125.41 to \u22120.44 per 1,000"
+      ],
+      "leading": 42.12
+    },
+    {
+      "kind": "text",
+      "x": 11.2,
+      "y": 24.64,
+      "w": 13.5,
+      "h": 0.52,
+      "size": 25,
+      "content": "Paired change +4.97 [3.66, 6.28]",
+      "font": "ArialBold",
+      "bold": true,
+      "color": "222222",
+      "lines": [
+        "Paired change +4.97 [3.66, 6.28]"
+      ],
+      "leading": 29.25
+    },
+    {
+      "kind": "text",
+      "x": 11.2,
+      "y": 25.29,
+      "w": 13.5,
+      "h": 1.08,
+      "size": 21,
+      "content": "95% working clustered interval. All-row overlap versus F5 shared rows. The restricted CI [\u22121.07, +0.19] does not establish zero. Original F5 refit: \u22120.63 per 1,000.",
+      "font": "Arial",
+      "bold": false,
+      "color": "222222",
+      "lines": [
+        "95% working clustered interval. All-row overlap versus F5 shared rows. The restricted CI [\u22121.07, +0.19]",
+        "does not establish zero. Original F5 refit: \u22120.63 per 1,000."
+      ],
+      "leading": 24.57
+    },
+    {
+      "kind": "text",
+      "x": 25.6,
+      "y": 23.1,
+      "w": 13.4,
+      "h": 0.6,
+      "size": 31,
+      "content": "Raw and overlap contrasts",
+      "font": "ArialBold",
+      "bold": true,
+      "color": "222222",
+      "lines": [
+        "Raw and overlap contrasts"
+      ],
+      "leading": 36.269999999999996
+    },
+    {
+      "kind": "text",
+      "x": 33.45,
+      "y": 23.86,
+      "w": 2.3,
+      "h": 0.45,
+      "size": 23,
+      "content": "Raw",
+      "font": "ArialBold",
+      "bold": true,
+      "color": "555555",
+      "lines": [
+        "Raw"
+      ],
+      "leading": 26.909999999999997
+    },
+    {
+      "kind": "text",
+      "x": 36.1,
+      "y": 23.86,
+      "w": 2.9,
+      "h": 0.45,
+      "size": 23,
+      "content": "Overlap",
+      "font": "ArialBold",
+      "bold": true,
+      "color": "245F78",
+      "lines": [
+        "Overlap"
+      ],
+      "leading": 26.909999999999997
+    },
+    {
+      "kind": "line",
+      "x": 25.6,
+      "y": 24.4,
+      "w": 13.4,
+      "h": 0,
+      "color": "BBBBBB",
+      "width": 1
+    },
+    {
+      "kind": "text",
+      "x": 25.6,
+      "y": 24.63,
+      "w": 7.7,
+      "h": 0.45,
+      "size": 21,
+      "content": "Batting requests / 1,000",
+      "font": "Arial",
+      "bold": false,
+      "color": "222222",
+      "lines": [
+        "Batting requests / 1,000"
+      ],
+      "leading": 24.57
+    },
+    {
+      "kind": "text",
+      "x": 33.45,
+      "y": 24.63,
+      "w": 2.3,
+      "h": 0.45,
+      "size": 24,
+      "content": "+1.48",
+      "font": "Arial",
+      "bold": false,
+      "color": "555555",
+      "lines": [
+        "+1.48"
+      ],
+      "leading": 28.08
+    },
+    {
+      "kind": "text",
+      "x": 36.1,
+      "y": 24.63,
+      "w": 2.9,
+      "h": 0.45,
+      "size": 24,
+      "content": "\u221215.87",
+      "font": "Arial",
+      "bold": false,
+      "color": "245F78",
+      "lines": [
+        "\u221215.87"
+      ],
+      "leading": 28.08
+    },
+    {
+      "kind": "text",
+      "x": 25.6,
+      "y": 25.23,
+      "w": 7.7,
+      "h": 0.45,
+      "size": 21,
+      "content": "Defense success, pp",
+      "font": "Arial",
+      "bold": false,
+      "color": "222222",
+      "lines": [
+        "Defense success, pp"
+      ],
+      "leading": 24.57
+    },
+    {
+      "kind": "text",
+      "x": 33.45,
+      "y": 25.23,
+      "w": 2.3,
+      "h": 0.45,
+      "size": 24,
+      "content": "+0.44",
+      "font": "Arial",
+      "bold": false,
+      "color": "555555",
+      "lines": [
+        "+0.44"
+      ],
+      "leading": 28.08
+    },
+    {
+      "kind": "text",
+      "x": 36.1,
+      "y": 25.23,
+      "w": 2.9,
+      "h": 0.45,
+      "size": 24,
+      "content": "+9.41",
+      "font": "Arial",
+      "bold": false,
+      "color": "245F78",
+      "lines": [
+        "+9.41"
+      ],
+      "leading": 28.08
+    },
+    {
+      "kind": "text",
+      "x": 25.6,
+      "y": 25.83,
+      "w": 7.7,
+      "h": 0.45,
+      "size": 21,
+      "content": "Defense corrections / 1,000",
+      "font": "Arial",
+      "bold": false,
+      "color": "222222",
+      "lines": [
+        "Defense corrections / 1,000"
+      ],
+      "leading": 24.57
+    },
+    {
+      "kind": "text",
+      "x": 33.45,
+      "y": 25.83,
+      "w": 2.3,
+      "h": 0.45,
+      "size": 24,
+      "content": "\u22123.10",
+      "font": "Arial",
+      "bold": false,
+      "color": "555555",
+      "lines": [
+        "\u22123.10"
+      ],
+      "leading": 28.08
+    },
+    {
+      "kind": "text",
+      "x": 36.1,
+      "y": 25.83,
+      "w": 2.9,
+      "h": 0.45,
+      "size": 24,
+      "content": "\u22125.41",
+      "font": "Arial",
+      "bold": false,
+      "color": "245F78",
+      "lines": [
+        "\u22125.41"
+      ],
+      "leading": 28.08
+    },
+    {
+      "kind": "text",
+      "x": 25.6,
+      "y": 26.43,
+      "w": 13.4,
+      "h": 0.4,
+      "size": 18,
+      "content": "One minus two remaining. Different targets, not causal effects.",
+      "font": "Arial",
+      "bold": false,
+      "color": "222222",
+      "lines": [
+        "One minus two remaining. Different targets, not causal effects."
+      ],
+      "leading": 21.06
+    },
+    {
+      "kind": "line",
+      "x": 0.75,
+      "y": 27.0,
+      "w": 38.5,
+      "h": 0,
+      "color": "BBBBBB",
+      "width": 1
+    },
+    {
+      "kind": "text",
+      "x": 0.75,
+      "y": 27.28,
+      "w": 38.5,
+      "h": 0.65,
+      "size": 30,
+      "content": "Report retained correction events and target populations alongside retained opportunities.",
+      "font": "ArialBold",
+      "bold": true,
+      "color": "222222",
+      "lines": [
+        "Report retained correction events and target populations alongside retained opportunities."
+      ],
+      "leading": 35.099999999999994
+    },
+    {
+      "kind": "text",
+      "x": 0.75,
+      "y": 28.18,
+      "w": 19.0,
+      "h": 0.78,
+      "size": 17,
+      "content": "[1] Lee et al. (2026), \u00a76.3.3. arxiv.org/html/2609.25525v1\n[2] Pipping-Gam\u00f3n et al. (2026), \u00a75.2. arxiv.org/html/2610.39452",
+      "font": "Arial",
+      "bold": false,
+      "color": "222222",
+      "lines": [
+        "[1] Lee et al. (2026), \u00a76.3.3. arxiv.org/html/2609.25525v1",
+        "[2] Pipping-Gam\u00f3n et al. (2026), \u00a75.2. arxiv.org/html/2610.39452"
+      ],
+      "leading": 19.89
+    },
+    {
+      "kind": "text",
+      "x": 20.2,
+      "y": 28.18,
+      "w": 19.0,
+      "h": 0.78,
+      "size": 17,
+      "content": "[3] MLB Baseball Savant. baseballsavant.mlb.com/abs-metrics-documentation\n[4] Li, Morgan & Zaslavsky (2018), JASA. doi.org/10.1080/01621459.2016.1260466",
+      "font": "Arial",
+      "bold": false,
+      "color": "222222",
+      "lines": [
+        "[3] MLB Baseball Savant. baseballsavant.mlb.com/abs-metrics-documentation",
+        "[4] Li, Morgan & Zaslavsky (2018), JASA. doi.org/10.1080/01621459.2016.1260466"
+      ],
+      "leading": 19.89
+    },
+    {
+      "kind": "text",
+      "x": 0.75,
+      "y": 29.33,
+      "w": 38.5,
+      "h": 0.35,
+      "size": 16,
+      "content": "Exploratory observed-data audit. Prior literature establishes conservation and success\u2013value tradeoffs. No new statistical method or causal strategy claim.",
+      "font": "Arial",
+      "bold": false,
+      "color": "555555",
+      "lines": [
+        "Exploratory observed-data audit. Prior literature establishes conservation and success\u2013value tradeoffs. No new statistical method or causal strategy claim."
+      ],
+      "leading": 18.72
+    }
+  ],
+  "figures": [
+    {
+      "stem": "01_matching_sensitivity",
+      "x": 11.0,
+      "y": 7.9,
+      "w": 28.2,
+      "h": 13.042499701182047
+    }
+  ],
+  "text_overflows": [],
+  "original_theme_preserved": true,
+  "native_text": true,
+  "scientific_graphics": "SVG with PNG fallback; code and numeric sources supplied",
+  "identity": {
+    "author": "Aryan Moore",
+    "affiliation": "STC 220",
+    "advisor": null,
+    "source": "Previously retrieved user-authored independent research proposal identifies Aryan Moore; STC 220 is explicit in this request.",
+    "additional_authors_and_affiliation_confirmed": false,
+    "note": "User was asked for exact final author, affiliation and advisor details. Known fields only are used in this review copy; no university, department or advisor is invented. Confirm before printing."
+  },
+  "powerpoint_gui_render_verified": false
+}

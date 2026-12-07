@@ -1,0 +1,17 @@
+# Poster revision recommendations
+
+**Create and prefer a revised copy.** The audit strengthens the qualitative event-coverage contribution while showing that its exact magnitude depends on comparability. Preserve the current poster as the fallback and never overwrite it.
+
+The visual center should be the original event-retention contrast, with its denominators, followed immediately by the complete nine-rule sensitivity. Retain 88.5% versus 11.0% as the labeled original specification, rather than a universal matching result. State the tested defensive ranges: 82.1-96.7% opportunity retention versus 1.8-46.8% correction retention. Restricted yield ranges from -2.75 to +0.02 per 1,000, so remove any implication that matching generally makes the association zero.
+
+State the original paired change, +4.97 [3.66, 6.28] per 1,000, and its exact estimand. Use “all-row overlap target,” not “full population.” Explain that the same fitted bank-propensity function is held fixed before any original refit. Define the shared-cell reference as exact inning, count/stance, signed-margin bins and score bands with at least five observations and three games per bank. Identify the weighting target and describe eligibility as a proxy.
+
+Include a compact raw-versus-overlap comparison for batting requests and defensive selected success. The explanations belong in the oral defense and supporting figures, rather than a dense decomposition table. State the total 188,289 opportunities, 1,339 exploration games, regulation-only scope, and exclusion of 483 protected games. Introduce the ABS bank in plain language and distinguish realized corrections per opportunity from overturn percentage among reviews.
+
+Use the existing Arial, blue/orange and white style, maintaining 40 by 30 inches. Increase the main audit's prominence and avoid small lower-panel axes as the sole evidence. Use measured text wrapping and vector scientific graphics with editable slide text. Supply source tables, scripts and replaceable SVGs for scientific graphics. The editable slide and print PDF should use the same layout specification.
+
+Limitations must remain visible: observational bank history; unknown private confidence; geometry and eligibility proxies; selected requests; conditional working intervals; previously explored data; rule-dependent magnitude; modest novelty. Fewer observed corrections does not prove suboptimal strategy. Do not add the survival analysis or unrelated historical figures to make the poster look more substantial.
+
+Authorship was requested from the user. Previously supplied proposal prose identifies Aryan Moore; the course STC 220 is explicit in the task. If no further details arrive, the review copy may use those known fields only and omit an unverified university/department/advisor line. Record that collaborator and affiliation confirmation is still required before printing. Never invent an advisor or imply that all authorship details have been confirmed.
+
+Spaces authoring and the Artifact Tool runtime are unavailable in this environment (the runtime import was checked). Use a local editable OpenXML copy based on the original master/theme, with a vector PDF composed from the same measured layout. Inspect the actual final PDF and preview. Validate PPTX XML, relationships, dimensions and text/graphic coverage. These checks do not substitute for a native PowerPoint render; do not claim that application check occurred.

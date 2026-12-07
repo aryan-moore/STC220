@@ -1,0 +1,8 @@
+retained,margin,successful_challenges
+False,"(0.0, 0.5]",383
+False,"(0.5, 1.0]",371
+False,"(1.0, 3.0]",747
+False,"(3.0, inf]",100
+True,"(0.0, 0.5]",59
+True,"(0.5, 1.0]",24
+True,"(1.0, 3.0]",115

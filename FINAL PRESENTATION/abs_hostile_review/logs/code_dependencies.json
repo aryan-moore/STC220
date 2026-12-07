@@ -1,0 +1,8 @@
+{
+  "note": "Dependency hashes recorded during final audit; prior file metadata preservation verifies these source files unchanged since initial freeze.",
+  "files": {
+    "analysis/abs_inventory_discovery_2026_12_01/methods.py": "e2264ad94fea9373d5d4e1f5a6dcd3a9fc4d86deb99cf0c7ebab5a27fde69a01",
+    "finalist_validation/scripts/models.py": "69f03390cb28aa50969cbe2067843e2c2a14c30aacdaf4d97d1b7de1b22424c3",
+    "abs_inventory_paper/scripts/methods.py": "bb086c2542e7929431147fa758ba1a7997c4aa4df550273c8ef8edec83e89242"
+  }
+}

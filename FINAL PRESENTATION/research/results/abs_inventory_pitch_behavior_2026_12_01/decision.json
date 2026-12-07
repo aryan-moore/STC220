@@ -1,0 +1,11 @@
+{
+  "recommendation": "Do not solidify a causal strategic-response claim from the current sample",
+  "physical": "Conditional mean speed/spin/movement associations are tightly bounded below planning thresholds",
+  "pitch_mix": "No robust detected change; small changes remain possible",
+  "location": "Small batting-exhaustion association remains exploratory and comparison-dependent; strongest fielding result reverses after anchor removal",
+  "main_tests": 116,
+  "conditional_tests": 76,
+  "protected_outcomes_accessed": false,
+  "pdf": "/Users/aryanmoore/Documents/Classes/STC220/reports/pdf/abs_inventory_pitch_behavior_2026_12_01.pdf",
+  "figures": 4
+}

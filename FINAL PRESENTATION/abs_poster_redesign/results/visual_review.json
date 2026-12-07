@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-06",
+  "final_full_poster_inspected": true,
+  "column_closeups_inspected": [
+    "left",
+    "middle",
+    "right"
+  ],
+  "reading_order_confirmed": "down column 1, down column 2, down column 3",
+  "six_figures_bounds_checked": [
+    "01_shared_bank.pdf",
+    "02_three_outcomes.pdf",
+    "03_event_retention.pdf",
+    "04_fixed_fit_bridge.pdf",
+    "05_count_composition.pdf",
+    "06_support_sensitivity.pdf"
+  ],
+  "revision_actions": [
+    "Clarified the starting bank and opportunity definitions",
+    "Added the common minimum of three games to the sensitivity chart",
+    "Moved references inside the bottom print margin",
+    "Clarified the yield identity applies within each bank"
+  ],
+  "observed_text_clipping_or_overlap": false,
+  "pdf_sha256": "b298310ef42e478a7416997f2715f31064f8af875390f58abfdf05f58d86e953",
+  "svg_sha256": "9ff601789d9153a4df6b82ab74d6ed01f6b924d3497009322d15d1a7c6b7a7be",
+  "native_design_application_tested": false
+}

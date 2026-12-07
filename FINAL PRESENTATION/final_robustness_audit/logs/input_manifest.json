@@ -1,0 +1,91 @@
+{
+  "protocol_sha256": "39f62d7e6374ab62fb5f1da6f20a4041d80c1c8513513d3ace235bc49f812f43",
+  "inputs": {
+    "results/exploratory_directions/game_split.csv": "7f746f81b561b01f72cc0376e262485612f592390aa0ce7a7d72ef8d82d378a9",
+    "abs_inventory_paper/logs/analysis_rows.pkl.gz": "6cc520a60c0e5ae38be38383fb6b24b88d39232c44b376c77d9fecc62ce3a608",
+    "analysis/abs_inventory_pitch_behavior_2026_12_01/methods.py": "f9dd4c3d8c0211a2014c680689d7f6c667c0f87203f1f7455a04eb334e6313c3",
+    "analysis/abs_inventory_discovery_2026_12_01/methods.py": "e2264ad94fea9373d5d4e1f5a6dcd3a9fc4d86deb99cf0c7ebab5a27fde69a01",
+    "finalist_validation/scripts/models.py": "69f03390cb28aa50969cbe2067843e2c2a14c30aacdaf4d97d1b7de1b22424c3",
+    "abs_inventory_paper/scripts/methods.py": "bb086c2542e7929431147fa758ba1a7997c4aa4df550273c8ef8edec83e89242",
+    "abs_poster_final/tables/bridge_results.csv": "44fa3d72343cdfc21e298c35f7d2884ac1736cdf959a4e2eabafa69e6b578089",
+    "abs_methods_extension/results/selection_bridge_changes.csv": "6784000447272dfd3e3df6fcfef59b5429a2649047bdbf3949c0fb7797edc9d0",
+    "abs_poster_final/tables/weighted_target_accounting.csv": "6b88f18d11afc75cac5d6c6fce657a6c206c304e75e9a58206be58dee55e1416",
+    "abs_inventory_paper/tables/unified_outcomes.csv": "cfcc4d73e8ec4f82d751caff6d7ee1afae233cda20200aa164dc8661fef84eb1",
+    "abs_inventory_paper/logs/model_overlap_geometry_Batter.json": "94bb7819ac842281b0640b97d34c7f4c0367bfff632cbc4273d540fcc4ccd853",
+    "abs_inventory_paper/logs/weights_overlap_geometry_Batter.pkl.gz": "cc3ac5c04569b584f1f9f04f344ccd88dbcd8a21c79c8a57d4306a6d7cf06402",
+    "abs_poster_final/logs/audited_rows_Batter.pkl.gz": "d0c879010d72833617a6a77834092d94cd693e75cef0b13a0fe7c57fe79bfde9",
+    "abs_poster_final/logs/bridge_influence_full_fit_matched_target_Batter.pkl.gz": "23842b9130802bbba82bd4cd354f2976dc416f47c6e4304516d1b6576142dfb9",
+    "abs_inventory_paper/logs/model_overlap_geometry_Defense.json": "e45b0469bbe2cbec161bfa3c59f79e0fb4cc131497e7cff9292d2b0d148000b7",
+    "abs_inventory_paper/logs/weights_overlap_geometry_Defense.pkl.gz": "670844578461e21e7755dbffa1c3061ef90b4e60d7b1e170c3f244384a97670b",
+    "abs_poster_final/logs/audited_rows_Defense.pkl.gz": "a9053501f5c6c44fe442e1e0640f770b8aec3760842d9ab7a2073f9728171168",
+    "abs_poster_final/logs/bridge_influence_full_fit_matched_target_Defense.pkl.gz": "7fc73630dde9fadbb39ba808d0785d8811f429a0d96b315b2152b59fcb0e5802"
+  },
+  "rules": [
+    [
+      "F5",
+      5,
+      "fine",
+      "exact",
+      true
+    ],
+    [
+      "F3",
+      3,
+      "fine",
+      "exact",
+      true
+    ],
+    [
+      "F10",
+      10,
+      "fine",
+      "exact",
+      true
+    ],
+    [
+      "M3",
+      3,
+      "medium",
+      "exact",
+      true
+    ],
+    [
+      "M5",
+      5,
+      "medium",
+      "exact",
+      true
+    ],
+    [
+      "M10",
+      10,
+      "medium",
+      "exact",
+      true
+    ],
+    [
+      "I5",
+      5,
+      "fine",
+      "bands",
+      true
+    ],
+    [
+      "S5",
+      5,
+      "fine",
+      "exact",
+      false
+    ],
+    [
+      "IM5",
+      5,
+      "medium",
+      "bands",
+      true
+    ]
+  ],
+  "protected_games": 483,
+  "protected_outcomes_opened": false,
+  "alternative_outcomes_computed": false
+}

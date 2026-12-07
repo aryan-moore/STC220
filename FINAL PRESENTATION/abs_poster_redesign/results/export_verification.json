@@ -1,0 +1,32 @@
+{
+  "dimensions_inches": [
+    40,
+    30
+  ],
+  "pages": 1,
+  "preview_pixels": [
+    8000,
+    6000
+  ],
+  "preview_dpi": 200,
+  "editable_svg_text_objects": 150,
+  "vector_figures": 6,
+  "embedded_pdf_fonts": [
+    "AAAAAA+Arial-BoldMT",
+    "AAAAAA+ArialMT"
+  ],
+  "text_intersections": 0,
+  "original_sources_preserved": 17,
+  "raw_game_data_accessed": false,
+  "protected_games_accessed": false,
+  "new_models_or_tests": 0,
+  "primary_contrasts": 6,
+  "sensitivity_rules": 9,
+  "reading_order": "top left to bottom left, top middle to bottom middle, top right to bottom right",
+  "native_design_app_render_tested": false,
+  "artifacts": {
+    "poster_abs_redesigned.pdf": "b298310ef42e478a7416997f2715f31064f8af875390f58abfdf05f58d86e953",
+    "poster_abs_redesigned.svg": "9ff601789d9153a4df6b82ab74d6ed01f6b924d3497009322d15d1a7c6b7a7be",
+    "poster_abs_redesigned_preview.png": "44a374477e0ee10595c2a3fe9dd7e35b89e6c68593c9e8be9465f83b679c78a0"
+  }
+}

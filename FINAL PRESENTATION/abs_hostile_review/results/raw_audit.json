@@ -1,0 +1,48 @@
+{
+  "source_rows": 395843,
+  "source_games": 1339,
+  "source_challenges": 5831,
+  "source_duplicate_keys": 0,
+  "challenge_duplicate_keys": 0,
+  "unmatched_challenges": 0,
+  "game_totals_match": true,
+  "role_checks": [
+    {
+      "role": "Batter",
+      "n": 58503,
+      "requests": 2604,
+      "corrections": 1294,
+      "retained_n": 41612,
+      "retained_corrections": 178,
+      "cells": 3706,
+      "retained_cells": 661,
+      "max_geometry_error": 7.327471962526033e-15,
+      "keys_match": true,
+      "availability_matches": true,
+      "labels_match": true,
+      "mask_matches": true
+    },
+    {
+      "role": "Defense",
+      "n": 129786,
+      "requests": 3103,
+      "corrections": 1799,
+      "retained_n": 114908,
+      "retained_corrections": 198,
+      "cells": 3707,
+      "retained_cells": 916,
+      "max_geometry_error": 2.1316282072803006e-14,
+      "keys_match": true,
+      "availability_matches": true,
+      "labels_match": true,
+      "mask_matches": true
+    }
+  ],
+  "count_transition_pairs": 294091,
+  "count_transition_anomalies": 1,
+  "first_pitch_nonzero_count": 0,
+  "count_source_limit": "Counts verified against Statcast and within-PA transitions; separate live-feed count fields absent from challenge table.",
+  "eligibility_limit": "Game ABS flag and fielding-roster position-pitcher proxy; no per-pitch technical-outage record.",
+  "protected_outcomes_opened": false,
+  "database_unchanged": true
+}

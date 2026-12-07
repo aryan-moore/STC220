@@ -1,0 +1,65 @@
+role,dimensions,dimension_count,opportunities,corrections,correction_pct,retained_cells
+Batter,none,0,58503,1294,100.0,1
+Batter,inning,1,58503,1294,100.0,9
+Batter,count,1,58503,1294,100.0,12
+Batter,stance,1,58503,1294,100.0,2
+Batter,score,1,58503,1294,100.0,3
+Batter,geometry,1,58503,1294,100.0,8
+Batter,inning + count,2,58037,1279,98.84080370942813,105
+Batter,inning + stance,2,58503,1294,100.0,18
+Batter,inning + score,2,58307,1293,99.9227202472952,26
+Batter,inning + geometry,2,58100,1251,96.67697063369397,67
+Batter,count + stance,2,58503,1294,100.0,24
+Batter,count + score,2,58503,1294,100.0,36
+Batter,count + geometry,2,58411,1241,95.90417310664606,86
+Batter,stance + score,2,58503,1294,100.0,6
+Batter,stance + geometry,2,58503,1294,100.0,16
+Batter,score + geometry,2,58503,1294,100.0,24
+Batter,inning + count + stance,3,57497,1260,97.3724884080371,205
+Batter,inning + count + score,3,56939,1248,96.44513137557959,264
+Batter,inning + count + geometry,3,53253,616,47.60432766615147,382
+Batter,inning + stance + score,3,58307,1293,99.9227202472952,52
+Batter,inning + stance + geometry,3,57549,1190,91.9629057187017,125
+Batter,inning + score + geometry,3,57528,1186,91.65378670788253,167
+Batter,count + stance + score,3,58503,1294,100.0,72
+Batter,count + stance + geometry,3,58341,1221,94.35857805255023,168
+Batter,count + score + geometry,3,57996,1145,88.4853168469861,214
+Batter,stance + score + geometry,3,58490,1289,99.61360123647604,47
+Batter,inning + count + stance + score,4,55219,1160,89.64451313755796,452
+Batter,inning + count + stance + geometry,4,48681,398,30.757341576506956,523
+Batter,inning + count + score + geometry,4,48397,311,24.034003091190108,566
+Batter,inning + stance + score + geometry,4,56574,1104,85.31684698608964,303
+Batter,count + stance + score + geometry,4,56995,957,73.95672333848532,334
+Batter,inning + count + stance + score + geometry,5,41612,178,13.75579598145286,661
+Defense,none,0,129786,1799,100.0,1
+Defense,inning,1,129786,1799,100.0,9
+Defense,count,1,129786,1799,100.0,12
+Defense,stance,1,129786,1799,100.0,2
+Defense,score,1,129786,1799,100.0,3
+Defense,geometry,1,129786,1799,100.0,8
+Defense,inning + count,2,129786,1799,100.0,108
+Defense,inning + stance,2,129786,1799,100.0,18
+Defense,inning + score,2,129438,1795,99.77765425236242,26
+Defense,inning + geometry,2,129671,1720,95.60867148415787,65
+Defense,count + stance,2,129786,1799,100.0,24
+Defense,count + score,2,129786,1799,100.0,36
+Defense,count + geometry,2,129745,1767,98.2212340188994,88
+Defense,stance + score,2,129786,1799,100.0,6
+Defense,stance + geometry,2,129786,1799,100.0,16
+Defense,score + geometry,2,129774,1789,99.44413563090606,23
+Defense,inning + count + stance,3,129557,1795,99.77765425236242,213
+Defense,inning + count + score,3,128737,1778,98.83268482490273,291
+Defense,inning + count + geometry,3,125064,841,46.74819344080044,402
+Defense,inning + stance + score,3,129438,1795,99.77765425236242,52
+Defense,inning + stance + geometry,3,129651,1706,94.83046136742635,127
+Defense,inning + score + geometry,3,128936,1641,91.21734296831573,166
+Defense,count + stance + score,3,129786,1799,100.0,72
+Defense,count + stance + geometry,3,129564,1688,93.82990550305725,163
+Defense,count + score + geometry,3,129300,1594,88.6047804335742,212
+Defense,stance + score + geometry,3,129761,1784,99.16620344635909,45
+Defense,inning + count + stance + score,4,127900,1764,98.05447470817121,555
+Defense,inning + count + stance + geometry,4,121000,464,25.792106725958867,553
+Defense,inning + count + score + geometry,4,120539,463,25.736520289049473,663
+Defense,inning + stance + score + geometry,4,127838,1381,76.76486937187326,287
+Defense,count + stance + score + geometry,4,128209,1291,71.7620900500278,325
+Defense,inning + count + stance + score + geometry,5,114908,198,11.006114508060033,916

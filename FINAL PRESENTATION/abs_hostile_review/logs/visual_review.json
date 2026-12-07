@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-06",
+  "poster_full_page_inspected": true,
+  "poster_actual_size_columns_inspected": [
+    "left",
+    "center",
+    "right"
+  ],
+  "main_exhibits_inspected": 6,
+  "supporting_exhibits_inspected": 4,
+  "oral_defense_pages_inspected": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "observed_clipping_or_text_overlap": false,
+  "editorial_perspectives": [
+    "skeptical professor",
+    "baseball fan without statistical training",
+    "poster judge"
+  ],
+  "five_second_editorial_assessment": "Subject and central retention contrast prominent; actual reader performance untested.",
+  "thirty_second_editorial_assessment": "Mechanics, motivating trade-off, rare-event support mechanism and consequence are connected; actual reader performance untested.",
+  "five_minute_editorial_assessment": "Estimates, intervals, denominators, grouping, weighting, measured balance, exploratory status and limits visible; exact implementation documented in methods.",
+  "real_human_comprehension_tested": false,
+  "remaining_scientific_limits": [
+    "causal identification",
+    "publication priority",
+    "independent confirmation",
+    "upstream eligibility and tracking authentication",
+    "full-pipeline/dependence coverage",
+    "current Canvas grading rubric"
+  ],
+  "pdf_sha256": "3a12a3128ddab1730818c94d6515f83a449896de4b0fcee79dfd7e031cb23659",
+  "svg_sha256": "efd47dfed0e13eb81e972dfd70a0a2efbe0d7a68139a9567857e9d264a198f97",
+  "oral_defense_sha256": "3f57b090a356063f419cbc9309eae2a2a7085b071117e177873930ba42aebd2c",
+  "native_design_application_tested": false
+}

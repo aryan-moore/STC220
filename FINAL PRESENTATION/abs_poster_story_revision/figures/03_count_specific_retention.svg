@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="15.7222in" height="8.61111in" viewBox="0 0 1132 620" role="img" aria-labelledby="title description">
+<title id="title">The Last Challenge</title>
+<desc id="description">Three questions: how challenge availability relates to review decisions, which successful challenges survive a comparable-situation restriction, and how changing the comparison population changes the estimated association.</desc>
+<rect x="0" y="0" width="1132" height="620" fill="#FAFAF7" stroke="none" stroke-width="1"/>
+<g id="figure-3-count-specific-success-retention">
+<text x="26" y="51.11" font-family="Arial" font-size="31" font-weight="700" fill="#14263D">First-pitch successes survive far more often</text>
+<text x="26" y="89.25" font-family="Arial" font-size="25" font-weight="400" fill="#64748B">% retained within each count; kept / original successful challenges</text>
+<text x="261.10091145833337" y="147.25" font-family="Arial" font-size="25" font-weight="700" fill="#20252B">0 strikes</text>
+<text x="579.719482421875" y="147.25" font-family="Arial" font-size="25" font-weight="700" fill="#20252B">1 strike</text>
+<text x="884.4342447916667" y="147.25" font-family="Arial" font-size="25" font-weight="700" fill="#20252B">2 strikes</text>
+<text x="26" y="215.25" font-family="Arial" font-size="25" font-weight="700" fill="#20252B">0 balls</text>
+<rect x="156.0" y="168" width="307.6666666666667" height="79" fill="#223348" stroke="#DCE0E3" stroke-width="0.6"/>
+<text x="269.30159505208337" y="200.3" font-family="Arial" font-size="30" font-weight="700" fill="#FFFFFF">37.6%</text>
+<text x="263.87361653645837" y="232.63" font-family="Arial" font-size="23" font-weight="400" fill="#FFFFFF">181 / 482</text>
+<rect x="467.6666666666667" y="168" width="307.6666666666667" height="79" fill="#e8e9e8" stroke="#DCE0E3" stroke-width="0.6"/>
+<text x="589.310546875" y="200.3" font-family="Arial" font-size="30" font-weight="700" fill="#20252B">3.1%</text>
+<text x="588.331787109375" y="232.63" font-family="Arial" font-size="23" font-weight="400" fill="#20252B">7 / 224</text>
+<rect x="779.3333333333334" y="168" width="307.6666666666667" height="79" fill="#fafaf7" stroke="#DCE0E3" stroke-width="0.6"/>
+<text x="900.9772135416667" y="200.3" font-family="Arial" font-size="30" font-weight="700" fill="#20252B">0.0%</text>
+<text x="899.9984537760417" y="232.63" font-family="Arial" font-size="23" font-weight="400" fill="#20252B">0 / 111</text>
+<text x="26" y="298.25" font-family="Arial" font-size="25" font-weight="700" fill="#20252B">1 ball</text>
+<rect x="156.0" y="251" width="307.6666666666667" height="79" fill="#d6d9da" stroke="#DCE0E3" stroke-width="0.6"/>
+<text x="277.64388020833337" y="283.3" font-family="Arial" font-size="30" font-weight="700" fill="#20252B">6.3%</text>
+<text x="270.26936848958337" y="315.63" font-family="Arial" font-size="23" font-weight="400" fill="#20252B">10 / 159</text>
+<rect x="467.6666666666667" y="251" width="307.6666666666667" height="79" fill="#fafaf7" stroke="#DCE0E3" stroke-width="0.6"/>
+<text x="589.310546875" y="283.3" font-family="Arial" font-size="30" font-weight="700" fill="#20252B">0.0%</text>
+<text x="588.331787109375" y="315.63" font-family="Arial" font-size="23" font-weight="400" fill="#20252B">0 / 178</text>
+<rect x="779.3333333333334" y="251" width="307.6666666666667" height="79" fill="#fafaf7" stroke="#DCE0E3" stroke-width="0.6"/>
+<text x="900.9772135416667" y="283.3" font-family="Arial" font-size="30" font-weight="700" fill="#20252B">0.0%</text>
+<text x="899.9984537760417" y="315.63" font-family="Arial" font-size="23" font-weight="400" fill="#20252B">0 / 146</text>
+<text x="26" y="381.25" font-family="Arial" font-size="25" font-weight="700" fill="#20252B">2 balls</text>
+<rect x="156.0" y="334" width="307.6666666666667" height="79" fill="#fafaf7" stroke="#DCE0E3" stroke-width="0.6"/>
+<text x="277.64388020833337" y="366.3" font-family="Arial" font-size="30" font-weight="700" fill="#20252B">0.0%</text>
+<text x="283.06087239583337" y="398.63" font-family="Arial" font-size="23" font-weight="400" fill="#20252B">0 / 65</text>
+<rect x="467.6666666666667" y="334" width="307.6666666666667" height="79" fill="#fafaf7" stroke="#DCE0E3" stroke-width="0.6"/>
+<text x="589.310546875" y="366.3" font-family="Arial" font-size="30" font-weight="700" fill="#20252B">0.0%</text>
+<text x="594.7275390625" y="398.63" font-family="Arial" font-size="23" font-weight="400" fill="#20252B">0 / 96</text>
+<rect x="779.3333333333334" y="334" width="307.6666666666667" height="79" fill="#fafaf7" stroke="#DCE0E3" stroke-width="0.6"/>
+<text x="900.9772135416667" y="366.3" font-family="Arial" font-size="30" font-weight="700" fill="#20252B">0.0%</text>
+<text x="899.9984537760417" y="398.63" font-family="Arial" font-size="23" font-weight="400" fill="#20252B">0 / 134</text>
+<text x="26" y="464.25" font-family="Arial" font-size="25" font-weight="700" fill="#20252B">3 balls</text>
+<rect x="156.0" y="417" width="307.6666666666667" height="79" fill="#fafaf7" stroke="#DCE0E3" stroke-width="0.6"/>
+<text x="277.64388020833337" y="449.3" font-family="Arial" font-size="30" font-weight="700" fill="#20252B">0.0%</text>
+<text x="283.06087239583337" y="481.63" font-family="Arial" font-size="23" font-weight="400" fill="#20252B">0 / 23</text>
+<rect x="467.6666666666667" y="417" width="307.6666666666667" height="79" fill="#fafaf7" stroke="#DCE0E3" stroke-width="0.6"/>
+<text x="589.310546875" y="449.3" font-family="Arial" font-size="30" font-weight="700" fill="#20252B">0.0%</text>
+<text x="594.7275390625" y="481.63" font-family="Arial" font-size="23" font-weight="400" fill="#20252B">0 / 58</text>
+<rect x="779.3333333333334" y="417" width="307.6666666666667" height="79" fill="#fafaf7" stroke="#DCE0E3" stroke-width="0.6"/>
+<text x="900.9772135416667" y="449.3" font-family="Arial" font-size="30" font-weight="700" fill="#20252B">0.0%</text>
+<text x="899.9984537760417" y="481.63" font-family="Arial" font-size="23" font-weight="400" fill="#20252B">0 / 123</text>
+<rect x="271.0" y="521" width="13.1" height="14" fill="#f7f7f5" stroke="none" stroke-width="1"/>
+<rect x="284.0" y="521" width="13.1" height="14" fill="#f1f2f0" stroke="none" stroke-width="1"/>
+<rect x="297.0" y="521" width="13.1" height="14" fill="#ecedeb" stroke="none" stroke-width="1"/>
+<rect x="310.0" y="521" width="13.1" height="14" fill="#e6e7e7" stroke="none" stroke-width="1"/>
+<rect x="323.0" y="521" width="13.1" height="14" fill="#e0e2e2" stroke="none" stroke-width="1"/>
+<rect x="336.0" y="521" width="13.1" height="14" fill="#dadddd" stroke="none" stroke-width="1"/>
+<rect x="349.0" y="521" width="13.1" height="14" fill="#d5d8d9" stroke="none" stroke-width="1"/>
+<rect x="362.0" y="521" width="13.1" height="14" fill="#cfd2d4" stroke="none" stroke-width="1"/>
+<rect x="375.0" y="521" width="13.1" height="14" fill="#c9cdcf" stroke="none" stroke-width="1"/>
+<rect x="388.0" y="521" width="13.1" height="14" fill="#c3c8cb" stroke="none" stroke-width="1"/>
+<rect x="401.0" y="521" width="13.1" height="14" fill="#bec2c6" stroke="none" stroke-width="1"/>
+<rect x="414.0" y="521" width="13.1" height="14" fill="#b8bdc2" stroke="none" stroke-width="1"/>
+<rect x="427.0" y="521" width="13.1" height="14" fill="#b2b8bd" stroke="none" stroke-width="1"/>
+<rect x="440.0" y="521" width="13.1" height="14" fill="#acb2b8" stroke="none" stroke-width="1"/>
+<rect x="453.0" y="521" width="13.1" height="14" fill="#a7adb4" stroke="none" stroke-width="1"/>
+<rect x="466.0" y="521" width="13.1" height="14" fill="#a1a8af" stroke="none" stroke-width="1"/>
+<rect x="479.0" y="521" width="13.1" height="14" fill="#9ba3aa" stroke="none" stroke-width="1"/>
+<rect x="492.0" y="521" width="13.1" height="14" fill="#959da6" stroke="none" stroke-width="1"/>
+<rect x="505.0" y="521" width="13.1" height="14" fill="#9098a1" stroke="none" stroke-width="1"/>
+<rect x="518.0" y="521" width="13.1" height="14" fill="#8a939c" stroke="none" stroke-width="1"/>
+<rect x="531.0" y="521" width="13.1" height="14" fill="#848d98" stroke="none" stroke-width="1"/>
+<rect x="544.0" y="521" width="13.1" height="14" fill="#7e8893" stroke="none" stroke-width="1"/>
+<rect x="557.0" y="521" width="13.1" height="14" fill="#79838e" stroke="none" stroke-width="1"/>
+<rect x="570.0" y="521" width="13.1" height="14" fill="#737d8a" stroke="none" stroke-width="1"/>
+<rect x="583.0" y="521" width="13.1" height="14" fill="#6d7885" stroke="none" stroke-width="1"/>
+<rect x="596.0" y="521" width="13.1" height="14" fill="#677380" stroke="none" stroke-width="1"/>
+<rect x="609.0" y="521" width="13.1" height="14" fill="#626e7c" stroke="none" stroke-width="1"/>
+<rect x="622.0" y="521" width="13.1" height="14" fill="#5c6877" stroke="none" stroke-width="1"/>
+<rect x="635.0" y="521" width="13.1" height="14" fill="#566372" stroke="none" stroke-width="1"/>
+<rect x="648.0" y="521" width="13.1" height="14" fill="#505e6e" stroke="none" stroke-width="1"/>
+<rect x="661.0" y="521" width="13.1" height="14" fill="#4b5869" stroke="none" stroke-width="1"/>
+<rect x="674.0" y="521" width="13.1" height="14" fill="#455365" stroke="none" stroke-width="1"/>
+<rect x="687.0" y="521" width="13.1" height="14" fill="#3f4e60" stroke="none" stroke-width="1"/>
+<rect x="700.0" y="521" width="13.1" height="14" fill="#39485b" stroke="none" stroke-width="1"/>
+<rect x="713.0" y="521" width="13.1" height="14" fill="#344357" stroke="none" stroke-width="1"/>
+<rect x="726.0" y="521" width="13.1" height="14" fill="#2e3e52" stroke="none" stroke-width="1"/>
+<rect x="739.0" y="521" width="13.1" height="14" fill="#28394d" stroke="none" stroke-width="1"/>
+<rect x="752.0" y="521" width="13.1" height="14" fill="#223349" stroke="none" stroke-width="1"/>
+<rect x="765.0" y="521" width="13.1" height="14" fill="#1d2e44" stroke="none" stroke-width="1"/>
+<rect x="778.0" y="521" width="13.1" height="14" fill="#17293f" stroke="none" stroke-width="1"/>
+<text x="255.1015625" y="561.82" font-family="Arial" font-size="22" font-weight="400" fill="#64748B">0%</text>
+<text x="508.98388671875" y="561.82" font-family="Arial" font-size="22" font-weight="400" fill="#64748B">20%</text>
+<text x="768.98388671875" y="561.82" font-family="Arial" font-size="22" font-weight="400" fill="#64748B">40%</text>
+<text x="156" y="558.82" font-family="Arial" font-size="22" font-weight="400" fill="#64748B">Retained</text>
+</g>
+</svg>

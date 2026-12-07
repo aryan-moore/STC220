@@ -1,0 +1,35 @@
+Player,Positions played,May play,Trackman ID,Bats,Throws,PA 2024,PA 2025,PA 2026,IP 2024,IP 2025,IP 2026,NIL,acquisition,nil,pitcher
+Aiden Sims,SP 100%,P,831365,LHB,RHP,0,0,0,0.0,13.0,68.0,"$60,000",Retained,60000,True
+Andrew Fischer,1B 92%,"1B, DH",702652,LHB,RHP,252,292,0,0.0,0.0,0.0,"$380,000",Drafted,380000,False
+Billy Amick,3B 98%,"1B, 2B, 3B, DH",701771,RHB,RHP,292,0,0,0.0,0.0,0.0,"$170,000",Drafted,170000,False
+Blake Binderup,DH 55% / 1B 45%,"1B, DH",702713,RHB,RHP,49,135,110,0.0,0.0,0.0,"$25,000",Retained,25000,False
+Blake LaBuda,C 83% / DH 17% + C (roster listing),"C, 1B, DH",1000297905,RHB,RHP,0,0,9,0.0,0.0,0.0,$0,Retained,0,False
+Boston Kellner,SS 100%,"1B, 2B, 3B, SS, DH",828162,RHB,RHP,0,0,223,0.0,0.0,0.0,"$5,000",Retained,5000,False
+Brody Donay,DH 52% / C 35% / 1B 12%,"C, 1B, DH",701330,RHB,RHP,190,238,0,0.0,0.0,0.0,"$150,000",Drafted,150000,False
+Caden McCoy,P (roster listing),P,,RHB,LHP,0,0,0,0.0,22.0,0.0,$0,Retained,0,True
+Charles Davalan,LF 75% / CF 25%,"LF, CF, RF, DH",804560,LHB,RHP,278 (ASUN),317,0,0.0,0.0,0.0,"$170,000",Drafted,170000,False
+Chase Shores,SP 62% / RP 35%,P,702274,RHB,RHP,0,0,0,0.0,63.7,0.0,"$45,000",Drafted,45000,True
+Chris Hacopian,2B 68% / DH 32%,"1B, 2B, 3B, SS, DH",806680,RHB,RHP,263 (BIG10),245 (BIG10),195,0.0,0.0,0.0,"$40,000",Retained,40000,False
+Clayton Freshcorn,CP 55% / RP 31% / SP 14%,P,827621,RHB,RHP,0,0,0,0.0,27.0,54.3,"$75,000",Retained,75000,True
+Cooper Fulbright,P (roster listing),P,,RHB,RHP,0,0,0,0.0,0.0,0.0,$0,Retained,0,True
+David Ramirez,P (roster listing),P,,LHB,LHP,0,0,0,0.0,0.0,0.0,$0,Retained,0,True
+Gage Jump,SP 96%,P,1000029374,LHB,LHP,0,0,0,83.0,0.0,0.0,"$215,000",Drafted,215000,True
+Gavin Casas,1B 70% / 3B 30%,"1B, 2B, 3B, DH",694470,LHB,RHP,210,0,0,0.0,0.0,0.0,$0,Drafted,0,False
+Gavin Grahovac,"1B 83% / 3B 17% + LF, RF by ruling","1B, 2B, 3B, LF, RF, DH",800606,RHB,RHP,328,26,273,0.0,0.0,0.0,"$80,000",Retained,80000,False
+Gavin Lyons,RP 75% / SP 17%,P,827436,RHB,RHP,0,0,0,0.0,25.0,69.3,$0,Retained,0,True
+Greg Farone,SP 99%,P,805661,LHB,LHP,0,0,0,71.7,0.0,0.0,"$20,000",Drafted,20000,True
+Hunter Ensley,CF 100%,"LF, CF, RF, DH",1000069609,RHB,RHP,252,282,0,0.0,0.0,0.0,"$65,000",Drafted,65000,False
+Jake Duer,LF 73% / DH 27%,"LF, RF, DH",808786,LHB,LHP,4 (BIG12),164 (AMER),256,0.0,0.0,0.0,"$30,000",Retained,30000,False
+Juan Vargas,RP 73% / SP 27%,P,10957559,RHB,RHP,0,0,0,11.7 (OVC),26.0 (OVC),26.3,$0,Retained,0,True
+Kade Anderson,SP 100%,P,807739,LHB,LHP,0,0,0,38.3,119.0,0.0,"$250,000",Drafted,250000,True
+Kavares Tears,RF 77% / CF 19%,"LF, CF, RF, DH",701837,LHB,LHP,293,0,0,0.0,0.0,0.0,"$250,000",Drafted,250000,False
+Luke Billings,RP 100% + UT (roster listing),"1B, 2B, 3B, SS, LF, CF, RF, DH, P",805607,RHB,RHP,0,0,1,0.0,0.0,1.3,$0,Retained,0,False
+Luke Heyman,C 91%,"C, 1B, DH",701326,RHB,RHP,304,204,0,0.0,0.0,0.0,"$95,000",Drafted,95000,False
+MJ Bollinger,P (roster listing),P,,RHB,RHP,0,0,0,0.0,44.3 (AMER),0.0,$0,Retained,0,True
+Nico Partida,3B 100%,"1B, 2B, 3B, DH",10100750,RHB,RHP,0,0,213,0.0,0.0,0.0,"$85,000",Retained,85000,False
+Pico Kohn,SP 100%,P,1000091445,LHB,LHP,0,0,0,29.3,80.0,0.0,"$55,000",Drafted,55000,True
+Riley Quick,SP 100%,P,804981,RHB,RHP,0,0,0,3.0,62.0,0.0,"$50,000",Drafted,50000,True
+Sam Erickson,LF 100% + OF (roster listing),"LF, CF, RF, DH",815384,RHB,LHP,0,15,3,0.0,0.0,0.0,$0,Retained,0,False
+Wehiwa Aloy,SS 100%,"1B, 2B, 3B, SS, DH",814450,RHB,RHP,274,311,0,0.0,0.0,0.0,"$375,000",Drafted,375000,False
+Weston Moss,SP 99%,P,814320,RHB,RHP,0,0,0,23.7,48.0,64.3,"$20,000",Retained,20000,True
+Zach Root,SP 100%,P,1000092077,LHB,LHP,0,0,0,61.3 (AMER),99.3,0.0,"$265,000",Drafted,265000,True

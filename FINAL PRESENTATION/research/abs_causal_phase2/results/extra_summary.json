@@ -1,0 +1,24 @@
+{
+  "authorized_games": 1942,
+  "extra_games": 171,
+  "entering10_team_games": 342,
+  "end9_inventory_counts": {
+    "0": 112,
+    "1": 157,
+    "2": 73
+  },
+  "recipients_team_games": 112,
+  "recipient_games": 92,
+  "recipient_tenth_adverse_takes": 846,
+  "recipient_tenth_available_proxy": 790,
+  "recipient_tenth_requests": 36,
+  "recipient_tenth_corrections": 17,
+  "recipient_zero_tenth_adverse": 2,
+  "recipient_zero_tenth_available": 2,
+  "all_extra_replenishments": 126,
+  "low_speed_pitcher_proxy_extra_takes": 5,
+  "replay_issues": 0,
+  "legal_opportunities_exact": false,
+  "causal_models_fit": 0,
+  "decision": "NO-GO for causal strategic response/per-legal-opportunity effects; deterministic known-zero access accounting assessed separately."
+}

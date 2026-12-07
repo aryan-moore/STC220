@@ -1,0 +1,17 @@
+{
+  "game_pk": 825000,
+  "at_bat_number": 31,
+  "pitch_number": 3,
+  "official_feed_overturned": false,
+  "local_overturned": false,
+  "challenger_id": 691016,
+  "challenge_team_id": 133,
+  "local_middle_plate_x": -0.7172014387328836,
+  "local_middle_plate_z": 1.4737556636243163,
+  "feed_pX": -0.6677417031130234,
+  "feed_pZ": 1.5717627040074387,
+  "local_independent_margin": 0.7667005037527215,
+  "source_unsigned_inches": 0.7634916092690895,
+  "feed_coordinate_margin": -0.415152448089265,
+  "conclusion": "Frozen review label agrees with newly fetched official feed. Different public coordinate inputs give different classifications. No corrected assignment distance was established."
+}

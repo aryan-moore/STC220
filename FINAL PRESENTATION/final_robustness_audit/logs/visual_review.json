@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-06",
+  "pdf_sha256": "4f83f5c0d77778014aa1f782466a0d368e9e2b4ec51e9927a3fc4c532bdfac4c",
+  "pptx_sha256": "8703b70114fa2424bcc3f9576559c6de3275884cca282c310aa9985a78fa72b8",
+  "preview_sha256": "a44f22bc7c1083a13d996c4284a47dca1fc566035be7c8d960828e5f6aa47f64",
+  "all_four_figures_checked": true,
+  "full_poster_inspected": true,
+  "actual_size_crops_inspected": [
+    "left",
+    "main_chart",
+    "bottom"
+  ],
+  "result": "Final PDF and four diagnostic vector figures are readable without text clipping, overlaps, missing glyphs or unsupported zero-effect/causal claims.",
+  "native_powerpoint_application_render_checked": false,
+  "remaining_print_item": "Confirm any additional authors and exact affiliation/advisor details; review copy uses only Aryan Moore and STC 220.",
+  "figure_hashes": {
+    "01_matching_sensitivity.pdf": "7b676801726760138e0dc62d99ce426ec2ad5c608e7e948bd594db3a9ddd6e5d",
+    "02_cluster_deletion.pdf": "10674b78eafe63cab33e273dc54f8e9f7e3695dfda1075a2739e0d01bdd1ff5d",
+    "03_raw_and_adjusted.pdf": "c2d932d400f81f309e29a9719fc92f180ba1822fbe556b96d559a1d604928084",
+    "04_composition_explanation.pdf": "5c5346c32abb2809ae59da0a8a5b43725a3b854c15a7798ef587c419e0028709"
+  }
+}

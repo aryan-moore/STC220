@@ -1,0 +1,19 @@
+{
+  "abs_inventory_paper/tables/unified_outcomes.csv": "cfcc4d73e8ec4f82d751caff6d7ee1afae233cda20200aa164dc8661fef84eb1",
+  "abs_poster_final/tables/bridge_results.csv": "44fa3d72343cdfc21e298c35f7d2884ac1736cdf959a4e2eabafa69e6b578089",
+  "abs_poster_final/tables/retention_totals.csv": "f0399bea02aa7e705b81bec93d9e4bfe9a7a4583443d2e21b5ea0c207d617c9e",
+  "abs_poster_final/tables/profile_summary.csv": "6eb462629cba339155ea1f93438306ff7812911e7cc2720599a097562383daa8",
+  "abs_methods_extension/results/selection_bridge_changes.csv": "6784000447272dfd3e3df6fcfef59b5429a2649047bdbf3949c0fb7797edc9d0",
+  "FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv": "226c8d5d7bf1f427870bffd46f684cc7785c85f7b9c0f702ee793b1dd0ac4ba2",
+  "FINAL PRESENTATION/final_robustness_audit/protocol.md": "39f62d7e6374ab62fb5f1da6f20a4041d80c1c8513513d3ace235bc49f812f43",
+  "FINAL PRESENTATION/final_robustness_audit/claims_and_limitations.md": "498c01f29ed9883ba0693141c239cba924fdba44daebfc89f9e6b5d897fa52d0",
+  "FINAL PRESENTATION/roster_analytics_poster/sources/schedule.json": "c8cda6a8ea1f5a1094de926d46f48475ccb3488e0c4bc0a6453073495f5d8f4c",
+  "abs_poster_final/poster_content.md": "bb2149fe64c6af6472409309b813f4b39bd4dd49c061b96403df59de1368576e",
+  "FINAL PRESENTATION/poster/poster_print.pdf": "4add9dcfbfcadfe158390915c935285b6baae6985d7459dd1835cd78246fb9fe",
+  "FINAL PRESENTATION/poster/poster_preview.png": "efeb6fe93f94953b94092756ba148b7d0e964c00a8921a29d318333f0463217b",
+  "FINAL PRESENTATION/poster/README.md": "81fb6c255bca6a82dbef6af3b9dfc19d1b7a3e4ad0b83b071637ae8fe874d97a",
+  "FINAL PRESENTATION/poster/poster_editable.pptx": "a6daff5db66722e7f01ac482c84a25393c8ff03fb3cca069e43d5a5ec3e8a9f0",
+  "FINAL PRESENTATION/final_robustness_audit/poster_revised.pdf": "4f83f5c0d77778014aa1f782466a0d368e9e2b4ec51e9927a3fc4c532bdfac4c",
+  "FINAL PRESENTATION/final_robustness_audit/poster_revised.pptx": "8703b70114fa2424bcc3f9576559c6de3275884cca282c310aa9985a78fa72b8",
+  "FINAL PRESENTATION/final_robustness_audit/poster_revised_preview.png": "a44f22bc7c1083a13d996c4284a47dca1fc566035be7c8d960828e5f6aa47f64"
+}

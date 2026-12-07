@@ -1,0 +1,4 @@
+outcome,arithmetic_did,causal_estimate,assignment_valid_ci_available,team_and_calendar_FE_did
+requests_per_team_game,-1.004916829745597,False,False,-0.9828655441029855
+corrections_per_team_game,-0.5522260273972603,False,False,-0.5242751421756796
+success_percent,-3.878151951010416,False,False,

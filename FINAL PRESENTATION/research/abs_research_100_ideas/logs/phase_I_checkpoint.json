@@ -1,0 +1,14 @@
+{
+  "phase": "I",
+  "registry_rows": 100,
+  "unique_ids": true,
+  "triage_counts": {
+    "YELLOW": 57,
+    "GREEN": 35,
+    "RED": 8
+  },
+  "registry_sha256": "eb96189d117f83a1b1a84f352c798228f721136edc65fe131770bdbca9ecfaf7",
+  "protected_games_accessed": false,
+  "prior_files": 2831,
+  "status": "Initial registry frozen before new tests; numerical audit and source pilots next"
+}

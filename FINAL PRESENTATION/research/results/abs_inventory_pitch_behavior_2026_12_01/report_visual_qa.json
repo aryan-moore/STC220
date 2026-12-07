@@ -1,0 +1,72 @@
+{
+  "pdf": "/Users/aryanmoore/Documents/Classes/STC220/reports/pdf/abs_inventory_pitch_behavior_2026_12_01.pdf",
+  "pdf_sha256": "cbb0097ec40a2437b96fc0c6c5b7174a9dc9719d2afe1d39be6db53be0bb0745",
+  "page_count": 12,
+  "all_pages_rendered": true,
+  "text_bounds_checked": true,
+  "pages": [
+    {
+      "page": 1,
+      "text_characters": 2174,
+      "image": "results/abs_inventory_pitch_behavior_2026_12_01/qa/page_01.png"
+    },
+    {
+      "page": 2,
+      "text_characters": 2156,
+      "image": "results/abs_inventory_pitch_behavior_2026_12_01/qa/page_02.png"
+    },
+    {
+      "page": 3,
+      "text_characters": 2261,
+      "image": "results/abs_inventory_pitch_behavior_2026_12_01/qa/page_03.png"
+    },
+    {
+      "page": 4,
+      "text_characters": 1534,
+      "image": "results/abs_inventory_pitch_behavior_2026_12_01/qa/page_04.png"
+    },
+    {
+      "page": 5,
+      "text_characters": 2338,
+      "image": "results/abs_inventory_pitch_behavior_2026_12_01/qa/page_05.png"
+    },
+    {
+      "page": 6,
+      "text_characters": 1764,
+      "image": "results/abs_inventory_pitch_behavior_2026_12_01/qa/page_06.png"
+    },
+    {
+      "page": 7,
+      "text_characters": 2118,
+      "image": "results/abs_inventory_pitch_behavior_2026_12_01/qa/page_07.png"
+    },
+    {
+      "page": 8,
+      "text_characters": 1949,
+      "image": "results/abs_inventory_pitch_behavior_2026_12_01/qa/page_08.png"
+    },
+    {
+      "page": 9,
+      "text_characters": 1601,
+      "image": "results/abs_inventory_pitch_behavior_2026_12_01/qa/page_09.png"
+    },
+    {
+      "page": 10,
+      "text_characters": 2238,
+      "image": "results/abs_inventory_pitch_behavior_2026_12_01/qa/page_10.png"
+    },
+    {
+      "page": 11,
+      "text_characters": 2851,
+      "image": "results/abs_inventory_pitch_behavior_2026_12_01/qa/page_11.png"
+    },
+    {
+      "page": 12,
+      "text_characters": 2929,
+      "image": "results/abs_inventory_pitch_behavior_2026_12_01/qa/page_12.png"
+    }
+  ],
+  "visual_inspection_required": false,
+  "visual_inspection_completed": true,
+  "visual_inspection_result": "All 12 pages inspected in contact sheets; full-size physical and event pages checked; no clipping, overlap, or orphan pages"
+}

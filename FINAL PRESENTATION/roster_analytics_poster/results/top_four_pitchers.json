@@ -1,0 +1,54 @@
+[
+  {
+    "row": 5,
+    "rank": 1.0,
+    "player": "Hagen Smith",
+    "position": "SP",
+    "school": "Arkansas",
+    "metric": "Mix",
+    "score": 4.108,
+    "nil": 380000,
+    "sample": "Qualified",
+    "status": "Drafted",
+    "drafted_by": "LSU"
+  },
+  {
+    "row": 6,
+    "rank": 2.0,
+    "player": "Kade Anderson",
+    "position": "SP",
+    "school": "LSU",
+    "metric": "Mix",
+    "score": 4.098,
+    "nil": 250000,
+    "sample": "Qualified",
+    "status": "Drafted",
+    "drafted_by": "TEXAS A&M"
+  },
+  {
+    "row": 7,
+    "rank": 3.0,
+    "player": "Gage Jump",
+    "position": "SP",
+    "school": "LSU",
+    "metric": "Mix",
+    "score": 4.09,
+    "nil": 215000,
+    "sample": "Qualified",
+    "status": "Drafted",
+    "drafted_by": "TEXAS A&M"
+  },
+  {
+    "row": 8,
+    "rank": 4.0,
+    "player": "Zach Root",
+    "position": "SP",
+    "school": "Arkansas",
+    "metric": "Mix",
+    "score": 3.736,
+    "nil": 265000,
+    "sample": "Qualified",
+    "status": "Drafted",
+    "drafted_by": "TEXAS A&M"
+  }
+]

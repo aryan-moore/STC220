@@ -1,0 +1,2 @@
+estimate,se,ci_low,ci_high,p_exploratory,three_way_se,three_way_variance,comparison,limitation
+-0.10903850874233902,0.021962442170773127,-0.15208489539705433,-0.06599212208762369,6.878197448656987e-07,0.023830806101390496,0.0005679073194420705,Unfavorable-near minus favorable-near triple risk contrast,Secondary target comparison under one fixed model; not causal or a perception test

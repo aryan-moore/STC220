@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="12.1111in" height="4.26389in" viewBox="0 0 872 307" role="img" aria-labelledby="title description">
+<title id="title">The Last Challenge</title>
+<desc id="description">Read each column top to bottom, then move right. Compare ABS inventory associations, audit retained correction events, and examine count composition and support sensitivity.</desc>
+<rect x="0" y="0" width="872" height="307" fill="#FAFAF7" stroke="none" stroke-width="1"/>
+<g id="figure-1-shared-bank">
+<text x="26" y="49.49" font-family="Arial" font-size="29" font-weight="700" fill="#20252B">Automated Ball-Strike System (ABS)</text>
+<text x="26" y="90.87" font-family="Arial" font-size="27" font-weight="400" fill="#20252B">Teams start with two, shared by batting and defense.</text>
+<circle cx="109" cy="162" r="41" fill="#FAFAF7" stroke="#14263D" stroke-width="2"/>
+<text x="93.427734375" y="180.36" font-family="Arial" font-size="56" font-weight="700" fill="#14263D">2</text>
+<circle cx="763" cy="162" r="41" fill="#FAFAF7" stroke="#B33A3A" stroke-width="2"/>
+<text x="747.427734375" y="180.36" font-family="Arial" font-size="56" font-weight="700" fill="#B33A3A">1</text>
+<line x1="171" y1="162" x2="701" y2="162" stroke="#B33A3A" stroke-width="3"/>
+<polygon points="701,162 689,155 689,169" fill="#B33A3A" stroke="none" stroke-width="1"/>
+<text x="351.209716796875" y="138.87" font-family="Arial" font-size="27" font-weight="700" fill="#B33A3A">Failed review</text>
+<text x="383.23828125" y="202.06" font-family="Arial" font-size="26" font-weight="400" fill="#B33A3A">uses one</text>
+<text x="26" y="257.87" font-family="Arial" font-size="27" font-weight="400" fill="#20252B">An overturn preserves the current balance.</text>
+</g>
+</svg>

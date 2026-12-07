@@ -1,0 +1,42 @@
+{
+  "scope": "Semi-fictional SEC course exercise, frozen connected snapshots retrieved December 6, 2026",
+  "historical_teams": 16,
+  "historical_roster_players": 576,
+  "board_rows": 789,
+  "qualified_pitcher_board": 74,
+  "qualified_hitter_board": 72,
+  "board_sample_rule": "PA >= 80 / IP >= 15; official sample if model sample unavailable; use saved Qualified flag",
+  "pre_players": 18,
+  "post_players": 34,
+  "retained_nil": 420000,
+  "drafted_nil": 2555000,
+  "total_nil": 2975000,
+  "remaining_nil": 25000,
+  "cap": 3000000,
+  "cap_used_pct": 99.16666666666667,
+  "drafted_pitchers": 7,
+  "drafted_hitters": 9,
+  "drafted_pitcher_nil": 900000,
+  "drafted_hitter_nil": 1655000,
+  "top4_pitchers_acquired": 3,
+  "top4_pitchers_nil": 730000,
+  "top3_rotation": [
+    "Kade Anderson",
+    "Gage Jump",
+    "Zach Root"
+  ],
+  "lineup_drafted_starters": 7,
+  "missing_official_roles": [
+    "Backup reliever 3"
+  ],
+  "final_simulation_results_available": false,
+  "known_source_conflicts": [
+    "Earlier provisional post-roster slots differ from official depth chart. Use official assignments.",
+    "Team Needs is a draft working sheet; do not treat its open slots as final official depth.",
+    "Round by Round contains reconstructed positions and empty rounds 17-20. Use direct J:N log only.",
+    "Historical team totals are all games. SEC-only cost-per-win claim cannot be verified here.",
+    "Later Bat/Mix board scores differ from early 0-100 quality heuristics and cannot be compared numerically.",
+    "Hunter Ensley is unscored on the current board. Retain in roster and payroll; omit from score scatter.",
+    "Model fitting code and raw validation pairs for submitted Bat/Mix claims are unavailable. Do not report validation R-squared, p-values or projected wins."
+  ]
+}

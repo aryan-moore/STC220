@@ -1,0 +1,20 @@
+{
+  "inputs": {
+    "results/abs_inventory_pitch_behavior_2026_12_01/authorized_events.pkl.gz": "5d1f2db742abf5f6332caf15db59e13964089dfee5a468cdd70110f42faf7d2c",
+    "results/four_new_candidates_2026_11_29/authorized_2026.pkl.gz": "8530e56aa77bb99679d347bd73b977b367e7e5c03fc123d2f3591b300b04fb8b",
+    "results/abs_inventory_pitch_behavior_2026_12_01/analysis_sample.pkl.gz": "9e5de3d3000664790eced3671ee1dd6baaaebc7d9dcb08b4adfef9e856e205f1"
+  },
+  "split_sha256": "7f746f81b561b01f72cc0376e262485612f592390aa0ce7a7d72ef8d82d378a9",
+  "protocol_sha256": "49fe5e222f9a8b6c30c07818120d8cf9966fefafbe93eb6ae76445e44feadf79",
+  "authorized_games": 1942,
+  "protected_excluded": 483,
+  "protected_outcomes_accessed": false,
+  "raw_rows": 573061,
+  "opportunities": 293591,
+  "plate_appearances": 144395,
+  "cache_sha256": {
+    "authorized_pitches.pkl.gz": "215b38182f473bb89bb4eecc9789cc4b7081d14fe477c2328317d4bec1ea5a05",
+    "opportunities.pkl.gz": "ea6c90dc39ebaf7ae4df102b9d057513abcc540333010874fc1cc5f95f5ae8ef",
+    "plate_appearances.pkl.gz": "a4ec595435062361ed9de666309a819aa4775e86a400d783d4a46c8356d3a3ac"
+  }
+}
