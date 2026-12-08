@@ -1,0 +1,54 @@
+{
+  "chosen_baseline_class": "logistic",
+  "selection_basis": "opportunity-weighted June+July expanding-window validation log loss, B only",
+  "best_configs": [
+    {
+      "model": "logistic",
+      "block": "B",
+      "config": 0,
+      "logloss": 0.057335123375075264
+    },
+    {
+      "model": "logistic",
+      "block": "C",
+      "config": 0,
+      "logloss": 0.057487867370537876
+    },
+    {
+      "model": "boosting",
+      "block": "B",
+      "config": 1,
+      "logloss": 0.05810023512021544
+    },
+    {
+      "model": "boosting",
+      "block": "C",
+      "config": 1,
+      "logloss": 0.05814709137370413
+    },
+    {
+      "model": "forest",
+      "block": "B",
+      "config": 0,
+      "logloss": 0.05965007345730796
+    },
+    {
+      "model": "forest",
+      "block": "C",
+      "config": 0,
+      "logloss": 0.06003876864229208
+    },
+    {
+      "model": "tree",
+      "block": "B",
+      "config": 1,
+      "logloss": 0.06347979668399716
+    },
+    {
+      "model": "tree",
+      "block": "C",
+      "config": 1,
+      "logloss": 0.06366516289215356
+    }
+  ]
+}

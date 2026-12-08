@@ -1,0 +1,7 @@
+{
+  "mean": 0.021756707908525547,
+  "concentration": 663.3436846649845,
+  "latent_sd": 0.005660093747936407,
+  "converged": true,
+  "interpretation": "Unadjusted diagnostic, not skill: varying geometry/context violates exchangeable equal-risk trials within catcher."
+}

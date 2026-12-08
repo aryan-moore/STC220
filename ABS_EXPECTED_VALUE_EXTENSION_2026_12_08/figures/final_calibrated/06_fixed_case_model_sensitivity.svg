@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="920.16pt" height="511.488pt" viewBox="0 0 920.16 511.488" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-08T09:34:20.455502</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M -0 511.488 
+L 920.16 511.488 
+L 920.16 0 
+L -0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="text_1">
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'" transform="translate(29.52 100.05525)">Hunter Feduccia | 2026-07-30</text>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'" transform="translate(29.52 117.5465)">Steven Matz to Langford, Wyatt</text>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'" transform="translate(29.52 134.77525)">Inning 7 | 3–2 | margin +0.035 in</text>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'" transform="translate(29.52 152.2665)">Current-call benefit: 0.712 run-equivalents</text>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'" transform="translate(29.52 166.536)"/>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'" transform="translate(29.52 186.9865)">Raw logistic p=55.5%</text>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'" transform="translate(29.52 204.860125)">One-left EV +0.323; two-left EV +0.387</text>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'" transform="translate(29.52 218.616)"/>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'" transform="translate(29.52 239.0665)">Calibrated tracking p=100.0%</text>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'" transform="translate(29.52 256.940125)">One-left EV +0.712; two-left EV +0.712</text>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'" transform="translate(29.52 270.696)"/>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'" transform="translate(29.52 291.1465)">Assumed 1-inch margin uncertainty: p=51.4%</text>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'" transform="translate(29.52 309.020125)">One-left EV +0.297; two-left EV +0.346</text>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'" transform="translate(29.52 322.776)"/>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'" transform="translate(29.52 343.2265)">Actual: review; ball four changed to strike three.</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start" x="29.52" y="65.28" transform="rotate(-0 29.52 65.28)">The actual successful review</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="text_3">
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'" transform="translate(505.76367 100.05525)">Hunter Feduccia | 2026-05-11</text>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'" transform="translate(505.76367 117.641875)">Drew Rasmussen to Piñango, Yohendrick</text>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'" transform="translate(505.76367 134.77525)">Inning 5 | 0–0 | margin +0.173 in</text>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'" transform="translate(505.76367 152.2665)">Current-call benefit: 0.033 run-equivalents</text>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'" transform="translate(505.76367 166.536)"/>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'" transform="translate(505.76367 186.9865)">Raw logistic p=76.3%</text>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'" transform="translate(505.76367 204.860125)">One-left EV -0.040; two-left EV +0.017</text>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'" transform="translate(505.76367 218.616)"/>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'" transform="translate(505.76367 239.0665)">Calibrated tracking p=100.0%</text>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'" transform="translate(505.76367 256.940125)">One-left EV +0.033; two-left EV +0.033</text>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'" transform="translate(505.76367 270.696)"/>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'" transform="translate(505.76367 291.1465)">Assumed 1-inch margin uncertainty: p=56.9%</text>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'" transform="translate(505.76367 309.020125)">One-left EV -0.075; two-left EV -0.012</text>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'" transform="translate(505.76367 322.776)"/>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'" transform="translate(505.76367 343.2265)">Actual: no request. Original flip is not robust.</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start" x="505.76367" y="65.28" transform="rotate(-0 505.76367 65.28)">The original inventory-flip example</text>
+   </g>
+  </g>
+  <g id="text_5">
+   <text style="font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: middle" x="460.08" y="23.717344" transform="rotate(-0 460.08 23.717344)">Keep the same real pitches when the model changes</text>
+  </g>
+  <g id="text_6">
+   <text style="font-size: 9.4px; font-family: 'DejaVu Sans'" transform="translate(10.8 470.381813)">The second pitch was selected under the original logistic model as the earliest supported Feduccia inventory-flip example. We keep it after recalibration.</text>
+   <text style="font-size: 9.4px; font-family: 'DejaVu Sans'" transform="translate(10.8 483.541812)">Its apparent one/two recommendation difference disappears with better reviewed-data calibration. No replacement player or more favorable pitch was chosen.</text>
+   <text style="font-size: 9.4px; font-family: 'DejaVu Sans'" transform="translate(10.8 496.701813)">All values are model outputs, not catcher effects, player mistakes or wins gained. Fixed original-case uncertainty and all fitted scenarios are published.</text>
+  </g>
+ </g>
+</svg>

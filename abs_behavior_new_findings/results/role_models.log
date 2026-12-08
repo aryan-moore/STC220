@@ -1,0 +1,12 @@
+Fitting team-specific inventory effects
+  prior  mu_sd  tau_scale   mu_mean    mu_low   mu_high  ratio_mean  ratio_median  ratio_low  ratio_high  prob_ratio_below_08  prob_ratio_below_1  tau_median  tau_low  tau_high  grid_boundary_mass
+primary    1.0       0.50 -0.474489 -0.668498 -0.282839    0.625226      0.621928   0.512478    0.753641             0.994500                 1.0      0.2225   0.0125    0.4875        7.930152e-18
+tighter    0.5       0.25 -0.461904 -0.645780 -0.279733    0.632859      0.629834   0.524253    0.755985             0.994500                 1.0      0.1825   0.0100    0.4225        4.147388e-28
+  wider    2.0       1.00 -0.478079 -0.676571 -0.283624    0.623084      0.619771   0.508357    0.753050             0.994375                 1.0      0.2375   0.0150    0.5075        2.979313e-15
+Role wild test {'statistic': 24.793111167884238, 'df': 1, 'wild_p': np.float64(0.00025), 'draws': 3999, 'null_gradient': np.float64(5.3434312488609415e-08)}
+Fitting prespecified contextual interactions
+     cluster        F        p
+        game 0.803790 0.457352
+   game_team 1.055927 0.360866
+game_catcher 0.752190 0.480307
+game_pitcher 0.827365 0.447257

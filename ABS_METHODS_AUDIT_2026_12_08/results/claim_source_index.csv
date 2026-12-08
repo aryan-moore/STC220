@@ -1,0 +1,31 @@
+source_key,claims,script,table,status
+A1,Raw and overlap means/contrasts; frequency-success accounting; dependence and ESS,scripts/01_reproduce.py,results/primary_results.csv,Reproduced from original saved fits/influences
+A1,Raw and overlap means/contrasts; frequency-success accounting; dependence and ESS,scripts/01_reproduce.py,results/raw_counts.csv,Reproduced from original saved fits/influences
+A1,Raw and overlap means/contrasts; frequency-success accounting; dependence and ESS,scripts/01_reproduce.py,results/effective_sample_sizes.csv,Reproduced from original saved fits/influences
+A1,Raw and overlap means/contrasts; frequency-success accounting; dependence and ESS,scripts/01_reproduce.py,results/dependence_sensitivity.csv,Reproduced from original saved fits/influences
+A2,Data lineage; restored calls; pre-pitch inventory; exclusions,scripts/02_audit_existing.py; scripts/05_finalize.py,results/sample_construction.csv,Independent permitted-cache checks; original SQL extraction not fully repeated
+A2,Data lineage; restored calls; pre-pitch inventory; exclusions,scripts/02_audit_existing.py; scripts/05_finalize.py,results/original_call_restoration.csv,Independent permitted-cache checks; original SQL extraction not fully repeated
+A2,Data lineage; restored calls; pre-pitch inventory; exclusions,scripts/02_audit_existing.py; scripts/05_finalize.py,results/inventory_replay_by_game.csv,Independent permitted-cache checks; original SQL extraction not fully repeated
+A2,Data lineage; restored calls; pre-pitch inventory; exclusions,scripts/02_audit_existing.py; scripts/05_finalize.py,results/missingness_primary.csv,Independent permitted-cache checks; original SQL extraction not fully repeated
+A2,Data lineage; restored calls; pre-pitch inventory; exclusions,scripts/02_audit_existing.py; scripts/05_finalize.py,results/original_review_linkage_check.json,Independent permitted-cache checks; original SQL extraction not fully repeated
+A3,Full availability feature order/scaling/coefficients; fit and balance,scripts/02_audit_existing.py,results/full_model_specification.csv,Recovered fit and newly calculated diagnostics
+A3,Full availability feature order/scaling/coefficients; fit and balance,scripts/02_audit_existing.py,results/availability_model_diagnostics.csv,Recovered fit and newly calculated diagnostics
+A3,Full availability feature order/scaling/coefficients; fit and balance,scripts/02_audit_existing.py,results/balance_all_features.csv,Recovered fit and newly calculated diagnostics
+A3,Full availability feature order/scaling/coefficients; fit and balance,scripts/02_audit_existing.py,results/data_model_audit.json,Recovered fit and newly calculated diagnostics
+A4,88.5/25.7/11.0 retention and 0-0 event composition,scripts/02_audit_existing.py,results/weighted_and_raw_retention.csv,Rebuilt support mask independently; verified counts
+A4,88.5/25.7/11.0 retention and 0-0 event composition,scripts/02_audit_existing.py,results/retention_by_context.csv,Rebuilt support mask independently; verified counts
+A4,88.5/25.7/11.0 retention and 0-0 event composition,scripts/02_audit_existing.py,results/comparison_cells.csv,Rebuilt support mask independently; verified counts
+A5,All saved sensitivities and narrow radius-mask diagnostic,scripts/02_audit_existing.py,results/sensitivity_consolidated.csv,Consolidated prior studies; narrow radius diagnostic newly calculated
+A5,All saved sensitivities and narrow radius-mask diagnostic,scripts/02_audit_existing.py,results/radius_support_diagnostic.csv,Consolidated prior studies; narrow radius diagnostic newly calculated
+A6,Paired fixed-fit target change versus refitting,scripts/01_reproduce.py; original abs_methods_extension/scripts/selection.py,results/paired_target_changes.csv,Paired target bridge reproduced; refit tables reused
+A6,Paired fixed-fit target change versus refitting,scripts/01_reproduce.py; original abs_methods_extension/scripts/selection.py,sources/paired_selection_refit.csv,Paired target bridge reproduced; refit tables reused
+A6,Paired fixed-fit target change versus refitting,scripts/01_reproduce.py; original abs_methods_extension/scripts/selection.py,sources/bridge_variants.csv,Paired target bridge reproduced; refit tables reused
+A7,"Spatial request models, adjusted regions, interactions, CV and support",original abs_spatial_challenge_extension/scripts/,sources/spatial_adjusted_rates_Batter.csv,Audited/reused; not fresh validation
+A7,"Spatial request models, adjusted regions, interactions, CV and support",original abs_spatial_challenge_extension/scripts/,sources/spatial_adjusted_rates_Defense.csv,Audited/reused; not fresh validation
+A7,"Spatial request models, adjusted regions, interactions, CV and support",original abs_spatial_challenge_extension/scripts/,sources/spatial_focal_contrasts_Batter.csv,Audited/reused; not fresh validation
+A7,"Spatial request models, adjusted regions, interactions, CV and support",original abs_spatial_challenge_extension/scripts/,sources/spatial_focal_contrasts_Defense.csv,Audited/reused; not fresh validation
+A7,"Spatial request models, adjusted regions, interactions, CV and support",original abs_spatial_challenge_extension/scripts/,sources/spatial_cv_aggregate.csv,Audited/reused; not fresh validation
+A7,"Spatial request models, adjusted regions, interactions, CV and support",original abs_spatial_challenge_extension/scripts/,sources/spatial_display_coverage.csv,Audited/reused; not fresh validation
+A8,"Actual Feduccia pitch, geometry and worked weight",scripts/02_audit_existing.py; companion EV scripts/06_diagnostics.py,results/worked_pitch_weight.json,Fixed actual case; not an individual effect
+A8,"Actual Feduccia pitch, geometry and worked weight",scripts/02_audit_existing.py; companion EV scripts/06_diagnostics.py,sources/spatial_catcher_case_totals.csv,Fixed actual case; not an individual effect
+A8,"Actual Feduccia pitch, geometry and worked weight",scripts/02_audit_existing.py; companion EV scripts/06_diagnostics.py,sources/spatial_catcher_case_rates.csv,Fixed actual case; not an individual effect

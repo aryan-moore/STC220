@@ -1,0 +1,9 @@
+role,spec,logloss,brier,metric,estimate,se,ci_low,ci_high,df,se_game,scope
+Batter,additive,0.12317641784861472,0.03434709894841479,,,,,,,,
+Batter,primary,0.12320101098951196,0.03436455248230115,,,,,,,,
+Batter,primary_minus_additive,,,logloss,2.4593140897234004e-05,8.279553462155385e-05,-0.00013783005197706623,0.00018701633377153426,1338.0,8.279553462155385e-05,Conditional paired game-cluster interval; frozen OOF predictions; no model-retraining uncertainty.
+Batter,primary_minus_additive,,,brier,1.7453533886364727e-05,2.548293422167063e-05,-3.2537320801733624e-05,6.744438857446308e-05,1338.0,2.548293422167063e-05,Conditional paired game-cluster interval; frozen OOF predictions; no model-retraining uncertainty.
+Defense,additive,0.05963040746055183,0.017132195532134516,,,,,,,,
+Defense,primary,0.05973393963921681,0.017165253472619917,,,,,,,,
+Defense,primary_minus_additive,,,logloss,0.00010353217866497779,4.047114917810358e-05,2.4138364749215564e-05,0.00018292599258074,1338.0,4.047114917810358e-05,Conditional paired game-cluster interval; frozen OOF predictions; no model-retraining uncertainty.
+Defense,primary_minus_additive,,,brier,3.305794048539928e-05,1.2768706404571972e-05,8.009076768475993e-06,5.810680420232257e-05,1338.0,1.2768706404571972e-05,Conditional paired game-cluster interval; frozen OOF predictions; no model-retraining uncertainty.

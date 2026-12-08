@@ -1,0 +1,18 @@
+FIGURE INTERPRETATION GUIDE
+
+Sample construction: exact permitted/exploration event counts and exclusions. Shared first-stage stream must not be added across roles. It answers who enters the denominators, not whether legal eligibility is perfectly certified.
+Methodology flow: distinguishes allowance prediction from request/success outcomes, then weights and the support mask. It is an explanation of the estimator, not evidence of randomization.
+Balance plot: largest before-weighting feature gaps, with all-feature maxima. Good measured balance supports the overlap comparison but does not certify private-history balance or rare-event support.
+Original three outcome plots: raw versus overlap means, with different denominators/targets stated. They answer descriptive use/accuracy/yield; they cannot answer optimality.
+Retention bars: pitches/requests/official successes retain different shares. Every bar needs its own original denominator. They motivate event coverage, not a claim that every restriction is harmful.
+Fixed-fit bridge/retention-versus-estimate: function held fixed; targets change. All rules are related exploratory specifications, not independent replications or a causal dose-response.
+Count composition: distinguish181/482 retention at0-0 from181/198 composition of retained successes. Zero retained events do not imply no original events or bad join.
+Actual pitch/team-history case: original Aranda failure and Feduccia success explain shared inventory and missing counterparts. It is an intentionally illustrative case, not an independent catcher-effect estimate.
+Spatial probability/difference maps: opportunity denominators; pooled within-cell standardization, common scales, explicit unsupported cells. Gray is not zero; cell-wise95% intervals are not simultaneous spatial inference.
+Distance curves: additive comparator matters because a larger absolute gap can arise from the inverse-logit link. Do not relabel modeled margin as official truth on unreviewed calls.
+EV probability/calibration: actual review labels only. Calibration near the decision boundary matters more than a good aggregate Brier alone; near0/1 is model-conditional, not player certainty.
+EV future value/threshold: compatible run-equivalent units and an explicit horizon. Tracking makes the second challenge nearly redundant; information scenarios differ. This is a conditional model, not an optimality proof.
+EV spatial surfaces: hypothetical probabilities/rewards in a real reference state, not observed request probability. Margin-label support is not local x/z support.
+EV behavior/replay: local modeled opportunities are not summed into actual gains. Sequential inventory mass is propagated on recorded paths; logged requests are a schedule, not identified behavior at new inventory.
+EV fixed case sensitivity: preserve the same selected pitches when calibration removes an impressive flip. No replacement selection to manufacture an individual story.
+WP fitness diagnostic: acceptable observed-state prediction coexists with failed call-reversal ordering. This is the clearest concrete response to the instructor's fit-versus-fitness concern.

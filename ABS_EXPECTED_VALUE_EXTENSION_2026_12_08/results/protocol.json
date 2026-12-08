@@ -1,0 +1,33 @@
+{
+  "status": "Exploratory, bounded implementation; previous related research and outcomes already known. No claim of preregistration or fresh confirmation.",
+  "outcome_model": "Role-specific C=1 logistic official overturn model on challenger-oriented margin clipped +/-6in, with standardized margin; fixed richer geometry comparator. Train only original603 games; 3 game folds for diagnostics; apply to already explored1339 games.",
+  "valuation": "Reuse historical RE288 and constrained half-inning WP trained2021-24; old2025 temporal evaluation plus new permitted-game calibration. Correct walk/K/inning/walkoff transitions. Negative noisy stakes are disclosed and projected to zero.",
+  "future": "Empirical exogenous opportunity process learned on training603, including eligible calls at zero inventory. Stage/score/role marks and opportunity frequency; Poisson Bellman integration averages unknown future marks BEFORE decisions. No actual evaluation-game future is used in a decision.",
+  "baseline_horizon": "Regulation through inning9. Separate continuation scenario through inning11 uses recorded extras, ninth-inning WP coefficients as a proxy, and the official zero-to-one replenishment at each extra-inning start.",
+  "policies": [
+    "Logged request schedule",
+    "p>=0.5",
+    "p>=0.8 with one;>=0.5 with two",
+    "p>=0.8 innings1-3,>=0.65 innings4-6,>=0.5 innings7+",
+    "EV using estimated future inventory value"
+  ],
+  "information_scenarios": [
+    0,
+    1,
+    2
+  ],
+  "information_units": "Assumed Gaussian uncertainty in challenger-oriented margin, inches; scenario inputs, not estimated player sensory errors.",
+  "sensitivity": [
+    "Run-value ruler instead of WP reward",
+    "Future opportunity frequency x0.5 and x1.5",
+    "Future call benefits x0.5 and x1.5",
+    "Unrequested-pitch overturn-odds discount 1/2 and1/4 in retrospective selection envelopes",
+    "Restricted reviewed-data support versus explicit extrapolation",
+    "Extra continuation through11"
+  ],
+  "uncertainty": "Game-cluster resampling for evaluation summaries and paired replay contrasts; explicitly conditional on fitted nuisance models in first baseline. Additional coefficient/future-process propagation if feasible. Scenario envelopes for transport/private information and valuation limits.",
+  "interpretation": "Sequential expected reward on recorded exogenous opportunities, not actual wins gained. WP-unit reward sums are a replay score, not an identified change in game-winning probability. Local positive EV is not a proved player error.",
+  "protected_games": 483,
+  "protected_outcomes_read": false,
+  "no_poster_edits": true
+}

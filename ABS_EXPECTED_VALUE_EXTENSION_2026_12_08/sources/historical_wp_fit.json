@@ -1,0 +1,16 @@
+{
+  "converged": true,
+  "iterations": 60,
+  "gradient_max": 0.04174323203099872,
+  "objective": 1307884.788038401,
+  "training_years": [
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "validation_year": 2025,
+  "structure": "18 half-inning intercepts + nonnegative half-inning slopes for pre-home margin and batting-signed historical RE288",
+  "penalty": "0.1 intercepts; 1 slopes",
+  "limitation": "Nuisance calibration does not validate hypothetical count-transition differences or future inventory value"
+}

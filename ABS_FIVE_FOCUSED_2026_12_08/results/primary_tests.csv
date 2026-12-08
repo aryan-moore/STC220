@@ -1,0 +1,6 @@
+investigation,test,p,holm_p
+1,opponent exhaustion coefficient,0.9270839678067926,0.9270839678067926
+2,catcher-history logloss improvement,0.21978041120273759,0.6593412336082127
+3,role by inventory interaction,0.00016145746634850996,0.0008072873317425498
+4,first failed review origin,0.06122477685044386,0.24489910740177545
+5,pitch-characteristic logloss improvement,0.3132459507474724,0.6593412336082127

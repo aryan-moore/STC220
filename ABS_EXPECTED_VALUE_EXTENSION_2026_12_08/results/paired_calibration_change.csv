@@ -1,0 +1,2 @@
+contrast,bootstrap_mean,se,ci_low,ci_high,replicates,scope
+Calibrated-minus-raw advantage of EV over fixed0.5,-0.025938052990570143,0.0011442591518562302,-0.028016048143843435,-0.023521949765180895,100,Paired identical game-resample seeds; ruler and model-choice uncertainty excluded.

@@ -1,0 +1,21 @@
+CLOSEST LITERATURE AND ORIGINALITY
+Sources inspected December 7, 2026. Preprints and public analyses are identified as such.
+
+1. Lee, Han, Lee and Ko (2026), When the Strike Zone Becomes Algorithmic: Umpire Judgment and Player Challenge Decisions under AI Review. Preprint. Sections 6.2-6.3, Figure 9.
+https://arxiv.org/html/2609.25525v1#S6
+Already establishes opportunity-denominator challenge curves by geometric margin, and remaining-inventory comparisons by predicted overturn probability. It therefore substantially anticipates our broad question. Its geometric construction, samples and prediction axes differ; our figures are not an exact replication. The direct spatial surface and retention audit are specific additions, not first discovery of scarcity-conditioned challenge behavior.
+
+2. Pipping-Gamón, Sissman, Dodson and Wyner (2026), Challenge or Pass? A Dynamic Policy for MLB's Automated Ball-Strike System. Preprint. Section 3, section 5.2, Appendix A.4.
+https://arxiv.org/html/2610.39452v1
+Already models the future option value of preserving challenges and estimates decisions with margin, count, remaining challenges and context. Our observed-data contrasts do not identify optimal policy, sensory accuracy, or causal scarcity responses. Our rounded reconstruction is related to its geometry; using it is not a new method.
+
+3. MLB, ABS Metrics Documentation; ABS dashboard/leaderboard announcement.
+https://baseballsavant.mlb.com/abs-metrics-documentation
+https://baseballsavant.mlb.com/changelog/2026-02-26-abs-challenge-dashboard-leaderboard
+Defines opportunity-based metrics; expected challenge inputs include location, allowance and context. Public selected-challenge location plots should not be confused with our eligible-opportunity probability surfaces. These sources do not certify that every outage or exceptional legal condition is observed in our cached cohort.
+
+4. Pascal Institute (2026), ABS Challenge-Decision Methodology, appendix to The Challenge Threshold: What Makes a Hitter Ask ABS? Public analysis; not established here as peer reviewed.
+https://www.pascalinitiative.com/insights/the-challenge-threshold/methodology/
+Combines hitter geometry, count, inventory and context in challenge models, including context-by-inventory terms. Its reconstructed-incorrect-call population differs from all eligible adverse calls here. The presence of inventory as a predictor does not by itself duplicate the specific continuous interaction and event-retention audit, but it limits broad novelty claims.
+
+Verdict: not original as a general question. A transparent, reproducible descriptive extension can still support the project's event-coverage contribution. No exact public duplicate of the particular fine-cell event-loss audit was identified in this focused review; publication priority is not proved by an unsuccessful search.

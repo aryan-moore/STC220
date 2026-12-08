@@ -1,0 +1,13 @@
+Presentation reference and oral defense
+
+One-minute statistical reference
+
+Unit: eligible ordinary tracked adverse call; exploration1339 games. Exposure: one versus two challenges, before the review. Batting n58503; defense129786. Outcomes: requests/1000, official success/100 requested reviews, official corrections/1000. Original adjusted target: overlap weights. All contrasts: one minus two.
+
+Defense: request difference-14.48[-16.56,-12.41]; selected-success difference+9.41pp[5.37,13.46]; correction difference-5.41[-6.78,-4.04]. Reference retains114908/129786 calls,797/3103 requests,198/1799 corrections. Fixed-fit correction gap-0.44[-1.07,+0.19]; paired change+4.97[3.66,6.28].
+
+Contribution: verified event loss and target change, not first discovery of conservation. Identification: no causal scarcity effect. Precision: working fitted-weight/game-player-team intervals,t29; fixed preprocessing. Strategy: lower correction yield alone cannot establish irrational conservation.
+
+What to say at three levels
+
+Layperson: we must count opportunities and corrections, not only how often requested reviews win. Executive: this explains why a comparison can cover most pitches yet miss the calls a club cares about. Professor: it is an exploratory target/coverage audit with reproduced estimator influences and explicit unresolved confounding.

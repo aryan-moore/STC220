@@ -1,0 +1,5 @@
+role,bank,n,prior_failure_values,share_expected_prior_failure
+Batter,1.0,16567,1,1.0
+Batter,2.0,41936,0,1.0
+Defense,1.0,37321,1,1.0
+Defense,2.0,92465,0,1.0

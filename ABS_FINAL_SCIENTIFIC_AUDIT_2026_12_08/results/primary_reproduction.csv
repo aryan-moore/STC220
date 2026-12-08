@@ -1,0 +1,13 @@
+role,method,outcome,estimate,source_ci_low,source_ci_high,point_estimate_reproduced,interval_status
+Batter,raw,request_difference,1.4815278885476486,-2.672765188762628,5.635820965857925,True,previous audit interval reused
+Batter,raw,yield_difference,-1.2157430545689554,-4.039496892413865,1.608010783275954,True,previous audit interval reused
+Batter,raw,success_difference,-4.32394098832733,-8.785468423634253,0.13758644697959266,True,previous audit interval reused
+Batter,overlap_geometry,request_difference,-15.865796270537379,-20.21890693406641,-11.512685607008361,True,previous audit interval reused
+Batter,overlap_geometry,yield_difference,-6.10452710331922,-8.850728537574044,-3.358325669064374,True,previous audit interval reused
+Batter,overlap_geometry,success_difference,2.2719973807577842,-2.0832529578294174,6.627247719345041,True,previous audit interval reused
+Defense,raw,request_difference,-5.501979938478212,-7.57967781129182,-3.4242820656646042,True,previous audit interval reused
+Defense,raw,yield_difference,-3.0958913680686018,-4.720872634823711,-1.4709101013134924,True,previous audit interval reused
+Defense,raw,success_difference,0.44081800716820885,-3.6939667648046854,4.575602779141104,True,previous audit interval reused
+Defense,overlap_geometry,request_difference,-14.484314386480769,-16.561177227402666,-12.407451545558862,True,previous audit interval reused
+Defense,overlap_geometry,yield_difference,-5.40986891227588,-6.784710894954264,-4.0350269295975,True,previous audit interval reused
+Defense,overlap_geometry,success_difference,9.414616743581645,5.3662626453613305,13.462970841801912,True,previous audit interval reused

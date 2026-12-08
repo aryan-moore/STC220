@@ -1,0 +1,11 @@
+Role,Model,Request difference / 1000 [95% CI],Target,OOF log loss,OOF Brier,OOF AUC
+Batter,M0: inventory only,"1.48 [-2.12, 5.08]",observed group-specific distributions,0.18206132364516753,0.04253263459233007,0.48789068467214936
+Batter,M1: essential context,"-12.64 [-16.11, -9.17]",same pooled role opportunities,0.1589206935072967,0.03968526328088881,0.7714522371089023
+Batter,M2: context + continuous geometry,"-11.81 [-15.14, -8.49]",same pooled role opportunities,0.12036453505666739,0.033815256266022484,0.9140392183081792
+Batter,M3: M2 + inventory/location,"-11.90 [-15.23, -8.58]",same pooled role opportunities,0.12042345005816525,0.03382085128328225,0.9139084346468748
+Batter,Original overlap weighting,"-15.87 [-20.22, -11.51]",original modeled overlap; original CI convention,,,
+Defense,M0: inventory only,"-5.50 [-7.21, -3.79]",observed group-specific distributions,0.11276223739796881,0.023331510142932978,0.5164576892122466
+Defense,M1: essential context,"-11.11 [-12.81, -9.42]",same pooled role opportunities,0.10976503804884316,0.02315239152592226,0.6376080648663953
+Defense,M2: context + continuous geometry,"-11.56 [-13.10, -10.01]",same pooled role opportunities,0.05584189545669706,0.01614073617337928,0.9697758989465991
+Defense,M3: M2 + inventory/location,"-11.66 [-13.19, -10.12]",same pooled role opportunities,0.056124856215695504,0.016150358162734767,0.9697639731475268
+Defense,Original overlap weighting,"-14.48 [-16.56, -12.41]",original modeled overlap; original CI convention,,,

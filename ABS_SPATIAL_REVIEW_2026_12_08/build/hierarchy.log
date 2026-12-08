@@ -1,0 +1,8 @@
+Hierarchy check Batter additive
+{'role': 'Batter', 'spec': 'additive', 'gradient_max': 1.7474809099748967e-10, 'newton_iterations': 3, 'parameters': 1816, 'penalized_loss': 5996.439813884332}
+Hierarchy check Batter primary
+{'role': 'Batter', 'spec': 'primary', 'gradient_max': 1.8236055478182411e-09, 'newton_iterations': 3, 'parameters': 1830, 'penalized_loss': 5988.5766383530045, 'working_wald': 25.62697963182632, 'df': 14, 'p_value': 0.02885926495197199}
+Hierarchy check Defense additive
+{'role': 'Defense', 'spec': 'additive', 'gradient_max': 8.412419907344315e-07, 'newton_iterations': 3, 'parameters': 1832, 'penalized_loss': 6521.1661597146585}
+Hierarchy check Defense primary
+{'role': 'Defense', 'spec': 'primary', 'gradient_max': 1.8352304592683666e-07, 'newton_iterations': 3, 'parameters': 1846, 'penalized_loss': 6515.4841723892105, 'working_wald': 40.20342264059428, 'df': 14, 'p_value': 0.00023713596449981706}

@@ -1,0 +1,6 @@
+model,parameters,gradient_max
+saved_M2,95,2.2036513158316367e-06
+saved_M3,107,2.764026035828593e-09
+Simple favorable additive,32,6.635116067688074e-11
+Simple favorable value/late interactions,34,2.170496560260915e-10
+Add team indicators,63,4.969033101653864e-10

@@ -1,0 +1,179 @@
+FINAL PRESENTATION/abs_hostile_review/poster_abs_final_review.pdf
+
+The Last Challenge
+Aryan Moore  |  Princeton University  |  STC 220
+Do teams save their last ABS challenge? Which pitches we compare changes the answer.
+A strict comparison kept 88.5% of eligible called balls—but only 11.0% of successful reviews.
+1  The baseball question
+The Automated Ball-Strike System (ABS) reviews called pitches
+using tracking. Each team starts with two challenges, shared
+across batting and defense.
+Overturned → keep it. Upheld → lose one.
+Would a catcher be more reluctant to review a borderline
+ball with only one challenge left? That is our hypothesis,
+not a causal finding.
+Fewer reviews outweigh higher success
+Adjusted defensive rates: two challenges → one
+Reviews / 1,000 called balls
+33.0
+18.5
+Difference −14.48 [−16.56, −12.41]
+Overturns / 100 reviews
+49.4%
+58.8%
+Difference +9.41 pp [+5.37, +13.46]
+Corrections / 1,000 called balls
+16.3
+10.9
+Difference −5.41 [−6.78, −4.04]
+Same pitch weights: correction rate = review rate × success
+fraction. Example: 18.55 × 0.5882 = 10.91 per 1,000.
+These describe a weighted population of pitches. They do not show
+that having one left causes better decisions.
+Brackets: 95% CIs; pp = percentage points.
+Batting: same accounting, less certain success
+Two → one; difference with 95% interval
+Reviews / 1,000
+58.2 → 42.3
+−15.87 [−20.22, −11.51]
+Success / 100 reviews
+44.5% → 46.8%
++2.27 pp [−2.08, +6.63]
+Corrections / 1,000
+25.9 → 19.8
+−6.10 [−8.85, −3.36]
+One observation = one tracked called pitch. Defense uses eligible called
+balls; batting uses called strikes. Success means an official overturn, not
+every umpire error.
+2026 regulation: 1,339 explored games; 188,289 opportunities
+(129,786 defense; 58,503 batting).
+Overlap weights downweight pitches rarely seen at the other challenge
+level. A ridge model uses context, location, pitch type/speed, workload and
+player/team identities [3].
+Max measured imbalance: 0.664 → 0.016 (defense).
+Conservation is known [1,2]; we audit the comparison.
+2  What does “similar” remove?
+An early 0–0 pitch with two challenges is not the same situation as a late 3–2 pitch with one.
+Comparing them can mix availability with game context.
+We form groups by inning, count, stance, score band and zone-distance band. Keep a
+group only with ≥5 pitches from ≥3 games at BOTH challenge levels.
+The pitch sample survives. The corrections vanish.
+Defense: what the original strict comparison keeps
+0%
+50%
+100%
+88.5%
+Called-ball
+opportunities
+114,908 / 129,786
+25.7%
+Review
+requests
+797 / 3,103
+11.0%
+Successful
+reviews
+198 / 1,799
+Why? Fine groups split rare overturn-favoring calls.
+Only 4.4% of called balls favor an overturn in the zone reconstruction. Just 40 of their 1,416
+populated groups survive.
+Successful reviews retained after pooling ONE dimension:
+Original rule
+11.0%
+Pool innings
+71.8%
+Pool counts
+76.8%
+Pool geometry
+98.1%
+Pooling geometry keeps 1,764/1,799 corrections; the weighting model still adjusts for location. The
+striking loss depends on how finely we group pitches.
+Later counts keep pitches, but lose corrections.
+% kept: pitches / successful reviews (kept / original corrections)
+0 strikes
+1 strike
+2 strikes
+0 balls
+94.1% / 37.6%
+181 / 482 corrections
+88.8% / 3.1%
+7 / 224 corrections
+91.5% / 0.0%
+0 / 111 corrections
+1 ball
+87.8% / 6.3%
+10 / 159 corrections
+88.7% / 0.0%
+0 / 178 corrections
+91.6% / 0.0%
+0 / 146 corrections
+2 balls
+72.5% / 0.0%
+0 / 65 corrections
+80.5% / 0.0%
+0 / 96 corrections
+89.0% / 0.0%
+0 / 134 corrections
+3 balls
+28.5% / 0.0%
+0 / 23 corrections
+62.7% / 0.0%
+0 / 58 corrections
+81.4% / 0.0%
+0 / 123 corrections
+Shading: successful reviews retained (0–40%).
+Nine counts keep no overturn-favoring pitches. 91.4% of retained corrections are at 0–0; this does
+not show first-pitch reviews work better.
+3  A different population, a different gap
+5.41 fewer becomes 0.44 fewer.
+Successful defensive reviews per 1,000 called-ball opportunities: one
+challenge minus two.
+−8
+−6
+−4
+−2
+0
+Before restriction
+−5.41 [−6.78, −4.04]
+Strict comparison
+−0.44 [−1.07, +0.19]
+91.9% smaller absolute point gap
+We changed the pitches studied, keeping the original fitted
+weighting function fixed.
+Paired shift +4.97 [3.66, 6.28]
+Corrections also become much rarer: adjusted two-challenge rates fall from
+16.32 to 2.16 per 1,000. A smaller absolute gap is not proof of less bias.
+The restricted interval includes zero. It does not establish zero association. Refitted
+weights: −0.63 [−1.18, −0.08]; cell weights: −0.69 [−1.24, −0.13].
+More corrections retained, larger gaps.
+All nine existing rules; same fitted function, 95% intervals
+0
+25
+50
+75
+100
+−8
+−6
+−4
+−2
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+Before
+Successful defensive reviews retained (%)
+Y: one minus two corrections / 1,000 opportunities
+1 Reference (red)  ·  2 Min 3  ·  3 Min 10
+4–6 Wider bands: min 3, 5, 10  ·  7 Inning groups
+8 Pool score  ·  9 Wider bands + inning groups
+All require ≥3 games per group. Min = opportunities per group; wider bands merge
+half-inch intervals. Rules reuse the same data. This relationship is not causal.
+High pitch coverage can hide poor correction coverage. Audit both before interpreting challenge scarcity.
+Exploratory associations: prior failures determine availability. 483 validation games excluded. Eligibility/zone are proxies. 95% working CIs: fitted-weight variation, maximum game/player/team cluster candidates, t(29); support/preprocessing fixed.
+[1] Lee et al. (2026), §6.3.3, arXiv:2609.25525.  [2] Pipping-Gamón et al. (2026), §5.2, arXiv:2610.39452.  [3] Li et al. (2018), JASA, doi:10.1080/01621459.2016.1260466.  [4] MLB, ABS Metrics Documentation (Baseball Savant).

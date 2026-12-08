@@ -1,0 +1,3 @@
+status,role,estimate,se,ci_low,ci_high,contrast,n,target_n
+REPRODUCED,Batter,5.022270376764403,1.3588858676143811,2.243036720044253,7.801504033484552,fixed-fit restricted minus full correction-yield difference,58503,41612
+REPRODUCED,Defense,4.9700519370254925,0.639549952131838,3.6620254173009057,6.278078456750079,fixed-fit restricted minus full correction-yield difference,129786,114908

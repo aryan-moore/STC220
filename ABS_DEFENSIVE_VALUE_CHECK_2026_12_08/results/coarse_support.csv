@@ -1,0 +1,6 @@
+method,n,coverage,requests,cells,possible_cells
+Coarse count × early/late,2068,0.9857006673021925,948,22,24
+Coarse floor 3 pitches / 2 games,2098,1.0,962,24,24
+Coarse floor 10 pitches / 5 games,1930,0.9199237368922784,872,16,24
+Add two broad margin bands,1937,0.9232602478551001,858,30,48
+Count × inning thirds,1959,0.9337464251668256,888,29,36

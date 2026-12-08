@@ -1,0 +1,11 @@
+Catcher sigma {'prior_scale': 0.25, 'sigma_mean': np.float64(0.24983805707719658), 'sigma_median': np.float64(0.24395270534414928), 'sigma_low': np.float64(0.1512078104029643), 'sigma_high': np.float64(0.3436369262813594), 'prob_sigma_gt_02': np.float64(0.8248040351348713), 'upper_grid_mass': np.float64(1.4514580061505568e-39), 'mean_sigma2': np.float64(0.06480341720897574)}
+Catcher sigma {'prior_scale': 0.5, 'sigma_mean': np.float64(0.25734849618827194), 'sigma_median': np.float64(0.2511988581008139), 'sigma_low': np.float64(0.15690333935996587), 'sigma_high': np.float64(0.35429632835913244), 'prob_sigma_gt_02': np.float64(0.8571256112346457), 'upper_grid_mass': np.float64(7.094076442755415e-34), 'mean_sigma2': np.float64(0.06873235417187405)}
+Catcher sigma {'prior_scale': 1.0, 'sigma_mean': np.float64(0.25932703652858236), 'sigma_median': np.float64(0.25311237153150956), 'sigma_low': np.float64(0.15861921096091228), 'sigma_high': np.float64(0.3570936322720864), 'prob_sigma_gt_02': np.float64(0.8647025453922779), 'upper_grid_mass': np.float64(1.8686256766354217e-32), 'mean_sigma2': np.float64(0.06978862009320701)}
+          model     n  games  logloss    brier  calibration_intercept  calibration_slope  predicted  observed
+     Bayes_0.25 41145    427 0.058697 0.017160              -0.206381           0.979830   0.028889  0.025787
+      Bayes_0.5 41145    427 0.058702 0.017162              -0.206708           0.979613   0.028890  0.025787
+unpooled_offset 41145    427 0.059821 0.017440              -0.264314           0.933190   0.028744  0.025787
+      Bayes_1.0 41145    427 0.058703 0.017162              -0.206795           0.979555   0.028890  0.025787
+         league 41145    427 0.120102 0.025137               0.010711           0.959330   0.021948  0.025787
+       raw_rate 41145    427 0.120995 0.025240              -2.647938           0.261148   0.024077  0.025787
+        context 41145    427 0.058688 0.017140              -0.206499           0.981037   0.028925  0.025787

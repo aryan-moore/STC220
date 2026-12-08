@@ -1,0 +1,17 @@
+role,method,target,bank,observed_n,ess,max_abs_smd,fraction_design_smd_over_01,note
+Batter,full_standardization,All observed role opportunities,1,16567,,,,"No outcome weights; empirical target is identical by construction, sparse-cell support remains"
+Batter,full_standardization,All observed role opportunities,2,41936,,,,"No outcome weights; empirical target is identical by construction, sparse-cell support remains"
+Batter,doubly_robust_full,All observed role opportunities,1,16567,4323.2377618565415,0.1602356787940353,0.002207505518763797,"ESS/SMD concern inverse residual weights, not total AIPW information"
+Batter,doubly_robust_full,All observed role opportunities,2,41936,35418.94102593161,0.1602356787940353,0.002207505518763797,"ESS/SMD concern inverse residual weights, not total AIPW information"
+Batter,overlap_full,Propensity overlap population,1,16567,14298.266232179023,0.02544984658021426,0.0,Weighted observed outcomes
+Batter,overlap_full,Propensity overlap population,2,41936,23443.987600207784,0.02544984658021426,0.0,Weighted observed outcomes
+Batter,strict_cells,Harmonic common-cell population,1,12711,12018.27428137252,0.09064784684662419,0.0,Weighted observed outcomes
+Batter,strict_cells,Harmonic common-cell population,2,28901,21005.13937905961,0.09064784684662419,0.0,Weighted observed outcomes
+Defense,full_standardization,All observed role opportunities,1,37321,,,,"No outcome weights; empirical target is identical by construction, sparse-cell support remains"
+Defense,full_standardization,All observed role opportunities,2,92465,,,,"No outcome weights; empirical target is identical by construction, sparse-cell support remains"
+Defense,doubly_robust_full,All observed role opportunities,1,37321,12258.15341989986,0.10528423136429423,0.0005470459518599562,"ESS/SMD concern inverse residual weights, not total AIPW information"
+Defense,doubly_robust_full,All observed role opportunities,2,92465,78138.00609350656,0.10528423136429423,0.0005470459518599562,"ESS/SMD concern inverse residual weights, not total AIPW information"
+Defense,overlap_full,Propensity overlap population,1,37321,32082.11145406805,0.015645972698984663,0.0,Weighted observed outcomes
+Defense,overlap_full,Propensity overlap population,2,92465,52720.579084487814,0.015645972698984663,0.0,Weighted observed outcomes
+Defense,strict_cells,Harmonic common-cell population,1,33973,32226.76323314282,0.11986252066645244,0.001095290251916758,Weighted observed outcomes
+Defense,strict_cells,Harmonic common-cell population,2,80935,58162.485431882684,0.11986252066645244,0.001095290251916758,Weighted observed outcomes

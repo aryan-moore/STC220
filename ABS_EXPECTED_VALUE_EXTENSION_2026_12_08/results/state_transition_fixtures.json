@@ -1,0 +1,94 @@
+[
+  {
+    "before": {
+      "inning": 7,
+      "inning_topbot": "Top",
+      "bases": 7,
+      "outs_when_up": 1,
+      "balls": 3,
+      "strikes": 2,
+      "home_lead": 0
+    },
+    "call": "B",
+    "after": {
+      "inning": 7,
+      "half": "Top",
+      "outs": 1,
+      "bases": 7,
+      "balls": 0,
+      "strikes": 0,
+      "forced_runs": 1,
+      "home_lead": -1.0,
+      "terminal": ""
+    }
+  },
+  {
+    "before": {
+      "inning": 9,
+      "inning_topbot": "Bot",
+      "bases": 7,
+      "outs_when_up": 0,
+      "balls": 3,
+      "strikes": 2,
+      "home_lead": 0
+    },
+    "call": "B",
+    "after": {
+      "inning": 9,
+      "half": "Bot",
+      "outs": 0,
+      "bases": 7,
+      "balls": 0,
+      "strikes": 0,
+      "forced_runs": 1,
+      "home_lead": 1.0,
+      "terminal": "Home win: walk-off forced run"
+    }
+  },
+  {
+    "before": {
+      "inning": 9,
+      "inning_topbot": "Top",
+      "bases": 5,
+      "outs_when_up": 2,
+      "balls": 1,
+      "strikes": 2,
+      "home_lead": 1
+    },
+    "call": "S",
+    "after": {
+      "inning": 9,
+      "half": "Bot",
+      "outs": 0,
+      "bases": 0,
+      "balls": 0,
+      "strikes": 0,
+      "forced_runs": 0,
+      "home_lead": 1.0,
+      "terminal": "Home win after top half"
+    }
+  },
+  {
+    "before": {
+      "inning": 9,
+      "inning_topbot": "Bot",
+      "bases": 5,
+      "outs_when_up": 2,
+      "balls": 1,
+      "strikes": 2,
+      "home_lead": 0
+    },
+    "call": "S",
+    "after": {
+      "inning": 10,
+      "half": "Top",
+      "outs": 0,
+      "bases": 2,
+      "balls": 0,
+      "strikes": 0,
+      "forced_runs": 0,
+      "home_lead": 0.0,
+      "terminal": ""
+    }
+  }
+]

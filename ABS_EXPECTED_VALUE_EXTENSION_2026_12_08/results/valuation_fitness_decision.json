@@ -1,0 +1,15 @@
+{
+  "primary": "Historical expected-run-equivalent call-value ruler; not win probability",
+  "why": "Existing WP model can fit observed outcomes while violating local ball-versus-strike ordering, especially across third-out transitions.",
+  "negative_wp_calls": 4009,
+  "wp_stakes_not_used_for_primary_policy": true,
+  "run_ruler_negative_states": 2,
+  "run_negative_stakes_projected_to_zero_disclosed": true,
+  "run_ruler_target": "Generic full-half-inning expected runs, not actual runs scored or a win-optimal objective. Walk-off/terminal-game recommendations cannot be defended from this ruler alone.",
+  "sample_excluded_game": 824807,
+  "sample_exclusion_reason": "Only six recorded innings; completion/outcome proxy not certified. Original research unchanged.",
+  "excluded_primary_opportunities": 120,
+  "evaluation_primary_opportunities": 188169,
+  "evaluation_games": 1338,
+  "no_protected_game_outcomes": true
+}

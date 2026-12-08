@@ -1,0 +1,12 @@
+direction,target,role,p_one,p_two,ratio,p_exhausted,p_available,difference,n
+A,role_full,Batter,0.03769748739468068,0.04786713796331458,0.787544210885808,,,,
+A,role_full,Defense,0.016446633485354533,0.027562669412047866,0.5966995881090377,,,,
+A,role_full,ratio_of_probability_ratios,,,0.7576712264037678,,,,
+A,common_mask_role_distribution,Batter,0.027946486608714363,0.03644602593760477,0.7667910530645636,,,,
+A,common_mask_role_distribution,Defense,0.020067171534759277,0.03575021346737615,0.5613161318063618,,,,
+A,common_mask_role_distribution,ratio_of_probability_ratios,,,0.7320327089928879,,,,
+A,shared_kernel_grid_model_predictions,Batter,0.02518470510021612,0.0328315316083205,0.767088949753217,,,,
+A,shared_kernel_grid_model_predictions,Defense,0.020809183794757553,0.03730535571916681,0.5578068723270792,,,,
+A,shared_kernel_grid_model_predictions,ratio_of_probability_ratios,,,0.7271736511215985,,,,
+B,full_cohort,Defense,,,,0.023899776467998485,0.023928809019313397,-2.903255131491214e-05,129786.0
+B,kernel_common_target,Defense,,,,0.010379374422418545,0.010416787967769783,-3.7413545351238156e-05,46365.0

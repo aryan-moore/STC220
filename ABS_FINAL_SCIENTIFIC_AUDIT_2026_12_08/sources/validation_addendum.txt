@@ -1,0 +1,11 @@
+Original weighting-model fitness, declared before its new grouped fits:
+Use the SAME five game folds as the new baseline, and the original fixed C=1
+availability propensity specification. This is a diagnostic, not a new hypothesis
+test. Recover the original design functions without executing historical pipelines;
+learn dummy levels, standardization and participant encoders on training folds.
+Report propensity OOF calibration/Brier/log loss/AUC and OOF-weighted observed
+request/correction contrasts, alongside original full-fit estimates. Cross-fitted
+weights have a different finite-sample fitted target and no new CI is asserted.
+A propensity model predicts inventory, not requests. Its predictive loss cannot
+be ranked against request-model loss. Weight balance and target coverage remain
+the relevant fitness diagnostics. No protected games or hyperparameter tuning.

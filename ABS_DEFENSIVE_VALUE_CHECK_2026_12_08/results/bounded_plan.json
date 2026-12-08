@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-08",
+  "population": "Existing 129786 defensive opportunities, 1339 explored games; favorable M>1 primary, M>1.5 and M>0.5 sensitivities.",
+  "primary": "Reuse frozen simple M2/M3 fits; compare raw and pooled empirical common cells by 12 counts x innings1-6/7-9. Five pitches and three games per inventory; 3/2 and 10/5 floors, extra 1-2 versus >2 inch margin bands, and existing inning-thirds coarse rule are sensitivity checks.",
+  "value": "Historical fixed RE288 B_run; compare value of unrequested favorable pitches, potential stakes per favorable and per all opportunities, and unrequested shares of potential stakes. No official errors or realized runs lost imputed.",
+  "value_bands": "Descriptive low <0.10, medium 0.10-<0.30, high >=0.30 potential run benefit; >=0.20 sensitivity. Not optimized policy thresholds.",
+  "modifiers": "One simple favorable-only request model: count, early/late, outs, bases, edge, three margin pieces, own score, run benefit; inventory interactions only with benefit and late innings. Team indicators as sensitivity, 3 game folds main vs two interactions.",
+  "uncertainty": "Paired analytic game/actor/team and two-way game/team cluster influences; max candidate marginal SE with t29; fixed support/penalty/run ruler/exploratory choices. Conditional game-fold comparison.",
+  "excluded": "No new probability calibration, dynamic policy, raw database, held-out games, fine player/edge subgroup search, poster edit."
+}

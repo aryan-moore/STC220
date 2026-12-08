@@ -1,0 +1,10 @@
+{
+  "n": 23276,
+  "games": 1102,
+  "team_games": 1573,
+  "propensity_gradient": 1.6636527162106063e-05,
+  "support_passed": 1.0,
+  "max_abs_weighted_SMD": 0.0006062649044499025,
+  "bootstrap_repetitions_each": 300,
+  "causal_interpretation": false
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "sql": "SELECT game_pk,at_bat_number,pitch_number,batter_name,pitcher_name,game_date,events FROM pitches WHERE game_pk=? AND at_bat_number=? AND pitch_number=?",
+    "parameters": [
+      822946,
+      53,
+      6
+    ],
+    "rows": 1,
+    "purpose": "Names/event for an already selected allowed-game case only"
+  },
+  {
+    "sql": "SELECT game_pk,at_bat_number,pitch_number,batter_name,pitcher_name,game_date,events FROM pitches WHERE game_pk=? AND at_bat_number=? AND pitch_number=?",
+    "parameters": [
+      822784,
+      5,
+      3
+    ],
+    "rows": 1,
+    "purpose": "Names/event for an already selected allowed-game case only"
+  },
+  {
+    "sql": "SELECT game_pk,at_bat_number,pitch_number,batter_name,pitcher_name,game_date,events FROM pitches WHERE game_pk=? AND at_bat_number=? AND pitch_number=?",
+    "parameters": [
+      822818,
+      45,
+      1
+    ],
+    "rows": 1,
+    "purpose": "Names/event for an already selected allowed-game case only"
+  }
+]

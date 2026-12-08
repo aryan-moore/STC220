@@ -1,0 +1,25 @@
+RECOMMENDED POSTER NARRATIVE - CONTENT ONLY; NO POSTER REDESIGNED
+
+Suggested title: The Last Challenge: Review Success Is Only Part of the Story
+
+Single research question: How do one and two remaining challenges relate to request frequency and realized corrections per eligible adverse call?
+
+Motivation: A high overturn percentage describes only the reviews players choose. It cannot show how often opportunities lead to corrections, and it cannot establish whether saving a challenge is strategically worthwhile.
+
+Data: 1,339 previously explored 2026 regulation games; 58,503 batting called strikes and 129,786 defensive called balls with usable tracking and one/two challenges available. Call this a tracked eligible-opportunity proxy, not complete official legal eligibility. There are 5,707 requests and 3,093 official overturns. Keep roles separate.
+
+Method: Show raw rates, then the fixed simple context-plus-continuous-geometry logistic model standardized to the same pooled opportunities. Describe original overlap results as a separate target. Game-grouped folds assess prediction on previously explored observations; they are not an untouched test set. Display uncertainty and give the full specifications in a handout.
+
+Core result 1: After measured context and geometry adjustment, one remaining is associated with about 12 fewer requests per 1,000 opportunities for both roles. Raw batting behavior does not show the same direction. Use Figure 01.
+
+Core result 2: In the original overlap comparison, defensive requests with one remaining succeed more often (+9.41 percentage points), while official corrections per offered call are lower (-5.41 per 1,000). Present all three denominators together. Higher selected accuracy is not automatically better strategy. These outcomes share weights, so yield = request rate x success among reviews.
+
+One sensitivity box: Fine shared cells exclude most correction events. Retention is 88.5% of opportunities but 11.0% of defensive corrections. Restricting the same fitted weights changes the target and moves the estimate toward zero. This is not evidence that the strict estimate is more credible. Use Figure 03 only as a small diagnostic, not the main discovery.
+
+Limits in visible text: Prior failed reviews determine inventory; causal scarcity and private confidence are unidentified. Unreviewed ABS rulings are missing. All findings exploratory. Prior work already studies inventory and expected challenge value.
+
+Do not give equal space to spatial selectivity and policy optimization. If asked: the location-interaction model did not improve average grouped prediction; modeled valuable-pass differences are inconclusive; strategy needs a defensible information model. Keep Figures 02, 04-06 in backup material.
+
+What this adds: A transparent replication and audit showing why review success, actual correction yield and event coverage must be reported together. The empirical application is useful, but conceptual novelty is modest.
+
+Suggested oral close: We can describe how review behavior and realized corrections differ with remaining inventory. We cannot conclude that conserving the last challenge is irrational. The interpretation depends on which calls and correction events our comparison represents.

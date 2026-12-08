@@ -1,0 +1,8 @@
+hypothesis,direction,p,holm_p,reject_at_05
+H1,A empirical shared-target risk-ratio contrast,0.14429125464661208,0.8657475278796725,False
+H2,A wild-score / repeated-unit role interaction,0.00025,0.00175,True
+H3,A joint progression and late-close modification,0.48030731183379927,1.0,False
+H4,B empirical opponent exhaustion difference,0.41247461942646074,1.0,False
+H5,C Bayesian catcher predictive improvement,0.9225866097227386,1.0,False
+H6,D overlap-weighted failure-origin difference,0.20350176309183995,1.0,False
+H7,E training-selected class pitch-information gain,0.3135530270632468,1.0,False

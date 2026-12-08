@@ -1,0 +1,9 @@
+{
+  "input_hash_checks": {
+    "abs_poster_final/logs/audited_rows_Batter.pkl.gz": true,
+    "abs_poster_final/logs/audited_rows_Defense.pkl.gz": true,
+    "results/exploratory_directions/game_split.csv": true
+  },
+  "archived_common_files": 87,
+  "archive_mismatches": []
+}

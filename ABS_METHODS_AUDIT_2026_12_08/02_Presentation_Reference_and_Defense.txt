@@ -1,0 +1,153 @@
+Presentation reference and oral defense
+
+One-minute statistical reference
+
+Unit: eligible ordinary tracked adverse call; exploration 1339 games. Exposure: one versus two challenges, before the review. Batting n58503; defense 129786. Outcomes: requests/1000, official success/100 requested reviews, official corrections/1000. Original adjusted target: overlap weights. All contrasts: one minus two.
+
+Defense: request difference -14.48[-16.56,-12.41]; selected-success difference +9.41 pp[5.37,13.46]; correction difference -5.41[-6.78,-4.04]. Reference retains 114908/129786 calls,797/3103 requests,198/1799 corrections. Fixed-fit correction gap -0.44[-1.07,+0.19]; paired change +4.97[3.66,6.28].
+
+Contribution: verified event loss and target change, not first discovery of conservation. Identification: no causal scarcity effect. Precision: working fitted-weight/game-player-team intervals, t29; fixed preprocessing. Strategy: lower correction yield alone cannot establish irrational conservation.
+
+What to say at three levels
+
+Layperson: we must count opportunities and corrections, not only how often requested reviews win. Executive: this explains why a comparison can cover most pitches yet miss the calls a club cares about. Professor: it is an exploratory target/coverage audit with reproduced estimator influences and explicit unresolved confounding.
+
+Source key: A1 primary_results/raw_counts (01_reproduce.py); A2 sample_construction/original_call_restoration/inventory_replay_by_game; A3 full_model_specification/availability_model_diagnostics/balance_all_features; A4 comparison_cells/weighted_and_raw_retention/retention_by_context; A5 sensitivity_consolidated and copied source tables; A6 paired_target_changes and source selection_bridge_changes; A7 sources/spatial_* tables and prior spatial code; A8 worked_pitch_weight and verified case source files. Except where noted, tables are in this audit’s results/.
+
+
+--- PAGE BREAK ---
+
+
+Concise statistical glossary
+
+Overlap weights: Weights 1-e ande emphasizing measured covariates seen in both allowance states.
+
+Estimand: The precisely defined population quantity a comparison targets.
+
+Selected success: Official success among actual requests; not an error rate among all pitches.
+
+Correction yield: Official overturns divided by eligible opportunities, or their common-weight counterpart.
+
+SMD: Mean difference divided by a fixed pooled within-state SD; a balance diagnostic.
+
+ESS: Weight-concentration summary(Σw)^2/Σw^2; not independent trials.
+
+Common support: Comparable observed covariate regions; our empirical cell rule is only one definition.
+
+Influence function: A first-order row-level contribution used to propagate empirical and fitted-model variation.
+
+Cluster covariance: Uncertainty allowing rows within specified games/players/teams to be dependent.
+
+Pointwise interval: Coverage for one quantity under stated assumptions, not all displayed quantities jointly.
+
+AIPW: Outcome prediction plus inverse-propensity residual correction; causal meaning needs identification.
+
+Model fitness: Whether a model supports its intended scientific functional, beyond overall predictive fit.
+
+Continuation cost: Marginal future model value lost if a request consumes a challenge.
+
+Replay reward: Expected correction value on fixed recorded paths; not actual runs or wins gained.
+
+
+--- PAGE BREAK ---
+
+
+Oral defense: questions 1-5
+
+1. What is the actual contribution?
+
+A verified empirical coverage audit: the reference restriction keeps 88.5% of defensive opportunities but only 11.0% of official corrections, and we isolate the resulting target change from refitting. Conservation and the statistical methods are prior work. Source A4/A6.
+
+2. What is the observational unit?
+
+An ordinary tracked adverse original call in regulation with one or two challenges available for that side. Batting uses called strikes; defense called balls. The denominator is an eligibility proxy, with outages/exceptional legal conditions not completely certified. Source A2.
+
+3. Why not use only challenged pitches?
+
+That estimates selected success, not request probability or correction yield. Eligible opportunities expose the choice to request. Changing their distribution can change where requests appear even without changed behavior. Source A1.
+
+4. Why compare one with two?
+
+Both allow a legal request in regulation. Zero has mechanically no request option; extras replenish allowance. One versus two is interpretable descriptively but inseparable from a prior failed team review. Source A2.
+
+5. Is this causal?
+
+No. Earlier failed requests, private information and game dynamics distinguish the states. Measured balance and overlapping model scores do not identify an effect of granting an extra challenge. Current geometry may also respond to availability. Source A3.
+
+
+--- PAGE BREAK ---
+
+
+Oral defense: questions 6-10
+
+6. What is the ridge model predicting?
+
+Allowance Z, not review requests or success. Its role is constructing bounded overlap weights. The spatial model predicts requests A; the EV success model predicts Y only among reviewed calls. They have different targets and validation requirements. Source A3/A7/E2.
+
+7. Why C=1?
+
+It is the fixed original regularization convention, not an empirically established optimum. Ridge handles sparse/redundant features, but no availability-penalty sweep or game CV was found. We disclose that gap; we do not call stability proof of identification. Source A3/A5.
+
+8. Which target do overlap weights describe?
+
+They emphasize observed covariates represented at both states, ideally with density proportional to e(1-e)f(X). They do not standardize to all unweighted pitches. Restricting and renormalizing the weights changes the target. Source A3/A6.
+
+9. How do you know inventory was before the pitch?
+
+Replaying running team counts compares the pitch state first, then subtracts a failed current review. Successful reviews preserve allowance. Permitted-source replay checks 566,002 regulation rows and 8,246 reviews with zero discrepancies. Source A2.
+
+10. Why those five-pitch/three-game floors?
+
+They are exploratory minimum-support heuristics. They were not justified by power or a unique baseball principle. Three games does not certify reliable inference. Relaxing rules shows this particular partition drives event exclusion. Source A4/A5.
+
+
+--- PAGE BREAK ---
+
+
+Oral defense: questions 11-15
+
+11. Why are 91.4% of retained corrections at 0-0?
+
+First-pitch count cells have enough available calls more often. Fine geometry/context cells remove corrections at later counts disproportionately.181/198 is retained composition; 181/482 is retention at 0-0. Original 0-0 successes are 482/1799. Source A4.
+
+12. How do you know that is not a bug?
+
+Canonical keys, pre-review states, explicit count reconstruction, original outcomes and opportunity-derived masks reproduce independently; earlier raw joins were audited. The same mask applies to A andY. The separate count-transition anomaly remains disclosed rather than repaired silently. Source A2/A4.
+
+13. Is the smaller restricted estimate better?
+
+Not established. The fixed-fit gap moves from -5.41 to -0.44 per 1000 while the outcome base rate and represented calls change. Refitting changes it only modestly further. A different target and a zero-crossing interval are not proof of less bias. Source A6.
+
+14. Why trust the intervals?
+
+They are reproducible working cluster/influence intervals with fitted-weight variation, candidate dependence structures and t29. They condition on preprocessing and support, omit shrinkage/exploratory-selection bias and are not guaranteed conservative. Those limitations are part of the claim. Source A1.
+
+15. Does higher challenge accuracy prove better use?
+
+No. Corrections per opportunity equal requests per opportunity times success among requests under compatible weights. Fewer attempts can outweigh higher selected accuracy. Defense’s accounting is -7.84 frequency +2.43 selected success=-5.41 net, without causal mediation. Source A1.
+
+
+--- PAGE BREAK ---
+
+
+Oral defense: questions 16-20
+
+16. Do spatial curves prove players move their threshold?
+
+No. Absolute probability gaps vary with the logistic link and baseline request rate even in an additive model. There is some broader working interaction evidence, but the directional location-only contrast is imprecise and internal fit does not improve. Source A7.
+
+17. Can you say Feduccia behaves differently with one left?
+
+No. His receiving sample has 43 catcher requests; the clearer-margin one-left subgroup has four opportunities. The interval for its comparison is extremely wide. The verified July 30 review illustrates support/history, not a catcher effect. Source A7/A8.
+
+18. Are teams excessively conservative?
+
+Not identified. The EV model requires success probabilities at the player’s information set, compatible call value and future opportunity value. Recalibration makes its tracking-scenario advantage over a simple 50% rule tiny; information scenarios change it substantially. SeeE 2/E5.
+
+19. Why reject a WP model with acceptable calibration?
+
+Its hypothetical call-value differences violate local ordering, including negative benefit for replacing strike three with a continued at-bat. Predicting observed outcomes adequately does not establish fitness for counterfactual transitions. We use run equivalents and make no wins-gained claim. Source E3.
+
+20. What would you do with another week?
+
+Freeze a scientific target, certify eligibility and measurement timing, justify support/penalty choices, improve preprocessing-aware dependence analysis, and build a state-coherent value/player-information model before policy claims. New authorized data could test a frozen policy; the 483 reserved games remain closed until explicitly authorized.

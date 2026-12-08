@@ -1,0 +1,13 @@
+{
+  "context_gradient": 1.990946846275321e-08,
+  "n_training": 88641,
+  "training_games": 912,
+  "n_test": 41145,
+  "test_games": 427,
+  "training_catchers": 104,
+  "test_catchers": 83,
+  "known_catcher_fraction": 0.9540405881638109,
+  "catcher_requests_training": 1945.0,
+  "pitcher_requests_training": 63.0,
+  "posterior_context_uncertainty_included": false
+}

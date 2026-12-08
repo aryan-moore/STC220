@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="873.793719pt" height="581.472pt" viewBox="0 0 873.793719 581.472" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-08T09:34:19.197192</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M -0 581.472 
+L 873.793719 581.472 
+L 873.793719 0 
+L -0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 288.9792 148.67136 
+L 654.5808 148.67136 
+Q 658.9332 148.67136 658.9332 146.01024 
+L 658.9332 99.88416 
+Q 658.9332 97.22304 654.5808 97.22304 
+L 288.9792 97.22304 
+Q 284.6268 97.22304 284.6268 99.88416 
+L 284.6268 146.01024 
+Q 284.6268 148.67136 288.9792 148.67136 
+z
+" clip-path="url(#p6f026af0e2)" style="fill: #ffffff; stroke: #164b63; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 129.3912 250.68096 
+L 436.9608 250.68096 
+Q 441.3132 250.68096 441.3132 248.01984 
+L 441.3132 188.58816 
+Q 441.3132 185.92704 436.9608 185.92704 
+L 129.3912 185.92704 
+Q 125.0388 185.92704 125.0388 188.58816 
+L 125.0388 248.01984 
+Q 125.0388 250.68096 129.3912 250.68096 
+z
+" clip-path="url(#p6f026af0e2)" style="fill: #ffffff; stroke: #164b63; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 499.3452 250.68096 
+L 806.9148 250.68096 
+Q 811.2672 250.68096 811.2672 248.01984 
+L 811.2672 188.58816 
+Q 811.2672 185.92704 806.9148 185.92704 
+L 499.3452 185.92704 
+Q 494.9928 185.92704 494.9928 188.58816 
+L 494.9928 248.01984 
+Q 494.9928 250.68096 499.3452 250.68096 
+z
+" clip-path="url(#p6f026af0e2)" style="fill: #ffffff; stroke: #164b63; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 129.3912 352.69056 
+L 436.9608 352.69056 
+Q 441.3132 352.69056 441.3132 350.02944 
+L 441.3132 290.59776 
+Q 441.3132 287.93664 436.9608 287.93664 
+L 129.3912 287.93664 
+Q 125.0388 287.93664 125.0388 290.59776 
+L 125.0388 350.02944 
+Q 125.0388 352.69056 129.3912 352.69056 
+z
+" clip-path="url(#p6f026af0e2)" style="fill: #ffffff; stroke: #164b63; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 499.3452 352.69056 
+L 806.9148 352.69056 
+Q 811.2672 352.69056 811.2672 350.02944 
+L 811.2672 290.59776 
+Q 811.2672 287.93664 806.9148 287.93664 
+L 499.3452 287.93664 
+Q 494.9928 287.93664 494.9928 290.59776 
+L 494.9928 350.02944 
+Q 494.9928 352.69056 499.3452 352.69056 
+z
+" clip-path="url(#p6f026af0e2)" style="fill: #ffffff; stroke: #164b63; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 296.2332 454.70016 
+L 647.3268 454.70016 
+Q 651.6792 454.70016 651.6792 452.03904 
+L 651.6792 392.60736 
+Q 651.6792 389.94624 647.3268 389.94624 
+L 296.2332 389.94624 
+Q 291.8808 389.94624 291.8808 392.60736 
+L 291.8808 452.03904 
+Q 291.8808 454.70016 296.2332 454.70016 
+z
+" clip-path="url(#p6f026af0e2)" style="fill: #ffffff; stroke: #164b63; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(329.603281 117.732512)">Eligible adverse original calls; pre-review allowance</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(357.934297 134.232512)">Z=1: one remaining; Z=0: two remaining</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(168.601547 204.710406)">Availability model: predict e(X)=P(Z=1|X)</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(153.461937 221.339312)">C=1 ridge; context, geometry, player/team IDs</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(160.282797 237.839313)">This predicts allowance, not request/success</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(523.292187 204.839312)">Raw counts: requests A and official overturns Y</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(551.511484 221.339312)">Same opportunity denominator, Y≤A</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(525.033281 237.839313)">Unreviewed pitches have no official error label</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 397.390416 145.877108 
+Q 344.835601 167.298955 293.419649 188.256591 
+" style="fill: none; stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 298.324573 188.633037 
+L 293.419649 188.256591 
+L 296.663761 184.558519 
+z
+" style="stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 546.169584 145.877108 
+Q 598.724399 167.298955 650.140351 188.256591 
+" style="fill: none; stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 646.896239 184.558519 
+L 650.140351 188.256591 
+L 645.235427 188.633037 
+z
+" style="stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(186.848656 306.848912)">Overlap weights: one→1−e; two→e</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(154.559359 323.853366)">Within each allowance: R=ΣwA/Σw; C=ΣwY/Σw</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(175.652719 340.283756)">Selected success Q=ΣwY/ΣwA; C=R×Q</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 283.176 249.133296 
+Q 283.176 269.309972 283.176 288.256811 
+" style="fill: none; stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 285.376 283.856811 
+L 283.176 288.256811 
+L 280.976 283.856811 
+z
+" style="stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 651.227286 247.753252 
+Q 544.318265 282.614966 438.578487 317.095404 
+" style="fill: none; stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 443.443744 317.822916 
+L 438.578487 317.095404 
+L 442.079651 313.639706 
+z
+" style="stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(557.659453 306.848912)">Opportunity-derived common cells</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(520.045469 323.348912)">Inning × count × stance × score × margin band</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(540.386016 339.848912)">At each allowance: ≥5 calls in ≥3 games</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 653.13 249.133296 
+Q 653.13 269.309972 653.13 288.256811 
+" style="fill: none; stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 655.33 283.856811 
+L 653.13 288.256811 
+L 650.93 283.856811 
+z
+" style="stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(343.617109 408.858512)">Full-fit function held fixed; apply support mask</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(339.339141 425.358512)">Renormalize weights over a different population</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(336.171484 441.858512)">Fit-aware paired intervals; grouping choices fixed</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 285.04263 349.855703 
+Q 341.205585 371.317477 396.219725 392.34025 
+" style="fill: none; stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 392.894906 388.714566 
+L 396.219725 392.34025 
+L 391.324287 392.824695 
+z
+" style="stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 651.280416 349.896308 
+Q 598.725601 371.318155 547.309649 392.275791 
+" style="fill: none; stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 552.214573 392.652237 
+L 547.309649 392.275791 
+L 550.553761 388.577719 
+z
+" style="stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+  </g>
+  <g id="text_7">
+   <text style="font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: middle" x="460.08" y="23.717344" transform="rotate(-0 460.08 23.717344)">What the primary analysis actually does</text>
+  </g>
+  <g id="text_8">
+   <text style="font-size: 9.4px; font-family: 'DejaVu Sans'" transform="translate(10.8 554.230812)">The primary weighting model has no challenge-outcome regression. Full empirical standardization/AIPW, restricted refitting and direct spatial request models are separate analyses.</text>
+   <text style="font-size: 9.4px; font-family: 'DejaVu Sans'" transform="translate(10.8 566.790094)">All contrasts are one minus two. Models do not randomize availability; prior failed requests distinguish the states. Sources: original methods and results/data_model_audit.json.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6f026af0e2">
+   <rect x="109.08" y="74.16" width="725.4" height="443.52"/>
+  </clipPath>
+ </defs>
+</svg>

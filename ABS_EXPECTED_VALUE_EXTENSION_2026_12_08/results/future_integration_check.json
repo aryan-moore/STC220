@@ -1,0 +1,8 @@
+{
+  "steps_primary": 32,
+  "steps_check": 64,
+  "max_absolute_C_difference_runs": 6.60082535644535e-07,
+  "maximum_before_expectation": false,
+  "evaluation_game_futures_used": false,
+  "horizon_is_declared": true
+}

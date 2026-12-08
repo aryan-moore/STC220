@@ -1,0 +1,21 @@
+{
+  "replicates": 100,
+  "training_resampling": "603 game clusters; refit role-specific probability coefficients and entire empirical future process jointly",
+  "evaluation_resampling": "1338 game clusters, paired policies",
+  "fixed": [
+    "Historical RE ruler",
+    "Features and scales",
+    "pool/fallback/support rules",
+    "protocol and exploratory choices",
+    "observed game paths"
+  ],
+  "uncovered": [
+    "selection transport",
+    "private player information",
+    "historical valuation uncertainty",
+    "unrecorded outages",
+    "counterfactual game paths",
+    "team dependence across games"
+  ],
+  "not_actual_win_gain": true
+}

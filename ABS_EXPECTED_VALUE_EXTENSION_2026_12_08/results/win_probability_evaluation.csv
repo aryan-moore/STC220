@@ -1,0 +1,3 @@
+population,n,games,brier,logloss,auc,prediction,observed,model_refitted,warning
+exploration eligible called states,204657,1338,0.1568159146435926,0.4677486610465673,0.851639882488166,0.5066063844203311,0.5004275446234431,False,Calibration of observed states does not validate hypothetical call-value differences. Extras use ninth-inning proxy.
+training eligible called states,91863,603,0.15892235442964717,0.47196065228510536,0.8462086146701235,0.5227598021088637,0.5441690343228504,False,Calibration of observed states does not validate hypothetical call-value differences. Extras use ninth-inning proxy.

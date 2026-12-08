@@ -1,0 +1,29 @@
+source_key,claims,script,table,status
+E1,Permitted cohort and single new-evaluation exclusion,scripts/01_prepare.py;06_diagnostics.py,results/data_gate.json,Exploratory; conditional on stated models and data
+E1,Permitted cohort and single new-evaluation exclusion,scripts/01_prepare.py;06_diagnostics.py,results/cohort.csv,Exploratory; conditional on stated models and data
+E1,Permitted cohort and single new-evaluation exclusion,scripts/01_prepare.py;06_diagnostics.py,results/policy_sample_exclusions.csv,Exploratory; conditional on stated models and data
+E2,"Official-success labels, calibration, folds and support",scripts/02_probability.py;08_calibration_sensitivity.py,results/overturn_model_metrics.csv,Exploratory; conditional on stated models and data
+E2,"Official-success labels, calibration, folds and support",scripts/02_probability.py;08_calibration_sensitivity.py,results/overturn_calibration.csv,Exploratory; conditional on stated models and data
+E2,"Official-success labels, calibration, folds and support",scripts/02_probability.py;08_calibration_sensitivity.py,results/calibrated_overturn_metrics.csv,Exploratory; conditional on stated models and data
+E2,"Official-success labels, calibration, folds and support",scripts/02_probability.py;08_calibration_sensitivity.py,results/monotone_calibration_parameters.json,Exploratory; conditional on stated models and data
+E2,"Official-success labels, calibration, folds and support",scripts/02_probability.py;08_calibration_sensitivity.py,results/overturn_support.csv,Exploratory; conditional on stated models and data
+E3,Rejected WP local stakes and all run transitions,scripts/06_diagnostics.py,results/all_288_run_transitions.csv,Exploratory; conditional on stated models and data
+E3,Rejected WP local stakes and all run transitions,scripts/06_diagnostics.py,results/win_value_fitness.csv,Exploratory; conditional on stated models and data
+E3,Rejected WP local stakes and all run transitions,scripts/06_diagnostics.py,results/state_transition_fixtures.json,Exploratory; conditional on stated models and data
+E4,"Future inventory values, donor process, integration/compression",scripts/03_future.py;08_calibration_sensitivity.py;12_numerical_verification.py,results/calibrated_future_values.csv,Exploratory; conditional on stated models and data
+E4,"Future inventory values, donor process, integration/compression",scripts/03_future.py;08_calibration_sensitivity.py;12_numerical_verification.py,results/future_process_diagnostics.csv,Exploratory; conditional on stated models and data
+E4,"Future inventory values, donor process, integration/compression",scripts/03_future.py;08_calibration_sensitivity.py;12_numerical_verification.py,results/future_mark_compression_check.csv,Exploratory; conditional on stated models and data
+E4,"Future inventory values, donor process, integration/compression",scripts/03_future.py;08_calibration_sensitivity.py;12_numerical_verification.py,results/final_numerical_verification.json,Exploratory; conditional on stated models and data
+E5,Sequential policies and joint uncertainty,scripts/04_decisions.py;05_joint_uncertainty.py;08_calibration_sensitivity.py;09_calibrated_joint_uncertainty.py,results/calibrated_policy_comparison.csv,Exploratory; conditional on stated models and data
+E5,Sequential policies and joint uncertainty,scripts/04_decisions.py;05_joint_uncertainty.py;08_calibration_sensitivity.py;09_calibrated_joint_uncertainty.py,results/calibrated_joint_intervals.csv,Exploratory; conditional on stated models and data
+E5,Sequential policies and joint uncertainty,scripts/04_decisions.py;05_joint_uncertainty.py;08_calibration_sensitivity.py;09_calibrated_joint_uncertainty.py,results/policy_comparison.csv,Exploratory; conditional on stated models and data
+E6,Four observed-request/local-EV categories and magnitudes,scripts/08_calibration_sensitivity.py,results/calibrated_decision_summary.csv,Exploratory; conditional on stated models and data
+E6,Four observed-request/local-EV categories and magnitudes,scripts/08_calibration_sensitivity.py,results/calibrated_primary_decisions.csv.gz,Exploratory; conditional on stated models and data
+E7,Fixed actual catcher cases and official identities,scripts/06_diagnostics.py;08_calibration_sensitivity.py,results/calibrated_case_comparison.csv,Exploratory; conditional on stated models and data
+E7,Fixed actual catcher cases and official identities,scripts/06_diagnostics.py;08_calibration_sensitivity.py,results/case_names.csv,Exploratory; conditional on stated models and data
+E7,Fixed actual catcher cases and official identities,scripts/06_diagnostics.py;08_calibration_sensitivity.py,results/worked_cases_with_states.json,Exploratory; conditional on stated models and data
+E7,Fixed actual catcher cases and official identities,scripts/06_diagnostics.py;08_calibration_sensitivity.py,results/case_query_ledger.json,Exploratory; conditional on stated models and data
+E8,Calibration revision and paired change,scripts/08_calibration_sensitivity.py;09_calibrated_joint_uncertainty.py,results/calibration_revision.json,Exploratory; conditional on stated models and data
+E8,Calibration revision and paired change,scripts/08_calibration_sensitivity.py;09_calibrated_joint_uncertainty.py,results/paired_calibration_change.csv,Exploratory; conditional on stated models and data
+E9,Exploratory protocol and uncertainty scope,scripts/01_prepare.py;05_joint_uncertainty.py;09_calibrated_joint_uncertainty.py,results/protocol.json,Exploratory; conditional on stated models and data
+E9,Exploratory protocol and uncertainty scope,scripts/01_prepare.py;05_joint_uncertainty.py;09_calibrated_joint_uncertainty.py,results/joint_uncertainty_scope.json,Exploratory; conditional on stated models and data

@@ -1,0 +1,63 @@
+role,dimension,group,n,requests,successes,retained_n,retained_requests,retained_successes
+Batter,count,0-0,27199,481,271,25301,344,151
+Batter,count,0-1,4874,237,116,3050,64,2
+Batter,count,0-2,906,144,55,61,4,0
+Batter,count,1-0,8293,247,162,6026,66,21
+Batter,count,1-1,3891,273,146,2058,57,4
+Batter,count,1-2,1341,232,92,172,24,0
+Batter,count,2-0,3419,111,71,2035,13,0
+Batter,count,2-1,2392,201,96,916,25,0
+Batter,count,2-2,1370,257,109,278,15,0
+Batter,count,3-0,2253,25,14,1086,3,0
+Batter,count,3-1,1460,122,60,438,2,0
+Batter,count,3-2,1105,274,102,191,22,0
+Batter,inning,1,7514,230,120,3615,7,0
+Batter,inning,2,7300,217,116,4689,33,12
+Batter,inning,3,7013,264,139,5037,47,13
+Batter,inning,4,6707,243,139,4974,66,24
+Batter,inning,5,6543,276,144,5055,68,21
+Batter,inning,6,6501,299,154,5071,85,20
+Batter,inning,7,6554,365,188,5226,112,34
+Batter,inning,8,6093,354,148,4835,131,34
+Batter,inning,9,4278,356,146,3110,90,20
+Batter,margin_band,0 to 0.5,2199,309,308,591,40,40
+Batter,margin_band,0.5 to 1,1708,281,281,406,31,31
+Batter,margin_band,1 to 3,2492,618,618,774,107,107
+Batter,margin_band,>3,214,87,87,0,0,0
+Batter,margin_band,−0.5 to 0,2767,287,0,970,51,0
+Batter,margin_band,−1 to −0.5,3448,275,0,1416,54,0
+Batter,margin_band,−3 to −1,15992,632,0,11677,303,0
+Batter,margin_band,≤−3,29683,115,0,25778,53,0
+Batter,availability,1.0,16567,755,352,12711,228,61
+Batter,availability,2.0,41936,1849,942,28901,411,117
+Defense,count,0-0,35713,789,482,33591,440,181
+Defense,count,0-1,18653,335,224,16559,48,7
+Defense,count,0-2,11077,173,111,10132,19,0
+Defense,count,1-0,12081,275,159,10602,70,10
+Defense,count,1-1,12397,278,178,10990,44,0
+Defense,count,1-2,13504,270,146,12373,35,0
+Defense,count,2-0,3790,122,65,2747,17,0
+Defense,count,2-1,5526,178,96,4447,28,0
+Defense,count,2-2,9246,251,134,8227,42,0
+Defense,count,3-0,1268,40,23,361,0,0
+Defense,count,3-1,2350,123,58,1474,6,0
+Defense,count,3-2,4181,269,123,3405,48,0
+Defense,inning,1,16504,331,224,12789,15,0
+Defense,inning,2,15547,300,203,13087,32,0
+Defense,inning,3,15892,332,211,14115,97,43
+Defense,inning,4,15378,317,192,13982,86,27
+Defense,inning,5,15155,336,203,13915,105,40
+Defense,inning,6,14779,383,210,13630,119,34
+Defense,inning,7,14282,349,207,13140,101,25
+Defense,inning,8,13350,363,170,12278,129,26
+Defense,inning,9,8899,392,179,7972,113,3
+Defense,margin_band,0 to 0.5,2145,443,442,379,59,59
+Defense,margin_band,0.5 to 1,1414,395,395,110,24,24
+Defense,margin_band,1 to 3,1953,862,862,358,115,115
+Defense,margin_band,>3,145,100,100,0,0,0
+Defense,margin_band,−0.5 to 0,2713,367,0,675,71,0
+Defense,margin_band,−1 to −0.5,3489,356,0,1230,98,0
+Defense,margin_band,−3 to −1,18207,512,0,14367,367,0
+Defense,margin_band,≤−3,99720,68,0,97789,63,0
+Defense,availability,1.0,37321,746,435,33973,221,55
+Defense,availability,2.0,92465,2357,1364,80935,576,143

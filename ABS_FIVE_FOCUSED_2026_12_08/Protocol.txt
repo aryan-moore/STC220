@@ -1,0 +1,111 @@
+FROZEN ANALYSIS PLAN — December 8, 2026
+
+Frozen after the support audit and before new outcome models. Earlier project
+inventory and failure-origin results are already known. This is bounded exploratory
+research; chronological tests use previously explored games, not confirmation.
+Only the 1,339 exploration games in the existing cached, audited regulation cohort.
+All 483 reserved games stay closed. Preserve all earlier files and the poster.
+
+Common model and inference
+Outcome is an actual request among eligible adverse called pitches, not a geometry-
+inferred error. Continuous geometry reuses the audited fixed cubic spline bases
+for signed challenger margin, mirrored horizontal coordinate and normalized height,
+their x*z term, and edge indicators. Context: count, inning, outs, bases, score
+clipped at +/-5, team, month, stance, pitcher hand, home indicator, own inventory,
+opponent inventory where appropriate; strictly prior own/opponent reviews and
+successes, eligible opportunities elapsed. No current review outcome or future history.
+Start with ridge logistic, penalty 1 on standardized nuisance coefficients, with
+intercept and the primary tested exposure/interaction unpenalized. Identity dummies
+are unscaled with penalty 10 (normal log-odds prior SD 0.316), fixed before fitting.
+No penalty tuning. Fixed low-dimensional geometry, no high-order interactions.
+Training preprocessing only: encoder, centering, scaling and numeric medians.
+Near-constant numeric columns dropped based on training only.
+
+Coefficient and standardized contrasts use penalized-score sandwich/delta-method
+working intervals. For each contrast use the largest variance among game clustering,
+two-way game/team, game/catcher, and game/pitcher clustering (intersection subtracted),
+with t29 critical values. This is a cautious sensitivity envelope, not an exact
+finite-sample confidence guarantee. It conditions on model/support choices and
+does not remove shrinkage bias, confounding or the project's previous searching.
+Paired prediction intervals also use 2,000 resampled games, holding fitted training
+models fixed; report the broader envelope of the game-bootstrap and repeated-unit
+working interval. Training estimation uncertainty is not included in these predictive
+intervals. Point estimates are opportunity-weighted on identical test rows.
+Primary chronological prediction: train before August 1; test August 1 onward.
+Secondary earlier check: train before July 1; test July. All rows of each game stay
+together. No model selection on either test set. Unseen identity/category -> baseline.
+Five primary two-sided tests, family Holm alpha .05, in question order. Any infeasible
+test receives p=1. Other tests and sensitivities explicitly exploratory. Report
+unadjusted 95% intervals; these are not simultaneous intervals.
+
+1. Opponent inventory
+H0: opponent-exhausted log-odds coefficient is zero, adjusted for own inventory and
+context/history. Population: all defensive opportunities. Exposure zero versus
+one or two opponent challenges. Baseline retains opponent positive-inventory 1-v-2
+contrast; adding exhaustion supplies the missing zero-v-positive contrast. Estimand:
+coefficient OR, plus average predicted zero-minus-positive probability difference;
+positive bank uses each row's observed 1/2 bank, and 1 for rows observed at zero.
+This defines one fixed pooled target, not a causal intervention. Practical margin
+0.5 percentage points. Report history support before inference. Sensitivities:
+restrict innings 4–9; then own/opponent previous successful reviews <=2 in innings
+4–9. Refit same model, label changing target; no fine cells. Chronological baseline
+versus exhaustion model on same defensive test population. Endogenous inventory.
+
+2. Catcher repeatability
+H0: adding early catcher effects produces zero later log-loss improvement.
+Outcome: catcher_attempt. Pitcher requests are zero catcher requests in the primary
+competing-choice denominator; excluding pitcher requests is a sensitivity. Context
+includes inventory and geometry, without pitcher/catcher identity. Compare to the
+same model plus regularized catcher intercepts, frozen at training cutoff.
+Estimand: paired baseline minus catcher-model test log loss. Practical margin .0005
+absolute log loss. Also independently estimate shrunk catcher residual log-odds
+effects in March–June and July onward, >=30 opportunities and >=5 games in each.
+First-order offset-logistic shrinkage residual/(information+10); Spearman rho with
+2,000 game bootstraps plus catcher bootstrap envelope. This descriptive repeatability
+coefficient is secondary and conditional on the early context fit. Rho .20 is a
+useful descriptive magnitude. No player rankings or perception/optimality claims.
+
+3. Role differences in inventory sensitivity
+H0: defense-by-one-remaining coefficient is zero. Population: pooled audited batting
+and defensive opportunities. Fully role-specific geometry and essential context,
+role-specific intercepts, common own-inventory coefficient in baseline, then add
+role-by-own-inventory interaction. Main estimand: ratio of defensive to batting
+one-v-two odds ratios. Practical threshold: outside [0.8,1.25]. Within each role,
+standardize probabilities over that role's fixed empirical distribution and report
+RD, probability ratio, OR; between-role RD and ratio of probability ratios secondary.
+Primary pooled target unchanged across models. Sensitivities: omit histories (simple
+adjusted model); refit within coarse own-inventory support (role, innings 1–3/4–6/7–9,
+three margin bands; >=20 opportunities from >=5 games at each bank, no event filter).
+Also reuse existing spatial and overlap-weighted results, label their different
+estimands and targets; do not subtract their published estimates as a formal role test.
+
+4. First failure origin
+H0: first-failure batting-versus-defense origin coefficient is zero for later
+defensive requests. Follow-up fixed now: first 20 eligible defensive opportunities
+after the failure's half-inning ends, bank exactly one; stop at second failure,
+game end or opportunity 20. Do not extend past an inventory transition; successful
+reviews do not end follow-up. Existing opportunity cohort supplies only regulation
+innings. Inning endings do not censor later innings. No opportunities before this
+common start. Account for elapsed eligible opportunities, physical pitch gap,
+failure inning, previous successes and review histories plus usual context/geometry.
+Support minimum >=50 requests and >=30 games per origin; otherwise stop, p=1.
+Estimand: standardized batting-origin minus defensive-origin request probability;
+practical margin .5 pp. Censoring/exposure and origin histories remain endogenous.
+This tests a role-origin association, not a distinct-teammate effect. Existing
+distinct-reviewer support audit is carried forward as a mechanism limitation.
+
+5. Defensive pitch characteristics
+H0: Model C versus B has zero paired test log-loss improvement. Same defense
+rows, no complete-case filtering. A geometry only; B adds common context/history
+and inventory; C adds speed, type, spin, horizontal/vertical movement, release
+position x/z, extension, horizontal/vertical approach angles. Numeric missingness
+indicators and training medians; omit arm angle because 94.7% missing at audit.
+D adds regularized catcher, pitcher and batter intercepts. Primary estimand B minus
+C log loss; practical threshold .0005 absolute. Secondary Brier .0001 threshold,
+calibration intercept/slope, reliability plot, A/B/C/D paired comparisons. Secondary
+TOST equivalence only if 90% interval inside +/- .0005 log loss (and +/- .0001 Brier
+for broader negligible-value verdict), with uncertainty limitations explicit.
+
+All findings observational; no first-discovery claims. Pascal's studies model
+reconstructed incorrect hitter calls, whereas this primary defense population uses
+all eligible adverse calls. Their effect magnitudes are not directly comparable.

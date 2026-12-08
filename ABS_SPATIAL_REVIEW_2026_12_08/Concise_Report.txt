@@ -1,0 +1,43 @@
+ABS SPATIAL SELECTIVITY REVIEW — DECEMBER 8, 2026
+
+One remaining challenge is associated with lower adjusted challenge probability across the zone. The existing spatial model offers exploratory evidence of some location-dependent odds shifts, especially for defense. It does not establish that players selectively avoid borderline pitches while preserving obvious mistakes, nor does it prove that location behavior is unchanged.
+
+Data and verification
+The existing extension uses 58,503 batting opportunities (2,604 requests) and 129,786 defensive opportunities (3,103 requests) from 1,339 explored regulation games. All eight frozen model probability surfaces, raw counts, primary intervals, and game-fold scores reproduced. Broad primary/additive intervals were independently rebuilt from fitted scores. Reproduction used saved coefficients; four narrow sensitivity fits checked a specification discrepancy described below. No reserved outcomes or raw database were read. Previous files and the poster were preserved.
+
+What differs by location
+Challenger-oriented distance M is in physical inches: positive favors overturn; batting M=D and defense M=-D. Borderline is |M|<=1; favorable is M>1. Geometry is reconstructed, not an official verdict on an unreviewed pitch.
+
+Defense: borderline adjusted request probability is 9.36% with one remaining versus 19.24% with two: -9.88 percentage points (95% CI -11.56 to -8.20), a 51.3% reduction (43.7% to 58.0%). Favorable pitches are 31.17% versus 51.36%: -20.19 points (-24.58 to -15.80), a 39.3% reduction (31.0% to 46.6%).
+
+Batting: borderline is 9.09% versus 12.47%: -3.38 points (-4.70 to -2.06). Favorable is 20.45% versus 28.25%: -7.80 points (-11.00 to -4.60). Relative reductions are almost constant, 26-29%, across the four primary regions. Raw batting differences are much weaker and their regional intervals all include zero.
+
+Batting's largest broad sector gap is at corners (-7.80 points, CI -12.91 to -2.70); defense's is in the pooled outside sector (-2.17, -2.55 to -1.79). These sectors have different margin/context distributions. Their probability differences do not independently establish an edge preference, and every individual edge-interaction interval includes zero. Full counts, raw/adjusted probabilities, absolute/relative changes and intervals for all regions, edges and distance windows are in the HTML report and comparison CSVs.
+
+Does this establish selectivity?
+The additive model already generates a favorable-minus-borderline gap contrast of -8.63 points for defense and -2.48 for batting; the interaction model gives -10.31 and -4.42. A uniform conditional odds reduction can produce larger absolute gaps and smaller relative probability reductions where baseline challenge probability is higher. The additive comparator permits count/inning heterogeneity, but no inventory-by-location interaction.
+
+The targeted location-only log-odds contrast, favorable minus borderline, is -0.089 (CI -0.363 to +0.185) for defense and -0.159 (-0.422 to +0.104) for batting. Corresponding clear/borderline ratios of location odds shifts are 0.915 (0.696 to 1.203) and 0.853 (0.656 to 1.109). Neither establishes relative preservation of obvious mistakes or equivalence of location responses.
+
+Broader game-cluster working joint tests suggest some heterogeneity: defense chi-square 43.10 on 14 df, p=0.0000825; batting 24.06, p=0.0451. These exploratory penalized-model diagnostics and the targeted contrast test different hypotheses. They do not justify claiming all spatial interactions are absent, or identifying a threshold mechanism.
+
+Code/protocol discrepancy: the code omits edge-sector main effects described in the protocol, while retaining inventory-by-edge terms. Adding those four main effects to both models in four separate sensitivity fits leaves the conclusions unchanged: joint p=0.0289 for batting and 0.000237 for defense; targeted log-odds contrasts remain -0.160 (-0.422 to +0.103) and -0.098 (-0.371 to +0.176). These sensitivity fits do not replace the original models or their validation.
+
+Model fitness
+Game-grouped log loss is additive/interaction 0.059630/0.059734 for defense and 0.123176/0.123201 for batting; Brier scores also favor additive. Conditional paired game-cluster log-loss differences are +0.0001035 (CI +0.0000241 to +0.0001829) for defense and +0.0000246 (-0.0001378 to +0.0001870) for batting. These frozen-prediction intervals omit retraining dependence. On favorable defensive pitches, interaction calibration is 37.36% predicted versus 39.39% observed with one, and 49.30% versus 48.18% with two; additive is closer in both groups. Validation uses already explored games, not fresh confirmation.
+
+Support and robustness
+The old strict mask retains 88.5% of defensive opportunities but only 11.0% of corrections. It retains 83/837 borderline corrections and 115/962 favorable corrections. The full request model does not filter these out, but spline/ridge borrowing cannot create local support. Of 224 map cells per role, only 123 batting and 165 defensive cells meet the opportunity/game rule; 64 and 107 supported cells still have fewer than five requests at either inventory. Supported defensive maps cover only 74.9% of corrections. Gray and hatched regions are visibly marked; all unsupported rows remain in the CSVs.
+
+Inventory-overlap warnings also matter: 16.7% of defensive borderline opportunities and 19.0% of favorable opportunities have saved availability propensities below 0.05 or above 0.95. Favorable defensive corners have only eight opportunities and three challenges with one remaining, versus 26 opportunities and two challenges with two. Fine location/context predictions there rely heavily on model form.
+
+The >3-inch favorable tail has only 61 batting and 40 defensive opportunities with one remaining. Fine spatial/player/context claims there are fragile. Existing full-spatial, game-intercept, and ambiguity-buffer sensitivities preserve the absolute-gap pattern but not a precise targeted directional interaction. Fixed-fit target changes to +/-0.5 or +/-1.5-inch borderline bands and 1.25/1.65-inch ball radii also preserve it; these do not test refitting under alternative geometry. Pointwise working intervals condition on preprocessing, penalty, support, and exploratory choices and omit shrinkage bias.
+
+Research and team meaning
+Lee et al. (2026), Section 6, already compare geometry-based challenge curves and remaining inventory. Pipping-Gamon et al. (2026) explicitly model the future value of retained challenges; both are preprints. The Pascal Institute's public methodology also combines geometry, context and inventory. Our contribution is the opportunity-denominator spatial detail, explicit additive comparison, and event-coverage audit, not the first inventory/location question. Links and source-specific qualifications are in the HTML report.
+
+An MLB team could prioritize auditing favorable defensive opportunities when one challenge remains, evaluating all opportunities in context rather than selected success rates. These associations do not establish a coaching threshold, individual player skill, optimal strategy, or causal scarcity effect. One remaining challenge follows a prior failed review; private confidence, umpire differences, game dynamics and imperfect geometry remain unresolved.
+
+The spatial extension is useful supporting evidence and explains where strict comparisons lose information. It adds limited evidence beyond the overall frequency result and should not replace the central presentation story.
+
+VERDICT: PARTIALLY SUPPORTED. Some conditional spatial heterogeneity is supported exploratorily; selective conservation specifically on borderline pitches remains inconclusive.

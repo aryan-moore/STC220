@@ -1,0 +1,405 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="855.845594pt" height="791.424pt" viewBox="0 0 855.845594 791.424" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-08T09:34:18.573962</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M -0 791.424 
+L 855.845594 791.424 
+L 855.845594 -0 
+L -0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 288.9792 169.88112 
+L 654.5808 169.88112 
+Q 658.9332 169.88112 658.9332 166.22208 
+L 658.9332 121.09392 
+Q 658.9332 117.43488 654.5808 117.43488 
+L 288.9792 117.43488 
+Q 284.6268 117.43488 284.6268 121.09392 
+L 284.6268 166.22208 
+Q 284.6268 169.88112 288.9792 169.88112 
+z
+" clip-path="url(#p61c5ac2217)" style="fill: #ffffff; stroke: #164b63; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 114.8832 243.06192 
+L 328.1508 243.06192 
+Q 332.5032 243.06192 332.5032 239.40288 
+L 332.5032 194.27472 
+Q 332.5032 190.61568 328.1508 190.61568 
+L 114.8832 190.61568 
+Q 110.5308 190.61568 110.5308 194.27472 
+L 110.5308 239.40288 
+Q 110.5308 243.06192 114.8832 243.06192 
+z
+" clip-path="url(#p61c5ac2217)" style="fill: #ffffff; stroke: #164b63; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 361.5192 243.06192 
+L 640.0728 243.06192 
+Q 644.4252 243.06192 644.4252 239.40288 
+L 644.4252 194.27472 
+Q 644.4252 190.61568 640.0728 190.61568 
+L 361.5192 190.61568 
+Q 357.1668 190.61568 357.1668 194.27472 
+L 357.1668 239.40288 
+Q 357.1668 243.06192 361.5192 243.06192 
+z
+" clip-path="url(#p61c5ac2217)" style="fill: #ffffff; stroke: #164b63; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 658.9332 243.06192 
+L 828.6768 243.06192 
+Q 833.0292 243.06192 833.0292 239.40288 
+L 833.0292 194.27472 
+Q 833.0292 190.61568 828.6768 190.61568 
+L 658.9332 190.61568 
+Q 654.5808 190.61568 654.5808 194.27472 
+L 654.5808 239.40288 
+Q 654.5808 243.06192 658.9332 243.06192 
+z
+" clip-path="url(#p61c5ac2217)" style="fill: #ffffff; stroke: #707980; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 361.5192 310.14432 
+L 640.0728 310.14432 
+Q 644.4252 310.14432 644.4252 306.48528 
+L 644.4252 261.35712 
+Q 644.4252 257.69808 640.0728 257.69808 
+L 361.5192 257.69808 
+Q 357.1668 257.69808 357.1668 261.35712 
+L 357.1668 306.48528 
+Q 357.1668 310.14432 361.5192 310.14432 
+z
+" clip-path="url(#p61c5ac2217)" style="fill: #ffffff; stroke: #164b63; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 361.5192 377.22672 
+L 640.0728 377.22672 
+Q 644.4252 377.22672 644.4252 373.56768 
+L 644.4252 328.43952 
+Q 644.4252 324.78048 640.0728 324.78048 
+L 361.5192 324.78048 
+Q 357.1668 324.78048 357.1668 328.43952 
+L 357.1668 373.56768 
+Q 357.1668 377.22672 361.5192 377.22672 
+z
+" clip-path="url(#p61c5ac2217)" style="fill: #ffffff; stroke: #164b63; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 151.1532 444.30912 
+L 444.2148 444.30912 
+Q 448.5672 444.30912 448.5672 440.65008 
+L 448.5672 399.18096 
+Q 448.5672 395.52192 444.2148 395.52192 
+L 151.1532 395.52192 
+Q 146.8008 395.52192 146.8008 399.18096 
+L 146.8008 440.65008 
+Q 146.8008 444.30912 151.1532 444.30912 
+z
+" clip-path="url(#p61c5ac2217)" style="fill: #ffffff; stroke: #164b63; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 506.5992 444.30912 
+L 799.6608 444.30912 
+Q 804.0132 444.30912 804.0132 440.65008 
+L 804.0132 399.18096 
+Q 804.0132 395.52192 799.6608 395.52192 
+L 506.5992 395.52192 
+Q 502.2468 395.52192 502.2468 399.18096 
+L 502.2468 440.65008 
+Q 502.2468 444.30912 506.5992 444.30912 
+z
+" clip-path="url(#p61c5ac2217)" style="fill: #ffffff; stroke: #164b63; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 151.1532 502.24392 
+L 444.2148 502.24392 
+Q 448.5672 502.24392 448.5672 498.58488 
+L 448.5672 457.11576 
+Q 448.5672 453.45672 444.2148 453.45672 
+L 151.1532 453.45672 
+Q 146.8008 453.45672 146.8008 457.11576 
+L 146.8008 498.58488 
+Q 146.8008 502.24392 151.1532 502.24392 
+z
+" clip-path="url(#p61c5ac2217)" style="fill: #ffffff; stroke: #164b63; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 506.5992 502.24392 
+L 799.6608 502.24392 
+Q 804.0132 502.24392 804.0132 498.58488 
+L 804.0132 457.11576 
+Q 804.0132 453.45672 799.6608 453.45672 
+L 506.5992 453.45672 
+Q 502.2468 453.45672 502.2468 457.11576 
+L 502.2468 498.58488 
+Q 502.2468 502.24392 506.5992 502.24392 
+z
+" clip-path="url(#p61c5ac2217)" style="fill: #ffffff; stroke: #164b63; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 151.1532 560.17872 
+L 444.2148 560.17872 
+Q 448.5672 560.17872 448.5672 556.51968 
+L 448.5672 515.05056 
+Q 448.5672 511.39152 444.2148 511.39152 
+L 151.1532 511.39152 
+Q 146.8008 511.39152 146.8008 515.05056 
+L 146.8008 556.51968 
+Q 146.8008 560.17872 151.1532 560.17872 
+z
+" clip-path="url(#p61c5ac2217)" style="fill: #ffffff; stroke: #164b63; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 506.5992 560.17872 
+L 799.6608 560.17872 
+Q 804.0132 560.17872 804.0132 556.51968 
+L 804.0132 515.05056 
+Q 804.0132 511.39152 799.6608 511.39152 
+L 506.5992 511.39152 
+Q 502.2468 511.39152 502.2468 515.05056 
+L 502.2468 556.51968 
+Q 502.2468 560.17872 506.5992 560.17872 
+z
+" clip-path="url(#p61c5ac2217)" style="fill: #ffffff; stroke: #164b63; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 151.1532 618.11352 
+L 444.2148 618.11352 
+Q 448.5672 618.11352 448.5672 614.45448 
+L 448.5672 572.98536 
+Q 448.5672 569.32632 444.2148 569.32632 
+L 151.1532 569.32632 
+Q 146.8008 569.32632 146.8008 572.98536 
+L 146.8008 614.45448 
+Q 146.8008 618.11352 151.1532 618.11352 
+z
+" clip-path="url(#p61c5ac2217)" style="fill: #ffffff; stroke: #164b63; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 506.5992 618.11352 
+L 799.6608 618.11352 
+Q 804.0132 618.11352 804.0132 614.45448 
+L 804.0132 572.98536 
+Q 804.0132 569.32632 799.6608 569.32632 
+L 506.5992 569.32632 
+Q 502.2468 569.32632 502.2468 572.98536 
+L 502.2468 614.45448 
+Q 502.2468 618.11352 506.5992 618.11352 
+z
+" clip-path="url(#p61c5ac2217)" style="fill: #ffffff; stroke: #164b63; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(351.111719 138.443313)">Permitted source: 573,061 event/pitch rows</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(337.467422 154.943313)">1,942 games = 603 training + 1,339 exploration</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(158.854812 211.624113)">Training: 177,218 rows</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(128.262781 228.124113)">603 games; no primary estimates</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(428.552641 211.624113)">Exploration: 395,843 rows</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(419.695922 228.124113)">1,339 games; primary source</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(679.571016 211.624113)">483 reserved game IDs</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(693.439609 229.189738)">No outcomes read</text>
+   </g>
+   <g id="patch_16">
+    <path d="M 397.278622 165.41463 
+Q 326.699845 180.248433 257.32461 194.829282 
+" style="fill: none; stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 262.083031 196.077252 
+L 257.32461 194.829282 
+L 261.178039 191.771328 
+z
+" style="stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 542.680943 166.150689 
+Q 522.557815 180.24853 503.441935 193.640714 
+" style="fill: none; stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 508.307892 192.917899 
+L 503.441935 193.640714 
+L 505.783258 189.314259 
+z
+" style="stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(430.46475 278.706513)">Regulation: 390,457 rows</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(411.29725 295.206513)">Remove 5,386 extra-inning rows</text>
+   </g>
+   <g id="patch_18">
+    <path d="M 500.796 240.18126 
+Q 500.796 250.379815 500.796 259.348532 
+" style="fill: none; stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 502.996 254.948532 
+L 500.796 259.348532 
+L 498.596 254.948532 
+z
+" style="stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(418.437797 345.788913)">Delivered regulation: 389,569</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(416.388187 363.354538)">Remove 888 automatic events</text>
+   </g>
+   <g id="patch_19">
+    <path d="M 500.796 307.26366 
+Q 500.796 317.462215 500.796 326.430932 
+" style="fill: none; stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 502.996 322.030932 
+L 500.796 326.430932 
+L 498.596 322.030932 
+z
+" style="stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(238.290875 414.700833)">Original called strikes</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(278.439156 431.608176)">62,944</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(599.002266 414.700833)">Original called balls</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(630.385781 431.608176)">140,100</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(203.222359 472.635633)">Remove position-player proxy 112</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(278.439156 489.542976)">62,832</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(558.668359 472.635633)">Remove position-player proxy 296</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(630.385781 489.542976)">139,804</text>
+   </g>
+   <g id="patch_20">
+    <path d="M 297.684 441.428906 
+Q 297.684 448.881237 297.684 455.10373 
+" style="fill: none; stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 299.884 450.70373 
+L 297.684 455.10373 
+L 295.484 450.70373 
+z
+" style="stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 653.13 441.428906 
+Q 653.13 448.881237 653.13 455.10373 
+" style="fill: none; stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 655.33 450.70373 
+L 653.13 455.10373 
+L 650.93 450.70373 
+z
+" style="stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(195.304078 530.570433)">Remove missing/invalid geometry 29</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(278.439156 547.477776)">62,803</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(550.750078 530.570433)">Remove missing/invalid geometry 74</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(630.385781 547.477776)">139,730</text>
+   </g>
+   <g id="patch_22">
+    <path d="M 297.684 499.363706 
+Q 297.684 506.816037 297.684 513.03853 
+" style="fill: none; stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 299.884 508.63853 
+L 297.684 513.03853 
+L 295.484 508.63853 
+z
+" style="stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 653.13 499.363706 
+Q 653.13 506.816037 653.13 513.03853 
+" style="fill: none; stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 655.33 508.63853 
+L 653.13 513.03853 
+L 650.93 508.63853 
+z
+" style="stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(215.043063 589.009686)">Remove zero allowance 4,300</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(197.088141 605.005233)">58,503 eligible batting opportunities</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(570.489063 589.009686)">Remove zero allowance 9,944</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(541.999922 605.005233)">129,786 eligible defensive opportunities</text>
+   </g>
+   <g id="patch_24">
+    <path d="M 297.684 557.298506 
+Q 297.684 564.750837 297.684 570.97333 
+" style="fill: none; stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 299.884 566.57333 
+L 297.684 570.97333 
+L 295.484 566.57333 
+z
+" style="stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 653.13 557.298506 
+Q 653.13 564.750837 653.13 570.97333 
+" style="fill: none; stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 655.33 566.57333 
+L 653.13 570.97333 
+L 650.93 566.57333 
+z
+" style="stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 455.299553 372.69472 
+Q 377.475431 386.374772 300.862575 399.841905 
+" style="fill: none; stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 305.577012 401.246924 
+L 300.862575 399.841905 
+L 304.815252 396.913366 
+z
+" style="stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 546.25592 372.847106 
+Q 598.725914 386.374556 650.005012 399.594977 
+" style="fill: none; stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 646.293562 396.366179 
+L 650.005012 399.594977 
+L 645.195103 400.626858 
+z
+" style="stroke: #000000; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+  </g>
+  <g id="text_15">
+   <text style="font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: middle" x="460.08" y="23.717344" transform="rotate(-0 460.08 23.717344)">Verified sample construction: count opportunities before outcomes</text>
+  </g>
+  <g id="text_16">
+   <text style="font-size: 9.4px; font-family: 'DejaVu Sans'" transform="translate(10.8 751.492813)">The first stream is shared; do not add its row counts across roles. No additional rows are removed by ordinary-description or pitchout filters within these called-pitch branches.</text>
+   <text style="font-size: 9.4px; font-family: 'DejaVu Sans'" transform="translate(10.8 764.182813)">Final batting: one/two left 16,567/41,936; requests 755/1,849; official overturns 352/942. Defense:37,321/92,465; requests 746/2,357; overturns 435/1,364.</text>
+   <text style="font-size: 9.4px; font-family: 'DejaVu Sans'" transform="translate(10.8 776.742094)">Source: results/sample_construction.csv, raw_counts.csv and independent inventory replay. Eligibility remains a tracked/ordinary-call proxy, not every certified legal opportunity.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p61c5ac2217">
+   <rect x="109.08" y="97.92" width="725.4" height="609.84"/>
+  </clipPath>
+ </defs>
+</svg>

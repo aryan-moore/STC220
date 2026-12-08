@@ -1,0 +1,24 @@
+Investigation 1
+Investigation 2/5 chronological models
+primary A 0.0665674674214856
+primary B 0.06120881135020012
+primary C 0.06174304067301097
+primary D 0.0622460717125164
+primary B_no_exhaustion 0.06120716200557328
+earlier_check A 0.06438336519113015
+earlier_check B 0.06018021010270113
+earlier_check C 0.06018639010964315
+earlier_check D 0.06018381371506036
+earlier_check B_no_exhaustion 0.06016066111852115
+Catcher adjusted repeatability
+Investigation 3 pooled roles
+role primary {'estimate': -0.4402159478492522, 'se': 0.1016242316845001, 'low': -0.6480608388493534, 'high': -0.23237105684915108, 'p': 0.00016145746634850996}
+role simple_context {'estimate': -0.4187326899422984, 'se': 0.09147673172178848, 'low': -0.6058236132251212, 'high': -0.23164176665947558, 'p': 8.195071268052298e-05}
+role coarse_support {'estimate': -0.4402159478492522, 'se': 0.1016242316845001, 'low': -0.6480608388493534, 'high': -0.23237105684915108, 'p': 0.00016145746634850996}
+Investigation 4 fixed follow-up
+ investigation                                     test        p   holm_p
+             3            role by inventory interaction 0.000161 0.000807
+             4               first failed review origin 0.061225 0.244899
+             2      catcher-history logloss improvement 0.219780 0.659341
+             5 pitch-characteristic logloss improvement 0.313246 0.659341
+             1          opponent exhaustion coefficient 0.927084 0.927084

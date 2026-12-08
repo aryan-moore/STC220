@@ -1,0 +1,1001 @@
+replicate,kind,role,bank,value
+0,positive_unrequested_rate,Batter,1,0.09389997108991038
+0,positive_unrequested_rate,Batter,2,0.09201689906957435
+0,positive_unrequested_rate,Defense,1,0.02894016425498631
+0,positive_unrequested_rate,Defense,2,0.028939120419080106
+0,policy_minus_logged,Observed request schedule,0,0.0
+0,policy_minus_logged,Fixed p >= 0.50,0,0.45501520546620916
+0,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.45500264195931445
+0,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.45402721185517775
+0,policy_minus_logged,Expected-value rule,0,0.4555206083792412
+0,EV_minus_fixed,Expected-value rule,0,0.000505402913032027
+1,positive_unrequested_rate,Batter,1,0.0946431951542684
+1,positive_unrequested_rate,Batter,2,0.09174573731896982
+1,positive_unrequested_rate,Defense,1,0.029966795794133923
+1,positive_unrequested_rate,Defense,2,0.02950288767744373
+1,policy_minus_logged,Observed request schedule,0,0.0
+1,policy_minus_logged,Fixed p >= 0.50,0,0.44594341908785573
+1,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.44591226277218143
+1,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4447073813543908
+1,policy_minus_logged,Expected-value rule,0,0.44721243583896975
+1,EV_minus_fixed,Expected-value rule,0,0.001269016751114016
+2,positive_unrequested_rate,Batter,1,0.09487873725445015
+2,positive_unrequested_rate,Batter,2,0.09065821007528625
+2,positive_unrequested_rate,Defense,1,0.029113761703219186
+2,positive_unrequested_rate,Defense,2,0.029563151643130527
+2,policy_minus_logged,Observed request schedule,0,0.0
+2,policy_minus_logged,Fixed p >= 0.50,0,0.45169876659334546
+2,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.45169690023365844
+2,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4513949346958798
+2,policy_minus_logged,Expected-value rule,0,0.4525074761056819
+2,EV_minus_fixed,Expected-value rule,0,0.0008087095123364696
+3,positive_unrequested_rate,Batter,1,0.09585398283573068
+3,positive_unrequested_rate,Batter,2,0.09140492309164414
+3,positive_unrequested_rate,Defense,1,0.031150804325603916
+3,positive_unrequested_rate,Defense,2,0.030428634651295836
+3,policy_minus_logged,Observed request schedule,0,0.0
+3,policy_minus_logged,Fixed p >= 0.50,0,0.46007037146974317
+3,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4600542386645673
+3,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4597520382424445
+3,policy_minus_logged,Expected-value rule,0,0.46114593451144636
+3,EV_minus_fixed,Expected-value rule,0,0.001075563041703198
+4,positive_unrequested_rate,Batter,1,0.09560570071258907
+4,positive_unrequested_rate,Batter,2,0.09127740705433747
+4,positive_unrequested_rate,Defense,1,0.030999125665686352
+4,positive_unrequested_rate,Defense,2,0.02935375965655883
+4,policy_minus_logged,Observed request schedule,0,0.0
+4,policy_minus_logged,Fixed p >= 0.50,0,0.46774031890946305
+4,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4677120266432901
+4,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4667659363348768
+4,policy_minus_logged,Expected-value rule,0,0.4690617535325003
+4,EV_minus_fixed,Expected-value rule,0,0.0013214346230372431
+5,positive_unrequested_rate,Batter,1,0.09510934871425138
+5,positive_unrequested_rate,Batter,2,0.08865593055522615
+5,positive_unrequested_rate,Defense,1,0.032228042651634
+5,positive_unrequested_rate,Defense,2,0.029711174242424244
+5,policy_minus_logged,Observed request schedule,0,0.0
+5,policy_minus_logged,Fixed p >= 0.50,0,0.4626932802828766
+5,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.46269408640706056
+5,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.46197027230809584
+5,policy_minus_logged,Expected-value rule,0,0.4636762248928843
+5,EV_minus_fixed,Expected-value rule,0,0.0009829446100076966
+6,positive_unrequested_rate,Batter,1,0.09329946014607812
+6,positive_unrequested_rate,Batter,2,0.08883682792550077
+6,positive_unrequested_rate,Defense,1,0.03153668125923654
+6,positive_unrequested_rate,Defense,2,0.03017154066761197
+6,policy_minus_logged,Observed request schedule,0,0.0
+6,policy_minus_logged,Fixed p >= 0.50,0,0.4535014663208832
+6,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.45350143459106385
+6,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.45282736681322977
+6,policy_minus_logged,Expected-value rule,0,0.45462135396667513
+6,EV_minus_fixed,Expected-value rule,0,0.0011198876457919615
+7,positive_unrequested_rate,Batter,1,0.0971218761103873
+7,positive_unrequested_rate,Batter,2,0.0894067899584437
+7,positive_unrequested_rate,Defense,1,0.03144238645070944
+7,positive_unrequested_rate,Defense,2,0.029720222602180282
+7,policy_minus_logged,Observed request schedule,0,0.0
+7,policy_minus_logged,Fixed p >= 0.50,0,0.4467011021572038
+7,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.44669884564624607
+7,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4456924136082472
+7,policy_minus_logged,Expected-value rule,0,0.44761987345785625
+7,EV_minus_fixed,Expected-value rule,0,0.0009187713006524323
+8,positive_unrequested_rate,Batter,1,0.09363861535673292
+8,positive_unrequested_rate,Batter,2,0.08861181173559225
+8,positive_unrequested_rate,Defense,1,0.03066448655748251
+8,positive_unrequested_rate,Defense,2,0.029395035362045095
+8,policy_minus_logged,Observed request schedule,0,0.0
+8,policy_minus_logged,Fixed p >= 0.50,0,0.4459565489347934
+8,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.44595699842190817
+8,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4449736404358965
+8,policy_minus_logged,Expected-value rule,0,0.44774480820096996
+8,EV_minus_fixed,Expected-value rule,0,0.0017882592661765395
+9,positive_unrequested_rate,Batter,1,0.0909198672356567
+9,positive_unrequested_rate,Batter,2,0.09024437175293439
+9,positive_unrequested_rate,Defense,1,0.03014296226216756
+9,positive_unrequested_rate,Defense,2,0.029040597682010384
+9,policy_minus_logged,Observed request schedule,0,0.0
+9,policy_minus_logged,Fixed p >= 0.50,0,0.4528788132179118
+9,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4528691445345596
+9,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.45203478504966466
+9,policy_minus_logged,Expected-value rule,0,0.4537304286210396
+9,EV_minus_fixed,Expected-value rule,0,0.0008516154031278367
+10,positive_unrequested_rate,Batter,1,0.08988350705088903
+10,positive_unrequested_rate,Batter,2,0.08982319761103474
+10,positive_unrequested_rate,Defense,1,0.029859308837590495
+10,positive_unrequested_rate,Defense,2,0.030032362459546925
+10,policy_minus_logged,Observed request schedule,0,0.0
+10,policy_minus_logged,Fixed p >= 0.50,0,0.44607862648487295
+10,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.44603646457011137
+10,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.44441877037533906
+10,policy_minus_logged,Expected-value rule,0,0.4475604963308112
+10,EV_minus_fixed,Expected-value rule,0,0.001481869845938233
+11,positive_unrequested_rate,Batter,1,0.09370246425311834
+11,positive_unrequested_rate,Batter,2,0.0910388061097986
+11,positive_unrequested_rate,Defense,1,0.03266392451004113
+11,positive_unrequested_rate,Defense,2,0.028329551778757654
+11,policy_minus_logged,Observed request schedule,0,0.0
+11,policy_minus_logged,Fixed p >= 0.50,0,0.45815475119937493
+11,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4581549548606822
+11,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4572573838247544
+11,policy_minus_logged,Expected-value rule,0,0.45909186777537564
+11,EV_minus_fixed,Expected-value rule,0,0.0009371165760007072
+12,positive_unrequested_rate,Batter,1,0.09269912816558923
+12,positive_unrequested_rate,Batter,2,0.088750747160789
+12,positive_unrequested_rate,Defense,1,0.03081041360487088
+12,positive_unrequested_rate,Defense,2,0.02959077052341301
+12,policy_minus_logged,Observed request schedule,0,0.0
+12,policy_minus_logged,Fixed p >= 0.50,0,0.4592300437169543
+12,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.45922896786188716
+12,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4580081841898014
+12,policy_minus_logged,Expected-value rule,0,0.46012027466328587
+12,EV_minus_fixed,Expected-value rule,0,0.0008902309463315605
+13,positive_unrequested_rate,Batter,1,0.09787908337396392
+13,positive_unrequested_rate,Batter,2,0.09084588644264195
+13,positive_unrequested_rate,Defense,1,0.029894875164257557
+13,positive_unrequested_rate,Defense,2,0.028099226053720977
+13,policy_minus_logged,Observed request schedule,0,0.0
+13,policy_minus_logged,Fixed p >= 0.50,0,0.4579403219329252
+13,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4579393559727455
+13,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.45648592946538347
+13,policy_minus_logged,Expected-value rule,0,0.4586789086179167
+13,EV_minus_fixed,Expected-value rule,0,0.0007385866849914935
+14,positive_unrequested_rate,Batter,1,0.09206917113893857
+14,positive_unrequested_rate,Batter,2,0.08936952629796294
+14,positive_unrequested_rate,Defense,1,0.0315541601255887
+14,positive_unrequested_rate,Defense,2,0.030240519662921347
+14,policy_minus_logged,Observed request schedule,0,0.0
+14,policy_minus_logged,Fixed p >= 0.50,0,0.4558418805244503
+14,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.45584125751278926
+14,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4545329147700832
+14,policy_minus_logged,Expected-value rule,0,0.4567566239466875
+14,EV_minus_fixed,Expected-value rule,0,0.0009147434222371853
+15,positive_unrequested_rate,Batter,1,0.09204819277108434
+15,positive_unrequested_rate,Batter,2,0.0919256148770246
+15,positive_unrequested_rate,Defense,1,0.030396922912548748
+15,positive_unrequested_rate,Defense,2,0.030728623566214808
+15,policy_minus_logged,Observed request schedule,0,0.0
+15,policy_minus_logged,Fixed p >= 0.50,0,0.45519987020620684
+15,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4551972117432764
+15,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4538973484786876
+15,policy_minus_logged,Expected-value rule,0,0.4566451925797114
+15,EV_minus_fixed,Expected-value rule,0,0.0014453223735045873
+16,positive_unrequested_rate,Batter,1,0.09316386969397829
+16,positive_unrequested_rate,Batter,2,0.09064604985995695
+16,positive_unrequested_rate,Defense,1,0.02980222902097902
+16,positive_unrequested_rate,Defense,2,0.02943399440062168
+16,policy_minus_logged,Observed request schedule,0,0.0
+16,policy_minus_logged,Fixed p >= 0.50,0,0.4473340985149928
+16,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.44732933744631304
+16,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.44612377315351187
+16,policy_minus_logged,Expected-value rule,0,0.4478492972088322
+16,EV_minus_fixed,Expected-value rule,0,0.0005151986938394248
+17,positive_unrequested_rate,Batter,1,0.09631695131869408
+17,positive_unrequested_rate,Batter,2,0.089827983855468
+17,positive_unrequested_rate,Defense,1,0.029851897562480717
+17,positive_unrequested_rate,Defense,2,0.03015086324274277
+17,policy_minus_logged,Observed request schedule,0,0.0
+17,policy_minus_logged,Fixed p >= 0.50,0,0.4611189530016795
+17,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.46111966242168456
+17,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.460254841536773
+17,policy_minus_logged,Expected-value rule,0,0.46181685515519477
+17,EV_minus_fixed,Expected-value rule,0,0.0006979021535152841
+18,positive_unrequested_rate,Batter,1,0.09687339825730394
+18,positive_unrequested_rate,Batter,2,0.08895400934828412
+18,positive_unrequested_rate,Defense,1,0.031122694263809113
+18,positive_unrequested_rate,Defense,2,0.029667188680691688
+18,policy_minus_logged,Observed request schedule,0,0.0
+18,policy_minus_logged,Fixed p >= 0.50,0,0.4576864743246063
+18,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4576770222144978
+18,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.45689576004545307
+18,policy_minus_logged,Expected-value rule,0,0.45837252238947945
+18,EV_minus_fixed,Expected-value rule,0,0.0006860480648731571
+19,positive_unrequested_rate,Batter,1,0.09132447544038959
+19,positive_unrequested_rate,Batter,2,0.08996187454119207
+19,positive_unrequested_rate,Defense,1,0.029896460129018268
+19,positive_unrequested_rate,Defense,2,0.028826141995837534
+19,policy_minus_logged,Observed request schedule,0,0.0
+19,policy_minus_logged,Fixed p >= 0.50,0,0.45025039795713045
+19,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4502310605904262
+19,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4495766902512229
+19,policy_minus_logged,Expected-value rule,0,0.45133231663928347
+19,EV_minus_fixed,Expected-value rule,0,0.0010819186821530158
+20,positive_unrequested_rate,Batter,1,0.09224549797868431
+20,positive_unrequested_rate,Batter,2,0.08769677081847149
+20,positive_unrequested_rate,Defense,1,0.03020487488865495
+20,positive_unrequested_rate,Defense,2,0.02845685366272088
+20,policy_minus_logged,Observed request schedule,0,0.0
+20,policy_minus_logged,Fixed p >= 0.50,0,0.44025574630168873
+20,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.44023368628430426
+20,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4392078569208965
+20,policy_minus_logged,Expected-value rule,0,0.44101568113273826
+20,EV_minus_fixed,Expected-value rule,0,0.0007599348310495246
+21,positive_unrequested_rate,Batter,1,0.09500268032640419
+21,positive_unrequested_rate,Batter,2,0.090852860711312
+21,positive_unrequested_rate,Defense,1,0.030368007719317056
+21,positive_unrequested_rate,Defense,2,0.028342095584258237
+21,policy_minus_logged,Observed request schedule,0,0.0
+21,policy_minus_logged,Fixed p >= 0.50,0,0.454278611603805
+21,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.45427529000410094
+21,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.45333149208437096
+21,policy_minus_logged,Expected-value rule,0,0.4550752896656688
+21,EV_minus_fixed,Expected-value rule,0,0.000796678061863787
+22,positive_unrequested_rate,Batter,1,0.09156968157381698
+22,positive_unrequested_rate,Batter,2,0.09030468264217727
+22,positive_unrequested_rate,Defense,1,0.029527205561683898
+22,positive_unrequested_rate,Defense,2,0.03058841503339299
+22,policy_minus_logged,Observed request schedule,0,0.0
+22,policy_minus_logged,Fixed p >= 0.50,0,0.45427171884170864
+22,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4542710050578254
+22,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4539161904804851
+22,policy_minus_logged,Expected-value rule,0,0.4550460948609269
+22,EV_minus_fixed,Expected-value rule,0,0.0007743760192182592
+23,positive_unrequested_rate,Batter,1,0.0960527923744348
+23,positive_unrequested_rate,Batter,2,0.08993371799151209
+23,positive_unrequested_rate,Defense,1,0.03139232270657124
+23,positive_unrequested_rate,Defense,2,0.029538726519188332
+23,policy_minus_logged,Observed request schedule,0,0.0
+23,policy_minus_logged,Fixed p >= 0.50,0,0.452569922406033
+23,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4525258811639291
+23,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.45144649600618314
+23,policy_minus_logged,Expected-value rule,0,0.453905449973642
+23,EV_minus_fixed,Expected-value rule,0,0.0013355275676090184
+24,positive_unrequested_rate,Batter,1,0.09429944637099227
+24,positive_unrequested_rate,Batter,2,0.08987198885606552
+24,positive_unrequested_rate,Defense,1,0.031532971130286566
+24,positive_unrequested_rate,Defense,2,0.02951632366850396
+24,policy_minus_logged,Observed request schedule,0,0.0
+24,policy_minus_logged,Fixed p >= 0.50,0,0.46284869713819465
+24,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.46283911469659555
+24,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.46182049980460427
+24,policy_minus_logged,Expected-value rule,0,0.46344021543019986
+24,EV_minus_fixed,Expected-value rule,0,0.0005915182920052109
+25,positive_unrequested_rate,Batter,1,0.0967330580519796
+25,positive_unrequested_rate,Batter,2,0.08973037747153985
+25,positive_unrequested_rate,Defense,1,0.03082570788457905
+25,positive_unrequested_rate,Defense,2,0.02994682339770501
+25,policy_minus_logged,Observed request schedule,0,0.0
+25,policy_minus_logged,Fixed p >= 0.50,0,0.46332966728555836
+25,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4633184950436301
+25,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.461936729141351
+25,policy_minus_logged,Expected-value rule,0,0.4645079405922701
+25,EV_minus_fixed,Expected-value rule,0,0.001178273306711719
+26,positive_unrequested_rate,Batter,1,0.09808025835775372
+26,positive_unrequested_rate,Batter,2,0.09107219750251185
+26,positive_unrequested_rate,Defense,1,0.03075864259622002
+26,positive_unrequested_rate,Defense,2,0.029406662040249828
+26,policy_minus_logged,Observed request schedule,0,0.0
+26,policy_minus_logged,Fixed p >= 0.50,0,0.4748280254946295
+26,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4748277139887989
+26,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4741431218136712
+26,policy_minus_logged,Expected-value rule,0,0.47546421742620676
+26,EV_minus_fixed,Expected-value rule,0,0.0006361919315772679
+27,positive_unrequested_rate,Batter,1,0.09011183048852266
+27,positive_unrequested_rate,Batter,2,0.08942168674698796
+27,positive_unrequested_rate,Defense,1,0.030564059986508223
+27,positive_unrequested_rate,Defense,2,0.029611465315241677
+27,policy_minus_logged,Observed request schedule,0,0.0
+27,policy_minus_logged,Fixed p >= 0.50,0,0.4560698992054671
+27,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.45606741955188485
+27,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.45507698459828844
+27,policy_minus_logged,Expected-value rule,0,0.4572904409817476
+27,EV_minus_fixed,Expected-value rule,0,0.0012205417762805038
+28,positive_unrequested_rate,Batter,1,0.09643925975691688
+28,positive_unrequested_rate,Batter,2,0.0924840276614582
+28,positive_unrequested_rate,Defense,1,0.029422075995792992
+28,positive_unrequested_rate,Defense,2,0.031185210780926054
+28,policy_minus_logged,Observed request schedule,0,0.0
+28,policy_minus_logged,Fixed p >= 0.50,0,0.467983407296551
+28,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.46798157746212393
+28,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.46645796442030146
+28,policy_minus_logged,Expected-value rule,0,0.4688257171436169
+28,EV_minus_fixed,Expected-value rule,0,0.000842309847065903
+29,positive_unrequested_rate,Batter,1,0.09294161123429416
+29,positive_unrequested_rate,Batter,2,0.0864845520696648
+29,positive_unrequested_rate,Defense,1,0.032497806055287404
+29,positive_unrequested_rate,Defense,2,0.029736112314758645
+29,policy_minus_logged,Observed request schedule,0,0.0
+29,policy_minus_logged,Fixed p >= 0.50,0,0.45437005099542616
+29,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.45437066776227286
+29,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.45382440317404005
+29,policy_minus_logged,Expected-value rule,0,0.45523111312679576
+29,EV_minus_fixed,Expected-value rule,0,0.0008610621313696054
+30,positive_unrequested_rate,Batter,1,0.0930498675018068
+30,positive_unrequested_rate,Batter,2,0.08832188420019627
+30,positive_unrequested_rate,Defense,1,0.02961476725521669
+30,positive_unrequested_rate,Defense,2,0.029596499967512076
+30,policy_minus_logged,Observed request schedule,0,0.0
+30,policy_minus_logged,Fixed p >= 0.50,0,0.4472361130626606
+30,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4472302559518549
+30,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.44582914763172893
+30,policy_minus_logged,Expected-value rule,0,0.44763966422140106
+30,EV_minus_fixed,Expected-value rule,0,0.0004035511587404672
+31,positive_unrequested_rate,Batter,1,0.09715994020926756
+31,positive_unrequested_rate,Batter,2,0.0899017402628152
+31,positive_unrequested_rate,Defense,1,0.029928017718715394
+31,positive_unrequested_rate,Defense,2,0.029469738585323296
+31,policy_minus_logged,Observed request schedule,0,0.0
+31,policy_minus_logged,Fixed p >= 0.50,0,0.45857385908230697
+31,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.45856483959232275
+31,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4573377774242363
+31,policy_minus_logged,Expected-value rule,0,0.45948109504794754
+31,EV_minus_fixed,Expected-value rule,0,0.0009072359656405737
+32,positive_unrequested_rate,Batter,1,0.08903658463565056
+32,positive_unrequested_rate,Batter,2,0.09132986591592308
+32,positive_unrequested_rate,Defense,1,0.031050011851149563
+32,positive_unrequested_rate,Defense,2,0.02850214228234629
+32,policy_minus_logged,Observed request schedule,0,0.0
+32,policy_minus_logged,Fixed p >= 0.50,0,0.45237277353153404
+32,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.452373263411579
+32,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4509451016202861
+32,policy_minus_logged,Expected-value rule,0,0.4533564338525269
+32,EV_minus_fixed,Expected-value rule,0,0.0009836603209928407
+33,positive_unrequested_rate,Batter,1,0.09422270821942774
+33,positive_unrequested_rate,Batter,2,0.09233610341643583
+33,positive_unrequested_rate,Defense,1,0.028576882174897063
+33,positive_unrequested_rate,Defense,2,0.029648958903815383
+33,policy_minus_logged,Observed request schedule,0,0.0
+33,policy_minus_logged,Fixed p >= 0.50,0,0.4649542068711782
+33,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4649303757870123
+33,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4630842411578791
+33,policy_minus_logged,Expected-value rule,0,0.4660155063825571
+33,EV_minus_fixed,Expected-value rule,0,0.0010612995113788992
+34,positive_unrequested_rate,Batter,1,0.09315612220351215
+34,positive_unrequested_rate,Batter,2,0.09055108598487593
+34,positive_unrequested_rate,Defense,1,0.029905178701677606
+34,positive_unrequested_rate,Defense,2,0.029700937810622757
+34,policy_minus_logged,Observed request schedule,0,0.0
+34,policy_minus_logged,Fixed p >= 0.50,0,0.4528987803668632
+34,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.45287979989210053
+34,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.45191213050176476
+34,policy_minus_logged,Expected-value rule,0,0.4539528827957296
+34,EV_minus_fixed,Expected-value rule,0,0.001054102428866388
+35,positive_unrequested_rate,Batter,1,0.09391017817915548
+35,positive_unrequested_rate,Batter,2,0.0907211595580373
+35,positive_unrequested_rate,Defense,1,0.030936063633611316
+35,positive_unrequested_rate,Defense,2,0.029991725679407687
+35,policy_minus_logged,Observed request schedule,0,0.0
+35,policy_minus_logged,Fixed p >= 0.50,0,0.45539359855422507
+35,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.45539266403673356
+35,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.45426432638787567
+35,policy_minus_logged,Expected-value rule,0,0.45629922565473796
+35,EV_minus_fixed,Expected-value rule,0,0.0009056271005128957
+36,positive_unrequested_rate,Batter,1,0.09472472896856642
+36,positive_unrequested_rate,Batter,2,0.08970249542939905
+36,positive_unrequested_rate,Defense,1,0.02907132522372863
+36,positive_unrequested_rate,Defense,2,0.029986624671010053
+36,policy_minus_logged,Observed request schedule,0,0.0
+36,policy_minus_logged,Fixed p >= 0.50,0,0.45160892603900826
+36,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.45160710366152956
+36,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.45097854895173894
+36,policy_minus_logged,Expected-value rule,0,0.4527736304155756
+36,EV_minus_fixed,Expected-value rule,0,0.0011647043765673493
+37,positive_unrequested_rate,Batter,1,0.09414303329223181
+37,positive_unrequested_rate,Batter,2,0.08864201003140675
+37,positive_unrequested_rate,Defense,1,0.02886243241767244
+37,positive_unrequested_rate,Defense,2,0.02872453310696095
+37,policy_minus_logged,Observed request schedule,0,0.0
+37,policy_minus_logged,Fixed p >= 0.50,0,0.4465263626188859
+37,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.44652652894096456
+37,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4454913778338816
+37,policy_minus_logged,Expected-value rule,0,0.44755021281185126
+37,EV_minus_fixed,Expected-value rule,0,0.0010238501929653587
+38,positive_unrequested_rate,Batter,1,0.09167468719923003
+38,positive_unrequested_rate,Batter,2,0.09025420624648971
+38,positive_unrequested_rate,Defense,1,0.03013310973692485
+38,positive_unrequested_rate,Defense,2,0.028867374211220903
+38,policy_minus_logged,Observed request schedule,0,0.0
+38,policy_minus_logged,Fixed p >= 0.50,0,0.4565696033322211
+38,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.45656778095474226
+38,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4560602642315088
+38,policy_minus_logged,Expected-value rule,0,0.4580388471429786
+38,EV_minus_fixed,Expected-value rule,0,0.0014692438107575256
+39,positive_unrequested_rate,Batter,1,0.0962683223452602
+39,positive_unrequested_rate,Batter,2,0.08916116870876531
+39,positive_unrequested_rate,Defense,1,0.030324480434905713
+39,positive_unrequested_rate,Defense,2,0.029063923522744284
+39,policy_minus_logged,Observed request schedule,0,0.0
+39,policy_minus_logged,Fixed p >= 0.50,0,0.4504353408297896
+39,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4504340759188911
+39,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4483427178691152
+39,policy_minus_logged,Expected-value rule,0,0.45081143037116883
+39,EV_minus_fixed,Expected-value rule,0,0.0003760895413792431
+40,positive_unrequested_rate,Batter,1,0.09490418908299583
+40,positive_unrequested_rate,Batter,2,0.09027663525042894
+40,positive_unrequested_rate,Defense,1,0.030450735156270923
+40,positive_unrequested_rate,Defense,2,0.029053754846792745
+40,policy_minus_logged,Observed request schedule,0,0.0
+40,policy_minus_logged,Fixed p >= 0.50,0,0.4527486467663693
+40,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4527460705186437
+40,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4521291012740768
+40,policy_minus_logged,Expected-value rule,0,0.45431952770679274
+40,EV_minus_fixed,Expected-value rule,0,0.001570880940423458
+41,positive_unrequested_rate,Batter,1,0.09475465313028765
+41,positive_unrequested_rate,Batter,2,0.08923542913935494
+41,positive_unrequested_rate,Defense,1,0.02983536228654205
+41,positive_unrequested_rate,Defense,2,0.029233379281094263
+41,policy_minus_logged,Observed request schedule,0,0.0
+41,policy_minus_logged,Fixed p >= 0.50,0,0.45226495005821155
+41,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.45224632647539065
+41,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.45141504676433764
+41,policy_minus_logged,Expected-value rule,0,0.45333340600199246
+41,EV_minus_fixed,Expected-value rule,0,0.0010684559437809105
+42,positive_unrequested_rate,Batter,1,0.09115539767595882
+42,positive_unrequested_rate,Batter,2,0.08977035490605428
+42,positive_unrequested_rate,Defense,1,0.03174814381137398
+42,positive_unrequested_rate,Defense,2,0.03021170797860318
+42,policy_minus_logged,Observed request schedule,0,0.0
+42,policy_minus_logged,Fixed p >= 0.50,0,0.45333344122065333
+42,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4533275515567198
+42,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4524804511456836
+42,policy_minus_logged,Expected-value rule,0,0.4538270372291159
+42,EV_minus_fixed,Expected-value rule,0,0.000493596008462549
+43,positive_unrequested_rate,Batter,1,0.09529761904761905
+43,positive_unrequested_rate,Batter,2,0.09080876178594563
+43,positive_unrequested_rate,Defense,1,0.030231521539631347
+43,positive_unrequested_rate,Defense,2,0.02901528493466397
+43,policy_minus_logged,Observed request schedule,0,0.0
+43,policy_minus_logged,Fixed p >= 0.50,0,0.4508478224818835
+43,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.450818109353019
+43,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4494850785989033
+43,policy_minus_logged,Expected-value rule,0,0.45148979153835034
+43,EV_minus_fixed,Expected-value rule,0,0.0006419690564668512
+44,positive_unrequested_rate,Batter,1,0.09375943937654806
+44,positive_unrequested_rate,Batter,2,0.08973412991217004
+44,positive_unrequested_rate,Defense,1,0.03068276548256111
+44,positive_unrequested_rate,Defense,2,0.0294770999847551
+44,policy_minus_logged,Observed request schedule,0,0.0
+44,policy_minus_logged,Fixed p >= 0.50,0,0.4623531162329434
+44,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4623511956259644
+44,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.46093944400372944
+44,policy_minus_logged,Expected-value rule,0,0.4633788117076425
+44,EV_minus_fixed,Expected-value rule,0,0.0010256954746991065
+45,positive_unrequested_rate,Batter,1,0.09483635493328546
+45,positive_unrequested_rate,Batter,2,0.08963142877355154
+45,positive_unrequested_rate,Defense,1,0.030524769662171183
+45,positive_unrequested_rate,Defense,2,0.02969069942881776
+45,policy_minus_logged,Observed request schedule,0,0.0
+45,policy_minus_logged,Fixed p >= 0.50,0,0.45793533557507843
+45,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4579354566900133
+45,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.45734229986362623
+45,policy_minus_logged,Expected-value rule,0,0.45928883090693534
+45,EV_minus_fixed,Expected-value rule,0,0.0013534953318569132
+46,positive_unrequested_rate,Batter,1,0.09069472156720479
+46,positive_unrequested_rate,Batter,2,0.08689294053824563
+46,positive_unrequested_rate,Defense,1,0.029790374156167154
+46,positive_unrequested_rate,Defense,2,0.03009990193014409
+46,policy_minus_logged,Observed request schedule,0,0.0
+46,policy_minus_logged,Fixed p >= 0.50,0,0.45398053858250975
+46,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4539475557935013
+46,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4527310272273791
+46,policy_minus_logged,Expected-value rule,0,0.4543093068972702
+46,EV_minus_fixed,Expected-value rule,0,0.00032876831476047474
+47,positive_unrequested_rate,Batter,1,0.09452054794520548
+47,positive_unrequested_rate,Batter,2,0.08876919061291318
+47,positive_unrequested_rate,Defense,1,0.029395510408168637
+47,positive_unrequested_rate,Defense,2,0.0299367594051499
+47,policy_minus_logged,Observed request schedule,0,0.0
+47,policy_minus_logged,Fixed p >= 0.50,0,0.4569545527239489
+47,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.45694023591871535
+47,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.45621087391165327
+47,policy_minus_logged,Expected-value rule,0,0.45846351586377365
+47,EV_minus_fixed,Expected-value rule,0,0.0015089631398247372
+48,positive_unrequested_rate,Batter,1,0.09615500694151023
+48,positive_unrequested_rate,Batter,2,0.08696374729944684
+48,positive_unrequested_rate,Defense,1,0.032251980384760466
+48,positive_unrequested_rate,Defense,2,0.0298114254021076
+48,policy_minus_logged,Observed request schedule,0,0.0
+48,policy_minus_logged,Fixed p >= 0.50,0,0.4636176010663619
+48,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.46359546932012635
+48,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4627013205861957
+48,policy_minus_logged,Expected-value rule,0,0.46441832078459716
+48,EV_minus_fixed,Expected-value rule,0,0.0008007197182352543
+49,positive_unrequested_rate,Batter,1,0.09369574327965036
+49,positive_unrequested_rate,Batter,2,0.08965868568517575
+49,positive_unrequested_rate,Defense,1,0.028901263072117343
+49,positive_unrequested_rate,Defense,2,0.028950700842757957
+49,policy_minus_logged,Observed request schedule,0,0.0
+49,policy_minus_logged,Fixed p >= 0.50,0,0.449804191904722
+49,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.44980406444748455
+49,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.449311557518117
+49,policy_minus_logged,Expected-value rule,0,0.4505866483127051
+49,EV_minus_fixed,Expected-value rule,0,0.0007824564079831342
+50,positive_unrequested_rate,Batter,1,0.09456787251366756
+50,positive_unrequested_rate,Batter,2,0.09058311072606069
+50,positive_unrequested_rate,Defense,1,0.030098134652319187
+50,positive_unrequested_rate,Defense,2,0.030259786592287483
+50,policy_minus_logged,Observed request schedule,0,0.0
+50,policy_minus_logged,Fixed p >= 0.50,0,0.47064942797354986
+50,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.47063588888490276
+50,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.46929255117966523
+50,policy_minus_logged,Expected-value rule,0,0.47115239682163895
+50,EV_minus_fixed,Expected-value rule,0,0.0005029688480890915
+51,positive_unrequested_rate,Batter,1,0.09283647315892045
+51,positive_unrequested_rate,Batter,2,0.08976638815132397
+51,positive_unrequested_rate,Defense,1,0.03152125455642095
+51,positive_unrequested_rate,Defense,2,0.029114217314078306
+51,policy_minus_logged,Observed request schedule,0,0.0
+51,policy_minus_logged,Fixed p >= 0.50,0,0.4617125071706839
+51,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.46171215027874224
+51,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.46084598985972813
+51,policy_minus_logged,Expected-value rule,0,0.46242937494218384
+51,EV_minus_fixed,Expected-value rule,0,0.0007168677714999294
+52,positive_unrequested_rate,Batter,1,0.09571803435114504
+52,positive_unrequested_rate,Batter,2,0.08664070153640295
+52,positive_unrequested_rate,Defense,1,0.030438030197940565
+52,positive_unrequested_rate,Defense,2,0.029726979453092862
+52,policy_minus_logged,Observed request schedule,0,0.0
+52,policy_minus_logged,Fixed p >= 0.50,0,0.44918522910836006
+52,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4491715268949225
+52,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4480600923813112
+52,policy_minus_logged,Expected-value rule,0,0.4504088722665495
+52,EV_minus_fixed,Expected-value rule,0,0.001223643158189458
+53,positive_unrequested_rate,Batter,1,0.09369832812787066
+53,positive_unrequested_rate,Batter,2,0.08709823234125567
+53,positive_unrequested_rate,Defense,1,0.02931339225016995
+53,positive_unrequested_rate,Defense,2,0.028860091296540682
+53,policy_minus_logged,Observed request schedule,0,0.0
+53,policy_minus_logged,Fixed p >= 0.50,0,0.4490891424408643
+53,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4490804289651068
+53,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4475838770442092
+53,policy_minus_logged,Expected-value rule,0,0.4497386017935384
+53,EV_minus_fixed,Expected-value rule,0,0.000649459352674131
+54,positive_unrequested_rate,Batter,1,0.09759664292980672
+54,positive_unrequested_rate,Batter,2,0.0907436297451898
+54,positive_unrequested_rate,Defense,1,0.03081895951180093
+54,positive_unrequested_rate,Defense,2,0.029013870619311922
+54,policy_minus_logged,Observed request schedule,0,0.0
+54,policy_minus_logged,Fixed p >= 0.50,0,0.4478153799113628
+54,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.44779348978616507
+54,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.44657626880277246
+54,policy_minus_logged,Expected-value rule,0,0.4485269836458763
+54,EV_minus_fixed,Expected-value rule,0,0.0007116037345135107
+55,positive_unrequested_rate,Batter,1,0.09395891576516349
+55,positive_unrequested_rate,Batter,2,0.08772469252601703
+55,positive_unrequested_rate,Defense,1,0.030630777154319482
+55,positive_unrequested_rate,Defense,2,0.03004999295110234
+55,policy_minus_logged,Observed request schedule,0,0.0
+55,policy_minus_logged,Fixed p >= 0.50,0,0.4500823621025114
+55,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4500791340322903
+55,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.44968504033279744
+55,policy_minus_logged,Expected-value rule,0,0.45138893510002986
+55,EV_minus_fixed,Expected-value rule,0,0.0013065729975184626
+56,positive_unrequested_rate,Batter,1,0.09768151311775473
+56,positive_unrequested_rate,Batter,2,0.09001012407882655
+56,positive_unrequested_rate,Defense,1,0.029225711996906163
+56,positive_unrequested_rate,Defense,2,0.02871625226763419
+56,policy_minus_logged,Observed request schedule,0,0.0
+56,policy_minus_logged,Fixed p >= 0.50,0,0.4532853415226674
+56,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.45328286481256486
+56,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.45255015301262846
+56,policy_minus_logged,Expected-value rule,0,0.45450980574842403
+56,EV_minus_fixed,Expected-value rule,0,0.0012244642257566163
+57,positive_unrequested_rate,Batter,1,0.09422545967220819
+57,positive_unrequested_rate,Batter,2,0.08868950254979313
+57,positive_unrequested_rate,Defense,1,0.03049859477464349
+57,positive_unrequested_rate,Defense,2,0.029486237928728804
+57,policy_minus_logged,Observed request schedule,0,0.0
+57,policy_minus_logged,Fixed p >= 0.50,0,0.45016772663010884
+57,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.45014810216417955
+57,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4497914454737434
+57,policy_minus_logged,Expected-value rule,0,0.45105719586062265
+57,EV_minus_fixed,Expected-value rule,0,0.0008894692305138063
+58,positive_unrequested_rate,Batter,1,0.09341573567863086
+58,positive_unrequested_rate,Batter,2,0.08775278455628308
+58,positive_unrequested_rate,Defense,1,0.031987373405234776
+58,positive_unrequested_rate,Defense,2,0.028993715486913617
+58,policy_minus_logged,Observed request schedule,0,0.0
+58,policy_minus_logged,Fixed p >= 0.50,0,0.4484342251565449
+58,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4484392964978762
+58,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4476853503544432
+58,policy_minus_logged,Expected-value rule,0,0.4493769699404995
+58,EV_minus_fixed,Expected-value rule,0,0.0009427447839546188
+59,positive_unrequested_rate,Batter,1,0.08744498494324762
+59,positive_unrequested_rate,Batter,2,0.09264822514359874
+59,positive_unrequested_rate,Defense,1,0.030755666199885897
+59,positive_unrequested_rate,Defense,2,0.029830597047424117
+59,policy_minus_logged,Observed request schedule,0,0.0
+59,policy_minus_logged,Fixed p >= 0.50,0,0.4614970600863069
+59,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4614784365034859
+59,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4602385164103568
+59,policy_minus_logged,Expected-value rule,0,0.4625540476940358
+59,EV_minus_fixed,Expected-value rule,0,0.0010569876077288765
+60,positive_unrequested_rate,Batter,1,0.0926691841994845
+60,positive_unrequested_rate,Batter,2,0.09215324146422314
+60,positive_unrequested_rate,Defense,1,0.02917657229306246
+60,positive_unrequested_rate,Defense,2,0.03023358402461724
+60,policy_minus_logged,Observed request schedule,0,0.0
+60,policy_minus_logged,Fixed p >= 0.50,0,0.46335350192134167
+60,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.46335350192134167
+60,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.46210769034632165
+60,policy_minus_logged,Expected-value rule,0,0.46406948958302235
+60,EV_minus_fixed,Expected-value rule,0,0.0007159876616806837
+61,positive_unrequested_rate,Batter,1,0.09150521609538002
+61,positive_unrequested_rate,Batter,2,0.09034745336558032
+61,positive_unrequested_rate,Defense,1,0.03195696032279758
+61,positive_unrequested_rate,Defense,2,0.030049742691692003
+61,policy_minus_logged,Observed request schedule,0,0.0
+61,policy_minus_logged,Fixed p >= 0.50,0,0.4705388159023835
+61,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.47052717287198037
+61,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4693043513358128
+61,policy_minus_logged,Expected-value rule,0,0.47125274946298606
+61,EV_minus_fixed,Expected-value rule,0,0.0007139335606025643
+62,positive_unrequested_rate,Batter,1,0.09150249926492209
+62,positive_unrequested_rate,Batter,2,0.08700045713735774
+62,positive_unrequested_rate,Defense,1,0.03083989501312336
+62,positive_unrequested_rate,Defense,2,0.02954754299216733
+62,policy_minus_logged,Observed request schedule,0,0.0
+62,policy_minus_logged,Fixed p >= 0.50,0,0.44435361053956113
+62,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.44434151206401395
+62,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4428937334769786
+62,policy_minus_logged,Expected-value rule,0,0.4452981479947813
+62,EV_minus_fixed,Expected-value rule,0,0.0009445374552201624
+63,positive_unrequested_rate,Batter,1,0.09355597082404003
+63,positive_unrequested_rate,Batter,2,0.08962208128459108
+63,positive_unrequested_rate,Defense,1,0.030977865250330267
+63,positive_unrequested_rate,Defense,2,0.029578553937363063
+63,policy_minus_logged,Observed request schedule,0,0.0
+63,policy_minus_logged,Fixed p >= 0.50,0,0.4607273521362252
+63,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4607273521362252
+63,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.46001040612725097
+63,policy_minus_logged,Expected-value rule,0,0.46172255754264846
+63,EV_minus_fixed,Expected-value rule,0,0.000995205406423283
+64,positive_unrequested_rate,Batter,1,0.08983990147783251
+64,positive_unrequested_rate,Batter,2,0.08984225621414914
+64,positive_unrequested_rate,Defense,1,0.030484798685291702
+64,positive_unrequested_rate,Defense,2,0.030337066516907325
+64,policy_minus_logged,Observed request schedule,0,0.0
+64,policy_minus_logged,Fixed p >= 0.50,0,0.4525971941500278
+64,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.452596562272602
+64,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4516586449973902
+64,policy_minus_logged,Expected-value rule,0,0.45442617772248745
+64,EV_minus_fixed,Expected-value rule,0,0.0018289835724596415
+65,positive_unrequested_rate,Batter,1,0.08992402540789637
+65,positive_unrequested_rate,Batter,2,0.08973785241538498
+65,positive_unrequested_rate,Defense,1,0.029646584375596065
+65,positive_unrequested_rate,Defense,2,0.030379044223605135
+65,policy_minus_logged,Observed request schedule,0,0.0
+65,policy_minus_logged,Fixed p >= 0.50,0,0.4512865815266093
+65,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4512575754765529
+65,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.45017769035210353
+65,policy_minus_logged,Expected-value rule,0,0.45226219098337295
+65,EV_minus_fixed,Expected-value rule,0,0.0009756094567636708
+66,positive_unrequested_rate,Batter,1,0.09569291764281852
+66,positive_unrequested_rate,Batter,2,0.0887706457360235
+66,positive_unrequested_rate,Defense,1,0.03159424118346321
+66,positive_unrequested_rate,Defense,2,0.028340300776372226
+66,policy_minus_logged,Observed request schedule,0,0.0
+66,policy_minus_logged,Fixed p >= 0.50,0,0.4516956181125735
+66,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4516986119863231
+66,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4510373740492093
+66,policy_minus_logged,Expected-value rule,0,0.4526831830752486
+66,EV_minus_fixed,Expected-value rule,0,0.0009875649626750471
+67,positive_unrequested_rate,Batter,1,0.09311132483770138
+67,positive_unrequested_rate,Batter,2,0.09093706359913845
+67,positive_unrequested_rate,Defense,1,0.03179252889008331
+67,positive_unrequested_rate,Defense,2,0.02957744961816439
+67,policy_minus_logged,Observed request schedule,0,0.0
+67,policy_minus_logged,Fixed p >= 0.50,0,0.4673950102056508
+67,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4673921630113592
+67,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.46621697002560203
+67,policy_minus_logged,Expected-value rule,0,0.46818371870511766
+67,EV_minus_fixed,Expected-value rule,0,0.0007887084994668836
+68,positive_unrequested_rate,Batter,1,0.09144834404349975
+68,positive_unrequested_rate,Batter,2,0.08691456813367851
+68,positive_unrequested_rate,Defense,1,0.02908929414050573
+68,positive_unrequested_rate,Defense,2,0.03010172972626039
+68,policy_minus_logged,Observed request schedule,0,0.0
+68,policy_minus_logged,Fixed p >= 0.50,0,0.43981485304813817
+68,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4398125731439586
+68,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.43799586339834307
+68,policy_minus_logged,Expected-value rule,0,0.4410028779503259
+68,EV_minus_fixed,Expected-value rule,0,0.0011880249021877232
+69,positive_unrequested_rate,Batter,1,0.09326741134102423
+69,positive_unrequested_rate,Batter,2,0.0886412141332701
+69,positive_unrequested_rate,Defense,1,0.028487847554474123
+69,positive_unrequested_rate,Defense,2,0.02986811481768813
+69,policy_minus_logged,Observed request schedule,0,0.0
+69,policy_minus_logged,Fixed p >= 0.50,0,0.4462455636841893
+69,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.44621311319254026
+69,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4440817812354401
+69,policy_minus_logged,Expected-value rule,0,0.4467642155190405
+69,EV_minus_fixed,Expected-value rule,0,0.0005186518348512248
+70,positive_unrequested_rate,Batter,1,0.09178923850307205
+70,positive_unrequested_rate,Batter,2,0.08830797557902897
+70,positive_unrequested_rate,Defense,1,0.03117467024186777
+70,positive_unrequested_rate,Defense,2,0.029387995806395246
+70,policy_minus_logged,Observed request schedule,0,0.0
+70,policy_minus_logged,Fixed p >= 0.50,0,0.4401125495792374
+70,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4401107272017586
+70,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.439244658288069
+70,policy_minus_logged,Expected-value rule,0,0.4413529451527243
+70,EV_minus_fixed,Expected-value rule,0,0.0012403955734868743
+71,positive_unrequested_rate,Batter,1,0.09534981651928051
+71,positive_unrequested_rate,Batter,2,0.08803660406285933
+71,positive_unrequested_rate,Defense,1,0.0313449544218775
+71,positive_unrequested_rate,Defense,2,0.029910933828752526
+71,policy_minus_logged,Observed request schedule,0,0.0
+71,policy_minus_logged,Fixed p >= 0.50,0,0.44665951442471535
+71,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.446633089679453
+71,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4456670490455658
+71,policy_minus_logged,Expected-value rule,0,0.4471812113367399
+71,EV_minus_fixed,Expected-value rule,0,0.0005216969120245274
+72,positive_unrequested_rate,Batter,1,0.09247495724407526
+72,positive_unrequested_rate,Batter,2,0.0915262340145811
+72,positive_unrequested_rate,Defense,1,0.03171556036230905
+72,positive_unrequested_rate,Defense,2,0.02958054977549009
+72,policy_minus_logged,Observed request schedule,0,0.0
+72,policy_minus_logged,Fixed p >= 0.50,0,0.46145310388573313
+72,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.46145362652579214
+72,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4607582323813203
+72,policy_minus_logged,Expected-value rule,0,0.46256026598055877
+72,EV_minus_fixed,Expected-value rule,0,0.0011071620948256422
+73,positive_unrequested_rate,Batter,1,0.08995436644370819
+73,positive_unrequested_rate,Batter,2,0.09207937222920272
+73,positive_unrequested_rate,Defense,1,0.03097248706074639
+73,positive_unrequested_rate,Defense,2,0.02928861308539649
+73,policy_minus_logged,Observed request schedule,0,0.0
+73,policy_minus_logged,Fixed p >= 0.50,0,0.4607557003301699
+73,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.46075503654545735
+73,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4592820079491091
+73,policy_minus_logged,Expected-value rule,0,0.4614519059833738
+73,EV_minus_fixed,Expected-value rule,0,0.0006962056532039407
+74,positive_unrequested_rate,Batter,1,0.092117872544322
+74,positive_unrequested_rate,Batter,2,0.08780117984316141
+74,positive_unrequested_rate,Defense,1,0.029997625517769043
+74,positive_unrequested_rate,Defense,2,0.029915871761279356
+74,policy_minus_logged,Observed request schedule,0,0.0
+74,policy_minus_logged,Fixed p >= 0.50,0,0.4627226619982624
+74,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4627105748582011
+74,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4614035652777143
+74,policy_minus_logged,Expected-value rule,0,0.4634481057769967
+74,EV_minus_fixed,Expected-value rule,0,0.0007254437787342916
+75,positive_unrequested_rate,Batter,1,0.09172619047619048
+75,positive_unrequested_rate,Batter,2,0.08818611761333779
+75,positive_unrequested_rate,Defense,1,0.03030792420327304
+75,positive_unrequested_rate,Defense,2,0.029062716562716563
+75,policy_minus_logged,Observed request schedule,0,0.0
+75,policy_minus_logged,Fixed p >= 0.50,0,0.44463603403179575
+75,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4446416051812847
+75,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.44396309627908026
+75,policy_minus_logged,Expected-value rule,0,0.44636500953514924
+75,EV_minus_fixed,Expected-value rule,0,0.0017289755033534915
+76,positive_unrequested_rate,Batter,1,0.09292407496395963
+76,positive_unrequested_rate,Batter,2,0.09180177571897317
+76,positive_unrequested_rate,Defense,1,0.030008152960050497
+76,positive_unrequested_rate,Defense,2,0.02857298891376768
+76,policy_minus_logged,Observed request schedule,0,0.0
+76,policy_minus_logged,Fixed p >= 0.50,0,0.4585225773177912
+76,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4585208531698127
+76,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.45781552187974284
+76,policy_minus_logged,Expected-value rule,0,0.4596628107791869
+76,EV_minus_fixed,Expected-value rule,0,0.00114023346139569
+77,positive_unrequested_rate,Batter,1,0.09622268855696828
+77,positive_unrequested_rate,Batter,2,0.09122648679460384
+77,positive_unrequested_rate,Defense,1,0.031045932484781404
+77,positive_unrequested_rate,Defense,2,0.030873582037188634
+77,policy_minus_logged,Observed request schedule,0,0.0
+77,policy_minus_logged,Fixed p >= 0.50,0,0.459592219029742
+77,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4595830992754907
+77,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4584007363353596
+77,policy_minus_logged,Expected-value rule,0,0.46102778943943834
+77,EV_minus_fixed,Expected-value rule,0,0.0014355704096963295
+78,positive_unrequested_rate,Batter,1,0.08735141725083816
+78,positive_unrequested_rate,Batter,2,0.09074927543117783
+78,positive_unrequested_rate,Defense,1,0.03002831318741152
+78,positive_unrequested_rate,Defense,2,0.028731853991313627
+78,policy_minus_logged,Observed request schedule,0,0.0
+78,policy_minus_logged,Fixed p >= 0.50,0,0.4505162871455487
+78,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4505162871455487
+78,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.44932825542665134
+78,policy_minus_logged,Expected-value rule,0,0.4515186332892607
+78,EV_minus_fixed,Expected-value rule,0,0.001002346143711974
+79,positive_unrequested_rate,Batter,1,0.09145885286783043
+79,positive_unrequested_rate,Batter,2,0.08800748183496798
+79,positive_unrequested_rate,Defense,1,0.03027065527065527
+79,positive_unrequested_rate,Defense,2,0.03001958274530397
+79,policy_minus_logged,Observed request schedule,0,0.0
+79,policy_minus_logged,Fixed p >= 0.50,0,0.4463831126906199
+79,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4463825304830201
+79,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4461101178965651
+79,policy_minus_logged,Expected-value rule,0,0.4476529567799251
+79,EV_minus_fixed,Expected-value rule,0,0.0012698440893051943
+80,positive_unrequested_rate,Batter,1,0.0969722506470836
+80,positive_unrequested_rate,Batter,2,0.08969941784483783
+80,positive_unrequested_rate,Defense,1,0.03214209629314018
+80,positive_unrequested_rate,Defense,2,0.028283282961438706
+80,policy_minus_logged,Observed request schedule,0,0.0
+80,policy_minus_logged,Fixed p >= 0.50,0,0.4538944121329146
+80,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.45386275020379596
+80,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4525885830023104
+80,policy_minus_logged,Expected-value rule,0,0.45442783989583346
+80,EV_minus_fixed,Expected-value rule,0,0.00053342776291887
+81,positive_unrequested_rate,Batter,1,0.0912345605346381
+81,positive_unrequested_rate,Batter,2,0.0911842421330771
+81,positive_unrequested_rate,Defense,1,0.03161805390878192
+81,positive_unrequested_rate,Defense,2,0.030363381109406118
+81,policy_minus_logged,Observed request schedule,0,0.0
+81,policy_minus_logged,Fixed p >= 0.50,0,0.4652949000152499
+81,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.46529134587987214
+81,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4642447508145486
+81,policy_minus_logged,Expected-value rule,0,0.4664290336696361
+81,EV_minus_fixed,Expected-value rule,0,0.0011341336543861935
+82,positive_unrequested_rate,Batter,1,0.09751762545174478
+82,positive_unrequested_rate,Batter,2,0.08918360482437172
+82,positive_unrequested_rate,Defense,1,0.02998032786885246
+82,positive_unrequested_rate,Defense,2,0.029118145536055982
+82,policy_minus_logged,Observed request schedule,0,0.0
+82,policy_minus_logged,Fixed p >= 0.50,0,0.46435729094051253
+82,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4643452767418241
+82,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4628237193385723
+82,policy_minus_logged,Expected-value rule,0,0.4654111854687489
+82,EV_minus_fixed,Expected-value rule,0,0.0010538945282363432
+83,positive_unrequested_rate,Batter,1,0.09725656422936536
+83,positive_unrequested_rate,Batter,2,0.0896325427654595
+83,positive_unrequested_rate,Defense,1,0.029977968946705832
+83,positive_unrequested_rate,Defense,2,0.02984158307295949
+83,policy_minus_logged,Observed request schedule,0,0.0
+83,policy_minus_logged,Fixed p >= 0.50,0,0.4520807661660108
+83,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4520795758608356
+83,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4509284297897532
+83,policy_minus_logged,Expected-value rule,0,0.4531065872176585
+83,EV_minus_fixed,Expected-value rule,0,0.001025821051647724
+84,positive_unrequested_rate,Batter,1,0.0914445321513146
+84,positive_unrequested_rate,Batter,2,0.08922799011218863
+84,positive_unrequested_rate,Defense,1,0.03127785430678227
+84,positive_unrequested_rate,Defense,2,0.02907861553178537
+84,policy_minus_logged,Observed request schedule,0,0.0
+84,policy_minus_logged,Fixed p >= 0.50,0,0.45557322322013805
+84,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4555776993141655
+84,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.45428207628294537
+84,policy_minus_logged,Expected-value rule,0,0.45726847943298643
+84,EV_minus_fixed,Expected-value rule,0,0.001695256212848384
+85,positive_unrequested_rate,Batter,1,0.0915365959828369
+85,positive_unrequested_rate,Batter,2,0.08974509850071787
+85,positive_unrequested_rate,Defense,1,0.029571898405328468
+85,positive_unrequested_rate,Defense,2,0.02947619148890921
+85,policy_minus_logged,Observed request schedule,0,0.0
+85,policy_minus_logged,Fixed p >= 0.50,0,0.4567112703343642
+85,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.45668366005634664
+85,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4559571780411388
+85,policy_minus_logged,Expected-value rule,0,0.4578884392278807
+85,EV_minus_fixed,Expected-value rule,0,0.0011771688935164892
+86,positive_unrequested_rate,Batter,1,0.09026516527424627
+86,positive_unrequested_rate,Batter,2,0.08931158129704828
+86,positive_unrequested_rate,Defense,1,0.029117798423575935
+86,positive_unrequested_rate,Defense,2,0.02918380601861875
+86,policy_minus_logged,Observed request schedule,0,0.0
+86,policy_minus_logged,Fixed p >= 0.50,0,0.45250554909517104
+86,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.45249623730376043
+86,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4521180647776847
+86,policy_minus_logged,Expected-value rule,0,0.4532196047211692
+86,EV_minus_fixed,Expected-value rule,0,0.0007140556259981334
+87,positive_unrequested_rate,Batter,1,0.09484161762864655
+87,positive_unrequested_rate,Batter,2,0.08979648602290112
+87,positive_unrequested_rate,Defense,1,0.03236273348005191
+87,positive_unrequested_rate,Defense,2,0.02911608893338339
+87,policy_minus_logged,Observed request schedule,0,0.0
+87,policy_minus_logged,Fixed p >= 0.50,0,0.4616229933521509
+87,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.46159271020775156
+87,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.45907722268920187
+87,policy_minus_logged,Expected-value rule,0,0.46245414097027276
+87,EV_minus_fixed,Expected-value rule,0,0.0008311476181218636
+88,positive_unrequested_rate,Batter,1,0.09026622296173045
+88,positive_unrequested_rate,Batter,2,0.0882636578427118
+88,positive_unrequested_rate,Defense,1,0.0304503582395087
+88,positive_unrequested_rate,Defense,2,0.029007281979294613
+88,policy_minus_logged,Observed request schedule,0,0.0
+88,policy_minus_logged,Fixed p >= 0.50,0,0.4462985295732544
+88,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4462881105762147
+88,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.44520563728775925
+88,policy_minus_logged,Expected-value rule,0,0.44719950908075695
+88,EV_minus_fixed,Expected-value rule,0,0.000900979507502564
+89,positive_unrequested_rate,Batter,1,0.09103908484270734
+89,positive_unrequested_rate,Batter,2,0.09138987269072461
+89,positive_unrequested_rate,Defense,1,0.030385342600729674
+89,positive_unrequested_rate,Defense,2,0.029562689174088982
+89,policy_minus_logged,Observed request schedule,0,0.0
+89,policy_minus_logged,Fixed p >= 0.50,0,0.45282258831941047
+89,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4527949879024099
+89,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.45171073546288254
+89,policy_minus_logged,Expected-value rule,0,0.45372103420281085
+89,EV_minus_fixed,Expected-value rule,0,0.0008984458834003783
+90,positive_unrequested_rate,Batter,1,0.09477930992954778
+90,positive_unrequested_rate,Batter,2,0.09373134328358208
+90,positive_unrequested_rate,Defense,1,0.03236972335649964
+90,positive_unrequested_rate,Defense,2,0.02890720850642502
+90,policy_minus_logged,Observed request schedule,0,0.0
+90,policy_minus_logged,Fixed p >= 0.50,0,0.4591424715585458
+90,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.45913956865525385
+90,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4579702094123813
+90,policy_minus_logged,Expected-value rule,0,0.4603651394250392
+90,EV_minus_fixed,Expected-value rule,0,0.0012226678664933877
+91,positive_unrequested_rate,Batter,1,0.09454855195911414
+91,positive_unrequested_rate,Batter,2,0.09057721939077872
+91,positive_unrequested_rate,Defense,1,0.02936755073553098
+91,positive_unrequested_rate,Defense,2,0.02980306392650007
+91,policy_minus_logged,Observed request schedule,0,0.0
+91,policy_minus_logged,Fixed p >= 0.50,0,0.47060282512242557
+91,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4705976495266697
+91,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.46847940804366484
+91,policy_minus_logged,Expected-value rule,0,0.4711003394441171
+91,EV_minus_fixed,Expected-value rule,0,0.000497514321691539
+92,positive_unrequested_rate,Batter,1,0.09576081023712778
+92,positive_unrequested_rate,Batter,2,0.08967694462246908
+92,positive_unrequested_rate,Defense,1,0.03195437428368717
+92,positive_unrequested_rate,Defense,2,0.029561627931976007
+92,policy_minus_logged,Observed request schedule,0,0.0
+92,policy_minus_logged,Fixed p >= 0.50,0,0.46348013709847535
+92,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.46347942331459224
+92,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4632043242942905
+92,policy_minus_logged,Expected-value rule,0,0.4642335949318631
+92,EV_minus_fixed,Expected-value rule,0,0.0007534578333877606
+93,positive_unrequested_rate,Batter,1,0.09514759161370791
+93,positive_unrequested_rate,Batter,2,0.08740623954899432
+93,positive_unrequested_rate,Defense,1,0.030521496605799083
+93,positive_unrequested_rate,Defense,2,0.02959761647513342
+93,policy_minus_logged,Observed request schedule,0,0.0
+93,policy_minus_logged,Fixed p >= 0.50,0,0.4461571829214035
+93,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4461472967148741
+93,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4448415016734605
+93,policy_minus_logged,Expected-value rule,0,0.4470675191849205
+93,EV_minus_fixed,Expected-value rule,0,0.0009103362635169976
+94,positive_unrequested_rate,Batter,1,0.09261261261261261
+94,positive_unrequested_rate,Batter,2,0.0901207804273769
+94,positive_unrequested_rate,Defense,1,0.03008046659826106
+94,positive_unrequested_rate,Defense,2,0.02948209781504897
+94,policy_minus_logged,Observed request schedule,0,0.0
+94,policy_minus_logged,Fixed p >= 0.50,0,0.4534907241262224
+94,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.45348237957580284
+94,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4528022182566095
+94,policy_minus_logged,Expected-value rule,0,0.4540088465383967
+94,EV_minus_fixed,Expected-value rule,0,0.0005181224121743044
+95,positive_unrequested_rate,Batter,1,0.09229461412350477
+95,positive_unrequested_rate,Batter,2,0.09104707695956361
+95,positive_unrequested_rate,Defense,1,0.031102404465435808
+95,positive_unrequested_rate,Defense,2,0.029439696106362774
+95,policy_minus_logged,Observed request schedule,0,0.0
+95,policy_minus_logged,Fixed p >= 0.50,0,0.45307197679357397
+95,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4530617976512182
+95,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4520679274022899
+95,policy_minus_logged,Expected-value rule,0,0.45415980485125157
+95,EV_minus_fixed,Expected-value rule,0,0.0010878280576775978
+96,positive_unrequested_rate,Batter,1,0.0969626879298801
+96,positive_unrequested_rate,Batter,2,0.08843211090590747
+96,positive_unrequested_rate,Defense,1,0.03061528866230984
+96,positive_unrequested_rate,Defense,2,0.028968215579418057
+96,policy_minus_logged,Observed request schedule,0,0.0
+96,policy_minus_logged,Fixed p >= 0.50,0,0.4587011897231538
+96,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.45868940583293233
+96,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.45752458909344035
+96,policy_minus_logged,Expected-value rule,0,0.4596608701324973
+96,EV_minus_fixed,Expected-value rule,0,0.0009596804093434663
+97,positive_unrequested_rate,Batter,1,0.09402895054282268
+97,positive_unrequested_rate,Batter,2,0.08937653716659902
+97,positive_unrequested_rate,Defense,1,0.029512098373661245
+97,positive_unrequested_rate,Defense,2,0.029525284022765434
+97,policy_minus_logged,Observed request schedule,0,0.0
+97,policy_minus_logged,Fixed p >= 0.50,0,0.4502523699001017
+97,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.4502434694344077
+97,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.44908678945100405
+97,policy_minus_logged,Expected-value rule,0,0.4513487657122485
+97,EV_minus_fixed,Expected-value rule,0,0.001096395812146822
+98,positive_unrequested_rate,Batter,1,0.09514246265846617
+98,positive_unrequested_rate,Batter,2,0.088691226595695
+98,positive_unrequested_rate,Defense,1,0.0297951582867784
+98,positive_unrequested_rate,Defense,2,0.02947594766928178
+98,policy_minus_logged,Observed request schedule,0,0.0
+98,policy_minus_logged,Fixed p >= 0.50,0,0.44998773312121865
+98,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.44998773312121865
+98,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.44887981030794977
+98,policy_minus_logged,Expected-value rule,0,0.4510120610076731
+98,EV_minus_fixed,Expected-value rule,0,0.001024327886454457
+99,positive_unrequested_rate,Batter,1,0.09301344264271505
+99,positive_unrequested_rate,Batter,2,0.09047377203801785
+99,positive_unrequested_rate,Defense,1,0.031528020427361914
+99,positive_unrequested_rate,Defense,2,0.02914803098069161
+99,policy_minus_logged,Observed request schedule,0,0.0
+99,policy_minus_logged,Fixed p >= 0.50,0,0.44573734547380184
+99,policy_minus_logged,Inventory: 0.80 / 0.50,0,0.44572792289978613
+99,policy_minus_logged,Inning: 0.80 / 0.65 / 0.50,0,0.4452052016983775
+99,policy_minus_logged,Expected-value rule,0,0.44703243095375766
+99,EV_minus_fixed,Expected-value rule,0,0.0012950854799558265

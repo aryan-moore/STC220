@@ -1,0 +1,5 @@
+split,role,opportunities,games,requests,official_successes,negative_raw_wp_stakes
+exploration,Batter,63431,1339,2660,1318.0,321
+exploration,Defense,141346,1339,3157,1820.0,2490
+training,Batter,28287,603,1123,525.0,126
+training,Defense,63576,603,1460,865.0,1072

@@ -1,0 +1,2 @@
+estimate,se,ci_low,ci_high,df,se_game,se_actor,se_team,se_game_team,se_game_team_two_way,contrast,scope
+-0.058866354412993704,0.02462595698614322,-0.10923209160693875,-0.00850061721904865,29,0.02462595698614322,0.023380468181334695,0.02228561730121154,0.02447414832594448,0.022452228390498437,Defense minus batting: (clear-minus-borderline difference in one-minus-two request probabilities),"Different role-specific empirical opportunity targets; descriptive, with aligned shared-game/team/actor covariance."

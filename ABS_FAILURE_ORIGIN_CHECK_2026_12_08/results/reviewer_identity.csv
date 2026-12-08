@@ -1,0 +1,9 @@
+role,origin,failure_player_still_eligible,n,requests,same_player_requests,different_player_requests,games
+Batter,Batting,False,6292,312,0,312,610
+Batter,Batting,True,558,14,14,0,316
+Batter,Defense,False,7885,366,0,366,728
+Batter,Defense,True,880,18,18,0,457
+Defense,Batting,False,16153,360,0,360,640
+Defense,Batting,True,1300,25,25,0,60
+Defense,Defense,False,1184,25,0,25,107
+Defense,Defense,True,15483,282,266,16,650

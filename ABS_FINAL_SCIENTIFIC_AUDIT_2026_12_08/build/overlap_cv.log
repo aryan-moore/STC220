@@ -1,0 +1,81 @@
+Batter 0 propensity fit
+Batter 1 propensity fit
+Batter 2 propensity fit
+Batter 3 propensity fit
+Batter 4 propensity fit
+Defense 0 propensity fit
+Defense 1 propensity fit
+Defense 2 propensity fit
+Defense 3 propensity fit
+Defense 4 propensity fit
+Traceback (most recent call last):
+  File "/Users/aryanmoore/Documents/Classes/STC220/ABS_FINAL_SCIENTIFIC_AUDIT_2026_12_08/scripts/overlap_cv.py", line 58, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/Users/aryanmoore/Documents/Classes/STC220/ABS_FINAL_SCIENTIFIC_AUDIT_2026_12_08/scripts/overlap_cv.py", line 45, in main
+    for label,ix in pd.Series(pred).groupby(pd.cut(pred,np.linspace(0,1,11),include_lowest=True),observed=True).groups.items():
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/aryanmoore/Documents/Classes/STC220/analysis/.venv/lib/python3.14/site-packages/pandas/util/_decorators.py", line 335, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/aryanmoore/Documents/Classes/STC220/analysis/.venv/lib/python3.14/site-packages/pandas/core/series.py", line 2343, in groupby
+    return SeriesGroupBy(
+        obj=self,
+    ...<6 lines>...
+        dropna=dropna,
+    )
+  File "/Users/aryanmoore/Documents/Classes/STC220/analysis/.venv/lib/python3.14/site-packages/pandas/core/groupby/groupby.py", line 849, in __init__
+    grouper, exclusions, obj = get_grouper(
+                               ~~~~~~~~~~~^
+        obj,
+        ^^^^
+    ...<4 lines>...
+        dropna=self.dropna,
+        ^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/aryanmoore/Documents/Classes/STC220/analysis/.venv/lib/python3.14/site-packages/pandas/core/groupby/grouper.py", line 936, in get_grouper
+    Grouping(
+    ~~~~~~~~^
+        group_axis,
+        ^^^^^^^^^^^
+    ...<6 lines>...
+        dropna=dropna,
+        ^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/aryanmoore/Documents/Classes/STC220/analysis/.venv/lib/python3.14/site-packages/pandas/core/groupby/grouper.py", line 535, in __init__
+    grouping_vector = index.map(grouping_vector)
+  File "/Users/aryanmoore/Documents/Classes/STC220/analysis/.venv/lib/python3.14/site-packages/pandas/core/indexes/base.py", line 6894, in map
+    new_values = self._map_values(mapper, na_action=na_action)  # type: ignore[no-untyped-call]
+  File "/Users/aryanmoore/Documents/Classes/STC220/analysis/.venv/lib/python3.14/site-packages/pandas/core/base.py", line 1078, in _map_values
+    return algorithms.map_array(arr, mapper, na_action=na_action)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/aryanmoore/Documents/Classes/STC220/analysis/.venv/lib/python3.14/site-packages/pandas/core/algorithms.py", line 2007, in map_array
+    return lib.map_infer(values, mapper)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "pandas/_libs/lib.pyx", line 3390, in pandas._libs.lib.map_infer
+  File "/Users/aryanmoore/Documents/Classes/STC220/ABS_FINAL_SCIENTIFIC_AUDIT_2026_12_08/scripts/overlap_cv.py", line 45, in <lambda>
+    for label,ix in pd.Series(pred).groupby(pd.cut(pred,np.linspace(0,1,11),include_lowest=True),observed=True).groups.items():
+                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/aryanmoore/Documents/Classes/STC220/analysis/.venv/lib/python3.14/site-packages/pandas/core/reshape/tile.py", line 288, in cut
+    fac, bins = _bins_to_cuts(
+                ~~~~~~~~~~~~~^
+        x_idx,
+        ^^^^^^
+    ...<6 lines>...
+        ordered=ordered,
+        ^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/aryanmoore/Documents/Classes/STC220/analysis/.venv/lib/python3.14/site-packages/pandas/core/reshape/tile.py", line 512, in _bins_to_cuts
+    ids = bins.searchsorted(x_idx, side=side)
+  File "/Users/aryanmoore/Documents/Classes/STC220/analysis/.venv/lib/python3.14/site-packages/pandas/core/base.py", line 1681, in searchsorted
+    result = algorithms.searchsorted(
+        values,
+    ...<2 lines>...
+        sorter=sorter,
+    )
+  File "/Users/aryanmoore/Documents/Classes/STC220/analysis/.venv/lib/python3.14/site-packages/pandas/core/algorithms.py", line 1550, in searchsorted
+    return arr.searchsorted(value, side=side, sorter=sorter)  # type: ignore[arg-type]
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

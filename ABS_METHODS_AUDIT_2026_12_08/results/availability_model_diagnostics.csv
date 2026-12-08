@@ -1,0 +1,3 @@
+role,n,games,features,standardized_context_basis_columns,identity_columns,auc,brier,logloss,constant_brier,outside_05_95,same_sample,cross_validation,penalty_C,coefficient_recovery_max_error
+Batter,58503,1339,1813,207,1605,0.825141615076394,0.14753290147034837,0.44760421151259916,0.20298998047773906,0.17359793514862484,True,NOT CALCULATED for original availability model,1,0.0
+Defense,129786,1339,1829,207,1621,0.8169702098252142,0.15105671820017239,0.45745480193865473,0.20486838816359276,0.16162760236080934,True,NOT CALCULATED for original availability model,1,0.0

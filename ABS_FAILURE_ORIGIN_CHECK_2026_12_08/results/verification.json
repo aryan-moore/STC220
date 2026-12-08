@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "origin_assigned_to_all_one_inventory": true,
+  "inventory_held_at_one": true,
+  "prior_support_counts_reproduced": true,
+  "half_inning_parity_verified": true,
+  "first_failure_team_games": 1900,
+  "first_failure_batter": 907,
+  "first_failure_defense": 993,
+  "reserved_games": 483,
+  "reserved_outcomes_read": false,
+  "raw_database_opened": false,
+  "new_regression_models_fitted": 0,
+  "original_files_unchanged": 2593,
+  "source_hashes": {
+    "results/abs_inventory_pitch_behavior_2026_12_01/authorized_events.pkl.gz": "5d1f2db742abf5f6332caf15db59e13964089dfee5a468cdd70110f42faf7d2c",
+    "results/early_abs_coordination_2026_11_28/cohort_opportunities.pkl.gz": "e9855829b3009e4e7bbc414c94a48894983df127bf3f94ec4c2a83d2a0f5b44a"
+  }
+}

@@ -1,0 +1,21 @@
+PRIORITIZED REMAINING WEAKNESSES
+
+MAJOR IDENTIFICATION/TARGET ISSUES
+1. Availability is inseparable from prior unsuccessful team requests. No causal scarcity claim is identified. Defend an adjusted association; do not promise that another control solves this.
+2. Fine cells are heuristic and target-changing. Justify the scientific population before preferring a restriction; publish opportunity/request/correction coverage and base rates.
+3. Current pitch geometry can be downstream of availability, and official unreviewed outcomes/private player confidence are missing. Keep geometry a reconstruction, not a causal adjustment certificate or ground-truth label.
+4. WP transition valuation fails even when observed-state prediction is reasonable. The expected-value fallback measures generic run equivalents and cannot establish a win-optimal policy, particularly at game endings.
+5. Policy replay fixes offered pitches, contexts and the logged request schedule; it is not identified off-policy evaluation or a full counterfactual simulator. Never translate its reward into actual wins gained.
+
+MAJOR INFERENCE/VALIDATION ISSUES
+6. Original uncertainty fixes preprocessing, support and penalty; maximum candidate marginal variance is a working convention. Full pipeline, shrinkage and exploratory-selection uncertainty remain.
+7. All exploration games were previously examined. Internal folds, chronological halves and the2026 replay are not new independent confirmation. Reserved483 outcomes remain closed.
+8. Probability calibration and assumed information dominate the apparent strategic conclusion. All raw/calibrated/scenario results must remain visible. The tiny calibrated EV increment over a simple rule is not a strong practical result.
+
+REPRODUCIBILITY/PRESENTATION ISSUES
+9. Several models are called logistic but predict different variables. Always name Z allowance,A request,Y reviewed success and the population/target for each.
+10. Original context indicators are standardized; identity blocks are not. March/April, score and PA transforms and the legacy outward-positive variable label must be explicit.
+11. Some saved related sensitivity rows use different outcomes, populations and interval conventions. Consolidation is provenance, not permission to put every number on one undifferentiated forest plot.
+12. Sparse catcher data cannot support individual grading. Use the verified pitch as an illustration; retain inconvenient results and the same cases after model changes.
+
+Before presentation: use the reference sheet and exact flowchart, explain all denominators/targets, mark exploratory status, and remove causal/irrationality/wins-gained claims. Additional work should target these assumptions, not another broad hypothesis screen.

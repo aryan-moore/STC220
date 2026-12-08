@@ -1,0 +1,13 @@
+role,bank,unrequested_odds_multiplier,n,positive_unchallenged,mean_positive_unrequested_local_EV_per1000,future_cost_held_fixed,scope
+Batter,1,1.0,16561,1418,8.561299043422547,True,Retrospective selection envelope only; logged choice is not a deployable policy predictor.
+Batter,2,1.0,41908,4300,8.806149051795149,True,Retrospective selection envelope only; logged choice is not a deployable policy predictor.
+Defense,1,1.0,37300,1048,3.165501477157715,True,Retrospective selection envelope only; logged choice is not a deployable policy predictor.
+Defense,2,1.0,92400,3110,3.2681442988308276,True,Retrospective selection envelope only; logged choice is not a deployable policy predictor.
+Batter,1,0.5,16561,1285,7.617609577911277,True,Retrospective selection envelope only; logged choice is not a deployable policy predictor.
+Batter,2,0.5,41908,3819,7.81249902775678,True,Retrospective selection envelope only; logged choice is not a deployable policy predictor.
+Defense,1,0.5,37300,954,2.791609698317922,True,Retrospective selection envelope only; logged choice is not a deployable policy predictor.
+Defense,2,0.5,92400,2824,2.915759386386098,True,Retrospective selection envelope only; logged choice is not a deployable policy predictor.
+Batter,1,0.25,16561,1149,6.696981542081785,True,Retrospective selection envelope only; logged choice is not a deployable policy predictor.
+Batter,2,0.25,41908,3437,6.911944950663258,True,Retrospective selection envelope only; logged choice is not a deployable policy predictor.
+Defense,1,0.25,37300,857,2.4443795661538266,True,Retrospective selection envelope only; logged choice is not a deployable policy predictor.
+Defense,2,0.25,92400,2525,2.586111424552425,True,Retrospective selection envelope only; logged choice is not a deployable policy predictor.

@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "raw_and_adjusted_mean_contrast_accounting_rows": 44,
+  "reference_mask_rebuilt_independently": true,
+  "primary_18_means_contrasts_and_CIs_reproduced": true,
+  "no_refitting": true,
+  "protected_games": 483,
+  "protected_outcomes_read": false
+}

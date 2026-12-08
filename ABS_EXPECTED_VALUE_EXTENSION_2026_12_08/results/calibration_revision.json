@@ -1,0 +1,9 @@
+{
+  "reason": "Raw logistic probability bins substantially underconfident despite low aggregate Brier; monotone calibration tested to meet probability-fitness requirement.",
+  "chosen_after_diagnostics": true,
+  "all_raw_baseline_results_preserved": true,
+  "calibration_labels": "Actual requested-review outcomes in original603 training games only",
+  "future_and_evaluation_models_recomputed": true,
+  "evaluation_is_previously_explored_not_fresh": true,
+  "protected_outcomes_read": false
+}

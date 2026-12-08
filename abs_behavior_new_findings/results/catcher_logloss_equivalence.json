@@ -1,0 +1,8 @@
+{
+  "margin": 0.0005,
+  "TOST_p": 0.0011593350216215627,
+  "low90": -0.0002614149115633994,
+  "high90": 0.00023289726892775263,
+  "secondary": true,
+  "broader_brier_equivalence": false
+}

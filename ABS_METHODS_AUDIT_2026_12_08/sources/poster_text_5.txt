@@ -1,0 +1,152 @@
+FINAL PRESENTATION/abs_poster_redesign/poster_abs_redesigned.pdf
+
+The Last Challenge
+Review success, correction yield and the pitches we compare
+Aryan Moore
+Princeton University   STC 220
+1  Compare one versus two left
+How do request frequency, review success and actual
+corrections differ with one versus two challenges remaining?
+Automated Ball-Strike System (ABS)
+Teams start with two, shared by batting and defense.
+2
+1
+Failed review
+uses one
+An overturn preserves the current balance.
+1,339 games. 188,289 opportunities.
+58,503 batting. 129,786 defense.
+2026 regulation. Batting opportunities are adverse called strikes;
+defensive opportunities are called balls. Corrections count official
+overturns.
+One remaining minus two remaining
+Overlap-weighted differences, 95% intervals
+Challenge requests
+−20
+−10
+0
+Requests per 1,000 opportunities
+Batting
+−15.87
+Defense
+−14.48
+Success among requests
+0
+5
+10
+15
+Percentage points
+Batting
++2.27
+Defense
++9.41
+Successful corrections
+−8
+−4
+0
+Corrections per 1,000 opportunities
+Batting
+−6.10
+Defense
+−5.41
+Within each bank: yield = frequency × success
+Overlap weights reweight measured geometry and game/player
+context [4]. These estimates describe an overlap target.
+2  Audit the pitches we retain
+Reference shared-cell rule (F5), defense
+The reference rule retains pitches, loses events
+Opportunities
+88.5%
+114,908 / 129,786
+Review requests
+25.7%
+797 / 3,103
+Corrections
+11.0%
+198 / 1,799
+0%
+50%
+100%
+Share of each original total retained
+Cells share inning, count/stance, zone-margin bin and score band. Require at
+least 5 opportunities and 3 games in each bank. The rule uses support, not
+review outcomes.
+Margin cutpoints (in): −3, −1, −0.5, 0, 0.5, 1, 3. Score bands: below −2, −2 to +2, above +2.
+The estimate changes before refitting
+Defensive correction yield: one minus two
+−8
+−6
+−4
+−2
+0
+Corrections per 1,000 opportunities
+All rows
+overlap weights
+−5.41
+Shared rows
+same fitted function
+−0.44
+Shared rows
+refitted overlap
+−0.63
+Shared rows
+cell weights
+−0.69
+Paired change +4.97 [3.66, 6.28]
+Corrections per 1,000 opportunities. Restriction changes the target before
+refitting the weighting function.
+95% working clustered intervals. The restricted CI [−1.07, +0.19] does not
+establish a zero association.
+3  Explain and test the change
+Retained corrections cluster at 0–0
+All defensive
+corrections
+26.8%
+0–0 count: 482 / 1,799
+Retained
+corrections
+91.4%
+0–0 count: 181 / 198
+0–0 count
+Other counts
+This shift describes which correction events survive the restriction, not a
+newly established change in player behavior.
+Attenuation persists across nine rules
+Same fitted function; restricted defensive targets
+−6
+−4
+−2
+0
+Original F5
+−0.44
+Minimum 3
+−1.39
+Minimum 10
++0.02
+Wider bins, n=3
+−1.90
+Wider bins, n=5
+−0.93
+Wider bins, n=10
+−0.35
+Inning bands
+−1.92
+Score pooled
+−1.48
+Bins + inning bands
+−2.75
+Corrections per 1,000 opportunities
+Original overlap 95% CI
+All rules: ≥3 games per bank
+Across all nine rules, 82.1–96.7% of defensive opportunities
+survive versus 1.8–46.8% of corrections. The exact near-zero
+result depends on the rule.
+Report pitches and correction events retained
+Exploratory associations. Prior failures determine inventory, so causal
+scarcity effects remain unidentified. Geometry and eligibility use proxies. All
+483 protected games remain excluded.
+Prior work covers conservation [1,2]. Our contribution is the event-coverage audit. Intervals condition on support and preprocessing.
+[1] Lee et al. (2026), §6.3.3. arxiv.org/html/2609.25525v1
+[2] Pipping-Gamón et al. (2026), §5.2. arxiv.org/html/2610.39452
+[3] MLB Baseball Savant. baseballsavant.mlb.com/abs-metrics-documentation
+[4] Li, Morgan & Zaslavsky (2018), JASA. doi.org/10.1080/01621459.2016.1260466

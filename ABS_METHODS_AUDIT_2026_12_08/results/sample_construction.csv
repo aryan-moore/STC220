@@ -1,0 +1,37 @@
+split,role,stage,n,games,removed_since_previous,requests,official_overturns
+exploration,Batter,Permitted raw event rows,395843,1339,0,5831,3145
+exploration,Batter,Regulation innings1-9,390457,1339,5386,5708,3094
+exploration,Batter,Delivered regulation pitches,389569,1339,888,5708,3094
+exploration,Batter,Original adverse called pitches,62944,1339,326625,2605,1295
+exploration,Batter,Ordinary called description,62944,1339,0,2605,1295
+exploration,Batter,Exclude pitchouts,62944,1339,0,2605,1295
+exploration,Batter,Exclude position-player proxy,62832,1339,112,2605,1295
+exploration,Batter,Valid geometry,62803,1339,29,2604,1294
+exploration,Batter,One or two challenges remaining,58503,1339,4300,2604,1294
+exploration,Defense,Permitted raw event rows,395843,1339,0,5831,3145
+exploration,Defense,Regulation innings1-9,390457,1339,5386,5708,3094
+exploration,Defense,Delivered regulation pitches,389569,1339,888,5708,3094
+exploration,Defense,Original adverse called pitches,140100,1339,249469,3103,1799
+exploration,Defense,Ordinary called description,140100,1339,0,3103,1799
+exploration,Defense,Exclude pitchouts,140100,1339,0,3103,1799
+exploration,Defense,Exclude position-player proxy,139804,1339,296,3103,1799
+exploration,Defense,Valid geometry,139730,1339,74,3103,1799
+exploration,Defense,One or two challenges remaining,129786,1339,9944,3103,1799
+training,Batter,Permitted raw event rows,177218,603,0,2583,1390
+training,Batter,Regulation innings1-9,175545,603,1673,2538,1368
+training,Batter,Delivered regulation pitches,175090,603,455,2538,1368
+training,Batter,Original adverse called pitches,28098,603,146992,1101,514
+training,Batter,Ordinary called description,28098,603,0,1101,514
+training,Batter,Exclude pitchouts,28098,603,0,1101,514
+training,Batter,Exclude position-player proxy,28080,603,18,1101,514
+training,Batter,Valid geometry,28077,603,3,1101,514
+training,Batter,One or two challenges remaining,26093,603,1984,1101,514
+training,Defense,Permitted raw event rows,177218,603,0,2583,1390
+training,Defense,Regulation innings1-9,175545,603,1673,2538,1368
+training,Defense,Delivered regulation pitches,175090,603,455,2538,1368
+training,Defense,Original adverse called pitches,63040,603,112050,1437,854
+training,Defense,Ordinary called description,63040,603,0,1437,854
+training,Defense,Exclude pitchouts,63040,603,0,1437,854
+training,Defense,Exclude position-player proxy,62986,603,54,1437,854
+training,Defense,Valid geometry,62981,603,5,1437,854
+training,Defense,One or two challenges remaining,58392,603,4589,1437,854

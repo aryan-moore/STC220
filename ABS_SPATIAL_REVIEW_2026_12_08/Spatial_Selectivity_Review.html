@@ -1,0 +1,2737 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ABS spatial selectivity review</title><style>body{font:16px/1.55 system-ui,sans-serif;color:#192b3b;max-width:1120px;margin:40px auto;padding:0 28px}h1{font-size:36px;line-height:1.16;max-width:900px}h2{font-size:24px;margin-top:40px}h3{font-size:19px}.date,.end{color:#597080}.lead{font-size:20px}.scroll{overflow-x:auto;margin:20px 0}table{border-collapse:collapse;width:100%;font-size:13px}th,td{text-align:left;padding:10px;border-bottom:1px solid #dbe3e8;vertical-align:top;min-width:100px}th{background:#eff4f7}tbody tr:nth-child(even){background:#fafcfd}figure{margin:28px 0}img{width:100%;height:auto}.curve{max-width:850px}figcaption{font-size:14px;color:#597080}details{border-top:1px solid #dbe3e8;padding:14px 0}summary{cursor:pointer;font-weight:600}a{color:#12649b}code,pre{font-size:13px}pre{background:#eff4f7;padding:16px;overflow-x:auto}@media print{body{max-width:none;font-size:10pt;margin:0}details{display:block}figure,table{break-inside:avoid}h2{break-after:avoid}summary{font-weight:bold}.scroll{overflow:visible}table{font-size:8pt}}</style><body><p class="date">December 8, 2026 · Existing exploration cohort · Presentation review</p>
+<h1>Does challenge scarcity change pitch location selectivity?</h1>
+<p class="lead">One remaining challenge is associated with lower adjusted challenge probability across the zone. The existing model supplies some evidence of location-dependent odds shifts, especially for defense, but it does not establish that players selectively avoid borderline pitches while preserving obvious mistakes. Most of the larger absolute gaps on favorable pitches also appear without location interactions.</p>
+<p><strong>Overall verdict: partially supported.</strong> Spatial heterogeneity has exploratory statistical support; the proposed borderline-specific conservation mechanism remains inconclusive. A purely uniform location response is also too strong a conclusion.</p>
+<p><strong>Presentation sentence:</strong> “Players with one challenge left challenge less across the zone. The largest absolute declines occur on pitches whose reconstructed geometry favors an overturn, but we cannot confidently separate a change in location preference from the overall reduction in challenge odds.”</p>
+<h2>What was reproduced</h2>
+<p>Section 9 refers to <code>abs_spatial_challenge_extension/</code>. It already contains preparation and request-model scripts, eight fitted models, full raw and adjusted cell/window tables, cluster influences, four original figure sets, and three-fold game-grouped predictions. The handoff contains an archived copy. This review uses the active original extension and preserves both.</p>
+<p>The eligible cohort contains 58,503 batting called strikes with 2,604 challenges and 129,786 defensive called balls with 3,103 challenges, from the same 1,339 previously explored regulation games. Defense includes catcher and pitcher initiations. Geometry and canonical cached outcomes agree; raw counts and intervals reproduce; every saved model’s adjusted probabilities reproduce exactly at numerical precision. Every primary interval reproduces from saved cluster influences; broad primary and additive intervals also reproduce independently from reconstructed fitted scores. All eight fits satisfy a maximum penalized score gradient below 10<sup>−5</sup>. Internal validation scores reproduce from pitch-level out-of-fold predictions.</p>
+<p>The reproduction restores existing coefficients without refitting. Additions are relative-risk intervals, interaction coefficient intervals, conditional paired validation differences, two small target-definition sensitivities, and clearer exhibits. A code/protocol discrepancy also required four narrowly scoped sensitivity fits, described below. All 483 reserved games remain excluded; no raw database was opened.</p>
+<h2>Probabilities by geometric region</h2>
+<p>Distance <em>D</em> is the signed pitch-center distance in inches to the reconstructed zone expanded by a 1.45-inch ball radius, with rounded corners; positive <em>D</em> is outside. The challenger-oriented distance is <em>M = D</em> for batting and <em>M = −D</em> for defense. Positive <em>M</em> favors overturn. “Favorable” is a geometry description, not an official ruling or the player’s private confidence. Primary regions retain the original definitions: far unfavorable <em>M &lt; −3</em>, near unfavorable <em>−3 ≤ M &lt; −1</em>, borderline <em>|M| ≤ 1</em>, and favorable <em>M &gt; 1</em>.</p>
+<p>Adjusted estimates average both inventory predictions over the same pooled observed covariates within each region; only inventory changes. They are model-standardized associations, with a different target from the earlier overlap-weighted analysis. Differences are one minus two; relative change is 100 × (one/two − 1).</p><div class="scroll"><table class="dataframe data">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Role</th>
+      <th>Margin M (inches)</th>
+      <th>One: challenges / opportunities</th>
+      <th>Two: challenges / opportunities</th>
+      <th>Raw one / two %</th>
+      <th>Adjusted one / two %</th>
+      <th>Adjusted difference pp [95% CI]</th>
+      <th>Adjusted relative change % [95% CI]</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Batting</td>
+      <td>< −3</td>
+      <td>37/8,305</td>
+      <td>78/21,378</td>
+      <td>0.45 / 0.36</td>
+      <td>0.32 / 0.45</td>
+      <td>-0.13 [-0.25, -0.02]</td>
+      <td>-29.3 [-48.6, -2.8]</td>
+    </tr>
+    <tr>
+      <td>Batting</td>
+      <td>−3 to < −1</td>
+      <td>192/4,539</td>
+      <td>440/11,453</td>
+      <td>4.23 / 3.84</td>
+      <td>3.13 / 4.24</td>
+      <td>-1.11 [-1.68, -0.54]</td>
+      <td>-26.2 [-37.4, -12.9]</td>
+    </tr>
+    <tr>
+      <td>Batting</td>
+      <td>−1 to +1</td>
+      <td>331/2,935</td>
+      <td>821/7,187</td>
+      <td>11.28 / 11.42</td>
+      <td>9.09 / 12.47</td>
+      <td>-3.38 [-4.70, -2.06]</td>
+      <td>-27.1 [-36.3, -16.6]</td>
+    </tr>
+    <tr>
+      <td>Batting</td>
+      <td>> +1</td>
+      <td>195/788</td>
+      <td>510/1,918</td>
+      <td>24.75 / 26.59</td>
+      <td>20.45 / 28.25</td>
+      <td>-7.80 [-11.00, -4.60]</td>
+      <td>-27.6 [-37.4, -16.3]</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>< −3</td>
+      <td>18/28,958</td>
+      <td>50/70,762</td>
+      <td>0.06 / 0.07</td>
+      <td>0.04 / 0.08</td>
+      <td>-0.04 [-0.06, -0.02]</td>
+      <td>-54.8 [-69.8, -32.4]</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>−3 to < −1</td>
+      <td>135/5,074</td>
+      <td>377/13,133</td>
+      <td>2.66 / 2.87</td>
+      <td>1.72 / 3.75</td>
+      <td>-2.02 [-2.56, -1.49]</td>
+      <td>-54.0 [-62.1, -44.2]</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>−1 to +1</td>
+      <td>374/2,733</td>
+      <td>1,187/7,028</td>
+      <td>13.68 / 16.89</td>
+      <td>9.36 / 19.24</td>
+      <td>-9.88 [-11.56, -8.20]</td>
+      <td>-51.3 [-58.0, -43.7]</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>> +1</td>
+      <td>219/556</td>
+      <td>743/1,542</td>
+      <td>39.39 / 48.18</td>
+      <td>31.17 / 51.36</td>
+      <td>-20.19 [-24.58, -15.80]</td>
+      <td>-39.3 [-46.6, -31.0]</td>
+    </tr>
+  </tbody>
+</table></div><p>The largest broad absolute decline is defensive favorable-pitch use: <strong>−20.19 percentage points</strong> [−24.58, −15.80], compared with −9.88 [−11.56, −8.20] on borderline pitches. Batting shows −7.80 [−11.00, −4.60] versus −3.38 [−4.70, −2.06]. Raw batting comparisons are much weaker and all four regional raw-difference intervals include zero, showing substantial context/target sensitivity.</p>
+<p>On the relative probability scale, batting reductions are nearly constant, 26–29% across all four regions. Defensive reduction is 51.3% on borderline pitches and 39.3% on favorable pitches. That relative preservation of favorable pitches is compatible with a uniform conditional odds reduction: the logistic probability transformation changes both risk differences and risk ratios as baseline probability rises.</p>
+<h2>Where the maps differ most</h2>
+<p>Batting’s pooled corner sector has a −7.80 pp adjusted gap [−12.91, −2.70]; other broad sectors range from −0.53 at the inside edge [−1.13, +0.08] to −1.55 at the outside edge [−2.09, −1.01]. Defense’s pooled outside sector has the largest sector gap, −2.17 pp [−2.55, −1.79], followed by inside −2.02, below −2.00, and above −1.71; its corner sector is −0.32 pp [−0.41, −0.22]. These sector averages include different distance distributions, especially many far-outside defensive balls. They do not establish an independent edge preference. Individual edge-interaction intervals all include zero.</p><figure><img src="figures/01_heatmaps_Batter.png" alt="Adjusted Batter challenge probability at one and two remaining, and their difference, with sparse cells marked"><figcaption>Batting: inventory panels have identical color limits. Gray cells fail the opportunity/game support rule; hatching marks fewer than five challenges at either inventory. Each role has its own color range, so use its colorbar for cross-role comparisons.</figcaption></figure><figure><img src="figures/01_heatmaps_Defense.png" alt="Adjusted Defense challenge probability at one and two remaining, and their difference, with sparse cells marked"><figcaption>Defense: inventory panels have identical color limits. Gray cells fail the opportunity/game support rule; hatching marks fewer than five challenges at either inventory. Each role has its own color range, so use its colorbar for cross-role comparisons.</figcaption></figure><h2>Does the interaction model establish changed selectivity?</h2>
+<p>The additive comparator retains location main effects, context, participant indicators, history, and inventory-by-count/inning interactions. It omits inventory-by-location terms. It therefore tests a common inventory odds shift across locations <em>at fixed count and inning</em>, rather than a single marginal odds ratio for every game situation.</p>
+<p>The favorable-minus-borderline difference in absolute gaps is −4.42 pp [−7.41, −1.43] for batting and −10.31 pp [−14.41, −6.21] for defense. The additive model already yields −2.48 [−3.60, −1.37] and −8.63 [−10.64, −6.62], respectively. Larger probability gaps alone therefore do not establish changed selectivity. Subtracting these point estimates is descriptive; it is not a formal test of their paired difference.</p>
+<p>The targeted <em>location-only log-odds</em> contrast removes the probability-link explanation and excludes inventory-by-context terms. For favorable minus borderline pitches it is −0.159 [−0.422, +0.104] for batting and −0.089 [−0.363, +0.185] for defense. Exponentiated, the clear/borderline ratios of geometric-mean location odds shifts are 0.853 [0.656, 1.109] and 0.915 [0.696, 1.203]. Values above one would favor relative preservation of obvious mistakes. Both intervals span one, with point estimates below one; neither the proposed direction nor a practically negligible interaction is established.</p>
+<p>The broader 14-term game-cluster working Wald tests are χ² = 24.06, p = 0.0451 for batting and χ² = 43.10, p = 0.0000825 for defense. Full spatial-interaction and game-intercept sensitivities also retain evidence in broader joint blocks. These exploratory, penalized-model diagnostics suggest some conditional shape/sector heterogeneity. They neither identify its behavioral mechanism nor justify selecting a particular cell after inspecting the map. The targeted contrast and broader joint test address different hypotheses.</p>
+<p><strong>Specification discrepancy checked:</strong> the protocol describes main geometry as including edge sector, but the actual fixed design omits the four edge-sector main indicators while including inventory-by-edge terms. The smooth coordinate basis still models location, but this omission could mix baseline sector misfit with interaction evidence. Adding the same four edge main effects to both comparator and interaction models, keeping all other terms, penalties, data, and targets fixed, leaves the findings essentially unchanged. The joint statistics become 25.63 (14 df, p = 0.0289) for batting and 40.20 (14 df, p = 0.000237) for defense. Location-only clear-minus-borderline contrasts remain uncertain: −0.160 [−0.422, +0.103] and −0.098 [−0.371, +0.176]. Original results are numerically reproducible, and the omission does not explain away the broad heterogeneity diagnostic. These four new fits are a specification sensitivity, not a new validation exercise; the original files remain intact.</p>
+<figure><img src="figures/03_additive_vs_interaction.png" alt="Additive and interaction model distance effects, absolute gap contrast, and odds scale specificity with confidence intervals"></figure>
+<p>For directly interpretable sector coefficients, the defense inventory-by-outside interaction relative to above is −0.300 log-odds [−0.647, +0.046], odds multiplier 0.741 [0.524, 1.047]. Batting’s inside-versus-above coefficient is +0.276 [−0.123, +0.675], multiplier 1.318 [0.884, 1.964]. All 28 primary location coefficients and their working intervals are supplied in <a href="results/interaction_coefficients.csv">interaction_coefficients.csv</a>. Hinges are correlated standardized basis terms, not standalone per-inch behavioral effects; no individual coefficient is a reliable location ranking.</p>
+<h2>Validation and calibration</h2>
+<p>Three-fold validation keeps entire games together, using the existing game-ID modulo-three folds. Preprocessing is fitted within each training fold; the saved code contains no held-out-game outcomes in fitting. These are internal checks on already explored games, with no fresh or chronological confirmation.</p><div class="scroll"><table class="dataframe data">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Role</th>
+      <th>Model</th>
+      <th>Game-fold log loss</th>
+      <th>Game-fold Brier score</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Batting</td>
+      <td>additive</td>
+      <td>0.123176</td>
+      <td>0.034347</td>
+    </tr>
+    <tr>
+      <td>Batting</td>
+      <td>primary</td>
+      <td>0.123201</td>
+      <td>0.034365</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>additive</td>
+      <td>0.059630</td>
+      <td>0.017132</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>primary</td>
+      <td>0.059734</td>
+      <td>0.017165</td>
+    </tr>
+  </tbody>
+</table></div><p>Lower is better; the interaction model improves neither score. Conditional paired game-cluster differences in log loss (interaction minus additive) are +0.0000246 [−0.0001378, +0.0001870] for batting and +0.0001035 [+0.0000241, +0.0001829] for defense. The latter favors the additive model, although the absolute difference is small. These intervals condition on frozen out-of-fold predictions and omit retraining dependence across folds; they are descriptive validation diagnostics.</p>
+<p>Regional calibration is reasonable in aggregate but relevant errors remain. On defensive favorable pitches, the interaction model predicts 37.36% versus 39.39% observed with one remaining, and 49.30% versus 48.18% with two. The additive model predicts 39.15% and 48.64%, respectively, closer in both groups. For batting favorable pitches, interaction predictions are 23.60% versus 24.75% observed with one, and 27.40% versus 26.59% with two. These are actual-state out-of-fold calibration checks, not the adjusted pooled-target counterfactual rates. No prediction metric validates a causal scarcity contrast.</p>
+<h2>Why support remains the main warning</h2>
+<p>The old strict comparison mask retains 114,908/129,786 defensive opportunities (88.5%) but only 198/1,799 corrections (11.0%). Within borderline pitches it retains 2,394/9,761 opportunities and 83/837 corrections; within favorable pitches, only 358/2,098 opportunities and 115/962 corrections. Thus it loses 90.1% and 88.0% of corrections in precisely the regions that carry the decision signal. High overall opportunity retention is misleading about event coverage.</p>
+<p>The full spatial request model uses all opportunities, so it does not inherit that 89% loss by filtering. It instead borrows information across regions through splines and ridge shrinkage. That may stabilize estimates but cannot create local comparisons. Its heatmap floor (20 opportunities and five games at each inventory) is much less demanding than the old count/inning/score/handedness rule. Passing it does not establish overlap in all adjusted covariates.</p>
+<p>The saved availability model flags weak inventory overlap even in broad regions: 16.7% of defensive borderline opportunities and 19.0% of favorable opportunities have modeled probability of one remaining below 0.05 or above 0.95, rising to 23.4% in the &gt;3-inch tail. Batting values are 15.6%, 16.8%, and 26.2%. These are model-based warning flags, not proof of structural nonoverlap; pooled-target inventory contrasts for those rows depend heavily on the request-model form. Favorable defensive corners are especially unsupported: only eight opportunities (three requests) with one remaining versus 26 (two requests) with two. A precise-looking pooled corner estimate cannot certify that favorable corner comparison.</p>
+<p>Only 123/224 batting map cells and 165/224 defensive cells meet the display rule. Of these, 64 batting and 107 defensive cells still have fewer than five requests at either inventory. Supported maps cover 98.7% of batting opportunities, 91.4% of requests, and 82.8% of corrections; for defense, 50.4%, 85.4%, and 74.9%. Many omitted defensive opportunities lie far outside the displayed grid and rarely elicit requests, but roughly one quarter of corrections remain outside supported map cells. Gray is not zero probability, and a zero-event raw cell has no reliable clustered interval.</p>
+<p>The “obvious” tail <em>M &gt; 3</em> is particularly limited: batting has only 61 one-remaining opportunities (16 requests) versus 153 (71 requests); defense has 40 (26 requests) versus 105 (74 requests). Tail gaps are −14.72 pp [−24.26, −5.18] and −16.71 [−30.31, −3.11], respectively, but local participant/context support is weak. For the prechosen Feduccia illustration, favorable pitches contain only four one-remaining opportunities and one request; this cannot support an individual player conclusion.</p>
+<p>The original geometry-buffer, full-spatial, and game-intercept sensitivities retain the larger favorable absolute gap; their location-only clear/borderline intervals continue to span zero. Additional fixed-fit target checks using borderline widths of ±0.5 and ±1.5 inches also retain the absolute pattern: batting favorable gaps range −6.95 to −9.39 pp versus borderline −3.20 to −3.19; defense −18.56 to −21.00 versus −10.45 to −8.88. Redefining regions with 1.25- and 1.65-inch ball radii similarly preserves it. These target sensitivities do not refit the model under alternative geometry, measure tracking error, or prove a directional interaction.</p>
+<h2>Signed-distance response</h2>
+<p>These curves use real observed pitches within ±0.5 inch of each center, at 0.25-inch increments. Adjacent windows overlap, so the points are correlated. Probability bands are pointwise 95% working intervals, not simultaneous bands; opportunity counts appear below each curve. Continuous margins are calculated in physical inches before height/stance normalization.</p><figure><img class="curve" src="figures/02_distance_Batter.png" alt="Batter adjusted signed distance response at both inventories with confidence bands and opportunity counts"></figure><figure><img class="curve" src="figures/02_distance_Defense.png" alt="Defense adjusted signed distance response at both inventories with confidence bands and opportunity counts"></figure><h2>What this adds for research and a team</h2>
+<p>The useful addition is a direct request-probability analysis with all eligible opportunities as denominators, explicit uncertainty, an additive comparator, and an explanation of where strict comparisons lose corrections. Earlier project scripts already compared requests within reconstructed wrong/correct-call subsets and near-boundary bands. This is a finer spatial extension, not an entirely new hypothesis.</p>
+<p><a href="https://arxiv.org/html/2609.25525v1#S6">Lee et al. (2026), Section 6</a>, already report geometric opportunity-denominator challenge curves and inventory comparisons; separation is modest and clearer at high predicted overturn probability. Our results use a different geometry, sample, adjustment target, and direct interaction diagnostic, so the effect sizes are not interchangeable. <a href="https://arxiv.org/html/2610.39452v1">Pipping-Gamón et al. (2026)</a> model the option value of retaining challenges and show that decisions depend on correction value as well as perceived location and inventory. Both are preprints. The <a href="https://www.pascalinitiative.com/insights/the-challenge-threshold/methodology/">Pascal Institute public methodology</a> likewise combines geometry, inventory, and context, with uncertain added predictive value from inventory in its narrower hitter sample. These sources limit any broad novelty claim.</p>
+<p>An MLB team would learn to audit potential lost review opportunities among favorable defensive pitches when one challenge remains, using all opportunities and context rather than selected success rates. It should not infer a coaching threshold, private confidence, individual catcher skill, or extra wins from these associations. Location is reconstructed and unreviewed pitches have no official ABS verdict. <a href="https://baseballsavant.mlb.com/abs-metrics-documentation">MLB’s opportunity definition</a> also excludes outages and exceptional cases that are not completely authenticated in this cached eligibility proxy.</p>
+<p>One challenge remaining necessarily follows a prior failed review; history, umpire identity, private information, and game dynamics can still confound the comparison. Intervals condition on preprocessing, support, penalty, and prior exploratory choices; they omit shrinkage bias and do not correct the full project search. Primary intervals use the largest declared candidate marginal cluster variance with t(29), a working dependence sensitivity rather than guaranteed coverage. The joint tests use game covariance and χ² reference. Insufficient precision is not evidence of no spatial change.</p>
+<p><strong>Verdict: partially supported.</strong> There is exploratory evidence of conditional location heterogeneity, but no defensible claim that scarcity specifically removes borderline challenges while preserving obvious mistakes. The spatial extension is useful supporting evidence and a strong event-coverage explanation; it adds limited evidence beyond the original overall frequency finding and does not warrant replacing the presentation’s central story.</p>
+<h2>Detailed numerical evidence</h2>
+<p>All probabilities, differences, risk ratios, relative changes, 95% intervals, opportunities, requests, games, and support flags are in <a href="results/comparisons_Batter.csv">comparisons_Batter.csv</a> and <a href="results/comparisons_Defense.csv">comparisons_Defense.csv</a>, including every spatial cell and unsupported row. The expanded tables below cover all requested regions, edges, and signed-distance windows. Counts are observed and apply to both the raw and adjusted rows; adjusted probabilities are estimated over a pooled target, not fractions of those observed challenges.</p><details><summary>Batting: Geometric regions</summary><h3>Raw</h3><div class="scroll"><table class="dataframe data">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Location</th>
+      <th>Challenges / opportunities, one</th>
+      <th>Challenges / opportunities, two</th>
+      <th>One probability % [95% CI]</th>
+      <th>Two probability % [95% CI]</th>
+      <th>Difference pp [95% CI]</th>
+      <th>Relative change % [95% CI]</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Call-favoring far</td>
+      <td>37 / 8,305</td>
+      <td>78 / 21,378</td>
+      <td>0.45 [0.28, 0.70]</td>
+      <td>0.36 [0.29, 0.47]</td>
+      <td>0.08 [-0.13, 0.29]</td>
+      <td>22.1 [-24.8, 98.4]</td>
+    </tr>
+    <tr>
+      <td>Call-favoring near</td>
+      <td>192 / 4,539</td>
+      <td>440 / 11,453</td>
+      <td>4.23 [3.62, 4.94]</td>
+      <td>3.84 [3.42, 4.31]</td>
+      <td>0.39 [-0.33, 1.11]</td>
+      <td>10.1 [-7.6, 31.3]</td>
+    </tr>
+    <tr>
+      <td>Borderline</td>
+      <td>331 / 2,935</td>
+      <td>821 / 7,187</td>
+      <td>11.28 [9.95, 12.76]</td>
+      <td>11.42 [10.41, 12.52]</td>
+      <td>-0.15 [-1.62, 1.32]</td>
+      <td>-1.3 [-13.3, 12.4]</td>
+    </tr>
+    <tr>
+      <td>Overturn-favoring</td>
+      <td>195 / 788</td>
+      <td>510 / 1,918</td>
+      <td>24.75 [21.45, 28.36]</td>
+      <td>26.59 [24.14, 29.20]</td>
+      <td>-1.84 [-5.76, 2.08]</td>
+      <td>-6.9 [-20.3, 8.7]</td>
+    </tr>
+  </tbody>
+</table></div><h3>Adjusted</h3><div class="scroll"><table class="dataframe data">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Location</th>
+      <th>Challenges / opportunities, one</th>
+      <th>Challenges / opportunities, two</th>
+      <th>One probability % [95% CI]</th>
+      <th>Two probability % [95% CI]</th>
+      <th>Difference pp [95% CI]</th>
+      <th>Relative change % [95% CI]</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Call-favoring far</td>
+      <td>37 / 8,305</td>
+      <td>78 / 21,378</td>
+      <td>0.32 [0.23, 0.45]</td>
+      <td>0.45 [0.37, 0.56]</td>
+      <td>-0.13 [-0.25, -0.02]</td>
+      <td>-29.3 [-48.6, -2.8]</td>
+    </tr>
+    <tr>
+      <td>Call-favoring near</td>
+      <td>192 / 4,539</td>
+      <td>440 / 11,453</td>
+      <td>3.13 [2.69, 3.64]</td>
+      <td>4.24 [3.81, 4.71]</td>
+      <td>-1.11 [-1.68, -0.54]</td>
+      <td>-26.2 [-37.4, -12.9]</td>
+    </tr>
+    <tr>
+      <td>Borderline</td>
+      <td>331 / 2,935</td>
+      <td>821 / 7,187</td>
+      <td>9.09 [7.89, 10.45]</td>
+      <td>12.47 [11.48, 13.53]</td>
+      <td>-3.38 [-4.70, -2.06]</td>
+      <td>-27.1 [-36.3, -16.6]</td>
+    </tr>
+    <tr>
+      <td>Overturn-favoring</td>
+      <td>195 / 788</td>
+      <td>510 / 1,918</td>
+      <td>20.45 [17.69, 23.53]</td>
+      <td>28.25 [25.61, 31.05]</td>
+      <td>-7.80 [-11.00, -4.60]</td>
+      <td>-27.6 [-37.4, -16.3]</td>
+    </tr>
+  </tbody>
+</table></div></details><details><summary>Batting: Zone sectors</summary><h3>Raw</h3><div class="scroll"><table class="dataframe data">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Location</th>
+      <th>Challenges / opportunities, one</th>
+      <th>Challenges / opportunities, two</th>
+      <th>One probability % [95% CI]</th>
+      <th>Two probability % [95% CI]</th>
+      <th>Difference pp [95% CI]</th>
+      <th>Relative change % [95% CI]</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Above</td>
+      <td>99 / 3,084</td>
+      <td>279 / 7,882</td>
+      <td>3.21 [2.50, 4.11]</td>
+      <td>3.54 [3.08, 4.06]</td>
+      <td>-0.33 [-1.23, 0.57]</td>
+      <td>-9.3 [-31.0, 19.1]</td>
+    </tr>
+    <tr>
+      <td>Below</td>
+      <td>280 / 4,165</td>
+      <td>627 / 10,250</td>
+      <td>6.72 [5.72, 7.89]</td>
+      <td>6.12 [5.49, 6.81]</td>
+      <td>0.61 [-0.53, 1.74]</td>
+      <td>9.9 [-7.5, 30.6]</td>
+    </tr>
+    <tr>
+      <td>Inside</td>
+      <td>126 / 3,478</td>
+      <td>260 / 8,767</td>
+      <td>3.62 [3.01, 4.36]</td>
+      <td>2.97 [2.52, 3.49]</td>
+      <td>0.66 [-0.08, 1.40]</td>
+      <td>22.2 [-1.8, 52.0]</td>
+    </tr>
+    <tr>
+      <td>Outside</td>
+      <td>209 / 5,634</td>
+      <td>572 / 14,564</td>
+      <td>3.71 [3.15, 4.36]</td>
+      <td>3.93 [3.47, 4.44]</td>
+      <td>-0.22 [-0.83, 0.40]</td>
+      <td>-5.5 [-19.7, 11.2]</td>
+    </tr>
+    <tr>
+      <td>Corner</td>
+      <td>41 / 206</td>
+      <td>111 / 473</td>
+      <td>19.90 [14.74, 26.32]</td>
+      <td>23.47 [19.52, 27.93]</td>
+      <td>-3.56 [-10.62, 3.49]</td>
+      <td>-15.2 [-39.4, 18.8]</td>
+    </tr>
+  </tbody>
+</table></div><h3>Adjusted</h3><div class="scroll"><table class="dataframe data">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Location</th>
+      <th>Challenges / opportunities, one</th>
+      <th>Challenges / opportunities, two</th>
+      <th>One probability % [95% CI]</th>
+      <th>Two probability % [95% CI]</th>
+      <th>Difference pp [95% CI]</th>
+      <th>Relative change % [95% CI]</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Above</td>
+      <td>99 / 3,084</td>
+      <td>279 / 7,882</td>
+      <td>2.63 [2.11, 3.27]</td>
+      <td>3.84 [3.38, 4.36]</td>
+      <td>-1.21 [-1.83, -0.60]</td>
+      <td>-31.6 [-44.7, -15.4]</td>
+    </tr>
+    <tr>
+      <td>Below</td>
+      <td>280 / 4,165</td>
+      <td>627 / 10,250</td>
+      <td>5.31 [4.54, 6.19]</td>
+      <td>6.74 [6.12, 7.41]</td>
+      <td>-1.43 [-2.26, -0.60]</td>
+      <td>-21.2 [-32.0, -8.8]</td>
+    </tr>
+    <tr>
+      <td>Inside</td>
+      <td>126 / 3,478</td>
+      <td>260 / 8,767</td>
+      <td>2.78 [2.29, 3.36]</td>
+      <td>3.30 [2.86, 3.81]</td>
+      <td>-0.53 [-1.13, 0.08]</td>
+      <td>-15.9 [-31.5, 3.2]</td>
+    </tr>
+    <tr>
+      <td>Outside</td>
+      <td>209 / 5,634</td>
+      <td>572 / 14,564</td>
+      <td>2.80 [2.36, 3.32]</td>
+      <td>4.35 [3.87, 4.89]</td>
+      <td>-1.55 [-2.09, -1.01]</td>
+      <td>-35.6 [-45.6, -23.8]</td>
+    </tr>
+    <tr>
+      <td>Corner</td>
+      <td>41 / 206</td>
+      <td>111 / 473</td>
+      <td>16.15 [12.04, 21.32]</td>
+      <td>23.95 [20.65, 27.59]</td>
+      <td>-7.80 [-12.91, -2.70]</td>
+      <td>-32.6 [-49.3, -10.3]</td>
+    </tr>
+  </tbody>
+</table></div></details><details><summary>Batting: Signed-distance windows</summary><h3>Raw</h3><div class="scroll"><table class="dataframe data">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Location</th>
+      <th>Challenges / opportunities, one</th>
+      <th>Challenges / opportunities, two</th>
+      <th>One probability % [95% CI]</th>
+      <th>Two probability % [95% CI]</th>
+      <th>Difference pp [95% CI]</th>
+      <th>Relative change % [95% CI]</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>-3.00 inches</td>
+      <td>44 / 2,150</td>
+      <td>77 / 5,391</td>
+      <td>2.05 [1.49, 2.80]</td>
+      <td>1.43 [1.11, 1.84]</td>
+      <td>0.62 [-0.11, 1.34]</td>
+      <td>43.3 [-3.3, 112.3]</td>
+    </tr>
+    <tr>
+      <td>-2.75 inches</td>
+      <td>48 / 2,185</td>
+      <td>103 / 5,507</td>
+      <td>2.20 [1.64, 2.95]</td>
+      <td>1.87 [1.49, 2.34]</td>
+      <td>0.33 [-0.42, 1.07]</td>
+      <td>17.5 [-17.8, 67.7]</td>
+    </tr>
+    <tr>
+      <td>-2.50 inches</td>
+      <td>69 / 2,295</td>
+      <td>144 / 5,647</td>
+      <td>3.01 [2.32, 3.88]</td>
+      <td>2.55 [2.12, 3.06]</td>
+      <td>0.46 [-0.40, 1.31]</td>
+      <td>17.9 [-12.5, 59.0]</td>
+    </tr>
+    <tr>
+      <td>-2.25 inches</td>
+      <td>86 / 2,370</td>
+      <td>176 / 5,861</td>
+      <td>3.63 [2.88, 4.56]</td>
+      <td>3.00 [2.54, 3.54]</td>
+      <td>0.63 [-0.30, 1.55]</td>
+      <td>20.8 [-7.7, 58.2]</td>
+    </tr>
+    <tr>
+      <td>-2.00 inches</td>
+      <td>93 / 2,379</td>
+      <td>221 / 5,909</td>
+      <td>3.91 [3.14, 4.86]</td>
+      <td>3.74 [3.22, 4.35]</td>
+      <td>0.17 [-0.82, 1.16]</td>
+      <td>4.5 [-19.1, 35.0]</td>
+    </tr>
+    <tr>
+      <td>-1.75 inches</td>
+      <td>117 / 2,365</td>
+      <td>265 / 5,872</td>
+      <td>4.95 [4.03, 6.05]</td>
+      <td>4.51 [3.89, 5.22]</td>
+      <td>0.43 [-0.74, 1.61]</td>
+      <td>9.6 [-14.2, 40.1]</td>
+    </tr>
+    <tr>
+      <td>-1.50 inches</td>
+      <td>123 / 2,244</td>
+      <td>296 / 5,806</td>
+      <td>5.48 [4.55, 6.59]</td>
+      <td>5.10 [4.39, 5.91]</td>
+      <td>0.38 [-0.84, 1.61]</td>
+      <td>7.5 [-14.5, 35.2]</td>
+    </tr>
+    <tr>
+      <td>-1.25 inches</td>
+      <td>128 / 2,158</td>
+      <td>335 / 5,517</td>
+      <td>5.93 [4.88, 7.20]</td>
+      <td>6.07 [5.19, 7.09]</td>
+      <td>-0.14 [-1.45, 1.17]</td>
+      <td>-2.3 [-21.6, 21.7]</td>
+    </tr>
+    <tr>
+      <td>-1.00 inches</td>
+      <td>150 / 2,042</td>
+      <td>366 / 5,279</td>
+      <td>7.35 [6.20, 8.69]</td>
+      <td>6.93 [6.02, 7.97]</td>
+      <td>0.41 [-0.99, 1.81]</td>
+      <td>6.0 [-12.7, 28.6]</td>
+    </tr>
+    <tr>
+      <td>-0.75 inches</td>
+      <td>169 / 1,926</td>
+      <td>388 / 4,932</td>
+      <td>8.77 [7.51, 10.23]</td>
+      <td>7.87 [7.00, 8.84]</td>
+      <td>0.91 [-0.59, 2.41]</td>
+      <td>11.5 [-6.5, 33.0]</td>
+    </tr>
+    <tr>
+      <td>-0.50 inches</td>
+      <td>174 / 1,802</td>
+      <td>388 / 4,413</td>
+      <td>9.66 [8.23, 11.29]</td>
+      <td>8.79 [7.85, 9.84]</td>
+      <td>0.86 [-0.79, 2.52]</td>
+      <td>9.8 [-7.9, 31.0]</td>
+    </tr>
+    <tr>
+      <td>-0.25 inches</td>
+      <td>184 / 1,618</td>
+      <td>402 / 3,994</td>
+      <td>11.37 [9.43, 13.65]</td>
+      <td>10.07 [9.03, 11.20]</td>
+      <td>1.31 [-0.77, 3.39]</td>
+      <td>13.0 [-6.2, 36.1]</td>
+    </tr>
+    <tr>
+      <td>+0.00 inches</td>
+      <td>176 / 1,441</td>
+      <td>420 / 3,525</td>
+      <td>12.21 [10.12, 14.67]</td>
+      <td>11.91 [10.67, 13.28]</td>
+      <td>0.30 [-1.92, 2.52]</td>
+      <td>2.5 [-14.7, 23.1]</td>
+    </tr>
+    <tr>
+      <td>+0.25 inches</td>
+      <td>153 / 1,279</td>
+      <td>413 / 3,087</td>
+      <td>11.96 [10.13, 14.08]</td>
+      <td>13.38 [11.99, 14.91]</td>
+      <td>-1.42 [-3.78, 0.94]</td>
+      <td>-10.6 [-26.1, 8.2]</td>
+    </tr>
+    <tr>
+      <td>+0.50 inches</td>
+      <td>157 / 1,133</td>
+      <td>433 / 2,774</td>
+      <td>13.86 [11.70, 16.34]</td>
+      <td>15.61 [14.01, 17.35]</td>
+      <td>-1.75 [-4.43, 0.93]</td>
+      <td>-11.2 [-26.4, 7.0]</td>
+    </tr>
+    <tr>
+      <td>+0.75 inches</td>
+      <td>143 / 986</td>
+      <td>414 / 2,349</td>
+      <td>14.50 [12.16, 17.21]</td>
+      <td>17.62 [15.64, 19.80]</td>
+      <td>-3.12 [-6.02, -0.22]</td>
+      <td>-17.7 [-31.9, -0.6]</td>
+    </tr>
+    <tr>
+      <td>+1.00 inches</td>
+      <td>134 / 832</td>
+      <td>381 / 2,012</td>
+      <td>16.11 [13.55, 19.03]</td>
+      <td>18.94 [16.97, 21.07]</td>
+      <td>-2.83 [-6.10, 0.44]</td>
+      <td>-14.9 [-29.9, 3.2]</td>
+    </tr>
+    <tr>
+      <td>+1.25 inches</td>
+      <td>138 / 673</td>
+      <td>355 / 1,648</td>
+      <td>20.51 [17.39, 24.02]</td>
+      <td>21.54 [19.18, 24.11]</td>
+      <td>-1.04 [-4.96, 2.89]</td>
+      <td>-4.8 [-21.2, 14.9]</td>
+    </tr>
+    <tr>
+      <td>+1.50 inches</td>
+      <td>125 / 535</td>
+      <td>312 / 1,320</td>
+      <td>23.36 [19.67, 27.52]</td>
+      <td>23.64 [20.69, 26.86]</td>
+      <td>-0.27 [-4.93, 4.39]</td>
+      <td>-1.2 [-19.0, 20.6]</td>
+    </tr>
+    <tr>
+      <td>+1.75 inches</td>
+      <td>119 / 424</td>
+      <td>252 / 1,059</td>
+      <td>28.07 [23.67, 32.93]</td>
+      <td>23.80 [20.54, 27.39]</td>
+      <td>4.27 [-1.16, 9.70]</td>
+      <td>17.9 [-3.8, 44.5]</td>
+    </tr>
+    <tr>
+      <td>+2.00 inches</td>
+      <td>100 / 329</td>
+      <td>214 / 805</td>
+      <td>30.40 [24.37, 37.18]</td>
+      <td>26.58 [23.37, 30.06]</td>
+      <td>3.81 [-2.48, 10.10]</td>
+      <td>14.3 [-7.8, 41.8]</td>
+    </tr>
+    <tr>
+      <td>+2.25 inches</td>
+      <td>73 / 255</td>
+      <td>169 / 595</td>
+      <td>28.63 [22.37, 35.83]</td>
+      <td>28.40 [24.41, 32.77]</td>
+      <td>0.22 [-6.89, 7.33]</td>
+      <td>0.8 [-21.4, 29.3]</td>
+    </tr>
+    <tr>
+      <td>+2.50 inches</td>
+      <td>54 / 192</td>
+      <td>127 / 445</td>
+      <td>28.12 [20.40, 37.40]</td>
+      <td>28.54 [23.77, 33.84]</td>
+      <td>-0.41 [-8.99, 8.16]</td>
+      <td>-1.5 [-27.3, 33.6]</td>
+    </tr>
+    <tr>
+      <td>+2.75 inches</td>
+      <td>33 / 142</td>
+      <td>120 / 328</td>
+      <td>23.24 [15.01, 34.18]</td>
+      <td>36.59 [31.15, 42.38]</td>
+      <td>-13.35 [-22.88, -3.81]</td>
+      <td>-36.5 [-57.2, -5.7]</td>
+    </tr>
+    <tr>
+      <td>+3.00 inches</td>
+      <td>29 / 104</td>
+      <td>92 / 233</td>
+      <td>27.88 [18.97, 38.97]</td>
+      <td>39.48 [33.20, 46.14]</td>
+      <td>-11.60 [-22.77, -0.43]</td>
+      <td>-29.4 [-51.0, 1.8]</td>
+    </tr>
+  </tbody>
+</table></div><h3>Adjusted</h3><div class="scroll"><table class="dataframe data">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Location</th>
+      <th>Challenges / opportunities, one</th>
+      <th>Challenges / opportunities, two</th>
+      <th>One probability % [95% CI]</th>
+      <th>Two probability % [95% CI]</th>
+      <th>Difference pp [95% CI]</th>
+      <th>Relative change % [95% CI]</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>-3.00 inches</td>
+      <td>44 / 2,150</td>
+      <td>77 / 5,391</td>
+      <td>1.46 [1.13, 1.87]</td>
+      <td>1.79 [1.50, 2.13]</td>
+      <td>-0.33 [-0.75, 0.08]</td>
+      <td>-18.6 [-37.8, 6.4]</td>
+    </tr>
+    <tr>
+      <td>-2.75 inches</td>
+      <td>48 / 2,185</td>
+      <td>103 / 5,507</td>
+      <td>1.75 [1.39, 2.20]</td>
+      <td>2.17 [1.85, 2.55]</td>
+      <td>-0.43 [-0.88, 0.03]</td>
+      <td>-19.6 [-37.0, 2.7]</td>
+    </tr>
+    <tr>
+      <td>-2.50 inches</td>
+      <td>69 / 2,295</td>
+      <td>144 / 5,647</td>
+      <td>2.14 [1.75, 2.61]</td>
+      <td>2.72 [2.35, 3.14]</td>
+      <td>-0.58 [-1.08, -0.08]</td>
+      <td>-21.4 [-36.4, -2.8]</td>
+    </tr>
+    <tr>
+      <td>-2.25 inches</td>
+      <td>86 / 2,370</td>
+      <td>176 / 5,861</td>
+      <td>2.56 [2.15, 3.03]</td>
+      <td>3.34 [2.94, 3.79]</td>
+      <td>-0.78 [-1.31, -0.26]</td>
+      <td>-23.4 [-36.4, -7.9]</td>
+    </tr>
+    <tr>
+      <td>-2.00 inches</td>
+      <td>93 / 2,379</td>
+      <td>221 / 5,909</td>
+      <td>3.05 [2.62, 3.56]</td>
+      <td>4.08 [3.62, 4.58]</td>
+      <td>-1.02 [-1.60, -0.44]</td>
+      <td>-25.1 [-36.7, -11.3]</td>
+    </tr>
+    <tr>
+      <td>-1.75 inches</td>
+      <td>117 / 2,365</td>
+      <td>265 / 5,872</td>
+      <td>3.54 [3.05, 4.11]</td>
+      <td>4.88 [4.35, 5.47]</td>
+      <td>-1.34 [-2.00, -0.67]</td>
+      <td>-27.4 [-38.6, -14.1]</td>
+    </tr>
+    <tr>
+      <td>-1.50 inches</td>
+      <td>123 / 2,244</td>
+      <td>296 / 5,806</td>
+      <td>4.10 [3.50, 4.81]</td>
+      <td>5.73 [5.03, 6.52]</td>
+      <td>-1.63 [-2.44, -0.82]</td>
+      <td>-28.4 [-40.0, -14.6]</td>
+    </tr>
+    <tr>
+      <td>-1.25 inches</td>
+      <td>128 / 2,158</td>
+      <td>335 / 5,517</td>
+      <td>4.79 [4.05, 5.64]</td>
+      <td>6.76 [5.93, 7.71]</td>
+      <td>-1.98 [-2.94, -1.01]</td>
+      <td>-29.2 [-40.9, -15.2]</td>
+    </tr>
+    <tr>
+      <td>-1.00 inches</td>
+      <td>150 / 2,042</td>
+      <td>366 / 5,279</td>
+      <td>5.50 [4.71, 6.42]</td>
+      <td>7.75 [6.85, 8.75]</td>
+      <td>-2.24 [-3.31, -1.18]</td>
+      <td>-29.0 [-40.2, -15.6]</td>
+    </tr>
+    <tr>
+      <td>-0.75 inches</td>
+      <td>169 / 1,926</td>
+      <td>388 / 4,932</td>
+      <td>6.52 [5.62, 7.56]</td>
+      <td>8.92 [7.97, 9.97]</td>
+      <td>-2.40 [-3.58, -1.22]</td>
+      <td>-26.9 [-37.9, -14.0]</td>
+    </tr>
+    <tr>
+      <td>-0.50 inches</td>
+      <td>174 / 1,802</td>
+      <td>388 / 4,413</td>
+      <td>7.51 [6.34, 8.88]</td>
+      <td>9.98 [9.04, 11.02]</td>
+      <td>-2.47 [-3.78, -1.16]</td>
+      <td>-24.8 [-35.9, -11.6]</td>
+    </tr>
+    <tr>
+      <td>-0.25 inches</td>
+      <td>184 / 1,618</td>
+      <td>402 / 3,994</td>
+      <td>8.60 [7.08, 10.42]</td>
+      <td>11.25 [10.19, 12.41]</td>
+      <td>-2.65 [-4.20, -1.10]</td>
+      <td>-23.6 [-35.5, -9.4]</td>
+    </tr>
+    <tr>
+      <td>+0.00 inches</td>
+      <td>176 / 1,441</td>
+      <td>420 / 3,525</td>
+      <td>9.69 [8.03, 11.66]</td>
+      <td>12.90 [11.69, 14.20]</td>
+      <td>-3.20 [-4.94, -1.47]</td>
+      <td>-24.8 [-36.2, -11.5]</td>
+    </tr>
+    <tr>
+      <td>+0.25 inches</td>
+      <td>153 / 1,279</td>
+      <td>413 / 3,087</td>
+      <td>10.43 [8.73, 12.42]</td>
+      <td>14.35 [12.99, 15.83]</td>
+      <td>-3.92 [-5.84, -2.00]</td>
+      <td>-27.3 [-38.4, -14.3]</td>
+    </tr>
+    <tr>
+      <td>+0.50 inches</td>
+      <td>157 / 1,133</td>
+      <td>433 / 2,774</td>
+      <td>11.59 [9.83, 13.63]</td>
+      <td>16.41 [14.89, 18.07]</td>
+      <td>-4.82 [-6.86, -2.78]</td>
+      <td>-29.4 [-39.9, -17.1]</td>
+    </tr>
+    <tr>
+      <td>+0.75 inches</td>
+      <td>143 / 986</td>
+      <td>414 / 2,349</td>
+      <td>13.00 [11.11, 15.16]</td>
+      <td>18.40 [16.53, 20.43]</td>
+      <td>-5.40 [-7.67, -3.13]</td>
+      <td>-29.4 [-39.4, -17.6]</td>
+    </tr>
+    <tr>
+      <td>+1.00 inches</td>
+      <td>134 / 832</td>
+      <td>381 / 2,012</td>
+      <td>14.47 [12.41, 16.81]</td>
+      <td>20.07 [18.13, 22.17]</td>
+      <td>-5.61 [-8.11, -3.10]</td>
+      <td>-27.9 [-38.3, -15.8]</td>
+    </tr>
+    <tr>
+      <td>+1.25 inches</td>
+      <td>138 / 673</td>
+      <td>355 / 1,648</td>
+      <td>16.71 [14.22, 19.52]</td>
+      <td>22.70 [20.39, 25.19]</td>
+      <td>-5.99 [-8.97, -3.02]</td>
+      <td>-26.4 [-37.4, -13.5]</td>
+    </tr>
+    <tr>
+      <td>+1.50 inches</td>
+      <td>125 / 535</td>
+      <td>312 / 1,320</td>
+      <td>18.50 [15.78, 21.56]</td>
+      <td>24.96 [22.27, 27.86]</td>
+      <td>-6.46 [-9.59, -3.32]</td>
+      <td>-25.9 [-36.6, -13.3]</td>
+    </tr>
+    <tr>
+      <td>+1.75 inches</td>
+      <td>119 / 424</td>
+      <td>252 / 1,059</td>
+      <td>19.39 [16.58, 22.54]</td>
+      <td>26.57 [23.75, 29.59]</td>
+      <td>-7.18 [-10.36, -4.00]</td>
+      <td>-27.0 [-37.3, -15.1]</td>
+    </tr>
+    <tr>
+      <td>+2.00 inches</td>
+      <td>100 / 329</td>
+      <td>214 / 805</td>
+      <td>21.18 [17.89, 24.90]</td>
+      <td>29.27 [25.91, 32.88]</td>
+      <td>-8.09 [-11.69, -4.49]</td>
+      <td>-27.6 [-38.1, -15.4]</td>
+    </tr>
+    <tr>
+      <td>+2.25 inches</td>
+      <td>73 / 255</td>
+      <td>169 / 595</td>
+      <td>22.49 [18.53, 27.02]</td>
+      <td>31.34 [27.64, 35.31]</td>
+      <td>-8.85 [-13.24, -4.47]</td>
+      <td>-28.2 [-39.9, -14.3]</td>
+    </tr>
+    <tr>
+      <td>+2.50 inches</td>
+      <td>54 / 192</td>
+      <td>127 / 445</td>
+      <td>23.89 [19.33, 29.14]</td>
+      <td>33.27 [28.90, 37.96]</td>
+      <td>-9.38 [-14.62, -4.14]</td>
+      <td>-28.2 [-41.2, -12.3]</td>
+    </tr>
+    <tr>
+      <td>+2.75 inches</td>
+      <td>33 / 142</td>
+      <td>120 / 328</td>
+      <td>25.89 [20.57, 32.02]</td>
+      <td>36.46 [31.62, 41.60]</td>
+      <td>-10.58 [-16.82, -4.34]</td>
+      <td>-29.0 [-43.0, -11.6]</td>
+    </tr>
+    <tr>
+      <td>+3.00 inches</td>
+      <td>29 / 104</td>
+      <td>92 / 233</td>
+      <td>27.04 [20.99, 34.09]</td>
+      <td>39.38 [33.99, 45.04]</td>
+      <td>-12.34 [-19.25, -5.42]</td>
+      <td>-31.3 [-45.5, -13.5]</td>
+    </tr>
+  </tbody>
+</table></div></details><details><summary>Batting: More than three inches favorable</summary><h3>Raw</h3><div class="scroll"><table class="dataframe data">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Location</th>
+      <th>Challenges / opportunities, one</th>
+      <th>Challenges / opportunities, two</th>
+      <th>One probability % [95% CI]</th>
+      <th>Two probability % [95% CI]</th>
+      <th>Difference pp [95% CI]</th>
+      <th>Relative change % [95% CI]</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Reconstructed margin >3in</td>
+      <td>16 / 61</td>
+      <td>71 / 153</td>
+      <td>26.23 [15.70, 40.43]</td>
+      <td>46.41 [37.18, 55.89]</td>
+      <td>-20.18 [-34.76, -5.59]</td>
+      <td>-43.5 [-65.5, -7.4]</td>
+    </tr>
+  </tbody>
+</table></div><h3>Adjusted</h3><div class="scroll"><table class="dataframe data">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Location</th>
+      <th>Challenges / opportunities, one</th>
+      <th>Challenges / opportunities, two</th>
+      <th>One probability % [95% CI]</th>
+      <th>Two probability % [95% CI]</th>
+      <th>Difference pp [95% CI]</th>
+      <th>Relative change % [95% CI]</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Reconstructed margin >3in</td>
+      <td>16 / 61</td>
+      <td>71 / 153</td>
+      <td>27.16 [18.93, 37.31]</td>
+      <td>41.87 [34.58, 49.54]</td>
+      <td>-14.72 [-24.26, -5.18]</td>
+      <td>-35.1 [-53.0, -10.4]</td>
+    </tr>
+  </tbody>
+</table></div></details><details><summary>Defense: Geometric regions</summary><h3>Raw</h3><div class="scroll"><table class="dataframe data">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Location</th>
+      <th>Challenges / opportunities, one</th>
+      <th>Challenges / opportunities, two</th>
+      <th>One probability % [95% CI]</th>
+      <th>Two probability % [95% CI]</th>
+      <th>Difference pp [95% CI]</th>
+      <th>Relative change % [95% CI]</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Call-favoring far</td>
+      <td>18 / 28,958</td>
+      <td>50 / 70,762</td>
+      <td>0.06 [0.04, 0.11]</td>
+      <td>0.07 [0.05, 0.10]</td>
+      <td>-0.01 [-0.05, 0.03]</td>
+      <td>-12.0 [-51.5, 59.6]</td>
+    </tr>
+    <tr>
+      <td>Call-favoring near</td>
+      <td>135 / 5,074</td>
+      <td>377 / 13,133</td>
+      <td>2.66 [2.18, 3.24]</td>
+      <td>2.87 [2.43, 3.39]</td>
+      <td>-0.21 [-0.76, 0.34]</td>
+      <td>-7.3 [-24.1, 13.2]</td>
+    </tr>
+    <tr>
+      <td>Borderline</td>
+      <td>374 / 2,733</td>
+      <td>1,187 / 7,028</td>
+      <td>13.68 [11.72, 15.92]</td>
+      <td>16.89 [15.70, 18.15]</td>
+      <td>-3.20 [-5.14, -1.27]</td>
+      <td>-19.0 [-29.5, -6.8]</td>
+    </tr>
+    <tr>
+      <td>Overturn-favoring</td>
+      <td>219 / 556</td>
+      <td>743 / 1,542</td>
+      <td>39.39 [34.49, 44.51]</td>
+      <td>48.18 [44.09, 52.30]</td>
+      <td>-8.80 [-13.95, -3.64]</td>
+      <td>-18.3 [-27.8, -7.5]</td>
+    </tr>
+  </tbody>
+</table></div><h3>Adjusted</h3><div class="scroll"><table class="dataframe data">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Location</th>
+      <th>Challenges / opportunities, one</th>
+      <th>Challenges / opportunities, two</th>
+      <th>One probability % [95% CI]</th>
+      <th>Two probability % [95% CI]</th>
+      <th>Difference pp [95% CI]</th>
+      <th>Relative change % [95% CI]</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Call-favoring far</td>
+      <td>18 / 28,958</td>
+      <td>50 / 70,762</td>
+      <td>0.04 [0.02, 0.05]</td>
+      <td>0.08 [0.06, 0.11]</td>
+      <td>-0.04 [-0.06, -0.02]</td>
+      <td>-54.8 [-69.8, -32.4]</td>
+    </tr>
+    <tr>
+      <td>Call-favoring near</td>
+      <td>135 / 5,074</td>
+      <td>377 / 13,133</td>
+      <td>1.72 [1.42, 2.09]</td>
+      <td>3.75 [3.17, 4.43]</td>
+      <td>-2.02 [-2.56, -1.49]</td>
+      <td>-54.0 [-62.1, -44.2]</td>
+    </tr>
+    <tr>
+      <td>Borderline</td>
+      <td>374 / 2,733</td>
+      <td>1,187 / 7,028</td>
+      <td>9.36 [7.98, 10.95]</td>
+      <td>19.24 [17.70, 20.88]</td>
+      <td>-9.88 [-11.56, -8.20]</td>
+      <td>-51.3 [-58.0, -43.7]</td>
+    </tr>
+    <tr>
+      <td>Overturn-favoring</td>
+      <td>219 / 556</td>
+      <td>743 / 1,542</td>
+      <td>31.17 [27.14, 35.51]</td>
+      <td>51.36 [47.46, 55.24]</td>
+      <td>-20.19 [-24.58, -15.80]</td>
+      <td>-39.3 [-46.6, -31.0]</td>
+    </tr>
+  </tbody>
+</table></div></details><details><summary>Defense: Zone sectors</summary><h3>Raw</h3><div class="scroll"><table class="dataframe data">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Location</th>
+      <th>Challenges / opportunities, one</th>
+      <th>Challenges / opportunities, two</th>
+      <th>One probability % [95% CI]</th>
+      <th>Two probability % [95% CI]</th>
+      <th>Difference pp [95% CI]</th>
+      <th>Relative change % [95% CI]</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Above</td>
+      <td>129 / 4,874</td>
+      <td>407 / 12,414</td>
+      <td>2.65 [2.17, 3.23]</td>
+      <td>3.28 [2.84, 3.78]</td>
+      <td>-0.63 [-1.25, -0.02]</td>
+      <td>-19.3 [-35.0, 0.3]</td>
+    </tr>
+    <tr>
+      <td>Below</td>
+      <td>235 / 7,194</td>
+      <td>710 / 17,995</td>
+      <td>3.27 [2.75, 3.87]</td>
+      <td>3.95 [3.57, 4.35]</td>
+      <td>-0.68 [-1.22, -0.14]</td>
+      <td>-17.2 [-29.3, -3.1]</td>
+    </tr>
+    <tr>
+      <td>Inside</td>
+      <td>140 / 3,657</td>
+      <td>405 / 9,092</td>
+      <td>3.83 [3.05, 4.80]</td>
+      <td>4.45 [3.92, 5.06]</td>
+      <td>-0.63 [-1.48, 0.23]</td>
+      <td>-14.1 [-30.9, 6.8]</td>
+    </tr>
+    <tr>
+      <td>Outside</td>
+      <td>202 / 7,747</td>
+      <td>697 / 19,402</td>
+      <td>2.61 [2.21, 3.07]</td>
+      <td>3.59 [3.27, 3.94]</td>
+      <td>-0.98 [-1.49, -0.48]</td>
+      <td>-27.4 [-39.1, -13.5]</td>
+    </tr>
+    <tr>
+      <td>Corner</td>
+      <td>40 / 13,849</td>
+      <td>138 / 33,562</td>
+      <td>0.29 [0.19, 0.44]</td>
+      <td>0.41 [0.34, 0.50]</td>
+      <td>-0.12 [-0.24, -0.00]</td>
+      <td>-29.8 [-51.9, 2.6]</td>
+    </tr>
+  </tbody>
+</table></div><h3>Adjusted</h3><div class="scroll"><table class="dataframe data">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Location</th>
+      <th>Challenges / opportunities, one</th>
+      <th>Challenges / opportunities, two</th>
+      <th>One probability % [95% CI]</th>
+      <th>Two probability % [95% CI]</th>
+      <th>Difference pp [95% CI]</th>
+      <th>Relative change % [95% CI]</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Above</td>
+      <td>129 / 4,874</td>
+      <td>407 / 12,414</td>
+      <td>1.98 [1.63, 2.39]</td>
+      <td>3.69 [3.21, 4.23]</td>
+      <td>-1.71 [-2.24, -1.18]</td>
+      <td>-46.4 [-56.3, -34.1]</td>
+    </tr>
+    <tr>
+      <td>Below</td>
+      <td>235 / 7,194</td>
+      <td>710 / 17,995</td>
+      <td>2.39 [2.03, 2.82]</td>
+      <td>4.39 [3.96, 4.88]</td>
+      <td>-2.00 [-2.48, -1.53]</td>
+      <td>-45.6 [-53.4, -36.5]</td>
+    </tr>
+    <tr>
+      <td>Inside</td>
+      <td>140 / 3,657</td>
+      <td>405 / 9,092</td>
+      <td>2.90 [2.33, 3.61]</td>
+      <td>4.92 [4.29, 5.65]</td>
+      <td>-2.02 [-2.82, -1.23]</td>
+      <td>-41.1 [-52.9, -26.2]</td>
+    </tr>
+    <tr>
+      <td>Outside</td>
+      <td>202 / 7,747</td>
+      <td>697 / 19,402</td>
+      <td>1.87 [1.59, 2.20]</td>
+      <td>4.04 [3.72, 4.40]</td>
+      <td>-2.17 [-2.55, -1.79]</td>
+      <td>-53.7 [-60.4, -45.8]</td>
+    </tr>
+    <tr>
+      <td>Corner</td>
+      <td>40 / 13,849</td>
+      <td>138 / 33,562</td>
+      <td>0.20 [0.13, 0.29]</td>
+      <td>0.52 [0.43, 0.61]</td>
+      <td>-0.32 [-0.41, -0.22]</td>
+      <td>-61.6 [-73.4, -44.6]</td>
+    </tr>
+  </tbody>
+</table></div></details><details><summary>Defense: Signed-distance windows</summary><h3>Raw</h3><div class="scroll"><table class="dataframe data">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Location</th>
+      <th>Challenges / opportunities, one</th>
+      <th>Challenges / opportunities, two</th>
+      <th>One probability % [95% CI]</th>
+      <th>Two probability % [95% CI]</th>
+      <th>Difference pp [95% CI]</th>
+      <th>Relative change % [95% CI]</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>-3.00 inches</td>
+      <td>21 / 2,885</td>
+      <td>66 / 7,324</td>
+      <td>0.73 [0.45, 1.17]</td>
+      <td>0.90 [0.67, 1.21]</td>
+      <td>-0.17 [-0.59, 0.25]</td>
+      <td>-19.2 [-53.0, 38.8]</td>
+    </tr>
+    <tr>
+      <td>-2.75 inches</td>
+      <td>29 / 2,797</td>
+      <td>70 / 7,188</td>
+      <td>1.04 [0.67, 1.59]</td>
+      <td>0.97 [0.70, 1.36]</td>
+      <td>0.06 [-0.41, 0.54]</td>
+      <td>6.5 [-33.0, 69.2]</td>
+    </tr>
+    <tr>
+      <td>-2.50 inches</td>
+      <td>33 / 2,754</td>
+      <td>95 / 7,005</td>
+      <td>1.20 [0.81, 1.77]</td>
+      <td>1.36 [1.04, 1.76]</td>
+      <td>-0.16 [-0.69, 0.37]</td>
+      <td>-11.6 [-42.3, 35.2]</td>
+    </tr>
+    <tr>
+      <td>-2.25 inches</td>
+      <td>48 / 2,693</td>
+      <td>130 / 6,839</td>
+      <td>1.78 [1.30, 2.44]</td>
+      <td>1.90 [1.48, 2.44]</td>
+      <td>-0.12 [-0.78, 0.54]</td>
+      <td>-6.2 [-34.6, 34.5]</td>
+    </tr>
+    <tr>
+      <td>-2.00 inches</td>
+      <td>60 / 2,581</td>
+      <td>169 / 6,644</td>
+      <td>2.32 [1.78, 3.02]</td>
+      <td>2.54 [2.10, 3.08]</td>
+      <td>-0.22 [-0.96, 0.52]</td>
+      <td>-8.6 [-32.9, 24.4]</td>
+    </tr>
+    <tr>
+      <td>-1.75 inches</td>
+      <td>82 / 2,492</td>
+      <td>243 / 6,409</td>
+      <td>3.29 [2.63, 4.10]</td>
+      <td>3.79 [3.21, 4.47]</td>
+      <td>-0.50 [-1.36, 0.36]</td>
+      <td>-13.2 [-32.5, 11.7]</td>
+    </tr>
+    <tr>
+      <td>-1.50 inches</td>
+      <td>102 / 2,320</td>
+      <td>282 / 6,128</td>
+      <td>4.40 [3.58, 5.39]</td>
+      <td>4.60 [3.91, 5.41]</td>
+      <td>-0.21 [-1.21, 0.80]</td>
+      <td>-4.5 [-23.8, 19.8]</td>
+    </tr>
+    <tr>
+      <td>-1.25 inches</td>
+      <td>119 / 2,181</td>
+      <td>364 / 5,808</td>
+      <td>5.46 [4.33, 6.86]</td>
+      <td>6.27 [5.50, 7.13]</td>
+      <td>-0.81 [-1.98, 0.36]</td>
+      <td>-12.9 [-29.2, 7.1]</td>
+    </tr>
+    <tr>
+      <td>-1.00 inches</td>
+      <td>141 / 2,064</td>
+      <td>449 / 5,427</td>
+      <td>6.83 [5.48, 8.49]</td>
+      <td>8.27 [7.38, 9.27]</td>
+      <td>-1.44 [-2.81, -0.08]</td>
+      <td>-17.4 [-31.7, -0.2]</td>
+    </tr>
+    <tr>
+      <td>-0.75 inches</td>
+      <td>140 / 1,876</td>
+      <td>494 / 5,050</td>
+      <td>7.46 [6.13, 9.06]</td>
+      <td>9.78 [8.78, 10.88]</td>
+      <td>-2.32 [-3.83, -0.80]</td>
+      <td>-23.7 [-36.8, -7.8]</td>
+    </tr>
+    <tr>
+      <td>-0.50 inches</td>
+      <td>157 / 1,713</td>
+      <td>566 / 4,489</td>
+      <td>9.17 [7.59, 11.02]</td>
+      <td>12.61 [11.52, 13.78]</td>
+      <td>-3.44 [-5.23, -1.66]</td>
+      <td>-27.3 [-39.2, -13.1]</td>
+    </tr>
+    <tr>
+      <td>-0.25 inches</td>
+      <td>177 / 1,531</td>
+      <td>590 / 3,957</td>
+      <td>11.56 [9.57, 13.90]</td>
+      <td>14.91 [13.56, 16.37]</td>
+      <td>-3.35 [-5.47, -1.23]</td>
+      <td>-22.5 [-34.6, -8.0]</td>
+    </tr>
+    <tr>
+      <td>+0.00 inches</td>
+      <td>194 / 1,341</td>
+      <td>616 / 3,517</td>
+      <td>14.47 [11.99, 17.36]</td>
+      <td>17.51 [16.06, 19.07]</td>
+      <td>-3.05 [-5.67, -0.43]</td>
+      <td>-17.4 [-30.7, -1.6]</td>
+    </tr>
+    <tr>
+      <td>+0.25 inches</td>
+      <td>216 / 1,201</td>
+      <td>637 / 2,970</td>
+      <td>17.99 [14.94, 21.50]</td>
+      <td>21.45 [19.68, 23.33]</td>
+      <td>-3.46 [-6.75, -0.18]</td>
+      <td>-16.1 [-29.9, 0.3]</td>
+    </tr>
+    <tr>
+      <td>+0.50 inches</td>
+      <td>217 / 1,020</td>
+      <td>621 / 2,539</td>
+      <td>21.27 [17.46, 25.67]</td>
+      <td>24.46 [22.25, 26.81]</td>
+      <td>-3.18 [-7.41, 1.04]</td>
+      <td>-13.0 [-28.4, 5.7]</td>
+    </tr>
+    <tr>
+      <td>+0.75 inches</td>
+      <td>204 / 858</td>
+      <td>604 / 2,132</td>
+      <td>23.78 [19.82, 28.25]</td>
+      <td>28.33 [25.67, 31.15]</td>
+      <td>-4.55 [-8.83, -0.27]</td>
+      <td>-16.1 [-29.5, -0.0]</td>
+    </tr>
+    <tr>
+      <td>+1.00 inches</td>
+      <td>181 / 670</td>
+      <td>547 / 1,675</td>
+      <td>27.01 [22.63, 31.90]</td>
+      <td>32.66 [29.18, 36.34]</td>
+      <td>-5.64 [-10.54, -0.74]</td>
+      <td>-17.3 [-30.1, -2.1]</td>
+    </tr>
+    <tr>
+      <td>+1.25 inches</td>
+      <td>161 / 520</td>
+      <td>506 / 1,351</td>
+      <td>30.96 [25.97, 36.44]</td>
+      <td>37.45 [33.39, 41.70]</td>
+      <td>-6.49 [-12.00, -0.99]</td>
+      <td>-17.3 [-30.2, -2.1]</td>
+    </tr>
+    <tr>
+      <td>+1.50 inches</td>
+      <td>135 / 397</td>
+      <td>473 / 1,097</td>
+      <td>34.01 [28.31, 40.20]</td>
+      <td>43.12 [38.62, 47.73]</td>
+      <td>-9.11 [-15.23, -2.99]</td>
+      <td>-21.1 [-33.5, -6.5]</td>
+    </tr>
+    <tr>
+      <td>+1.75 inches</td>
+      <td>106 / 286</td>
+      <td>393 / 825</td>
+      <td>37.06 [30.96, 43.61]</td>
+      <td>47.64 [42.64, 52.68]</td>
+      <td>-10.57 [-17.49, -3.66]</td>
+      <td>-22.2 [-34.8, -7.2]</td>
+    </tr>
+    <tr>
+      <td>+2.00 inches</td>
+      <td>92 / 225</td>
+      <td>332 / 642</td>
+      <td>40.89 [34.15, 47.99]</td>
+      <td>51.71 [46.13, 57.26]</td>
+      <td>-10.82 [-19.02, -2.63]</td>
+      <td>-20.9 [-34.6, -4.4]</td>
+    </tr>
+    <tr>
+      <td>+2.25 inches</td>
+      <td>73 / 155</td>
+      <td>260 / 483</td>
+      <td>47.10 [38.85, 55.50]</td>
+      <td>53.83 [47.80, 59.75]</td>
+      <td>-6.73 [-16.31, 2.84]</td>
+      <td>-12.5 [-28.2, 6.6]</td>
+    </tr>
+    <tr>
+      <td>+2.50 inches</td>
+      <td>58 / 119</td>
+      <td>196 / 340</td>
+      <td>48.74 [39.29, 58.28]</td>
+      <td>57.65 [51.69, 63.39]</td>
+      <td>-8.91 [-19.94, 2.12]</td>
+      <td>-15.5 [-32.0, 5.2]</td>
+    </tr>
+    <tr>
+      <td>+2.75 inches</td>
+      <td>53 / 89</td>
+      <td>155 / 243</td>
+      <td>59.55 [48.48, 69.73]</td>
+      <td>63.79 [56.92, 70.13]</td>
+      <td>-4.24 [-16.97, 8.50]</td>
+      <td>-6.6 [-24.3, 15.2]</td>
+    </tr>
+    <tr>
+      <td>+3.00 inches</td>
+      <td>36 / 56</td>
+      <td>118 / 174</td>
+      <td>64.29 [49.67, 76.66]</td>
+      <td>67.82 [59.93, 74.80]</td>
+      <td>-3.53 [-18.98, 11.92]</td>
+      <td>-5.2 [-25.3, 20.2]</td>
+    </tr>
+  </tbody>
+</table></div><h3>Adjusted</h3><div class="scroll"><table class="dataframe data">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Location</th>
+      <th>Challenges / opportunities, one</th>
+      <th>Challenges / opportunities, two</th>
+      <th>One probability % [95% CI]</th>
+      <th>Two probability % [95% CI]</th>
+      <th>Difference pp [95% CI]</th>
+      <th>Relative change % [95% CI]</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>-3.00 inches</td>
+      <td>21 / 2,885</td>
+      <td>66 / 7,324</td>
+      <td>0.47 [0.34, 0.65]</td>
+      <td>1.02 [0.77, 1.35]</td>
+      <td>-0.55 [-0.81, -0.29]</td>
+      <td>-54.0 [-68.2, -33.5]</td>
+    </tr>
+    <tr>
+      <td>-2.75 inches</td>
+      <td>29 / 2,797</td>
+      <td>70 / 7,188</td>
+      <td>0.64 [0.48, 0.86]</td>
+      <td>1.39 [1.08, 1.80]</td>
+      <td>-0.75 [-1.07, -0.43]</td>
+      <td>-54.0 [-66.9, -36.1]</td>
+    </tr>
+    <tr>
+      <td>-2.50 inches</td>
+      <td>33 / 2,754</td>
+      <td>95 / 7,005</td>
+      <td>0.85 [0.66, 1.10]</td>
+      <td>1.87 [1.48, 2.35]</td>
+      <td>-1.02 [-1.40, -0.63]</td>
+      <td>-54.4 [-65.6, -39.5]</td>
+    </tr>
+    <tr>
+      <td>-2.25 inches</td>
+      <td>48 / 2,693</td>
+      <td>130 / 6,839</td>
+      <td>1.17 [0.94, 1.46]</td>
+      <td>2.58 [2.11, 3.14]</td>
+      <td>-1.40 [-1.85, -0.95]</td>
+      <td>-54.4 [-64.1, -42.2]</td>
+    </tr>
+    <tr>
+      <td>-2.00 inches</td>
+      <td>60 / 2,581</td>
+      <td>169 / 6,644</td>
+      <td>1.56 [1.28, 1.89]</td>
+      <td>3.41 [2.87, 4.06]</td>
+      <td>-1.86 [-2.37, -1.34]</td>
+      <td>-54.4 [-62.9, -44.0]</td>
+    </tr>
+    <tr>
+      <td>-1.75 inches</td>
+      <td>82 / 2,492</td>
+      <td>243 / 6,409</td>
+      <td>2.04 [1.69, 2.46]</td>
+      <td>4.48 [3.80, 5.26]</td>
+      <td>-2.44 [-3.07, -1.80]</td>
+      <td>-54.5 [-62.5, -44.7]</td>
+    </tr>
+    <tr>
+      <td>-1.50 inches</td>
+      <td>102 / 2,320</td>
+      <td>282 / 6,128</td>
+      <td>2.73 [2.24, 3.33]</td>
+      <td>5.92 [5.05, 6.93]</td>
+      <td>-3.19 [-4.00, -2.38]</td>
+      <td>-53.9 [-62.3, -43.7]</td>
+    </tr>
+    <tr>
+      <td>-1.25 inches</td>
+      <td>119 / 2,181</td>
+      <td>364 / 5,808</td>
+      <td>3.49 [2.86, 4.26]</td>
+      <td>7.58 [6.53, 8.78]</td>
+      <td>-4.08 [-5.05, -3.12]</td>
+      <td>-53.9 [-62.3, -43.6]</td>
+    </tr>
+    <tr>
+      <td>-1.00 inches</td>
+      <td>141 / 2,064</td>
+      <td>449 / 5,427</td>
+      <td>4.34 [3.59, 5.23]</td>
+      <td>9.54 [8.36, 10.87]</td>
+      <td>-5.20 [-6.31, -4.09]</td>
+      <td>-54.5 [-62.3, -45.2]</td>
+    </tr>
+    <tr>
+      <td>-0.75 inches</td>
+      <td>140 / 1,876</td>
+      <td>494 / 5,050</td>
+      <td>5.25 [4.37, 6.30]</td>
+      <td>11.65 [10.30, 13.16]</td>
+      <td>-6.40 [-7.75, -5.06]</td>
+      <td>-54.9 [-62.4, -46.0]</td>
+    </tr>
+    <tr>
+      <td>-0.50 inches</td>
+      <td>157 / 1,713</td>
+      <td>566 / 4,489</td>
+      <td>6.45 [5.36, 7.74]</td>
+      <td>14.10 [12.63, 15.72]</td>
+      <td>-7.65 [-9.17, -6.14]</td>
+      <td>-54.3 [-61.6, -45.6]</td>
+    </tr>
+    <tr>
+      <td>-0.25 inches</td>
+      <td>177 / 1,531</td>
+      <td>590 / 3,957</td>
+      <td>8.12 [6.71, 9.80]</td>
+      <td>17.13 [15.44, 18.97]</td>
+      <td>-9.01 [-10.82, -7.20]</td>
+      <td>-52.6 [-60.1, -43.6]</td>
+    </tr>
+    <tr>
+      <td>+0.00 inches</td>
+      <td>194 / 1,341</td>
+      <td>616 / 3,517</td>
+      <td>10.17 [8.33, 12.35]</td>
+      <td>20.62 [18.90, 22.45]</td>
+      <td>-10.45 [-12.55, -8.36]</td>
+      <td>-50.7 [-58.8, -41.0]</td>
+    </tr>
+    <tr>
+      <td>+0.25 inches</td>
+      <td>216 / 1,201</td>
+      <td>637 / 2,970</td>
+      <td>12.44 [10.14, 15.18]</td>
+      <td>24.55 [22.74, 26.46]</td>
+      <td>-12.11 [-14.64, -9.57]</td>
+      <td>-49.3 [-57.9, -39.0]</td>
+    </tr>
+    <tr>
+      <td>+0.50 inches</td>
+      <td>217 / 1,020</td>
+      <td>621 / 2,539</td>
+      <td>14.44 [11.78, 17.57]</td>
+      <td>28.19 [25.91, 30.60]</td>
+      <td>-13.76 [-16.75, -10.76]</td>
+      <td>-48.8 [-57.3, -38.6]</td>
+    </tr>
+    <tr>
+      <td>+0.75 inches</td>
+      <td>204 / 858</td>
+      <td>604 / 2,132</td>
+      <td>16.64 [13.68, 20.08]</td>
+      <td>32.29 [29.49, 35.22]</td>
+      <td>-15.65 [-19.17, -12.14]</td>
+      <td>-48.5 [-57.1, -38.1]</td>
+    </tr>
+    <tr>
+      <td>+1.00 inches</td>
+      <td>181 / 670</td>
+      <td>547 / 1,675</td>
+      <td>19.14 [15.79, 23.02]</td>
+      <td>36.50 [33.11, 40.02]</td>
+      <td>-17.35 [-21.64, -13.07]</td>
+      <td>-47.5 [-56.5, -36.7]</td>
+    </tr>
+    <tr>
+      <td>+1.25 inches</td>
+      <td>161 / 520</td>
+      <td>506 / 1,351</td>
+      <td>22.42 [18.67, 26.66]</td>
+      <td>41.03 [36.67, 45.53]</td>
+      <td>-18.61 [-23.64, -13.58]</td>
+      <td>-45.4 [-54.3, -34.6]</td>
+    </tr>
+    <tr>
+      <td>+1.50 inches</td>
+      <td>135 / 397</td>
+      <td>473 / 1,097</td>
+      <td>25.77 [21.72, 30.29]</td>
+      <td>45.69 [41.43, 50.02]</td>
+      <td>-19.92 [-24.68, -15.16]</td>
+      <td>-43.6 [-51.8, -34.0]</td>
+    </tr>
+    <tr>
+      <td>+1.75 inches</td>
+      <td>106 / 286</td>
+      <td>393 / 825</td>
+      <td>28.98 [24.79, 33.56]</td>
+      <td>49.76 [45.52, 54.00]</td>
+      <td>-20.78 [-25.21, -16.35]</td>
+      <td>-41.8 [-49.3, -33.2]</td>
+    </tr>
+    <tr>
+      <td>+2.00 inches</td>
+      <td>92 / 225</td>
+      <td>332 / 642</td>
+      <td>32.78 [28.14, 37.77]</td>
+      <td>54.05 [49.82, 58.21]</td>
+      <td>-21.27 [-26.36, -16.19]</td>
+      <td>-39.4 [-47.4, -30.1]</td>
+    </tr>
+    <tr>
+      <td>+2.25 inches</td>
+      <td>73 / 155</td>
+      <td>260 / 483</td>
+      <td>35.97 [30.48, 41.86]</td>
+      <td>57.85 [53.44, 62.14]</td>
+      <td>-21.88 [-28.06, -15.69]</td>
+      <td>-37.8 [-47.0, -27.1]</td>
+    </tr>
+    <tr>
+      <td>+2.50 inches</td>
+      <td>58 / 119</td>
+      <td>196 / 340</td>
+      <td>40.32 [33.43, 47.61]</td>
+      <td>62.46 [57.62, 67.07]</td>
+      <td>-22.15 [-29.79, -14.50]</td>
+      <td>-35.5 [-46.0, -22.9]</td>
+    </tr>
+    <tr>
+      <td>+2.75 inches</td>
+      <td>53 / 89</td>
+      <td>155 / 243</td>
+      <td>45.73 [37.31, 54.41]</td>
+      <td>68.17 [62.89, 73.02]</td>
+      <td>-22.43 [-31.57, -13.29]</td>
+      <td>-32.9 [-44.5, -18.9]</td>
+    </tr>
+    <tr>
+      <td>+3.00 inches</td>
+      <td>36 / 56</td>
+      <td>118 / 174</td>
+      <td>47.18 [37.58, 56.98]</td>
+      <td>70.49 [64.67, 75.72]</td>
+      <td>-23.32 [-33.68, -12.95]</td>
+      <td>-33.1 [-45.7, -17.5]</td>
+    </tr>
+  </tbody>
+</table></div></details><details><summary>Defense: More than three inches favorable</summary><h3>Raw</h3><div class="scroll"><table class="dataframe data">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Location</th>
+      <th>Challenges / opportunities, one</th>
+      <th>Challenges / opportunities, two</th>
+      <th>One probability % [95% CI]</th>
+      <th>Two probability % [95% CI]</th>
+      <th>Difference pp [95% CI]</th>
+      <th>Relative change % [95% CI]</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Reconstructed margin >3in</td>
+      <td>26 / 40</td>
+      <td>74 / 105</td>
+      <td>65.00 [48.01, 78.88]</td>
+      <td>70.48 [58.83, 79.95]</td>
+      <td>-5.48 [-24.42, 13.47]</td>
+      <td>-7.8 [-30.7, 22.7]</td>
+    </tr>
+  </tbody>
+</table></div><h3>Adjusted</h3><div class="scroll"><table class="dataframe data">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Location</th>
+      <th>Challenges / opportunities, one</th>
+      <th>Challenges / opportunities, two</th>
+      <th>One probability % [95% CI]</th>
+      <th>Two probability % [95% CI]</th>
+      <th>Difference pp [95% CI]</th>
+      <th>Relative change % [95% CI]</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Reconstructed margin >3in</td>
+      <td>26 / 40</td>
+      <td>74 / 105</td>
+      <td>57.85 [44.69, 69.97]</td>
+      <td>74.56 [66.34, 81.34]</td>
+      <td>-16.71 [-30.31, -3.11]</td>
+      <td>-22.4 [-38.2, -2.6]</td>
+    </tr>
+  </tbody>
+</table></div></details><details><summary>Calibration by role, inventory, and region</summary><div class="scroll"><table class="dataframe data">
+  <thead>
+    <tr style="text-align: right;">
+      <th>role</th>
+      <th>spec</th>
+      <th>bank</th>
+      <th>region</th>
+      <th>n</th>
+      <th>requests</th>
+      <th>observed %</th>
+      <th>prediction %</th>
+      <th>error_pp</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Batter</td>
+      <td>additive</td>
+      <td>2</td>
+      <td>Borderline</td>
+      <td>7187</td>
+      <td>821</td>
+      <td>11.423</td>
+      <td>11.577</td>
+      <td>0.154</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>additive</td>
+      <td>2</td>
+      <td>Call-favoring far</td>
+      <td>21378</td>
+      <td>78</td>
+      <td>0.365</td>
+      <td>0.411</td>
+      <td>0.046</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>additive</td>
+      <td>2</td>
+      <td>Call-favoring near</td>
+      <td>11453</td>
+      <td>440</td>
+      <td>3.842</td>
+      <td>3.937</td>
+      <td>0.096</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>additive</td>
+      <td>2</td>
+      <td>Overturn-favoring</td>
+      <td>1918</td>
+      <td>510</td>
+      <td>26.590</td>
+      <td>26.827</td>
+      <td>0.237</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>additive</td>
+      <td>1</td>
+      <td>Borderline</td>
+      <td>2935</td>
+      <td>331</td>
+      <td>11.278</td>
+      <td>11.005</td>
+      <td>-0.273</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>additive</td>
+      <td>1</td>
+      <td>Call-favoring far</td>
+      <td>8305</td>
+      <td>37</td>
+      <td>0.446</td>
+      <td>0.415</td>
+      <td>-0.031</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>additive</td>
+      <td>1</td>
+      <td>Call-favoring near</td>
+      <td>4539</td>
+      <td>192</td>
+      <td>4.230</td>
+      <td>3.842</td>
+      <td>-0.388</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>additive</td>
+      <td>1</td>
+      <td>Overturn-favoring</td>
+      <td>788</td>
+      <td>195</td>
+      <td>24.746</td>
+      <td>25.106</td>
+      <td>0.360</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>primary</td>
+      <td>2</td>
+      <td>Borderline</td>
+      <td>7187</td>
+      <td>821</td>
+      <td>11.423</td>
+      <td>11.586</td>
+      <td>0.163</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>primary</td>
+      <td>2</td>
+      <td>Call-favoring far</td>
+      <td>21378</td>
+      <td>78</td>
+      <td>0.365</td>
+      <td>0.399</td>
+      <td>0.034</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>primary</td>
+      <td>2</td>
+      <td>Call-favoring near</td>
+      <td>11453</td>
+      <td>440</td>
+      <td>3.842</td>
+      <td>3.863</td>
+      <td>0.022</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>primary</td>
+      <td>2</td>
+      <td>Overturn-favoring</td>
+      <td>1918</td>
+      <td>510</td>
+      <td>26.590</td>
+      <td>27.402</td>
+      <td>0.812</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>primary</td>
+      <td>1</td>
+      <td>Borderline</td>
+      <td>2935</td>
+      <td>331</td>
+      <td>11.278</td>
+      <td>10.958</td>
+      <td>-0.320</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>primary</td>
+      <td>1</td>
+      <td>Call-favoring far</td>
+      <td>8305</td>
+      <td>37</td>
+      <td>0.446</td>
+      <td>0.440</td>
+      <td>-0.005</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>primary</td>
+      <td>1</td>
+      <td>Call-favoring near</td>
+      <td>4539</td>
+      <td>192</td>
+      <td>4.230</td>
+      <td>4.016</td>
+      <td>-0.214</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>primary</td>
+      <td>1</td>
+      <td>Overturn-favoring</td>
+      <td>788</td>
+      <td>195</td>
+      <td>24.746</td>
+      <td>23.600</td>
+      <td>-1.146</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>additive</td>
+      <td>2</td>
+      <td>Borderline</td>
+      <td>7028</td>
+      <td>1187</td>
+      <td>16.890</td>
+      <td>17.143</td>
+      <td>0.254</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>additive</td>
+      <td>2</td>
+      <td>Call-favoring far</td>
+      <td>70762</td>
+      <td>50</td>
+      <td>0.071</td>
+      <td>0.068</td>
+      <td>-0.003</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>additive</td>
+      <td>2</td>
+      <td>Call-favoring near</td>
+      <td>13133</td>
+      <td>377</td>
+      <td>2.871</td>
+      <td>3.310</td>
+      <td>0.440</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>additive</td>
+      <td>2</td>
+      <td>Overturn-favoring</td>
+      <td>1542</td>
+      <td>743</td>
+      <td>48.184</td>
+      <td>48.639</td>
+      <td>0.455</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>additive</td>
+      <td>1</td>
+      <td>Borderline</td>
+      <td>2733</td>
+      <td>374</td>
+      <td>13.685</td>
+      <td>13.321</td>
+      <td>-0.363</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>additive</td>
+      <td>1</td>
+      <td>Call-favoring far</td>
+      <td>28958</td>
+      <td>18</td>
+      <td>0.062</td>
+      <td>0.046</td>
+      <td>-0.016</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>additive</td>
+      <td>1</td>
+      <td>Call-favoring near</td>
+      <td>5074</td>
+      <td>135</td>
+      <td>2.661</td>
+      <td>2.405</td>
+      <td>-0.256</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>additive</td>
+      <td>1</td>
+      <td>Overturn-favoring</td>
+      <td>556</td>
+      <td>219</td>
+      <td>39.388</td>
+      <td>39.154</td>
+      <td>-0.235</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>primary</td>
+      <td>2</td>
+      <td>Borderline</td>
+      <td>7028</td>
+      <td>1187</td>
+      <td>16.890</td>
+      <td>17.217</td>
+      <td>0.327</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>primary</td>
+      <td>2</td>
+      <td>Call-favoring far</td>
+      <td>70762</td>
+      <td>50</td>
+      <td>0.071</td>
+      <td>0.065</td>
+      <td>-0.005</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>primary</td>
+      <td>2</td>
+      <td>Call-favoring near</td>
+      <td>13133</td>
+      <td>377</td>
+      <td>2.871</td>
+      <td>3.230</td>
+      <td>0.360</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>primary</td>
+      <td>2</td>
+      <td>Overturn-favoring</td>
+      <td>1542</td>
+      <td>743</td>
+      <td>48.184</td>
+      <td>49.299</td>
+      <td>1.115</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>primary</td>
+      <td>1</td>
+      <td>Borderline</td>
+      <td>2733</td>
+      <td>374</td>
+      <td>13.685</td>
+      <td>13.230</td>
+      <td>-0.455</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>primary</td>
+      <td>1</td>
+      <td>Call-favoring far</td>
+      <td>28958</td>
+      <td>18</td>
+      <td>0.062</td>
+      <td>0.053</td>
+      <td>-0.009</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>primary</td>
+      <td>1</td>
+      <td>Call-favoring near</td>
+      <td>5074</td>
+      <td>135</td>
+      <td>2.661</td>
+      <td>2.597</td>
+      <td>-0.063</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>primary</td>
+      <td>1</td>
+      <td>Overturn-favoring</td>
+      <td>556</td>
+      <td>219</td>
+      <td>39.388</td>
+      <td>37.360</td>
+      <td>-2.029</td>
+    </tr>
+  </tbody>
+</table></div></details><details><summary>Location interaction coefficients and uncertainty</summary><p>Margin/hinge coefficients use the saved standardized basis; edge coefficients compare to above, holding margin and context fixed.</p><div class="scroll"><table class="dataframe data">
+  <thead>
+    <tr style="text-align: right;">
+      <th>role</th>
+      <th>term</th>
+      <th>estimate</th>
+      <th>ci_low</th>
+      <th>ci_high</th>
+      <th>odds_multiplier</th>
+      <th>odds_ci_low</th>
+      <th>odds_ci_high</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Batter</td>
+      <td>availability:margin</td>
+      <td>0.2908</td>
+      <td>-0.0031</td>
+      <td>0.5846</td>
+      <td>1.3374</td>
+      <td>0.9969</td>
+      <td>1.7943</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>availability:hinge_-6</td>
+      <td>0.2450</td>
+      <td>-0.1880</td>
+      <td>0.6780</td>
+      <td>1.2776</td>
+      <td>0.8286</td>
+      <td>1.9700</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>availability:hinge_-3</td>
+      <td>-0.5057</td>
+      <td>-1.0840</td>
+      <td>0.0726</td>
+      <td>0.6031</td>
+      <td>0.3382</td>
+      <td>1.0753</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>availability:hinge_-1</td>
+      <td>0.2729</td>
+      <td>-0.3243</td>
+      <td>0.8700</td>
+      <td>1.3137</td>
+      <td>0.7231</td>
+      <td>2.3869</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>availability:hinge_-0.5</td>
+      <td>-0.0323</td>
+      <td>-0.7282</td>
+      <td>0.6637</td>
+      <td>0.9683</td>
+      <td>0.4828</td>
+      <td>1.9419</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>availability:hinge_0</td>
+      <td>-0.4027</td>
+      <td>-1.0496</td>
+      <td>0.2442</td>
+      <td>0.6685</td>
+      <td>0.3501</td>
+      <td>1.2766</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>availability:hinge_0.5</td>
+      <td>0.4029</td>
+      <td>-0.2107</td>
+      <td>1.0164</td>
+      <td>1.4961</td>
+      <td>0.8100</td>
+      <td>2.7633</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>availability:hinge_1</td>
+      <td>-0.1594</td>
+      <td>-0.4895</td>
+      <td>0.1707</td>
+      <td>0.8527</td>
+      <td>0.6129</td>
+      <td>1.1862</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>availability:hinge_3</td>
+      <td>-0.0168</td>
+      <td>-0.1739</td>
+      <td>0.1402</td>
+      <td>0.9833</td>
+      <td>0.8404</td>
+      <td>1.1505</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>availability:hinge_6</td>
+      <td>0.0069</td>
+      <td>-0.0091</td>
+      <td>0.0230</td>
+      <td>1.0070</td>
+      <td>0.9909</td>
+      <td>1.0233</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>availability:edge_Below</td>
+      <td>0.1470</td>
+      <td>-0.1895</td>
+      <td>0.4834</td>
+      <td>1.1583</td>
+      <td>0.8274</td>
+      <td>1.6216</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>availability:edge_Corner</td>
+      <td>-0.1362</td>
+      <td>-0.6593</td>
+      <td>0.3868</td>
+      <td>0.8726</td>
+      <td>0.5172</td>
+      <td>1.4723</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>availability:edge_Inside</td>
+      <td>0.2761</td>
+      <td>-0.1230</td>
+      <td>0.6751</td>
+      <td>1.3179</td>
+      <td>0.8843</td>
+      <td>1.9642</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>availability:edge_Outside</td>
+      <td>-0.1110</td>
+      <td>-0.4324</td>
+      <td>0.2103</td>
+      <td>0.8949</td>
+      <td>0.6490</td>
+      <td>1.2341</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>availability:margin</td>
+      <td>-0.0571</td>
+      <td>-0.2669</td>
+      <td>0.1527</td>
+      <td>0.9445</td>
+      <td>0.7658</td>
+      <td>1.1650</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>availability:hinge_-6</td>
+      <td>0.1131</td>
+      <td>-0.5410</td>
+      <td>0.7672</td>
+      <td>1.1197</td>
+      <td>0.5822</td>
+      <td>2.1537</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>availability:hinge_-3</td>
+      <td>-0.0848</td>
+      <td>-0.5670</td>
+      <td>0.3974</td>
+      <td>0.9187</td>
+      <td>0.5672</td>
+      <td>1.4879</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>availability:hinge_-1</td>
+      <td>-0.1487</td>
+      <td>-0.6183</td>
+      <td>0.3209</td>
+      <td>0.8618</td>
+      <td>0.5389</td>
+      <td>1.3783</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>availability:hinge_-0.5</td>
+      <td>0.2563</td>
+      <td>-0.4285</td>
+      <td>0.9412</td>
+      <td>1.2922</td>
+      <td>0.6515</td>
+      <td>2.5629</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>availability:hinge_0</td>
+      <td>-0.1684</td>
+      <td>-0.7098</td>
+      <td>0.3731</td>
+      <td>0.8450</td>
+      <td>0.4917</td>
+      <td>1.4522</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>availability:hinge_0.5</td>
+      <td>0.0316</td>
+      <td>-0.3416</td>
+      <td>0.4048</td>
+      <td>1.0321</td>
+      <td>0.7106</td>
+      <td>1.4991</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>availability:hinge_1</td>
+      <td>0.0082</td>
+      <td>-0.1779</td>
+      <td>0.1943</td>
+      <td>1.0082</td>
+      <td>0.8370</td>
+      <td>1.2145</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>availability:hinge_3</td>
+      <td>0.0188</td>
+      <td>-0.0324</td>
+      <td>0.0700</td>
+      <td>1.0189</td>
+      <td>0.9681</td>
+      <td>1.0725</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>availability:hinge_6</td>
+      <td>0.0021</td>
+      <td>-0.0002</td>
+      <td>0.0044</td>
+      <td>1.0021</td>
+      <td>0.9998</td>
+      <td>1.0044</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>availability:edge_Below</td>
+      <td>-0.1066</td>
+      <td>-0.4260</td>
+      <td>0.2128</td>
+      <td>0.8989</td>
+      <td>0.6531</td>
+      <td>1.2371</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>availability:edge_Corner</td>
+      <td>-0.2828</td>
+      <td>-0.7156</td>
+      <td>0.1500</td>
+      <td>0.7537</td>
+      <td>0.4889</td>
+      <td>1.1619</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>availability:edge_Inside</td>
+      <td>0.1058</td>
+      <td>-0.2946</td>
+      <td>0.5061</td>
+      <td>1.1116</td>
+      <td>0.7448</td>
+      <td>1.6588</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>availability:edge_Outside</td>
+      <td>-0.3001</td>
+      <td>-0.6465</td>
+      <td>0.0463</td>
+      <td>0.7407</td>
+      <td>0.5239</td>
+      <td>1.0474</td>
+    </tr>
+  </tbody>
+</table></div></details><details><summary>All fixed-fit location-definition sensitivities</summary><p>Probability and difference columns below are percentages and percentage points; model predictions remain fixed. Counts and relative intervals are in the CSV.</p><div class="scroll"><table class="dataframe data">
+  <thead>
+    <tr style="text-align: right;">
+      <th>role</th>
+      <th>radius_inches</th>
+      <th>threshold_inches</th>
+      <th>region</th>
+      <th>n_one</th>
+      <th>n_two</th>
+      <th>adjusted_p_one</th>
+      <th>adjusted_p_two</th>
+      <th>adjusted_difference</th>
+      <th>adjusted_difference_ci_low</th>
+      <th>adjusted_difference_ci_high</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Batter</td>
+      <td>1.25</td>
+      <td>1.0</td>
+      <td>Borderline</td>
+      <td>3136</td>
+      <td>7846</td>
+      <td>8.254</td>
+      <td>11.323</td>
+      <td>-3.068</td>
+      <td>-4.268</td>
+      <td>-1.869</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>1.25</td>
+      <td>1.0</td>
+      <td>Overturn-favoring</td>
+      <td>978</td>
+      <td>2342</td>
+      <td>19.365</td>
+      <td>26.789</td>
+      <td>-7.423</td>
+      <td>-10.423</td>
+      <td>-4.423</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>1.25</td>
+      <td>1.0</td>
+      <td>Unfavorable</td>
+      <td>12453</td>
+      <td>31748</td>
+      <td>1.174</td>
+      <td>1.596</td>
+      <td>-0.421</td>
+      <td>-0.655</td>
+      <td>-0.188</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>1.45</td>
+      <td>0.5</td>
+      <td>Borderline</td>
+      <td>1441</td>
+      <td>3525</td>
+      <td>9.691</td>
+      <td>12.895</td>
+      <td>-3.204</td>
+      <td>-4.940</td>
+      <td>-1.468</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>1.45</td>
+      <td>0.5</td>
+      <td>Overturn-favoring</td>
+      <td>1295</td>
+      <td>3119</td>
+      <td>17.433</td>
+      <td>24.383</td>
+      <td>-6.950</td>
+      <td>-9.552</td>
+      <td>-4.349</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>1.45</td>
+      <td>0.5</td>
+      <td>Unfavorable</td>
+      <td>13831</td>
+      <td>35292</td>
+      <td>1.665</td>
+      <td>2.283</td>
+      <td>-0.618</td>
+      <td>-0.898</td>
+      <td>-0.339</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>1.45</td>
+      <td>1.0</td>
+      <td>Borderline</td>
+      <td>2935</td>
+      <td>7187</td>
+      <td>9.088</td>
+      <td>12.466</td>
+      <td>-3.378</td>
+      <td>-4.700</td>
+      <td>-2.057</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>1.45</td>
+      <td>1.0</td>
+      <td>Overturn-favoring</td>
+      <td>788</td>
+      <td>1918</td>
+      <td>20.455</td>
+      <td>28.254</td>
+      <td>-7.800</td>
+      <td>-11.003</td>
+      <td>-4.596</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>1.45</td>
+      <td>1.0</td>
+      <td>Unfavorable</td>
+      <td>12844</td>
+      <td>32831</td>
+      <td>1.303</td>
+      <td>1.777</td>
+      <td>-0.474</td>
+      <td>-0.721</td>
+      <td>-0.228</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>1.45</td>
+      <td>1.5</td>
+      <td>Borderline</td>
+      <td>4315</td>
+      <td>10816</td>
+      <td>8.563</td>
+      <td>11.754</td>
+      <td>-3.190</td>
+      <td>-4.396</td>
+      <td>-1.985</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>1.45</td>
+      <td>1.5</td>
+      <td>Overturn-favoring</td>
+      <td>463</td>
+      <td>1107</td>
+      <td>22.799</td>
+      <td>32.186</td>
+      <td>-9.387</td>
+      <td>-13.435</td>
+      <td>-5.340</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>1.45</td>
+      <td>1.5</td>
+      <td>Unfavorable</td>
+      <td>11789</td>
+      <td>30013</td>
+      <td>0.992</td>
+      <td>1.326</td>
+      <td>-0.334</td>
+      <td>-0.549</td>
+      <td>-0.119</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>1.65</td>
+      <td>1.0</td>
+      <td>Borderline</td>
+      <td>2670</td>
+      <td>6488</td>
+      <td>10.015</td>
+      <td>13.624</td>
+      <td>-3.608</td>
+      <td>-5.075</td>
+      <td>-2.142</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>1.65</td>
+      <td>1.0</td>
+      <td>Overturn-favoring</td>
+      <td>636</td>
+      <td>1577</td>
+      <td>21.282</td>
+      <td>29.664</td>
+      <td>-8.382</td>
+      <td>-11.842</td>
+      <td>-4.922</td>
+    </tr>
+    <tr>
+      <td>Batter</td>
+      <td>1.65</td>
+      <td>1.0</td>
+      <td>Unfavorable</td>
+      <td>13261</td>
+      <td>33871</td>
+      <td>1.443</td>
+      <td>1.982</td>
+      <td>-0.538</td>
+      <td>-0.800</td>
+      <td>-0.276</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>1.25</td>
+      <td>1.0</td>
+      <td>Borderline</td>
+      <td>2462</td>
+      <td>6273</td>
+      <td>10.727</td>
+      <td>21.752</td>
+      <td>-11.025</td>
+      <td>-12.961</td>
+      <td>-9.089</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>1.25</td>
+      <td>1.0</td>
+      <td>Overturn-favoring</td>
+      <td>429</td>
+      <td>1220</td>
+      <td>33.910</td>
+      <td>54.573</td>
+      <td>-20.663</td>
+      <td>-25.521</td>
+      <td>-15.806</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>1.25</td>
+      <td>1.0</td>
+      <td>Unfavorable</td>
+      <td>34430</td>
+      <td>84972</td>
+      <td>0.352</td>
+      <td>0.767</td>
+      <td>-0.415</td>
+      <td>-0.517</td>
+      <td>-0.312</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>1.45</td>
+      <td>0.5</td>
+      <td>Borderline</td>
+      <td>1341</td>
+      <td>3517</td>
+      <td>10.167</td>
+      <td>20.621</td>
+      <td>-10.453</td>
+      <td>-12.551</td>
+      <td>-8.356</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>1.45</td>
+      <td>0.5</td>
+      <td>Overturn-favoring</td>
+      <td>972</td>
+      <td>2540</td>
+      <td>25.306</td>
+      <td>43.869</td>
+      <td>-18.563</td>
+      <td>-22.078</td>
+      <td>-15.048</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>1.45</td>
+      <td>0.5</td>
+      <td>Unfavorable</td>
+      <td>35008</td>
+      <td>86408</td>
+      <td>0.440</td>
+      <td>0.966</td>
+      <td>-0.526</td>
+      <td>-0.645</td>
+      <td>-0.407</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>1.45</td>
+      <td>1.0</td>
+      <td>Borderline</td>
+      <td>2733</td>
+      <td>7028</td>
+      <td>9.362</td>
+      <td>19.240</td>
+      <td>-9.878</td>
+      <td>-11.560</td>
+      <td>-8.197</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>1.45</td>
+      <td>1.0</td>
+      <td>Overturn-favoring</td>
+      <td>556</td>
+      <td>1542</td>
+      <td>31.171</td>
+      <td>51.357</td>
+      <td>-20.186</td>
+      <td>-24.576</td>
+      <td>-15.797</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>1.45</td>
+      <td>1.0</td>
+      <td>Unfavorable</td>
+      <td>34032</td>
+      <td>83895</td>
+      <td>0.296</td>
+      <td>0.644</td>
+      <td>-0.349</td>
+      <td>-0.442</td>
+      <td>-0.255</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>1.45</td>
+      <td>1.5</td>
+      <td>Borderline</td>
+      <td>4075</td>
+      <td>10619</td>
+      <td>8.629</td>
+      <td>17.506</td>
+      <td>-8.878</td>
+      <td>-10.372</td>
+      <td>-7.384</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>1.45</td>
+      <td>1.5</td>
+      <td>Overturn-favoring</td>
+      <td>302</td>
+      <td>865</td>
+      <td>37.688</td>
+      <td>58.683</td>
+      <td>-20.995</td>
+      <td>-26.776</td>
+      <td>-15.215</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>1.45</td>
+      <td>1.5</td>
+      <td>Unfavorable</td>
+      <td>32944</td>
+      <td>80981</td>
+      <td>0.183</td>
+      <td>0.402</td>
+      <td>-0.219</td>
+      <td>-0.286</td>
+      <td>-0.151</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>1.65</td>
+      <td>1.0</td>
+      <td>Borderline</td>
+      <td>3018</td>
+      <td>7827</td>
+      <td>8.232</td>
+      <td>17.037</td>
+      <td>-8.806</td>
+      <td>-10.297</td>
+      <td>-7.314</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>1.65</td>
+      <td>1.0</td>
+      <td>Overturn-favoring</td>
+      <td>689</td>
+      <td>1881</td>
+      <td>28.735</td>
+      <td>48.378</td>
+      <td>-19.643</td>
+      <td>-23.687</td>
+      <td>-15.599</td>
+    </tr>
+    <tr>
+      <td>Defense</td>
+      <td>1.65</td>
+      <td>1.0</td>
+      <td>Unfavorable</td>
+      <td>33614</td>
+      <td>82757</td>
+      <td>0.245</td>
+      <td>0.536</td>
+      <td>-0.291</td>
+      <td>-0.374</td>
+      <td>-0.209</td>
+    </tr>
+  </tbody>
+</table></div></details><h2>Reproduction and file guide</h2>
+<p><a href="results/reproduction.json">Machine verification</a> confirms 2,871 original source, handoff, and presentation files retained size and modification time; coefficient, source-row, geometry, probability, interval, and validation checks passed. Original fitted-model archives and scripts were read, not rewritten. The new review scripts write only within this folder.</p>
+<pre>PYTHONDONTWRITEBYTECODE=1 analysis/.venv/bin/python ABS_SPATIAL_REVIEW_2026_12_08/scripts/review.py
+PYTHONDONTWRITEBYTECODE=1 analysis/.venv/bin/python ABS_SPATIAL_REVIEW_2026_12_08/scripts/report.py</pre>
+<ul><li>Original protocol and interpretation: <a href="../abs_spatial_challenge_extension/protocol.txt">protocol.txt</a>, <a href="../abs_spatial_challenge_extension/results_and_interpretation.txt">results_and_interpretation.txt</a>.</li>
+<li>Original fitting and comparisons: <a href="../abs_spatial_challenge_extension/scripts/model.py">model.py</a>, <a href="../abs_spatial_challenge_extension/scripts/analyze.py">analyze.py</a>; <code>results/model_{primary,additive,spatial,game}_{Batter,Defense}.npz</code>.</li>
+<li>Primary source: <a href="../ABS_RESEARCH_HANDOFF/02_Technical_and_Statistical_Methods.txt">Technical and Statistical Methods, Sections 3 and 9</a>.</li>
+<li>New supporting tables: <a href="results/model_comparison.csv">model comparison</a>, <a href="results/location_only_contrasts.csv">location-only contrasts</a>, <a href="results/cv_comparison.csv">validation comparison</a>, <a href="results/location_definition_sensitivity.csv">location-definition sensitivity</a>, <a href="results/region_edge_support.csv">region-by-edge event support</a>.</li>
+<li>Code/protocol sensitivity: <a href="scripts/hierarchy_check.py">hierarchy_check.py</a>, <a href="results/hierarchy_diagnostics.csv">convergence and joint diagnostics</a>, <a href="results/hierarchy_focal_contrasts.csv">targeted contrasts</a>, and <a href="results/hierarchy_region_comparison.csv">regional probabilities</a>. Reproduce after the main review with <code>PYTHONDONTWRITEBYTECODE=1 analysis/.venv/bin/python ABS_SPATIAL_REVIEW_2026_12_08/scripts/hierarchy_check.py</code>.</li>
+<li><a href="results/source_inventory.csv">Original source inventory and SHA-256 hashes</a>: 103 files; all 87 files shared with the handoff archive match byte-for-byte. Canonical source-row and split-manifest hashes match the original input record.</li>
+<li>All new figures are available as PNG, SVG, and PDF in <code>figures/</code>. The existing raw maps and diagnostics remain in the original extension.</li></ul>
+<p class="end">Reserved games untouched. Existing files preserved. No poster redesign.</p></body></html>

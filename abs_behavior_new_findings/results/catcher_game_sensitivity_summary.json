@@ -1,0 +1,10 @@
+{
+  "repetitions": 80,
+  "median_of_medians": 0.38126729996334474,
+  "median_low": 0.2920188764495381,
+  "median_high": 0.48727975454226896,
+  "posterior_envelope_low": 0.20452684209417524,
+  "posterior_envelope_high": 0.6185430094287853,
+  "context_fit_held_fixed": true,
+  "interpretation": "Resampling sensitivity, not a joint Bayesian credible interval."
+}

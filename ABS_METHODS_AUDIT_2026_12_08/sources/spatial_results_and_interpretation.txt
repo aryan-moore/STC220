@@ -1,0 +1,61 @@
+EXPLORATORY SPATIAL REQUEST ANALYSIS
+
+Question: Does the one-versus-two remaining-challenge association with request probability vary with reconstructed pitch location?
+Estimand: within each role and fixed region/window/cell, one-minus-two request probability, standardized over the SAME pooled empirical opportunity covariates in that region. Only availability changes in model predictions; coordinates and physical distance stay consistent. This differs from the earlier overlap-weighted target.
+Data: 58,503 batting called strikes (2,604 requests) and 129,786 defensive called balls (3,103 requests), from 1,339 previously explored regulation games. No reserved outcomes, independent validation or causal identification.
+
+RAW AND PRIMARY ADJUSTED REGION RESULTS
+All probabilities and differences below are percentages/percentage points. Brackets are pointwise 95% working clustered intervals, conditional on the fixed preprocessing, penalty, support and research choices.
+
+Batter
+Call-favoring far: one 37/8,305, two 78/21,378. Raw one/two 0.45%/0.36%, difference +0.08 [-0.13,+0.29] pp. Adjusted one/two 0.32%/0.45%, difference -0.13 [-0.25,-0.02] pp.
+Call-favoring near: one 192/4,539, two 440/11,453. Raw one/two 4.23%/3.84%, difference +0.39 [-0.33,+1.11] pp. Adjusted one/two 3.13%/4.24%, difference -1.11 [-1.68,-0.54] pp.
+Borderline: one 331/2,935, two 821/7,187. Raw one/two 11.28%/11.42%, difference -0.15 [-1.62,+1.32] pp. Adjusted one/two 9.09%/12.47%, difference -3.38 [-4.70,-2.06] pp.
+Overturn-favoring: one 195/788, two 510/1,918. Raw one/two 24.75%/26.59%, difference -1.84 [-5.76,+2.08] pp. Adjusted one/two 20.45%/28.25%, difference -7.80 [-11.00,-4.60] pp.
+
+Primary focal and all declared model sensitivities:
+primary: (M>1 difference) minus (borderline difference) = -4.42 [-7.41,-1.43] pp.
+additive: (M>1 difference) minus (borderline difference) = -2.48 [-3.60,-1.37] pp.
+spatial: (M>1 difference) minus (borderline difference) = -4.14 [-7.11,-1.16] pp.
+game: (M>1 difference) minus (borderline difference) = -5.56 [-8.41,-2.71] pp.
+Primary location-only log-odds contrast: -0.159 [-0.422,+0.104]. This removes the probability-link explanation but is imprecise; it does not establish a directional change in the clear-versus-borderline relative gradient.
+Primary working joint availability-by-location diagnostic: chi-square 24.06, 14 df, p=0.045066; full sensitivity diagnostics are published. This tests a broader margin/edge coefficient block with game clustering and fixed ridge penalty. Some conditional shape/sector variation is compatible with these diagnostics; it is incorrect to claim all location interactions are absent. No project-selection rule is based on this p-value.
+
+Defense
+Call-favoring far: one 18/28,958, two 50/70,762. Raw one/two 0.06%/0.07%, difference -0.01 [-0.05,+0.03] pp. Adjusted one/two 0.04%/0.08%, difference -0.04 [-0.06,-0.02] pp.
+Call-favoring near: one 135/5,074, two 377/13,133. Raw one/two 2.66%/2.87%, difference -0.21 [-0.76,+0.34] pp. Adjusted one/two 1.72%/3.75%, difference -2.02 [-2.56,-1.49] pp.
+Borderline: one 374/2,733, two 1187/7,028. Raw one/two 13.68%/16.89%, difference -3.20 [-5.14,-1.27] pp. Adjusted one/two 9.36%/19.24%, difference -9.88 [-11.56,-8.20] pp.
+Overturn-favoring: one 219/556, two 743/1,542. Raw one/two 39.39%/48.18%, difference -8.80 [-13.95,-3.64] pp. Adjusted one/two 31.17%/51.36%, difference -20.19 [-24.58,-15.80] pp.
+
+Primary focal and all declared model sensitivities:
+primary: (M>1 difference) minus (borderline difference) = -10.31 [-14.41,-6.21] pp.
+additive: (M>1 difference) minus (borderline difference) = -8.63 [-10.64,-6.62] pp.
+spatial: (M>1 difference) minus (borderline difference) = -10.27 [-14.38,-6.17] pp.
+game: (M>1 difference) minus (borderline difference) = -12.23 [-16.23,-8.24] pp.
+Primary location-only log-odds contrast: -0.089 [-0.363,+0.185]. This removes the probability-link explanation but is imprecise; it does not establish a directional change in the clear-versus-borderline relative gradient.
+Primary working joint availability-by-location diagnostic: chi-square 43.10, 14 df, p=8.247e-05; full sensitivity diagnostics are published. This tests a broader margin/edge coefficient block with game clustering and fixed ridge penalty. Some conditional shape/sector variation is compatible with these diagnostics; it is incorrect to claim all location interactions are absent. No project-selection rule is based on this p-value.
+
+Defense-minus-batting focal contrast, aligned cluster covariance: -5.89 [-10.92,-0.85] pp. Each role has its own opportunity target; this is not a causal comparison of roles.
+
+INTERPRETATION AND PRECISION
+The adjusted absolute request gap is larger on more clearly overturn-favoring pitches, not concentrated only on borderline pitches. However, a larger probability gap where baseline requests are common can occur even without an availability-by-location term. The additive comparator reproduces much of the defensive pattern. Its existence prevents interpreting the probability contrast alone as a newly discovered location preference or a stricter private-confidence threshold.
+The two-percentage-point planning yardstick was stated before these outputs; it is not a run-value or optimal-policy threshold. Broad adjusted probability contrasts exceed it, but the direct log-odds specificity intervals cross zero and do not establish a precise practical null. Private confidence and prior failures are not identified. Raw batting rates and adjusted rates differ materially, showing target/context sensitivity.
+
+MODEL FITNESS AND SUPPORT
+Batter: internal game-fold log loss additive 0.123176, primary 0.123201; Brier additive 0.034347, primary 0.034365. No improvement from the extra location interactions on these aggregate checks. Region-by-state calibration is published in cv_calibration_Batter.csv; fit scores alone do not validate a contrast.
+Defense: internal game-fold log loss additive 0.059630, primary 0.059734; Brier additive 0.017132, primary 0.017165. No improvement from the extra location interactions on these aggregate checks. Region-by-state calibration is published in cv_calibration_Defense.csv; fit scores alone do not validate a contrast.
+All fitted and fold models satisfy the stated post-Newton gradient criterion; the initial L-BFGS iteration flag may be false even when the polished fit converges. There are many ridge participant indicators and rare local requests; confidence intervals exclude shrinkage bias and preprocessing uncertainty. Internal folds use previously explored games, not fresh chronological validation.
+Spatial display requirements are at least 20 calls from five distinct games at EACH availability, without filtering on outcomes. The fixed grid covers nearly all batting calls but only about half of defensive calls, whose many far-outside balls are uninformative on this map. Supported maps retain 98.7%/50.4% of all batting/defensive opportunities, 91.4%/85.4% of requests, and 82.8%/74.9% of official successes. Models and region totals still use the entire cohorts. All cell counts, unsupported rows and coverage are published. Blank gray is not zero risk; raw zero-event cells have unavailable cluster intervals.
+
+CATCHER CASE
+Hunter Feduccia was fixed because of the existing actual-pitch illustration. There are 1,975 eligible opportunities while he receives: 511 with one and 1,464 with two; 8 and 35 catcher requests respectively. One additional two-remaining request was pitcher-initiated and is excluded from the catcher outcome. His M>1 stratum has only 4 opportunities with one remaining (1 request) and 24 with two (12 requests). The raw difference is -25.0 pp with game-clustered 95% CI [-79.3,+29.3]. It is too imprecise to characterize an individual availability response. No other catcher was substituted. Other catchers exclude him, have all opportunity denominators, and are unadjusted descriptive peers, not matched controls.
+
+CONNECTION TO THE COVERAGE FINDING
+The old defensive restriction retains 2,394/9,761 borderline opportunities and 358/2,098 M>1 opportunities. The latter high-request group contains 962 official successes but retains only 115; the borderline group contains 837 successes but retains 83. These sums reconcile to 198/1,799 total successes retained. This explains why retaining most low-request called balls can coexist with losing most corrections. It is a composition/support mechanism, not proof that scarcity changes an individual decision.
+Applying the old mask to the fixed full NEW request model also changes its pooled-target request difference (see strict_minus_full in focal_contrasts). That diagnostic uses a new request outcome and target; it must not be substituted for the old overlap-target correction-yield bridge.
+
+ASSUMPTIONS AND LIMITATIONS
+Correct source joins/original-call reconstruction and pre-review inventory; reasonable tracked ordinary-call eligibility proxy; consistent but imperfect reconstructed geometry; useful request-model specification with sufficient local support; working cluster dependence; fixed masks/penalty/history. Availability is endogenous to earlier failed requests, and changing it while holding history fixed is a model contrast, not an intervention. Umpire, private confidence, reporting/measurement error and game dynamics remain. No outcomes from the 483 reserved games were read.
+
+FILES
+protocol.txt/json: analysis declaration. prior_analysis_audit.txt and literature_comparison.txt: limits on novelty. results/: all raw/adjusted rates, contrasts, counts, coefficients, fit/CV checks, retention and case. figures/: four exhibits in PDF, SVG and PNG. scripts/: preparation, fixed fitting, analysis and deterministic output builders.

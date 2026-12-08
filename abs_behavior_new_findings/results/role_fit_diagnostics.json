@@ -1,0 +1,12 @@
+{
+  "team_fit_gradient": 2.187411957302321e-06,
+  "pooled_fit_gradient": 5.0835231087120736e-08,
+  "context_fit_gradient": 2.5859951818807403e-09,
+  "team_min_events": 61.0,
+  "stage1_max_se": 0.5463290451577453,
+  "covariance_min_eigenvalue": 0.08496020957558387,
+  "features_team": 248,
+  "features_context": 196,
+  "n": 188289,
+  "games": 1339
+}

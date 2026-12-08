@@ -1,0 +1,5 @@
+split,role,n,negative_B,minimum_B
+exploration,Batter,63431,321,-0.07268472713964413
+exploration,Defense,141346,2490,-0.07756782902384712
+training,Batter,28287,126,-0.06813064031975893
+training,Defense,63576,1072,-0.07756782902384712

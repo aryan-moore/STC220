@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "checks": 68,
+  "prior_files_indexed": 7878,
+  "prior_scientific_files_metadata_unchanged": true,
+  "concurrent_preview_log_metadata_changes": 38,
+  "protected_games": 483,
+  "protected_outcomes_read": false,
+  "raw_database_opened": false,
+  "scope": "Reproducibility and declared whitelist audit; not causal identification, independent confirmation, full-workspace immutability or OS-level access attestation.",
+  "report_pages": 7,
+  "visual_review": "All seven PDF pages and six scientific figures inspected; see build/ review images.",
+  "exploratory_status": true
+}

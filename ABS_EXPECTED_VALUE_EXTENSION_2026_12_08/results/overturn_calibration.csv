@@ -1,0 +1,81 @@
+role,spec,evaluation,bin,n,games,mean_prediction,official_success
+Batter,geometry_comparator,Previously explored evaluation,0,1123,774,0.013292786064276309,0.0
+Batter,geometry_comparator,Previously explored evaluation,1,128,125,0.1391932363942256,0.0
+Batter,geometry_comparator,Previously explored evaluation,2,71,70,0.24971958615035986,0.04225352112676056
+Batter,geometry_comparator,Previously explored evaluation,3,46,46,0.3530032694621252,0.5
+Batter,geometry_comparator,Previously explored evaluation,4,19,19,0.4523716365382383,1.0
+Batter,geometry_comparator,Previously explored evaluation,5,35,34,0.5503085410646762,1.0
+Batter,geometry_comparator,Previously explored evaluation,6,30,30,0.6572856322323005,1.0
+Batter,geometry_comparator,Previously explored evaluation,7,39,38,0.7598342500627638,1.0
+Batter,geometry_comparator,Previously explored evaluation,8,50,50,0.8545992696738964,1.0
+Batter,geometry_comparator,Previously explored evaluation,9,1119,722,0.9923991023643057,1.0
+Batter,geometry_comparator,Training out-of-fold,0,474,352,0.018283242371154064,0.0
+Batter,geometry_comparator,Training out-of-fold,1,59,55,0.14289712564054546,0.0
+Batter,geometry_comparator,Training out-of-fold,2,47,46,0.2450266914471888,0.0
+Batter,geometry_comparator,Training out-of-fold,3,22,21,0.33942977617464465,0.2727272727272727
+Batter,geometry_comparator,Training out-of-fold,4,19,19,0.44670098707764044,0.9473684210526315
+Batter,geometry_comparator,Training out-of-fold,5,10,10,0.5314767178676209,1.0
+Batter,geometry_comparator,Training out-of-fold,6,16,16,0.6437129618936964,1.0
+Batter,geometry_comparator,Training out-of-fold,7,22,22,0.7549222825617385,1.0
+Batter,geometry_comparator,Training out-of-fold,8,24,23,0.8506913769863603,1.0
+Batter,geometry_comparator,Training out-of-fold,9,430,289,0.9918411810217808,0.9976744186046511
+Batter,margin_primary,Previously explored evaluation,0,1107,769,0.010352439291569248,0.0
+Batter,margin_primary,Previously explored evaluation,1,116,114,0.14386669776573857,0.0
+Batter,margin_primary,Previously explored evaluation,2,50,49,0.25495844973789356,0.0
+Batter,margin_primary,Previously explored evaluation,3,49,48,0.34097079250153917,0.0
+Batter,margin_primary,Previously explored evaluation,4,41,41,0.45617658344229484,0.5121951219512195
+Batter,margin_primary,Previously explored evaluation,5,49,46,0.5564824159056901,1.0
+Batter,margin_primary,Previously explored evaluation,6,45,45,0.6517947020678303,1.0
+Batter,margin_primary,Previously explored evaluation,7,60,58,0.7488576094934364,1.0
+Batter,margin_primary,Previously explored evaluation,8,102,92,0.8543891790579777,1.0
+Batter,margin_primary,Previously explored evaluation,9,1041,694,0.9884946906816447,1.0
+Batter,margin_primary,Training out-of-fold,0,466,345,0.014429416252674906,0.0
+Batter,margin_primary,Training out-of-fold,1,48,47,0.146545754730217,0.0
+Batter,margin_primary,Training out-of-fold,2,37,35,0.24929857120197624,0.0
+Batter,margin_primary,Training out-of-fold,3,27,26,0.33704116725754046,0.0
+Batter,margin_primary,Training out-of-fold,4,27,26,0.4443330488618936,0.2962962962962963
+Batter,margin_primary,Training out-of-fold,5,20,19,0.5648861216024421,1.0
+Batter,margin_primary,Training out-of-fold,6,29,29,0.651985825603345,1.0
+Batter,margin_primary,Training out-of-fold,7,26,26,0.7470658660882366,1.0
+Batter,margin_primary,Training out-of-fold,8,46,43,0.8561164233364419,1.0
+Batter,margin_primary,Training out-of-fold,9,397,271,0.9869182529221332,0.9974811083123426
+Defense,geometry_comparator,Previously explored evaluation,0,1077,797,0.011749545077033092,0.0
+Defense,geometry_comparator,Previously explored evaluation,1,122,119,0.14645107079152414,0.0
+Defense,geometry_comparator,Previously explored evaluation,2,77,74,0.247311937435313,0.0
+Defense,geometry_comparator,Previously explored evaluation,3,60,58,0.346577326079615,0.15
+Defense,geometry_comparator,Previously explored evaluation,4,40,40,0.4459411539730153,0.75
+Defense,geometry_comparator,Previously explored evaluation,5,29,28,0.544112510285187,1.0
+Defense,geometry_comparator,Previously explored evaluation,6,39,37,0.6436810103600014,1.0
+Defense,geometry_comparator,Previously explored evaluation,7,47,45,0.746448200074985,1.0
+Defense,geometry_comparator,Previously explored evaluation,8,76,72,0.8516514337919565,1.0
+Defense,geometry_comparator,Previously explored evaluation,9,1590,914,0.9944255004180634,1.0
+Defense,geometry_comparator,Training out-of-fold,0,434,332,0.01742460002454229,0.0
+Defense,geometry_comparator,Training out-of-fold,1,66,62,0.14379969684400953,0.0
+Defense,geometry_comparator,Training out-of-fold,2,50,48,0.24776928363175477,0.0
+Defense,geometry_comparator,Training out-of-fold,3,41,40,0.3493029776284941,0.07317073170731707
+Defense,geometry_comparator,Training out-of-fold,4,29,28,0.45448825408262217,0.7586206896551724
+Defense,geometry_comparator,Training out-of-fold,5,15,15,0.5408605507676459,1.0
+Defense,geometry_comparator,Training out-of-fold,6,18,17,0.6377395832370508,1.0
+Defense,geometry_comparator,Training out-of-fold,7,29,29,0.7555371832488507,1.0
+Defense,geometry_comparator,Training out-of-fold,8,36,33,0.857134428640037,1.0
+Defense,geometry_comparator,Training out-of-fold,9,742,420,0.9927818866053083,1.0
+Defense,margin_primary,Previously explored evaluation,0,1077,798,0.009367699470170208,0.0
+Defense,margin_primary,Previously explored evaluation,1,90,89,0.14064741850364176,0.0
+Defense,margin_primary,Previously explored evaluation,2,70,68,0.2451139268563392,0.0
+Defense,margin_primary,Previously explored evaluation,3,50,49,0.3451101342903945,0.0
+Defense,margin_primary,Previously explored evaluation,4,50,48,0.44883848864291004,0.0
+Defense,margin_primary,Previously explored evaluation,5,48,46,0.5510390243200608,1.0
+Defense,margin_primary,Previously explored evaluation,6,71,67,0.6521613451838939,1.0
+Defense,margin_primary,Previously explored evaluation,7,60,58,0.7581432021671233,1.0
+Defense,margin_primary,Previously explored evaluation,8,115,108,0.8559948438842586,1.0
+Defense,margin_primary,Previously explored evaluation,9,1526,896,0.9915077760050942,1.0
+Defense,margin_primary,Training out-of-fold,0,432,331,0.013879098516533137,0.0
+Defense,margin_primary,Training out-of-fold,1,60,57,0.14745565548181416,0.0
+Defense,margin_primary,Training out-of-fold,2,37,37,0.2513716218580481,0.0
+Defense,margin_primary,Training out-of-fold,3,35,34,0.3565225138461545,0.0
+Defense,margin_primary,Training out-of-fold,4,33,33,0.45393249481547143,0.06060606060606061
+Defense,margin_primary,Training out-of-fold,5,31,31,0.5475581611550275,1.0
+Defense,margin_primary,Training out-of-fold,6,28,27,0.6493346968575845,1.0
+Defense,margin_primary,Training out-of-fold,7,33,33,0.7554019658011727,1.0
+Defense,margin_primary,Training out-of-fold,8,65,61,0.8496328656134927,1.0
+Defense,margin_primary,Training out-of-fold,9,706,412,0.9885964014866155,1.0

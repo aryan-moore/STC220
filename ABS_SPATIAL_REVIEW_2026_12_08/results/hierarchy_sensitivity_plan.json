@@ -1,0 +1,5 @@
+{
+  "reason": "Code inspection shows edge-sector main effects absent despite protocol Main geometry description. Add identical four edge main indicators to additive and primary models to assess whether interaction evidence depends on omitted baseline sectors.",
+  "fixed": "Existing exploration rows, C=1, all original context and geometry terms, pooled regional targets.",
+  "not_done": "No parameter/threshold search, new CV, reserved games, or changes to original fits."
+}

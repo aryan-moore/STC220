@@ -1,0 +1,75 @@
+{
+  "passed": true,
+  "preexisting_files_checked": 7535,
+  "changed_preexisting_files": [],
+  "protected_document_hashes_checked": 18,
+  "protected_document_hash_mismatches": [],
+  "original_review_linkage": {
+    "exported_reviews": 8414,
+    "linked_pitch_keys": 8414,
+    "missing_pitch_keys": 0,
+    "original_call_mismatches": 0,
+    "official_success_mismatches": 0,
+    "protected_games_excluded": 483,
+    "scope": "Original permitted review CSV to permitted source cache; not a complete re-extraction from the database."
+  },
+  "reserved_games": 483,
+  "reserved_outcomes_used": false,
+  "primary_reproduction": {
+    "passed": true,
+    "raw_and_adjusted_mean_contrast_accounting_rows": 44,
+    "reference_mask_rebuilt_independently": true,
+    "primary_18_means_contrasts_and_CIs_reproduced": true,
+    "no_refitting": true,
+    "protected_games": 483,
+    "protected_outcomes_read": false
+  },
+  "ev_numerical": {
+    "passed": true,
+    "primary_calls": 188169,
+    "evaluation_games": 1338,
+    "protected_games_excluded": 483,
+    "duplicate_primary_keys": 0,
+    "four_decision_categories_sum_correctly": true,
+    "ev_and_threshold_identities": true,
+    "calibrated_max_C_difference_steps32_vs64": 1.135379017191962e-08,
+    "calibrated_max_C_difference_compressed_vs_all_marks": 7.889767260349512e-08,
+    "units": "run-equivalents",
+    "scope": "Numerical checks only; not identification or uncertainty coverage."
+  },
+  "pdfs": [
+    {
+      "path": "ABS_METHODS_AUDIT_2026_12_08/01_Comprehensive_Methods_Audit.pdf",
+      "pages": 12,
+      "expected_pages": 12,
+      "out_of_page_text_pages": [],
+      "fonts_report": "ABS_METHODS_AUDIT_2026_12_08/build/01_Comprehensive_Methods_Audit_fonts.txt",
+      "rendered_by": "Poppler 80 dpi"
+    },
+    {
+      "path": "ABS_METHODS_AUDIT_2026_12_08/02_Presentation_Reference_and_Defense.pdf",
+      "pages": 6,
+      "expected_pages": 6,
+      "out_of_page_text_pages": [],
+      "fonts_report": "ABS_METHODS_AUDIT_2026_12_08/build/02_Presentation_Reference_and_Defense_fonts.txt",
+      "rendered_by": "Poppler 80 dpi"
+    },
+    {
+      "path": "ABS_EXPECTED_VALUE_EXTENSION_2026_12_08/01_Research_Summary.pdf",
+      "pages": 2,
+      "expected_pages": 2,
+      "out_of_page_text_pages": [],
+      "fonts_report": "ABS_EXPECTED_VALUE_EXTENSION_2026_12_08/build/01_Research_Summary_fonts.txt",
+      "rendered_by": "Poppler 80 dpi"
+    },
+    {
+      "path": "ABS_EXPECTED_VALUE_EXTENSION_2026_12_08/02_Detailed_Statistical_Methods.pdf",
+      "pages": 8,
+      "expected_pages": 8,
+      "out_of_page_text_pages": [],
+      "fonts_report": "ABS_EXPECTED_VALUE_EXTENSION_2026_12_08/build/02_Detailed_Statistical_Methods_fonts.txt",
+      "rendered_by": "Poppler 80 dpi"
+    }
+  ],
+  "scope": "Preservation uses metadata for all original files and SHA256 for protected documents; input caches and split gates are checked separately. No claim that filesystem metadata proves causal identification or completeness of source records."
+}

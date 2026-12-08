@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "probability_mass_preserved": true,
+  "bank_never_negative": true,
+  "successful_review_preserves_inventory": true,
+  "extra_zero_to_one_replenishment": true,
+  "evaluation_actual_future_not_policy_input": true,
+  "clairvoyant_backward_optimization": false,
+  "score_units": "run-equivalent replay reward, not wins",
+  "conditioning": "Recorded paths and nuisance models fixed for baseline CIs"
+}

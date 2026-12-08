@@ -1,0 +1,4 @@
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+AAAAAA+TimesNewRomanPSMT             TrueType          WinAnsi          yes yes yes      7  0
+AAAAAA+TimesNewRomanPS-BoldMT        TrueType          WinAnsi          yes yes yes     11  0

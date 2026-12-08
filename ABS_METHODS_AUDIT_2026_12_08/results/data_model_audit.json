@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "original_pipeline_keys_recovered": true,
+  "replayed_rows": 566002,
+  "replayed_reviews": 8246,
+  "inventory_discrepancies": 0,
+  "initial_authorized_rows": 573061,
+  "initial_exploration_rows": 395843,
+  "protected_game_outcomes_read": false,
+  "original_availability_models_refitted": false,
+  "notable_details": [
+    "All context/basis columns including context indicators standardized; identity indicators appended unscaled.",
+    "March is pooled into April; score clipped +/-5; PA index capped12.",
+    "Original availability uses physical x; new spatial x is stance-mirrored. Older x_batter_in variable has opposite outward-positive sign and is not used in current primary estimators.",
+    "Original five/three support floors are heuristic; no power justification.",
+    "Original availability C=1 sensitivity was not a penalty sweep; older outcome-model shrinkage changes are different specifications."
+  ]
+}

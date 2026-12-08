@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-08",
+  "scope": "Reproduce frozen fits, targets, intervals and CV without optimization. Add relative risk CIs, coefficient CIs, paired conditional CV contrasts, and fixed-fit target-definition sensitivities.",
+  "sensitivities": [
+    "Symmetric margin thresholds \u00b10.5, \u00b11.0, \u00b11.5 inches",
+    "Modeled ball radii 1.25 and 1.65 inches, versus existing 1.45; redefine targets only, keep fitted function unchanged"
+  ],
+  "selection": "All declared checks reported; no search for favorable thresholds; no new model, held-out outcomes or poster edits."
+}

@@ -1,0 +1,18 @@
+{
+  "game_pk": 822946,
+  "PA": 53,
+  "pitch": 6,
+  "propensity_one": 0.45956913456505255,
+  "overlap_weight": 0.5404308654349474,
+  "sum_weights_one": 19774.28040673857,
+  "normalized_contribution_to_request_mean": 2.732998897147137e-05,
+  "contribution_to_corrections_per1000": 0.027329988971471368,
+  "plate_x_ft": 0.8089711426879562,
+  "plate_z_ft": 3.257757944660507,
+  "zone_bottom_ft": 1.613090551,
+  "zone_top_ft": 3.196309055,
+  "margin_inches": 0.03502063670251815,
+  "own_inventory": 1,
+  "actual_request": 1,
+  "official_success": 1
+}

@@ -1,0 +1,13 @@
+MODEL DIAGNOSTIC REPORT
+
+   role      n  games  features  standardized_context_basis_columns  identity_columns      auc    brier  logloss  constant_brier  outside_05_95  same_sample                               cross_validation  penalty_C  coefficient_recovery_max_error
+ Batter  58503   1339      1813                                 207              1605 0.825142 0.147533 0.447604        0.202990       0.173598         True NOT CALCULATED for original availability model          1                             0.0
+Defense 129786   1339      1829                                 207              1621 0.816970 0.151057 0.457455        0.204868       0.161628         True NOT CALCULATED for original availability model          1                             0.0
+
+Original availability: in-sample diagnostics only; no game CV. Balance, propensities, weights/ESS and event support are distinct fitness checks. Read report sections6-9 and full_model_specification.csv/balance_all_features.csv.
+
+Spatial request: source spatial_model_diagnostics,cv and calibration tables; existing models reused. Primary-vs-additive game-fold losses slightly favor the simpler comparator. Outcomes/targets differ from availability.
+
+EV reviewed success: raw logistic middle-bin calibration failure followed by a declared monotone sensitivity; all game-fold and evaluation metrics retained in the extension. Success labels remain selective.
+
+EV win value: rejected for local counterfactual use despite global calibration; use the supplied negative-value ledger and generic run-equivalent fallback. No model score establishes identification.

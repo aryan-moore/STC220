@@ -1,0 +1,27 @@
+Overlap weights: Weights1-e ande emphasizing measured covariates seen in both allowance states.
+
+Estimand: The precisely defined population quantity a comparison targets.
+
+Selected success: Official success among actual requests; not an error rate among all pitches.
+
+Correction yield: Official overturns divided by eligible opportunities, or their common-weight counterpart.
+
+SMD: Mean difference divided by a fixed pooled within-state SD; a balance diagnostic.
+
+ESS: Weight-concentration summary(Σw)^2/Σw^2; not independent trials.
+
+Common support: Comparable observed covariate regions; our empirical cell rule is only one definition.
+
+Influence function: A first-order row-level contribution used to propagate empirical and fitted-model variation.
+
+Cluster covariance: Uncertainty allowing rows within specified games/players/teams to be dependent.
+
+Pointwise interval: Coverage for one quantity under stated assumptions, not all displayed quantities jointly.
+
+AIPW: Outcome prediction plus inverse-propensity residual correction; causal meaning needs identification.
+
+Model fitness: Whether a model supports its intended scientific functional, beyond overall predictive fit.
+
+Continuation cost: Marginal future model value lost if a request consumes a challenge.
+
+Replay reward: Expected correction value on fixed recorded paths; not actual runs or wins gained.

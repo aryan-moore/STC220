@@ -1,0 +1,9 @@
+{
+  "exported_reviews": 8414,
+  "linked_pitch_keys": 8414,
+  "missing_pitch_keys": 0,
+  "original_call_mismatches": 0,
+  "official_success_mismatches": 0,
+  "protected_games_excluded": 483,
+  "scope": "Original permitted review CSV to permitted source cache; not a complete re-extraction from the database."
+}

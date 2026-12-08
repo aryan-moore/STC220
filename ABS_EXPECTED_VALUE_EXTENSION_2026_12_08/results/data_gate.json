@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "authorized_raw_rows": 573061,
+  "authorized_games": 1942,
+  "training_games": 603,
+  "exploration_games": 1339,
+  "protected_games": 483,
+  "protected_outcomes_read": false,
+  "raw_database_opened_for_outcomes": false,
+  "original_primary_keys_reproduced": true,
+  "inputs": {
+    "results/abs_inventory_discovery_2026_12_01/authorized_pitches.pkl.gz": "215b38182f473bb89bb4eecc9789cc4b7081d14fe477c2328317d4bec1ea5a05"
+  },
+  "initial_split_window": {
+    "min": {
+      "exploration": "2026-03-26 00:00:00",
+      "training": "2026-03-26 00:00:00"
+    },
+    "max": {
+      "exploration": "2026-09-27 00:00:00",
+      "training": "2026-09-27 00:00:00"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+direction                               target                        role    p_one    p_two    ratio  p_exhausted  p_available  difference        n
+        A                            role_full                      Batter 0.037697 0.047867 0.787544          NaN          NaN         NaN      NaN
+        A                            role_full                     Defense 0.016447 0.027563 0.596700          NaN          NaN         NaN      NaN
+        A                            role_full ratio_of_probability_ratios      NaN      NaN 0.757671          NaN          NaN         NaN      NaN
+        A        common_mask_role_distribution                      Batter 0.027946 0.036446 0.766791          NaN          NaN         NaN      NaN
+        A        common_mask_role_distribution                     Defense 0.020067 0.035750 0.561316          NaN          NaN         NaN      NaN
+        A        common_mask_role_distribution ratio_of_probability_ratios      NaN      NaN 0.732033          NaN          NaN         NaN      NaN
+        A shared_kernel_grid_model_predictions                      Batter 0.025185 0.032832 0.767089          NaN          NaN         NaN      NaN
+        A shared_kernel_grid_model_predictions                     Defense 0.020809 0.037305 0.557807          NaN          NaN         NaN      NaN
+        A shared_kernel_grid_model_predictions ratio_of_probability_ratios      NaN      NaN 0.727174          NaN          NaN         NaN      NaN
+        B                          full_cohort                     Defense      NaN      NaN      NaN     0.023900     0.023929   -0.000029 129786.0
+        B                 kernel_common_target                     Defense      NaN      NaN      NaN     0.010379     0.010417   -0.000037  46365.0

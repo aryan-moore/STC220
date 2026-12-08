@@ -1,0 +1,362 @@
+# ABS Research — Statistical Methods Audit and Presentation Preparation
+
+Act as a senior baseball research analyst and applied statistician reviewing our STC220 ABS research for an academic poster presentation at Princeton and a potential presentation to an MLB baseball operations department.
+
+Review the entire existing research repository, including the underlying pitch-level data, statistical scripts, fitted models, diagnostics, sensitivity analyses, figures, previous poster versions, and Technical and Statistical Methods document.
+
+**Do not redesign the poster yet.** First, establish exactly what we have done, why we have done it, whether it is statistically defensible, and what our results actually tell us.
+
+Adam Maloof specifically criticized underdeveloped methods, insufficient justification of methodological choices, lack of sensitivity analysis, and failure to distinguish model fit from model fitness. Address these concerns directly.
+
+## 1. Research questions and estimands
+
+Identify our primary and secondary research questions.
+
+For each question, explain:
+
+- What we are trying to measure.
+- The outcome variable.
+- The population being studied.
+- The statistical comparison being made.
+- The units of measurement.
+- What conclusions the analysis supports.
+- What conclusions it does not support.
+
+Distinguish descriptive associations, adjusted associations, prediction, and causal inference.
+
+Provide a plain-English explanation followed by a formal statistical explanation.
+
+## 2. Data construction and sample
+
+Reconstruct the complete data pipeline from the original pitch-level records.
+
+Report:
+
+- Games included and excluded.
+- Total pitches initially available.
+- Eligible batting and defensive opportunities.
+- Opportunities with one versus two challenges remaining.
+- Actual challenges and successful challenges.
+- Sample exclusions and reasons.
+- Missing data and how they were handled.
+- How original umpire calls were restored.
+- How challenge inventories were reconstructed chronologically.
+- How we verified that inventory was measured before each pitch.
+
+Produce a sample-construction flowchart with exact counts at every stage.
+
+Explain why we use eligible opportunities rather than all pitches or only challenged pitches.
+
+Distinguish training, exploration, and reserved datasets. Do not access the reserved games.
+
+## 3. Strike-zone geometry
+
+Explain exactly how we reconstructed pitch location relative to the batter-specific strike zone.
+
+Include:
+
+- Horizontal and vertical coordinates.
+- Batter-specific strike-zone boundaries.
+- Ball radius.
+- Signed distance from the strike-zone boundary.
+- Challenger-oriented margin.
+- Actual batting stance and horizontal mirroring.
+- Vertical normalization.
+- How corners and borderline pitches are treated.
+
+Provide the mathematical formula and an intuitive worked example with an actual pitch from our data.
+
+Explain the distinction between reconstructed geometry and an official ABS ruling.
+
+Assess whether our geometry assumptions materially affect the findings.
+
+## 4. Outcome measures
+
+Clearly define the following three quantities:
+
+1. Challenge requests per 1,000 eligible opportunities.
+2. Successful challenges as a percentage of challenges made.
+3. Successful corrections per 1,000 eligible opportunities.
+
+For each, provide:
+
+- Mathematical formula.
+- Numerator and denominator.
+- Unweighted counts.
+- Weighted estimates.
+- Confidence intervals.
+- Baseball interpretation.
+
+Demonstrate how challenge frequency and challenge success combine to determine correction yield.
+
+Explain why a higher challenge success rate does not necessarily imply better overall challenge utilization.
+
+## 5. Original availability model and overlap weighting
+
+Audit our ridge logistic regression model predicting whether one or two challenges remain.
+
+Provide:
+
+- Full model specification.
+- Dependent variable.
+- Predictor variables grouped by purpose.
+- Feature transformations.
+- Interaction terms.
+- Spline specifications.
+- Standardization procedures.
+- Number of observations and fitted features.
+- Regularization parameter and justification.
+- Missingness treatment.
+- Exact fitting procedure.
+
+Explain why ridge logistic regression was chosen instead of ordinary logistic regression or simply comparing raw averages.
+
+Explain mathematically and intuitively how the predicted probabilities are converted into overlap weights.
+
+Provide one actual worked example of a pitch's predicted probability, weight, and contribution to an estimate.
+
+Explain the population targeted by overlap weighting.
+
+Do not describe overlap weighting as randomization or proof of causality.
+
+## 6. Model fit versus model fitness
+
+Treat these as separate issues.
+
+### Model fit
+
+Report available:
+
+- AUC.
+- Brier score.
+- Log loss.
+- Calibration.
+- Cross-validation results.
+- In-sample versus out-of-sample performance.
+
+Clearly identify which diagnostics were actually calculated and which were not.
+
+### Model fitness
+
+Evaluate whether the availability model is appropriate for creating meaningful comparisons.
+
+Report:
+
+- Covariate balance before and after weighting.
+- Standardized mean differences.
+- Propensity-score distributions.
+- Weight distributions.
+- Effective sample sizes.
+- Overlap in rare but strategically important situations.
+- Remaining confounding.
+- Potential problems introduced by conditioning on current pitch location.
+
+Produce a compact balance plot and an assessment of whether our models are fit for their intended purpose.
+
+Do not mistake strong prediction of challenge availability for successful statistical adjustment.
+
+## 7. Common-support restriction
+
+Explain precisely how the comparison cells were constructed using inning, count, batter handedness, score differential, and signed strike-zone margin.
+
+Explain why each inventory level requires a minimum of five eligible pitches across three distinct games.
+
+Report:
+
+- Total possible and observed comparison cells.
+- Number satisfying the support requirement.
+- Opportunities retained.
+- Challenges retained.
+- Corrections retained.
+- Weighted and unweighted retention.
+- Retention by count, inning, and pitch-location region.
+- Effective sample sizes before and after restriction.
+
+Investigate why approximately 88.5% of defensive opportunities remain while only approximately 11% of defensive corrections remain.
+
+Explain the concentration of retained corrections at 0–0 counts.
+
+Distinguish the fixed-model restriction from refitting the model on the restricted population.
+
+Explain why the restricted estimate answers a different question and should not automatically be considered more accurate.
+
+## 8. Sensitivity studies
+
+Audit every existing sensitivity analysis and produce a consolidated comparison table.
+
+Include, where available:
+
+- Alternative minimum-pitch thresholds.
+- Alternative minimum-game requirements.
+- Wider and narrower location bands.
+- Pooled innings.
+- Pooled counts.
+- Pooled location bands.
+- Alternative ridge penalties.
+- Alternative weighting estimators.
+- Full-population standardization.
+- AIPW.
+- Alternative geometry specifications.
+- Different dependence and clustering assumptions.
+
+For each specification report:
+
+- What changed.
+- Why it was tested.
+- Target population.
+- Sample size.
+- Event retention.
+- Estimated effect or contrast.
+- Confidence interval.
+- Interpretation.
+
+Identify which conclusions are robust and which depend heavily on methodological choices.
+
+Do not select methods simply because they produce desirable or statistically significant findings.
+
+## 9. Direct spatial challenge model
+
+Separately audit our newer analysis of whether the number of remaining challenges is associated with different challenge probabilities across pitch locations.
+
+This is distinct from including pitch location as a control in our original availability model.
+
+Explain:
+
+- The dependent variable.
+- Spatial coordinates and transformations.
+- Location basis.
+- Challenge-inventory interactions.
+- Contextual control variables.
+- Regularization.
+- Prediction and standardization methods.
+- Supported versus unsupported spatial regions.
+- Confidence interval construction.
+
+Report actual challenge probabilities for one versus two challenges remaining across:
+
+- The reconstructed overturn-favoring side of the boundary.
+- Borderline pitches.
+- Locations unfavorable to an overturn.
+- Horizontal and vertical edges.
+- Other meaningful pitch-location regions supported by the data.
+
+Distinguish raw spatial probabilities from adjusted spatial probabilities.
+
+Compare the location-interaction model with the additive model that omits availability-by-location interactions.
+
+Determine whether the evidence supports different spatial selectivity or merely different overall challenge frequencies.
+
+Produce interpretable strike-zone heatmaps, probability difference maps, and signed-distance response curves, with consistent scales and clearly identified low-support regions.
+
+Report uncertainty alongside the visualizations.
+
+## 10. Statistical inference
+
+Document exactly how all uncertainty estimates were calculated.
+
+Explain:
+
+- Why individual pitches cannot necessarily be treated as independent.
+- Within-game dependence.
+- Repeated player and team observations.
+- Clustered covariance estimation.
+- Influence functions.
+- Degrees of freedom.
+- The working maximum-variance convention.
+- Paired comparisons between estimators.
+- Multiple-comparison adjustments.
+- Pointwise versus simultaneous confidence intervals.
+
+For every major result, provide the point estimate, standard error, 95% confidence interval, sample size, and effective sample size where applicable.
+
+Identify limitations of the inference procedure.
+
+Do not interpret a confidence interval containing zero as evidence of equivalence.
+
+## 11. Frequency-success decomposition
+
+Explain our decomposition of the difference in defensive correction yield into:
+
+- The contribution from challenging less frequently.
+- The contribution from succeeding more frequently when a challenge is made.
+
+Provide the mathematical identity and reproduce the numerical calculations.
+
+Explain why this is an accounting decomposition rather than evidence of separate causal mechanisms.
+
+Translate the results into practical baseball language.
+
+## 12. Player-level case study
+
+Audit our existing Feduccia case study.
+
+Provide:
+
+- Exact game and pitch context.
+- Number of challenges remaining.
+- Original call.
+- Pitch location.
+- Reconstructed margin.
+- Whether a challenge was made.
+- Official outcome.
+- How this example illustrates our statistical method.
+
+Where supported by the data, compare the player's observed behavior against relevant population-level estimates.
+
+Identify the limitations of the individual sample.
+
+Do not cherry-pick a replacement player because the existing case produces an inconvenient result.
+
+## 13. Novel contributions
+
+Identify what this research contributes beyond ordinary ABS challenge leaderboards and success percentages.
+
+Evaluate whether our strongest contributions are:
+
+- Reconstructing challenge opportunities and inventory states at the pitch level.
+- Comparing challenge decisions in statistically comparable game situations.
+- Separating challenge frequency from selected challenge success.
+- Measuring actual correction yield rather than challenge success alone.
+- Identifying the consequences of inadequate common support for rare correction events.
+- Measuring location-specific associations between challenge availability and challenge behavior.
+
+Distinguish genuine methodological contributions from standard statistical techniques applied to a baseball problem.
+
+Do not claim we are the first researchers to investigate a topic without evidence.
+
+## 14. Deliverables
+
+Produce the following:
+
+1. A comprehensive technical methods report.
+2. A numerical results table with all primary estimates and intervals.
+3. A complete model diagnostic report.
+4. A sensitivity-analysis comparison table.
+5. A data-construction and methodology flowchart.
+6. A figure-by-figure interpretation guide.
+7. A concise statistical glossary.
+8. A methods and results reference sheet for the poster presentation.
+9. Twenty challenging oral-defense questions with statistically accurate answers.
+10. A prioritized assessment of remaining methodological weaknesses.
+
+For every quantitative claim, identify the supporting script, data file, table, or reproducible calculation.
+
+Separate verified findings, newly calculated findings, untested hypotheses, and unresolved limitations.
+
+Reproduce existing results before proposing methodological changes. Flag discrepancies immediately.
+
+Preserve existing research files and do not overwrite previous analyses.
+
+## 15. Academic communication standards
+
+Explain everything at three levels:
+
+- A layperson unfamiliar with statistics.
+- An MLB baseball operations executive.
+- A statistics professor scrutinizing the methodology.
+
+Use precise terminology without unnecessary jargon. Avoid promotional language and generic AI-generated academic prose.
+
+We will write the final poster text ourselves. The purpose of this deliverable is to give us the statistical understanding, evidence, and methodological justification needed to do so.
+
+Be ruthlessly critical. If a method is unjustified, a result is overstated, or a figure does not answer the stated research question, explicitly identify the problem and recommend a defensible solution.

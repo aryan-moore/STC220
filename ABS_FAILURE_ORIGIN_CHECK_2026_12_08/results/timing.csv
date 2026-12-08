@@ -1,0 +1,13 @@
+role,origin,elapsed_band,n,requests,games,median_elapsed
+Batter,batter,1–30 pitches,871,33,417,24.0
+Batter,batter,31+ pitches,5979,293,575,96.0
+Batter,catcher,1–30 pitches,2042,90,680,16.0
+Batter,catcher,31+ pitches,6359,277,593,99.0
+Batter,pitcher,1–30 pitches,83,2,32,19.0
+Batter,pitcher,31+ pitches,281,15,30,97.0
+Defense,batter,1–30 pitches,4328,102,675,16.0
+Defense,batter,31+ pitches,13125,283,584,95.0
+Defense,catcher,1–30 pitches,1547,18,449,25.0
+Defense,catcher,31+ pitches,14457,273,622,95.0
+Defense,pitcher,1–30 pitches,43,0,15,26.0
+Defense,pitcher,31+ pitches,620,16,29,95.0

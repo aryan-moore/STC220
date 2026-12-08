@@ -1,0 +1,3 @@
+role,possible_cells,possible_inventory_cell_pairs,observed_cells,shared_cells,qualified_cells,retained_opportunities,retained_requests,retained_corrections
+Batter,5184,10368,3706,2137,661,41612,639,178
+Defense,5184,10368,3707,2259,916,114908,797,198

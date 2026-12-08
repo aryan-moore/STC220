@@ -1,0 +1,16 @@
+game 50
+game 100
+game 150
+game 200
+game 250
+game 300
+game_team 50
+game_team 100
+game_team 150
+game_team 200
+game_team 250
+game_team 300
+        quantity  estimate       se       low     high            p  game_low  game_high  support_passed
+  batting_origin  0.019315 0.002700  0.013792 0.024901 7.139590e-08  0.016026   0.022731            True
+defensive_origin  0.014898 0.002421  0.009947 0.019849 1.044525e-06  0.012297   0.017605            True
+      difference  0.004417 0.003395 -0.002527 0.011503 2.035018e-01  0.000462   0.008372            True

@@ -1,0 +1,14 @@
+{
+  "unique_pitch_keys": true,
+  "catcher_plus_pitcher_equals_requests": true,
+  "chronological_games_disjoint": true,
+  "origin_bank_one": true,
+  "origin_after_common_half": true,
+  "origin_window_le20": true,
+  "inputs_unchanged": true,
+  "five_investigations_reported": true,
+  "all_five_figures_present": true,
+  "all_fits_converged": true,
+  "holm_recalculation_passed": true,
+  "input_hashes_still_unchanged": true
+}

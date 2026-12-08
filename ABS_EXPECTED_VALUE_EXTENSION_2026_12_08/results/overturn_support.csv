@@ -1,0 +1,17 @@
+role,margin_band,reviews,games,successes,review_supported
+Batter,0,47,46,0.0,True
+Batter,1,265,231,0.0,True
+Batter,2,141,133,0.0,True
+Batter,3,144,130,0.0,True
+Batter,4,127,110,127.0,True
+Batter,5,102,91,101.0,True
+Batter,6,247,187,247.0,True
+Batter,7,50,47,50.0,True
+Defense,0,18,18,0.0,False
+Defense,1,232,202,0.0,True
+Defense,2,130,118,0.0,True
+Defense,3,216,185,1.0,True
+Defense,4,221,180,221.0,True
+Defense,5,202,167,202.0,True
+Defense,6,400,275,400.0,True
+Defense,7,41,38,41.0,True

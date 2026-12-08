@@ -1,0 +1,13 @@
+Matplotlib is building the font cache; this may take a moment.
+Reading Batter
+Restoring Batter primary
+Restoring Batter additive
+Restoring Batter spatial
+Restoring Batter game
+Verified Batter {'n': 58503, 'games': 1339, 'requests': 2604, 'official_overturns': 1294, 'geometry_max_error': 1.7763568394002505e-15, 'raw_rate_max_error': 0.0, 'all_model_probability_max_error': 0, 'primary_broad_target_score_max_error': 0.0, 'all_primary_saved_intervals_reproduced': True, 'broad_primary_and_additive_intervals_independently_reconstructed': True, 'specifications': {'primary': {'gradient_max': 2.3845408672618085e-07, 'parameters': 1826, 'wald': 24.059843441353404, 'df': 14, 'p': 0.04506554297341257}, 'additive': {'gradient_max': 4.818275302076458e-07, 'parameters': 1812}, 'spatial': {'gradient_max': 7.351023099677612e-07, 'parameters': 1906}, 'game': {'gradient_max': 1.531324733683448e-09, 'parameters': 3165}}}
+Reading Defense
+Restoring Defense primary
+Restoring Defense additive
+Restoring Defense spatial
+Restoring Defense game
+Verified Defense {'n': 129786, 'games': 1339, 'requests': 3103, 'official_overturns': 1799, 'geometry_max_error': 1.4210854715202004e-14, 'raw_rate_max_error': 0.0, 'all_model_probability_max_error': 0, 'primary_broad_target_score_max_error': 0.0, 'all_primary_saved_intervals_reproduced': True, 'broad_primary_and_additive_intervals_independently_reconstructed': True, 'specifications': {'primary': {'gradient_max': 2.170569279869028e-11, 'parameters': 1842, 'wald': 43.10335844114384, 'df': 14, 'p': 8.24702422743468e-05}, 'additive': {'gradient_max': 1.075044819831561e-08, 'parameters': 1828}, 'spatial': {'gradient_max': 9.047935211337066e-07, 'parameters': 1922}, 'game': {'gradient_max': 5.242382383752187e-07, 'parameters': 3181}}}

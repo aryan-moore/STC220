@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-08",
+  "prior": "Direct early-first-failure comparison already performed November28; no claim that the question is new.",
+  "population": "All cached audited exploration opportunities with exactly one remaining, after first failed team review in any regulation inning. No training observations in new estimates.",
+  "timing": "Exclude same-half opportunities because opposite-role origin is impossible there. Compare elapsed physical pitches <=30 versus >30 since failure; do not interpret this as clock time.",
+  "primary": "Nonparametric pooled empirical standardization on exact count, early/middle vs late inning, challenger margin <-1 / [-1,1] / >1 inch, elapsed-pitch band, own score <-2 / [-2,2] / >2. Keep cells only with >=5 opportunities in >=3 games in each origin group.",
+  "sensitivity": "Omit score-band cells to quantify additional coverage/target change. Separate short/long elapsed bands; descriptive only.",
+  "stopping": "No new regression or interaction search. Report origin associations only in empirical common cells. Assess event coverage, prior novelty and pointwise uncertainty, then stop; no expanded causal or player-level investigation.",
+  "uncertainty": "Largest marginal variance among game, team, actor, game-team and two-way game/team cluster candidates; t29. Conditional on fixed support/bands and exploratory choices."
+}

@@ -1,0 +1,141 @@
+Expected value and ABS challenge decisions
+
+1. Estimands and status
+
+Primary decision estimand: net local expected run-equivalent reward pB-(1-p)C(s, k), conditional on the stated probability, valuation and exogenous-opportunity model. Policy estimand: mean sequential expected run-equivalent reward per team-game on recorded eligible-opportunity paths. The latter carries inventory probabilities through the game; it is not the sum of positive local EV values.
+
+The scientific question is whether conserving the final challenge is justified by future opportunities. The implemented model provides a conditional benchmark, not an identified causal effect of challenge availability, a deployable optimal strategy, or a measured change in winning probability. Logged choices, private information and counterfactual game paths prevent those interpretations.
+
+The 603 original training games supply reviewed labels and future-opportunity distributions. Previously explored games supply evaluation paths. One six-recorded-inning game,824807, lacks a certified completion proxy and is excluded only from the new valuation/replay evaluation:120 opportunities, two defensive requests and one official overturn. The resulting first-nine comparison contains 188,169 calls in 1,338 games:58,469 batting and 129,700 defensive opportunities. The original 188,289-call/1,339-game study is unchanged. [E1]
+
+Future-opportunity construction includes eligible adverse calls at zero challenges remaining. Otherwise, losing the ability to review would remove precisely the future opportunities needed to value inventory. Extra-inning continuation is separately modeled through inning 11; a team entering an extra inning with zero receives one challenge. The regulation baseline does not claim complete extra-inning value. [E4]
+
+Three audiences
+
+Layperson: a small chance of fixing an unimportant call may not justify losing the last chance to fix a larger one. Executive: the threshold is a decision aid only after its confidence and payoff inputs are credible. Statistician: this is a model-based dynamic functional with selective outcome observation and a fixed exogenous-path evaluation design.
+
+Sources: [E1] data_gate/cohort/policy_sample_exclusions; [E2] overturn_model_metrics, overturn_calibration, calibrated_overturn_metrics; [E3] all_288_run_transitions, win_value_fitness, state_transition_fixtures; [E4] calibrated_future_values/future_process_diagnostics; [E5] calibrated_policy_comparison/calibrated_joint_intervals; [E6] calibrated_decision_summary; [E7] calibrated_case_comparison/case_names; [E8] calibration_revision/paired_calibration_change; [E9] protocol/joint_uncertainty_scope. All are in results/. Scripts 01-10 reproduce them.
+
+
+--- PAGE BREAK ---
+
+
+2. Official overturn probabilities and calibration
+
+The response is actual official success Y on requested reviews only. Separate role-specific ridge logistic models use standardized challenger-oriented margin clipped to +/-6 inches; C_ridge=1, unpenalized intercept. A fixed richer comparator adds continuous margin hinges, mirrored horizontal position, normalized height, zone height, speed/missingness and edge indicators. The C_ridge regularization constant is unrelated to continuation cost C(s, k).
+
+Training labels through inning 11 comprise 1,123 batting and 1,460 defensive reviews from the original 603 games. Three folds are assigned by game_pk modulo 3; whole games stay together. Evaluation reviewed pitches total 2,660 batting and 3,157 defensive reviews, including recorded extras. These counts are intentionally different from the old regulation positive-inventory primary population. [E2]
+
+The raw logistic model has low overall loss but poor middle-bin calibration: predictions near 20-40% often have zero observed successes, while predictions near 60-80% often have all successes. We therefore add a monotone isotonic calibration estimate of success against margin, fitted to actual training-review labels. The change follows a diagnosed fitness failure; all raw-model outputs remain preserved. The evaluation data were already explored and are not newly independent confirmation. [E2, E8]
+
+Role	Raw logistic evaluation Brier	Recalibrated Brier
+Batter	0.016337	0.000714
+Defense	0.015135	0.000301
+
+Isotonic calibration is monotone and interpretable, but step-like predictions of 0 or 1 are conditional model outputs. They do not prove certainty or overcome selective labels. A held-out training fold can contain a rare failure assigned nearly 1, making log loss sensitive to boundary observations; every fold’s Brier/log loss is reported. No outcome on an unreviewed call is replaced by a geometry label.
+
+Reproduce:02_probability.py,08_calibration_sensitivity.py. Full coefficients, knots, probabilities, raw calibration bins, game-fold metrics and reviewed-distance counts are in results/.
+
+
+--- PAGE BREAK ---
+
+
+3. Geometry, support and information assumptions
+
+Use physical pitch-center x, z and each batter’s recorded lower/upper bounds. In inches, qx=|x|-8.5 and qz=max(bottom-z, z-top). D=sqrt(max(qx,0)^2+max(qz,0)^2)+min(max(qx, qz),0)-1.45. D is positive outside the rectangle expanded by a modeled ball, with rounded corners. M=D for batting and -D for defense. For display, x is divided by half-plate width and mirrored by actual stance; height is normalized between reported bounds. Distance is computed before normalization.
+
+Reviewed-label support requires at least 20 training reviews from 10 games in a role-by-fixed-margin band. This is not the earlier opportunity-support requirement, a test of x/z support or a proof of transport. Deep call-favoring regions often lack reviewed labels. All modeling/extrapolation and the support flag are retained; unsupported is not zero probability.
+
+Transport assumption: conditional on the modeled observables, official review success among requested calls is informative about success if a similar unreviewed call had been reviewed. Private confidence, measurement error, selective technical availability and information not in the cache can violate it. Good reviewed-data calibration cannot test this assumption.
+
+The tracking scenario lets a policy use hindsight tracking-based probabilities. Information scenarios instead assume a latent margin distribution N(M, sigma^2), with sigma=1 or 2 inches centered on the recorded margin. We integrate the monotone probability curve analytically over that distribution. These are explicit posterior-information scenarios, not estimated sensory errors, a fitted player-perception model, or validated success probabilities for live decisions.
+
+A separate retrospective envelope discounts overturn odds on logged unrequested calls by 1/2 or 1/4 while holding continuation costs fixed. It diagnoses sensitivity to selective labels. Logged request status is not a deployable input to a policy about to choose whether to request. The envelope is not full off-policy evaluation. [E2, E9]
+
+
+--- PAGE BREAK ---
+
+
+4. Current-call value and the WP fitness failure
+
+The existing historical ruler estimates RE 288: expected remaining half-inning runs by eight base states, three out states, four ball counts and three strike counts. It uses 2021-24 regular-season data, shrunk toward base-out means with 100 pseudo-observations. Ball/strike transition stakes are reused as a common ruler; its uncertainty is not included in the primary bootstrap.
+
+For a ball, increment balls; at three balls force a walk, reset the count and advance only forced runners. A bases-loaded walk scores one. For a strike, increment strikes; at two strikes add an out and reset the count. If the third out occurs, remaining runs are zero. B_run=immediate ball runs+RE(after ball)-RE(after strike). For defense this is run prevention. All 288 transitions are independently checked. Two sparse raw stake cells are negative and are projected to zero in the inherited ruler; both are disclosed. [E3]
+
+A historical 54-parameter WP model has half-inning intercepts and nonnegative slopes for home score margin and batting-signed RE. It was trained 2021-24 and evaluated on 2025. In the new explored eligible-call evaluation its Brier score is 0.1568 and AUC 0.8516. Those scores do not validate hypothetical call transitions. The model can assign negative benefits across inning-ending strikeouts, with a worst discrepancy around 7.8 percentage points. These WP stakes are NOT used for primary policy rewards. [E3]
+
+The transition calculator nevertheless handles walks, forced runs, strikeouts, third outs, half switches, walk-off walks, home wins after the top of the ninth, and tied regulation completion. Exact transitions do not rescue an incoherent value function. The run ruler is a generic full-half-inning reward, not a win-optimal objective; it cannot justify actual game-ending recommendations or an estimate of wins gained.
+
+Reproduce:common.py values/walk;06_diagnostics.py transition and all_288_run_transitions.csv. Primary policy uses B_run, never the rejected WP stake.
+
+
+--- PAGE BREAK ---
+
+
+5. Future inventory value without foreknowledge
+
+A focal team can have future opportunities on both offense and defense. The process is learned only from the 603 training games. State summaries are half-inning, home/away team, home-score sign and outs. Played half-innings with zero adverse calls remain in arrival denominators. Missing later halves contribute termination probability; a home lead after the top of the ninth prevents a bottom half.
+
+For each future half, estimate its expected opportunity count and a joint distribution of modeled success probability and call benefit. Sparse mark pools fall back to neighboring stages/same role, then the role pool. Forecast current-half opportunities AFTER the current call from training means conditional on stage/team/score sign/outs, with disclosed pooling. The evaluation game’s actual later calls are never inputs to that local forecast. [E4]
+
+Let V_k be future expected run-equivalent reward with k challenges. In an exogenous marked-Poisson opportunity process, over an expected-arrival clock u: dV_k/du = E[(pB-(1-p)(V_k-V_(k-1)))_+]. C(s, k)=V_k-V_(k-1). The maximum is inside the expectation over the next observed mark. We do not optimize each evaluation path backward using its known future opportunities.
+
+At a half boundary, continuation averages over the training-estimated next-score/termination distribution. A midpoint numerical integration uses 32 steps; 64 steps check numerical stability. Joint p/B marks are compressed into fixed bins; their approximation is separately checked. The extra-through 11 scenario applies the rule that zero inventory becomes one at the start of an extra inning; it remains an exogenous continuation approximation.
+
+Counts are approximated by a Poisson process and marks by empirical pooled distributions. Serial dependence, strategic pitch selection and future state changes after a reversal are not fully modeled. The local formula assumes continuation differs primarily through failed-review inventory loss; a full branch-specific counterfactual baseball simulator has not been built.
+
+
+--- PAGE BREAK ---
+
+
+6. Decisions and sequential policy comparison
+
+Use EV=pB-(1-p)C. When B+C>0, EV>0 exactly when p>C/(B+C). A successful review receives modeled reward B and retains inventory; failure receives zero correction reward and loses one. If both B and C are zero, preserve on the tie. Costs and benefits share run-equivalent units throughout.
+
+Local comparisons use observed one/two allowance at each eligible call and publish all four request/EV categories. A positive unrequested local value is an opportunity under the specified information model, not an observed player mistake or an independently measured loss. We do not sum those local values and call the sum a policy gain. [E6]
+
+Sequential evaluation begins each recorded team-game with two challenges. At every offered call carry probabilities pi_0, pi_1, pi_2 of each allowance. A request at k loses mass pi_k(1-p) to k-1 and contributes pi_k pB to expected reward. Success keeps mass at k. This integrates review outcome randomness exactly along the recorded path. The five fixed strategies are logged requests, p>=0.50, one/two thresholds 0.80/0.50, inning thresholds 0.80/0.65/0.50, and the EV rule. No thresholds were optimized against evaluation results. [E5]
+
+The logged strategy is the observed request schedule applied whenever simulated allowance permits; it is not an identified behavioral policy under different inventories. Counterfactual choices could alter hitters, outs, scores, subsequent pitches and player behavior. We keep those paths fixed and label the output sequential replay. It is neither randomized evaluation nor justified off-policy evaluation with known behavior propensities.
+
+The regulation target has 2,676 team-games. Extra-through 11 reward includes a longer horizon and cannot be ranked as an isolated effect of continuation against a regulation-only total. Opportunity-level recommendation sensitivity for regulation calls remains comparable within the declared target.
+
+
+--- PAGE BREAK ---
+
+
+7. Numerical results, uncertainty and practical importance
+
+Probability/information specification	EV minus fixed0.50 reward/team-game
+Monotone calibrated tracking	0.00118
+Assumed1-inch uncertainty	0.06253
+Assumed2-inch uncertainty	0.09840
+Raw ridge-logistic tracking	0.02719
+
+The recalibrated tracking contrast is 0.001184, working joint interval [0.000446,0.001713], bootstrap SE 0.000320. The result is small relative to the raw-model advantage and to the assumed-information scenario range. Sampling precision does not justify treating one information scenario as truth. [E5, E8]
+
+The primary joint procedure resamples 603 training games and refits official-success calibration plus the entire empirical future process; it independently resamples 1,338 evaluation games and compares policies in paired draws. There are 100 replicates. Separate 500-replicate evaluation-only intervals condition on every nuisance fit. Both are labeled; the narrower conditional interval is not substituted for the broader joint scope.
+
+These are working bootstrap uncertainty intervals, not guaranteed coverage under nonregular isotonic estimation or exploratory model choice. The historical run ruler, pool/support definitions, model choices, private information, selective-label transport, path invariance and across-game team dependence remain outside the intervals. They are pointwise, not simultaneous. The bootstrap does not turn the project into independent confirmation.
+
+Future-frequency 0.5/1.5 and future-benefit 0.5/1.5 scenarios are all retained. A small interval containing or excluding zero is not equivalence or practical usefulness. Our strongest result is sensitivity of the estimated incremental policy value to probability calibration and information assumptions, not proof of irrational conservation.
+
+
+--- PAGE BREAK ---
+
+
+8. Fixed cases, originality and the presentation recommendation
+
+The verified July 30 Feduccia review has M=+0.035 inches, B_run=0.712, and calibrated tracking C(1)=0.182, C(2)=0.0006. The official reversal was ball four to strike three. Tracking predicts success near 1; this is not a claim that the catcher had near-certain live information. The assumed 1-inch scenario puts this same pitch near 51% success and still makes its modeled current value positive. [E7]
+
+A second Feduccia pitch was chosen under the initial logistic model because its one/two recommendations differed. We keep that exact pitch when the calibrated model removes the flip; we do not replace the player or search for a favorable case. This demonstrates model dependence more honestly than an impressive isolated recommendation. Names, pitch keys, counts, scores, states and every calculation are supplied.
+
+Pipping-Gamón, Sissman, Dodson and Wyner (2026), Challenge or Pass?, already formulate a dynamic ABS challenge policy using immediate value, imperfect location information and future inventory. Lee et al. (2026) already study opportunity-based decisions and remaining allowance. The decision theory is standard. New local work here is the reproducible implementation, calibration/fitness audit, and documented sensitivity of this dataset’s replay comparisons. Publication priority is not claimed.
+
+Recommendation: retain the existing research’s defensible association/event-coverage narrative. If space permits, add only a clearly labeled model-based boundary or the fixed case to explain why higher selected accuracy and lower correction yield do not settle strategy. Do not print “teams are too conservative,” “optimal policy,” or “wins gained” from this implementation.
+
+What would make this operational
+
+Estimate or validate the player-information set, build a state-coherent win-value model with correct terminal behavior, model counterfactual future states, and validate a frozen policy on new authorized games. The reserved 483 games remain closed. No poster redesign, submission, or independent evaluation occurred.
+
+Literature: https://arxiv.org/html/2610.39452v1 ; https://arxiv.org/html/2609.25525v1 ; MLB ABS metrics: https://baseballsavant.mlb.com/abs-metrics-documentation . Code order:01_prepare,02_probability,03_future,04_decisions,05_joint_uncertainty,06_diagnostics,08_calibration_sensitivity,09_calibrated_joint_uncertainty,10_final_figures. All baseline outputs are preserved.

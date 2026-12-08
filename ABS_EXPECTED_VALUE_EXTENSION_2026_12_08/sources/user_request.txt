@@ -1,0 +1,259 @@
+# ABS Research Extension — Expected Value and Optimal Challenge Decisions
+
+We have less than 48 hours before our STC220 research presentation at Princeton. Build upon our existing ABS research to answer a more compelling baseball operations question:
+
+**Are teams too conservative with their final ABS challenge, and when is a challenge worth using?**
+
+Our existing research establishes that defensive players with one challenge remaining challenge less frequently, succeed more frequently, but correct fewer calls per eligible opportunity. This does not establish whether conserving challenges is strategically justified.
+
+We now want to investigate that question using expected value and sequential decision theory.
+
+Work autonomously, prioritize a statistically defensible minimum viable model, and produce actual results as quickly as possible. Do not spend time redesigning the poster until the analysis is complete.
+
+## 1. Audit existing resources
+
+Review our existing repository, pitch-level dataset, ABS review outcomes, reconstructed challenge inventories, spatial models, and game-state variables.
+
+Determine whether we have sufficient data to estimate:
+
+- Probability of a successful challenge.
+- Value of correcting an incorrect call.
+- Expected future value of preserving a challenge.
+- Actual player decisions relative to a model-based decision boundary.
+
+Reuse existing code and validated data wherever possible.
+
+Preserve the 483 reserved games as untouched data. Do not use them for exploratory tuning.
+
+## 2. Estimate overturn probability
+
+Build a calibrated probability model estimating the probability that a challenge will successfully overturn an umpire's call.
+
+Use actual ABS review outcomes as labels.
+
+Consider:
+
+- Signed challenge-oriented distance from the strike-zone boundary.
+- Horizontal and vertical pitch location.
+- Nearest strike-zone edge.
+- Batter-specific strike-zone dimensions.
+- Relevant pitch-tracking characteristics.
+
+Start with a simple, interpretable logistic regression or generalized additive model rather than unnecessary model complexity.
+
+Evaluate:
+
+- Calibration.
+- Brier score.
+- Log loss.
+- Game-grouped cross-validation.
+- Observations and success rates across location and distance bands.
+- Uncertainty in estimated probabilities.
+
+Critically address selection bias: official ABS outcomes are observed only when players challenge. Players may possess information that is unavailable in our dataset.
+
+Do not treat reconstructed geometry as an official label for unchallenged pitches.
+
+Where extrapolation to unchallenged pitches is necessary, explicitly state the assumptions and perform sensitivity analysis. Identify unsupported regions.
+
+## 3. Estimate the value of correcting a call
+
+Build or reuse a baseball win probability model based on:
+
+- Inning and half-inning.
+- Score differential.
+- Outs.
+- Base occupancy.
+- Ball-strike count.
+- Batting or defensive team perspective.
+
+For every eligible pitch, reconstruct the resulting game state under both possible rulings.
+
+Estimate:
+
+B = WP(corrected call) − WP(original call)
+
+Handle walks, strikeouts, forced runner advancement, scoring plays, inning endings, and game-ending situations correctly.
+
+Validate the win probability model using game-grouped evaluation and calibration.
+
+If the available data are insufficient for reliable win probability estimation, implement a run-expectancy-based alternative and clearly distinguish expected runs from win probability.
+
+Produce an interpretable figure showing how the value of correcting a call changes across counts, innings, and game situations.
+
+## 4. Estimate the future value of retaining a challenge
+
+This is the central analytical contribution.
+
+Estimate the expected marginal value of having an additional ABS challenge available during the remainder of a game.
+
+Define:
+
+C(s,k) = V(s,k) − V(s,k−1)
+
+where s represents the current game state and k represents challenges remaining.
+
+Account for the fact that a successful challenge preserves the inventory while an unsuccessful challenge consumes one challenge.
+
+Start with a tractable backward-induction or Monte Carlo model using historical future challenge opportunities.
+
+Estimate future opportunity distributions conditional on relevant game states, including inning and role.
+
+Compare the value of retaining:
+
+- A first challenge when none would otherwise remain.
+- A second challenge when one would otherwise remain.
+
+Avoid using information that would not have been available at the time of the decision.
+
+If historical game trajectories are held fixed, explicitly label the calculation as a replay approximation rather than a complete counterfactual baseball simulation.
+
+Perform sensitivity analysis under different assumptions about future opportunity frequency, overturn probability, call value, and player information.
+
+## 5. Derive the challenge decision boundary
+
+Begin with the simplified expected-value model:
+
+EV(challenge) = p × B − (1−p) × C
+
+where:
+
+- p = estimated probability of a successful overturn.
+- B = estimated benefit of correcting the current call.
+- C = expected future value lost by consuming a challenge.
+
+Challenge when EV is positive.
+
+Derive the minimum required probability of success:
+
+p* = C / (B+C)
+
+Then extend this model, if feasible, to account for the different future game states resulting from successful challenges, unsuccessful challenges, and declining to challenge.
+
+Verify that all quantities use compatible units.
+
+Produce decision boundaries separately for one and two challenges remaining.
+
+Investigate how the boundaries change with:
+
+- Inning.
+- Count.
+- Score differential.
+- Call value.
+- Remaining challenges.
+- Pitch location.
+
+Do not assume that the decision boundary must have a particular shape. Let the estimated data and model determine it.
+
+## 6. Compare the model against actual player decisions
+
+Apply the decision model to observed eligible opportunities.
+
+Classify decisions as:
+
+- Positive modeled EV, challenge made.
+- Positive modeled EV, no challenge made.
+- Negative modeled EV, challenge made.
+- Negative modeled EV, no challenge made.
+
+Calculate the frequency and magnitude of potential missed opportunities under each inventory level.
+
+Investigate whether players with one challenge remaining appear more conservative than the model recommends.
+
+Do not automatically label a decision as a player mistake. The player may have private information unavailable to our model.
+
+Do not sum local decision EVs and describe the total as actual wins gained or lost. Evaluate cumulative policy value through an appropriate sequential model or clearly label it as an approximation.
+
+## 7. Compare alternative strategies
+
+Where computationally feasible, compare:
+
+- Observed player behavior.
+- Always challenging above a fixed probability threshold.
+- An inventory-dependent threshold strategy.
+- An inning-dependent threshold strategy.
+- Our expected-value decision policy.
+
+Evaluate policies through game-level simulation or appropriate off-policy evaluation.
+
+Report uncertainty and identify assumptions that prevent reliable comparison.
+
+Determine whether our model offers meaningful improvements over simpler decision rules.
+
+## 8. Individual case study
+
+Use an actual catcher or batter from our existing analysis.
+
+Identify representative game situations where:
+
+- The model recommends challenging.
+- The model recommends preserving.
+- The recommendation differs depending on the number of challenges remaining.
+
+Show the pitch location, count, inning, score, overturn probability, current call value, future challenge value, and expected net benefit.
+
+Make the example understandable to an MLB executive without a statistical background.
+
+## 9. Produce professional research figures
+
+Prioritize the following figures:
+
+1. Calibrated overturn probability versus distance from the strike-zone boundary, with confidence intervals and observation counts.
+2. Future value of retaining a challenge by inning, separately for one and two challenges remaining.
+3. Decision boundary showing the required overturn probability as a function of call value.
+4. Strike-zone maps showing where challenges have positive or negative modeled expected value under representative game situations.
+5. Actual player behavior compared with model recommendations.
+6. One real-pitch case study illustrating the complete calculation.
+
+Use consistent scales, large black typography, accessible colors, informative axes, and minimal unnecessary text.
+
+Do not produce decorative figures or illustrative results presented as empirical findings.
+
+## 10. Statistical rigor
+
+For every major finding, report:
+
+- Sample size.
+- Model specification.
+- Assumptions.
+- Validation results.
+- Point estimates.
+- Confidence or uncertainty intervals.
+- Sensitivity to alternative specifications.
+- Relevant limitations.
+
+Use game-level resampling or another defensible dependence-aware procedure.
+
+Propagate uncertainty from overturn probability, game-state valuation, and future challenge valuation into the decision boundary where computationally feasible.
+
+Distinguish observed findings from model-based projections.
+
+If conclusions depend substantially on unverifiable assumptions, present scenario ranges rather than claiming a uniquely optimal policy.
+
+## 11. Time management
+
+We have less than 48 hours.
+
+First, build a working end-to-end baseline with interpretable models and reproducible results.
+
+Then improve the weakest component and conduct sensitivity analyses.
+
+Do not spend excessive time developing computationally expensive models before establishing whether the basic approach produces meaningful findings.
+
+If a component is not feasible with the available data, identify the specific reason and implement the simplest scientifically defensible alternative.
+
+## 12. Final deliverables
+
+Produce:
+
+- Reproducible analysis scripts.
+- Numerical results and model diagnostics.
+- Publication-quality figures.
+- A detailed statistical methods document.
+- A concise research summary understandable to a layperson.
+- A critical assessment of whether the findings justify claims about excessive conservatism.
+- A recommendation for integrating the new analysis into our existing research poster.
+
+The objective is not to manufacture an impressive result. It is to discover whether we can quantify the trade-off between correcting a call now and preserving the opportunity to correct a more valuable call later.
+
+Be critical, transparent, and efficient. Begin implementation immediately.

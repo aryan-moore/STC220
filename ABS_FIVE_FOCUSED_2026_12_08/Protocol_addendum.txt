@@ -1,0 +1,18 @@
+Structural correction before inspecting new model output — December 8, 2026
+
+Code review identified a deterministic redundancy: bank = 2 - prior reviews +
+prior successful reviews, within regulation. Holding both review totals and
+success totals fixed would mechanically fix the exposure. The primary models
+therefore omit own_reviews and opp_reviews and retain own/opp prior successes,
+eligible opportunities elapsed and opportunities since review. This applies to
+every investigation, without a change in population or outcome. The baseline
+positive-bank indicator still distinguishes opponent one from two; adding the
+exhausted indicator tests the additional zero-bank category. Its coefficient
+uses opponent bank two as reference, while the standardized probability contrast
+compares zero against the defined mixture of banks one/two.
+
+The first attempt was interrupted to replace sparse arithmetic with dense
+arithmetic for small models (same objective); a second was interrupted for this
+structural correction. No new coefficients, estimates, p-values or prediction
+scores had been inspected. Do not describe this as untouched preregistration:
+earlier project results and the support audit were already known.

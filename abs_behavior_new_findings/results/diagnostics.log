@@ -1,0 +1,20 @@
+B 1 game bootstrap complete
+B 1 game_team bootstrap complete
+B 1 game bootstrap complete
+B 1 game_team bootstrap complete
+B 1 game bootstrap complete
+B 1 game_team bootstrap complete
+B 1 game bootstrap complete
+B 1 game_team bootstrap complete
+A 1 game bootstrap complete
+A 1 game_team bootstrap complete
+A 1 game bootstrap complete
+A 1 game_team bootstrap complete
+/Users/aryanmoore/Documents/Classes/STC220/abs_behavior_new_findings/scripts/grids.py:34: RuntimeWarning: invalid value encountered in divide
+  if self.direction=='A':contrast=np.log(risks[...,3]/risks[...,2])-np.log(risks[...,1]/risks[...,0])
+A 1 game bootstrap complete
+A 1 game_team bootstrap complete
+A 1 game bootstrap complete
+A 1 game_team bootstrap complete
+Distribution and subgroup diagnostics complete
+Catcher game sensitivity complete

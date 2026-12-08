@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "primary_calls": 188169,
+  "evaluation_games": 1338,
+  "protected_games_excluded": 483,
+  "duplicate_primary_keys": 0,
+  "four_decision_categories_sum_correctly": true,
+  "ev_and_threshold_identities": true,
+  "calibrated_max_C_difference_steps32_vs64": 1.135379017191962e-08,
+  "calibrated_max_C_difference_compressed_vs_all_marks": 7.889767260349512e-08,
+  "units": "run-equivalents",
+  "scope": "Numerical checks only; not identification or uncertainty coverage."
+}

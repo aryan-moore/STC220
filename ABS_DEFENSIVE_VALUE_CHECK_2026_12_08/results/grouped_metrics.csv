@@ -1,0 +1,3 @@
+model,logloss,brier
+Simple favorable additive,0.6429695119214903,0.22443729103906235
+Simple favorable value/late interactions,0.6437579706300558,0.2246441101193764

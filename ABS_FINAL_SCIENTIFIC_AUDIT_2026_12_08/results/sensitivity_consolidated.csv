@@ -1,0 +1,131 @@
+family,role,method,outcome,target,estimate,ci_low,ci_high,units,source
+request regression,Batter,M0: inventory only,request difference,pooled,1.480936670112534,-2.1163433290839353,5.078216669309003,requests /1000,model_estimates.csv; game CI; h uncertainty fixed
+request regression,Batter,M0: inventory only,request difference,pooled_h,1.4809366701125022,-2.1163433290850837,5.078216669310088,requests /1000,model_estimates.csv; game CI; h uncertainty fixed
+request regression,Batter,M1: essential context,request difference,pooled,-12.638229823330093,-16.1051276110678,-9.171332035592384,requests /1000,model_estimates.csv; game CI; h uncertainty fixed
+request regression,Batter,M1: essential context,request difference,pooled_h,-14.190462080917799,-18.140654593492233,-10.240269568343363,requests /1000,model_estimates.csv; game CI; h uncertainty fixed
+request regression,Batter,M2: context + continuous geometry,request difference,pooled,-11.814937224757655,-15.138910752750089,-8.490963696765219,requests /1000,model_estimates.csv; game CI; h uncertainty fixed
+request regression,Batter,M2: context + continuous geometry,request difference,pooled_h,-13.090217194796361,-16.81918733576777,-9.361247053824952,requests /1000,model_estimates.csv; game CI; h uncertainty fixed
+request regression,Batter,M3: M2 + inventory/location,request difference,pooled,-11.90458030234661,-15.228382646379549,-8.58077795831367,requests /1000,model_estimates.csv; game CI; h uncertainty fixed
+request regression,Batter,M3: M2 + inventory/location,request difference,pooled_h,-13.082439333635664,-16.802225618760417,-9.362653048510909,requests /1000,model_estimates.csv; game CI; h uncertainty fixed
+request regression,Defense,M0: inventory only,request difference,pooled,-5.5000638203738905,-7.211607368293336,-3.7885202724544453,requests /1000,model_estimates.csv; game CI; h uncertainty fixed
+request regression,Defense,M0: inventory only,request difference,pooled_h,-5.5000638203741214,-7.211607368293642,-3.7885202724546017,requests /1000,model_estimates.csv; game CI; h uncertainty fixed
+request regression,Defense,M1: essential context,request difference,pooled,-11.114198106511868,-12.810195062484935,-9.418201150538799,requests /1000,model_estimates.csv; game CI; h uncertainty fixed
+request regression,Defense,M1: essential context,request difference,pooled_h,-12.220402559214651,-14.132161584425912,-10.30864353400339,requests /1000,model_estimates.csv; game CI; h uncertainty fixed
+request regression,Defense,M2: context + continuous geometry,request difference,pooled,-11.555279781275724,-13.096785237814867,-10.013774324736582,requests /1000,model_estimates.csv; game CI; h uncertainty fixed
+request regression,Defense,M2: context + continuous geometry,request difference,pooled_h,-12.534555374762682,-14.249264806859772,-10.81984594266559,requests /1000,model_estimates.csv; game CI; h uncertainty fixed
+request regression,Defense,M3: M2 + inventory/location,request difference,pooled,-11.655943714098141,-13.19384371101818,-10.118043717178104,requests /1000,model_estimates.csv; game CI; h uncertainty fixed
+request regression,Defense,M3: M2 + inventory/location,request difference,pooled_h,-12.56479439167,-14.276666869372752,-10.852921913967249,requests /1000,model_estimates.csv; game CI; h uncertainty fixed
+previous weighting,Batter,full_standardization,request_difference,full opportunities,-12.73298874057202,-17.367543076783328,-8.098434404360713,per1000_opportunities,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Batter,full_standardization,success_difference,full opportunities,-0.615152234192412,-5.66468892533988,4.434384456955056,per100_challenges_or_percentage_points,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Batter,full_standardization,yield_difference,full opportunities,-6.250898580029324,-8.721482353403495,-3.780314806655153,per1000_opportunities,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Batter,doubly_robust_full,request_difference,full opportunities,-11.45139018534045,-17.37266784703779,-5.530112523643114,per1000_opportunities,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Batter,doubly_robust_full,success_difference,full opportunities,-3.6408080796048403,-10.259125667681982,2.9775095084723007,per100_challenges_or_percentage_points,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Batter,doubly_robust_full,yield_difference,full opportunities,-6.792444970969217,-9.326323853280105,-4.258566088658329,per1000_opportunities,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Batter,overlap_full,request_difference,original overlap,-15.865796270537379,-20.218906934066403,-11.512685607008354,per1000_opportunities,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Batter,overlap_full,success_difference,original overlap,2.2719973807577953,-2.0832529578294365,6.627247719345027,per100_challenges_or_percentage_points,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Batter,overlap_full,yield_difference,original overlap,-6.104527103319213,-8.850728537574048,-3.3583256690643783,per1000_opportunities,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Batter,strict_cells,request_difference,"strict rows, method-dependent weights",-3.1613170935605033,-6.262209717109282,-0.06042447001172491,per1000_opportunities,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Batter,strict_cells,success_difference,"strict rows, method-dependent weights",-1.2829720938041578,-8.746638912591111,6.180694724982795,per100_challenges_or_percentage_points,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Batter,strict_cells,yield_difference,"strict rows, method-dependent weights",-1.1067113745809034,-2.6417798285243004,0.4283570793624938,per1000_opportunities,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Batter,fixed_fit_selected,request_difference,"strict rows, method-dependent weights",-5.251685577068493,-8.488750361619195,-2.0146207925177904,per1000_opportunities,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Batter,fixed_fit_selected,success_difference,"strict rows, method-dependent weights",1.2296297905704883,-6.678460287056706,9.137719868197681,per100_challenges_or_percentage_points,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Batter,fixed_fit_selected,yield_difference,"strict rows, method-dependent weights",-1.0822567265548078,-2.738402004803981,0.5738885516943655,per1000_opportunities,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Batter,selected_refit_overlap,request_difference,"strict rows, method-dependent weights",-5.733531213540956,-8.854048675540072,-2.6130137515418386,per1000_opportunities,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Batter,selected_refit_overlap,success_difference,"strict rows, method-dependent weights",1.6851602795325882,-5.8144004690350926,9.184721028100268,per100_challenges_or_percentage_points,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Batter,selected_refit_overlap,yield_difference,"strict rows, method-dependent weights",-1.124921319505064,-2.6540931820000346,0.4042505429899066,per1000_opportunities,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Defense,full_standardization,request_difference,full opportunities,-11.657331666511952,-13.876270565767046,-9.43839276725686,per1000_opportunities,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Defense,full_standardization,success_difference,full opportunities,6.310026938844748,0.6725587179780801,11.947495159711416,per100_challenges_or_percentage_points,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Defense,full_standardization,yield_difference,full opportunities,-5.244206029307686,-6.82302674706891,-3.665385311546462,per1000_opportunities,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Defense,doubly_robust_full,request_difference,full opportunities,-10.727364762148493,-13.905977051908103,-7.548752472388884,per1000_opportunities,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Defense,doubly_robust_full,success_difference,full opportunities,3.9684904595059134,-3.6658783911891266,11.602859310200953,per100_challenges_or_percentage_points,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Defense,doubly_robust_full,yield_difference,full opportunities,-5.013753833950779,-6.810940640559823,-3.2165670273417346,per1000_opportunities,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Defense,overlap_full,request_difference,original overlap,-14.484314386480765,-16.56117722740267,-12.407451545558862,per1000_opportunities,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Defense,overlap_full,success_difference,original overlap,9.414616743581632,5.366262645361342,13.462970841801923,per100_challenges_or_percentage_points,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Defense,overlap_full,yield_difference,original overlap,-5.40986891227588,-6.784710894954262,-4.035026929597498,per1000_opportunities,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Defense,strict_cells,request_difference,"strict rows, method-dependent weights",-3.751942239552104,-4.894388461659469,-2.6094960174447395,per1000_opportunities,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Defense,strict_cells,success_difference,"strict rows, method-dependent weights",3.464040959535444,-3.086530850110051,10.014612769180939,per100_challenges_or_percentage_points,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Defense,strict_cells,yield_difference,"strict rows, method-dependent weights",-0.6881929837953449,-1.2433046235026841,-0.13308134408800565,per1000_opportunities,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Defense,fixed_fit_selected,request_difference,"strict rows, method-dependent weights",-4.843951608152423,-6.265037092305335,-3.422866123999511,per1000_opportunities,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Defense,fixed_fit_selected,success_difference,"strict rows, method-dependent weights",8.533179037981037,1.1657889851712069,15.900569090790867,per100_challenges_or_percentage_points,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Defense,fixed_fit_selected,yield_difference,"strict rows, method-dependent weights",-0.4398169752503893,-1.0722160190251295,0.1925820685243509,per1000_opportunities,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Defense,selected_refit_overlap,request_difference,"strict rows, method-dependent weights",-5.190232332882224,-6.583798483982373,-3.796666181782075,per1000_opportunities,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Defense,selected_refit_overlap,success_difference,"strict rows, method-dependent weights",7.1831457103468415,0.7295276491617031,13.63676377153198,per100_challenges_or_percentage_points,abs_methods_extension/results/weighting_estimates.csv; reused
+previous weighting,Defense,selected_refit_overlap,yield_difference,"strict rows, method-dependent weights",-0.632300657898536,-1.1822087129698016,-0.08239260282727034,per1000_opportunities,abs_methods_extension/results/weighting_estimates.csv; reused
+spatial specificity,Batter,M3 versus M2,log_odds_shift_clear_minus_borderline,pooled role opportunities,-0.0937334703496085,-0.4100581706129614,0.22259122991374442,log odds difference,interaction_assessment.csv
+spatial specificity,Batter,M3 versus M2,cv_logloss_M3_minus_M2,pooled role opportunities,5.891500149785023e-05,-8.79784985633922e-05,0.000216677660853608,OOF log loss difference,interaction_assessment.csv
+spatial specificity,Defense,M3 versus M2,log_odds_shift_clear_minus_borderline,pooled role opportunities,-0.16428138932873795,-0.4098634019693572,0.08130062331188134,log odds difference,interaction_assessment.csv
+spatial specificity,Defense,M3 versus M2,cv_logloss_M3_minus_M2,pooled role opportunities,0.0002829607589984464,-1.6399199042328402e-05,0.00082962397875256,OOF log loss difference,interaction_assessment.csv
+potential value,Batter,1,modeled_pB_burden_per1000,pooled exact cohort; descriptive,4.143224602486154,3.6685945277031644,4.617854677269144,modeled run equivalents /1000,potential_value_intervals.csv; fixed probability/value inputs
+potential value,Batter,2,modeled_pB_burden_per1000,pooled exact cohort; descriptive,3.7204781861334575,3.4473890797061473,3.9935672925607677,modeled run equivalents /1000,potential_value_intervals.csv; fixed probability/value inputs
+potential value,Batter,one_minus_two,modeled_pB_burden_per1000,pooled exact cohort; descriptive,0.42274641635269655,-0.11035663249461575,0.9558494652000089,modeled run equivalents /1000,potential_value_intervals.csv; fixed probability/value inputs
+potential value,Defense,1,modeled_pB_burden_per1000,pooled exact cohort; descriptive,1.11766867776506,0.9499182214813531,1.2854191340487668,modeled run equivalents /1000,potential_value_intervals.csv; fixed probability/value inputs
+potential value,Defense,2,modeled_pB_burden_per1000,pooled exact cohort; descriptive,1.0303388611355997,0.9345576623935404,1.126120059877659,modeled run equivalents /1000,potential_value_intervals.csv; fixed probability/value inputs
+potential value,Defense,one_minus_two,modeled_pB_burden_per1000,pooled exact cohort; descriptive,0.08732981662946038,-0.10305586461018607,0.2777154978691068,modeled run equivalents /1000,potential_value_intervals.csv; fixed probability/value inputs
+support coverage,Batter,reference_5p_3g,pitch_coverage,rule-specific,0.7112797634309351,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Batter,reference_5p_3g,request_coverage,rule-specific,0.24539170506912442,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Batter,reference_5p_3g,correction_coverage,rule-specific,0.1375579598145286,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Batter,same_cells_1p_1g,pitch_coverage,rule-specific,0.9301574278242142,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Batter,same_cells_1p_1g,request_coverage,rule-specific,0.7200460829493087,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Batter,same_cells_1p_1g,correction_coverage,rule-specific,0.6182380216383307,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Batter,same_cells_10p_5g,pitch_coverage,rule-specific,0.5785686204126285,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Batter,same_cells_10p_5g,request_coverage,rule-specific,0.1294162826420891,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Batter,same_cells_10p_5g,correction_coverage,rule-specific,0.04327666151468315,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Batter,drop_inning,pitch_coverage,rule-specific,0.9742235440917559,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Batter,drop_inning,request_coverage,rule-specific,0.8310291858678955,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Batter,drop_inning,correction_coverage,rule-specific,0.7395672333848532,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Batter,drop_count,pitch_coverage,rule-specific,0.9670273319316958,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Batter,drop_count,request_coverage,rule-specific,0.9055299539170507,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Batter,drop_count,correction_coverage,rule-specific,0.8531684698608965,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Batter,drop_stand,pitch_coverage,rule-specific,0.8272567218775105,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Batter,drop_stand,request_coverage,rule-specific,0.39285714285714285,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Batter,drop_stand,correction_coverage,rule-specific,0.2403400309119011,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Batter,drop_score,pitch_coverage,rule-specific,0.8321111737859597,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Batter,drop_score,request_coverage,rule-specific,0.45852534562211983,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Batter,drop_score,correction_coverage,rule-specific,0.3075734157650695,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Batter,drop_band,pitch_coverage,rule-specific,0.9438661265234262,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Batter,drop_band,request_coverage,rule-specific,0.881336405529954,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Batter,drop_band,correction_coverage,rule-specific,0.8964451313755796,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Batter,coarse,pitch_coverage,rule-specific,0.9957950874314138,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Batter,coarse,request_coverage,rule-specific,0.9589093701996928,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Batter,coarse,correction_coverage,rule-specific,0.9173106646058733,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Batter,continuous_full_cohort,pitch_coverage,rule-specific,1.0,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Batter,continuous_full_cohort,request_coverage,rule-specific,1.0,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Batter,continuous_full_cohort,correction_coverage,rule-specific,1.0,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Defense,reference_5p_3g,pitch_coverage,rule-specific,0.8853651395373924,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Defense,reference_5p_3g,request_coverage,rule-specific,0.25684821140831454,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Defense,reference_5p_3g,correction_coverage,rule-specific,0.11006114508060033,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Defense,same_cells_1p_1g,pitch_coverage,rule-specific,0.9732174502642812,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Defense,same_cells_1p_1g,request_coverage,rule-specific,0.7276828875281985,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Defense,same_cells_1p_1g,correction_coverage,rule-specific,0.632017787659811,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Defense,same_cells_10p_5g,pitch_coverage,rule-specific,0.8208050174903302,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Defense,same_cells_10p_5g,request_coverage,rule-specific,0.1308411214953271,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Defense,same_cells_10p_5g,correction_coverage,rule-specific,0.018343524180100056,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Defense,drop_inning,pitch_coverage,rule-specific,0.9878492287303715,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Defense,drop_inning,request_coverage,rule-specific,0.807927811795037,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Defense,drop_inning,correction_coverage,rule-specific,0.7176209005002779,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Defense,drop_count,pitch_coverage,rule-specific,0.984990676960535,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Defense,drop_count,request_coverage,rule-specific,0.8536899774411859,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Defense,drop_count,correction_coverage,rule-specific,0.7676486937187327,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Defense,drop_stand,pitch_coverage,rule-specific,0.9287519455103016,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Defense,drop_stand,request_coverage,rule-specific,0.411214953271028,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Defense,drop_stand,correction_coverage,rule-specific,0.2573652028904947,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Defense,drop_score,pitch_coverage,rule-specific,0.9323039464965405,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Defense,drop_score,request_coverage,rule-specific,0.4250725104737351,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Defense,drop_score,correction_coverage,rule-specific,0.2579210672595887,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Defense,drop_band,pitch_coverage,rule-specific,0.9854683864207233,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Defense,drop_band,request_coverage,rule-specific,0.9822752175314212,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Defense,drop_band,correction_coverage,rule-specific,0.980544747081712,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Defense,coarse,pitch_coverage,rule-specific,0.998929006210223,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Defense,coarse,request_coverage,rule-specific,0.9761521108604576,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Defense,coarse,correction_coverage,rule-specific,0.9588660366870484,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Defense,continuous_full_cohort,pitch_coverage,rule-specific,1.0,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Defense,continuous_full_cohort,request_coverage,rule-specific,1.0,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+support coverage,Defense,continuous_full_cohort,correction_coverage,rule-specific,1.0,,,fraction of observed cohort,support_ladder.csv; finite cohort count
+policy sensitivity,Both,calibrated_tracking,EV minus fixed .50,1338 completion-proxy games; fixed recorded sequence,0.0011843582076607388,0.0006677596731079566,0.0019144978100723157,modeled run equivalents /team-game,prior calibrated_policy_comparison.csv; conditional bootstrap CI
+policy sensitivity,Both,calibrated_uncertainty_1in,EV minus fixed .50,1338 completion-proxy games; fixed recorded sequence,0.06253375681517348,0.05915787127538427,0.06574594937574967,modeled run equivalents /team-game,prior calibrated_policy_comparison.csv; conditional bootstrap CI
+policy sensitivity,Both,calibrated_uncertainty_2in,EV minus fixed .50,1338 completion-proxy games; fixed recorded sequence,0.09840187200960239,0.09474285917190425,0.10220125191135816,modeled run equivalents /team-game,prior calibrated_policy_comparison.csv; conditional bootstrap CI
+policy sensitivity,Both,calibrated_half_frequency,EV minus fixed .50,1338 completion-proxy games; fixed recorded sequence,0.0011885863967872102,0.0006826849613794927,0.0018350692351772164,modeled run equivalents /team-game,prior calibrated_policy_comparison.csv; conditional bootstrap CI
+policy sensitivity,Both,calibrated_higher_frequency,EV minus fixed .50,1338 completion-proxy games; fixed recorded sequence,0.0011714449706558736,0.0006393135856228277,0.0017128059761530225,modeled run equivalents /team-game,prior calibrated_policy_comparison.csv; conditional bootstrap CI
+policy sensitivity,Both,calibrated_half_future_value,EV minus fixed .50,1338 completion-proxy games; fixed recorded sequence,0.0011885863967872102,0.0006740722998689691,0.0018676648749634287,modeled run equivalents /team-game,prior calibrated_policy_comparison.csv; conditional bootstrap CI
+policy sensitivity,Both,calibrated_higher_future_value,EV minus fixed .50,1338 completion-proxy games; fixed recorded sequence,0.001174502139951512,0.0006400409564921245,0.001899322530614794,modeled run equivalents /team-game,prior calibrated_policy_comparison.csv; conditional bootstrap CI
+policy sensitivity,Both,calibrated_extra_continuation,EV minus fixed .50,1338 completion-proxy games; fixed recorded sequence,0.001184358207660739,0.0006771919658380393,0.0019059101380499844,modeled run equivalents /team-game,prior calibrated_policy_comparison.csv; conditional bootstrap CI

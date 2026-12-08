@@ -1,0 +1,81 @@
+FROZEN EXPLORATORY AUDIT PROTOCOL - December 8, 2026
+
+Written before fitting the new baseline models. This is a bounded exploratory
+follow-up after extensive earlier analyses, not preregistration or confirmation.
+Existing results, spatial interactions, support losses and EV calibration failure
+are already known. No confirmatory p-values or new subgroup hypothesis search.
+
+Primary question: On the same tracked adverse-call cohort, how does the descriptive
+one-versus-two request association change with essential context and continuous
+geometry, and does an inventory-location interaction improve grouped validation?
+Secondary diagnostic: How do fine comparison cells change event coverage and the
+target population? Strategic value is a model-assumption sensitivity only.
+
+Data: existing spatial Batter/Defense pickles, 58,503/129,786 opportunities in
+1,339 previously explored games. Validate keys and split membership before fitting.
+Use existing permitted EV artifacts; subset exploration only for new value tables.
+The 483 reserved games stay closed. No raw database query, new outcome download,
+new participant ranking, poster modification or independent confirmation claim.
+
+Outcome: actual request (attempt) among all eligible adverse called pitches, role
+models separate. Official correction yield and reviewed success are secondary
+saved-result reproductions; unreviewed outcomes remain missing, not geometry labels.
+
+M0: intercept plus one-remaining indicator (unadjusted).
+M1: M0 plus count (12 categories), inning (9), outs (3), bases (8), team,
+month, stance, pitcher hand, home indicator, opposite inventory and own-score
+difference clipped at +/-5 (linear). No participant identity indicators/history.
+M2: M1 plus continuous geometry: fixed cubic B-splines in oriented margin
+(knots -3,-1,0,1,3; clipped -12,12), mirrored x (knots -1,0,1;
+clipped -2.5,2.5), normalized z (knots 0,.5,1; clipped -.75,1.75), x*z,
+and nearest edge sector. Rounded physical margin before normalization.
+M3: M2 plus one-remaining by the margin spline and edge indicators. All these
+interactions retained regardless of significance. Compare M2 common odds shift
+to M3 spatially varying shift. Main spatial basis and context identical.
+All models fixed ridge: summed logistic loss + .5*sum(beta^2), except intercept;
+scale nonconstant design columns using fit sample only. Fixed C=1; no tuning.
+M0 also shown as exact raw proportions; ridge M0 explicitly distinguished.
+Report convergence, coefficients, dimensionality and separation indicators.
+
+Estimands: pooled empirical opportunity standardization in each role, one minus
+two, plus prespecified four regions M<-3, [-3,-1), [-1,1], >1 inches. Also
+standardize on pooled h=e(1-e) target using saved full propensity to compare to
+original OW. Original normalized group-weighted result is separately labeled;
+finite empirical targets need not coincide. No causal intervention interpretation.
+Report probabilities, risk difference, probability ratio and odds shift/interaction
+contrast M>1 minus borderline. Larger absolute risk difference alone is not
+evidence of different spatial selectivity.
+
+Uncertainty: game-clustered score plus empirical-target influence, t(G-1).
+Publish separate two-way game/team clustered intervals with t(29). Conditional on
+fixed design, ridge, geometry and model selection; shrinkage and exploration
+uncertainty excluded. No claim of guaranteed coverage or causal identification.
+Validation: fixed five-fold shuffled game split seed 2201208, identical across
+models/roles; fit all transforms on training folds only. Out-of-fold log loss,
+Brier, AUC, calibration intercept/slope, 10 fixed probability bins, region by
+inventory observed/predicted rates; paired per-game M3-M2 loss difference and
+game bootstrap CI (1000 draws). Previously explored data, not confirmation.
+
+Support diagnostic: reproduce original exact inning/count/stance/3 score bands/
+8 distance bands mask >=5 pitches from >=3 games in EACH inventory. Descriptive
+ladders: >=1/1 and >=10/5 with same cells; drop each of inning, count, stance,
+score and distance individually with original thresholds; one coarse specification
+(inning thirds, exact count, 3 broad distance bands); continuous full-cohort model.
+Publish coverage for opportunities/requests/corrections, group sizes and retained
+versus excluded context/geometry/inventory. No selecting a preferred mask by effect.
+Reuse fixed-fit bridge and separate refit from target changes.
+
+Value: existing training-fitted probabilities and historical B_run from saved
+artifacts; join by pitch key to exploration cohort. Report geometry-favorable M>1
+unchallenged calls, counts and p*B burden per 1000 opportunities by role, inventory,
+inning thirds, count, edge and geometry. Model-derived potential, not verified
+errors, bad decisions or realized lost runs. Compare p_iso0, p_iso1, p_iso2 and
+future costs C=0,.05,.20,.40 run equivalents using pB-(1-p)C. These are scenarios,
+not fitted player confidence or independently validated strategies. No new policy
+optimization, replay tuning or tests of excessive conservatism.
+
+Decision criteria: anchor the poster in a limited question supported by stable
+effect sizes, grouped prediction, interpretable uncertainty, prior literature and
+baseball meaning. Methodological diagnostics stay secondary. Interaction usefulness
+requires consistent predictive benefit and interpretable shape, not a small Wald
+p-value. No forced three findings. Preserve all previous files and inventory them.

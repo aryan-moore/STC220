@@ -1,0 +1,172 @@
+FINAL PRESENTATION/roster_analytics_poster/poster_roster_analytics.pdf
+
+PRINCETON UNIVERSITY   STC 220
+Building a rotation under a $3M cap
+Quantitative player evaluation and NIL allocation in a semi-fictional SEC draft
+Caleb Rosenfeld and Aryan Moore
+Texas A&M acquired three of our four top-ranked pitchers
+and completed a 34-player roster $25K under budget.
+Choose a flexible starting point
+Could an affordable core fund an elite rotation? We
+screened 16 SEC rosters and chose Texas A&M first. The
+draft required 34 players under a $3M name, image and
+likeness (NIL) cap.
+01  Starting point
+All-game winning percentage
+40%
+60%
+80%
+$0
+$1M
+$2M
+$3M
+2026 roster NIL commitment
+Texas A&M
+Georgia
+Texas A&M started at 41-16 with $775K committed. That
+combination supported our choice. Spending and wins are
+descriptive, with no causal interpretation. Records include all
+games, not only SEC play.
+Evaluate talent, then price
+Initial screen
+Early scores used OPS, power, ERA, WHIP and K/BB.
+Qualification required 100 AB for hitters or 30 IP for pitchers.
+Draft-day rankings
+Bat blended expected total bases per PA (xTB/PA) and HR/PA
+at 82/18. Mix blended a pitch-based estimate with xTB/PA at
+68/32.
+Pitch context and reliability
+Group pitches by type, speed and location, then shrink using
+n/(n + 150). The final board flags qualified samples at 80 PA or
+15 IP.
+Decision rule
+Prioritize two elite starters early, then catching and outfield
+talent. Fielding served as a tiebreaker. Internal rankings are
+not projected wins.
+Buy pitching across the price range
+Anderson, Jump and Root cost $730K combined. Four other drafted pitchers cost $170K.
+Seven pitching additions used $900K of the $2.555M draft spend.
+02  Pitching acquisitions
+n = 74 qualified board players
+Internal Mix score (higher ranks better)
+0
+1
+2
+3
+4
+$0
+$100K
+$200K
+$300K
+$400K
+Player NIL commitment
+Kade Anderson
+Gage Jump
+Zach Root
+Chase Shores
+Pico Kohn
+Greg Farone
+Riley Quick
+Texas A&M drafted
+Others
+The direct draft log records pitchers in three of our first four selections. Scores and prices guided
+choices, while opponent selections and positional needs constrained availability.
+03  Hitting acquisitions
+n = 72 qualified board players
+Internal Bat score (higher ranks better)
+0
+1
+2
+3
+4
+$0
+$200K
+$400K
+$600K
+Player NIL commitment
+Andrew Fischer
+Gavin Casas
+Wehiwa Aloy
+Billy Amick
+Texas A&M drafted
+Others
+Nine drafted hitters cost $1.655M. Gavin Casas supplied a qualified bat at $0 NIL. Hunter Ensley
+had no board score, so he remains in the roster and payroll but is absent from this plot.
+Spend to complete the roster
+04  Six teams, one $3M cap
+Retained
+Drafted
+Unspent
+Texas A&M
+$25K
+LSU
+$50K
+Vanderbilt
+$125K
+Florida
+$245K
+Mississippi State
+$245K
+Tennessee
+$305K
+$0
+$1M
+$2M
+$3M
+Left
+We retained 18 players at $420K and added 16 at $2.555M. The completed
+roster uses 99.2% of the cap. Only $25K remains for later adjustments.
+05  Submitted lineup and pitching roles
+Position / role
+Player
+R / D
+C
+Luke Heyman
+D
+1B
+Andrew Fischer
+D
+2B
+Gavin Grahovac
+R
+3B
+Chris Hacopian
+R
+SS
+Wehiwa Aloy
+D
+LF
+Charles Davalan
+D
+CF
+Hunter Ensley
+D
+RF
+Kavares Tears
+D
+DH
+Billy Amick
+D
+Friday
+Kade Anderson
+D
+Saturday
+Gage Jump
+D
+Sunday
+Zach Root
+D
+Midweek
+Riley Quick
+D
+Closer
+Clayton Freshcorn
+R
+R = retained. D = drafted. Lineup shown vs right-handers.
+Platoon and backup assignments remain in the source chart.
+What this establishes
+We executed the pitching priority and filled every starting position.
+Competitive success awaits simulation. Scores omit some players and do
+not prove future value. One backup-reliever slot remains unnamed.
+Sources: FictionalSEC2026 course workbook; Team Proposal; Nov. 30 Draft Plan; internal Big Board and official STC220 Depth Charts, Dec. 6 snapshot.
+Scope: 16 historical teams, 789 draft-board entries and six final 34-player rosters. Prices and rosters belong to a semi-fictional teaching exercise.

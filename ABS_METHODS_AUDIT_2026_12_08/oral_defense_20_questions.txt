@@ -1,0 +1,59 @@
+1. What is the actual contribution?
+A verified empirical coverage audit: the reference restriction keeps88.5% of defensive opportunities but only11.0% of official corrections, and we isolate the resulting target change from refitting. Conservation and the statistical methods are prior work. SourceA4/A6.
+
+2. What is the observational unit?
+An ordinary tracked adverse original call in regulation with one or two challenges available for that side. Batting uses called strikes; defense called balls. The denominator is an eligibility proxy, with outages/exceptional legal conditions not completely certified. SourceA2.
+
+3. Why not use only challenged pitches?
+That estimates selected success, not request probability or correction yield. Eligible opportunities expose the choice to request. Changing their distribution can change where requests appear even without changed behavior. SourceA1.
+
+4. Why compare one with two?
+Both allow a legal request in regulation. Zero has mechanically no request option; extras replenish allowance. One versus two is interpretable descriptively but inseparable from a prior failed team review. SourceA2.
+
+5. Is this causal?
+No. Earlier failed requests, private information and game dynamics distinguish the states. Measured balance and overlapping model scores do not identify an effect of granting an extra challenge. Current geometry may also respond to availability. SourceA3.
+
+6. What is the ridge model predicting?
+Allowance Z, not review requests or success. Its role is constructing bounded overlap weights. The spatial model predicts requests A; the EV success model predicts Y only among reviewed calls. They have different targets and validation requirements. SourceA3/A7/E2.
+
+7. Why C=1?
+It is the fixed original regularization convention, not an empirically established optimum. Ridge handles sparse/redundant features, but no availability-penalty sweep or game CV was found. We disclose that gap; we do not call stability proof of identification. SourceA3/A5.
+
+8. Which target do overlap weights describe?
+They emphasize observed covariates represented at both states, ideally with density proportional to e(1-e)f(X). They do not standardize to all unweighted pitches. Restricting and renormalizing the weights changes the target. SourceA3/A6.
+
+9. How do you know inventory was before the pitch?
+Replaying running team counts compares the pitch state first, then subtracts a failed current review. Successful reviews preserve allowance. Permitted-source replay checks566,002 regulation rows and8,246 reviews with zero discrepancies. SourceA2.
+
+10. Why those five-pitch/three-game floors?
+They are exploratory minimum-support heuristics. They were not justified by power or a unique baseball principle. Three games does not certify reliable inference. Relaxing rules shows this particular partition drives event exclusion. SourceA4/A5.
+
+11. Why are91.4% of retained corrections at0-0?
+First-pitch count cells have enough available calls more often. Fine geometry/context cells remove corrections at later counts disproportionately.181/198 is retained composition;181/482 is retention at0-0. Original0-0 successes are482/1799. SourceA4.
+
+12. How do you know that is not a bug?
+Canonical keys, pre-review states, explicit count reconstruction, original outcomes and opportunity-derived masks reproduce independently; earlier raw joins were audited. The same mask applies to A andY. The separate count-transition anomaly remains disclosed rather than repaired silently. SourceA2/A4.
+
+13. Is the smaller restricted estimate better?
+Not established. The fixed-fit gap moves from-5.41 to-0.44 per1000 while the outcome base rate and represented calls change. Refitting changes it only modestly further. A different target and a zero-crossing interval are not proof of less bias. SourceA6.
+
+14. Why trust the intervals?
+They are reproducible working cluster/influence intervals with fitted-weight variation, candidate dependence structures and t29. They condition on preprocessing and support, omit shrinkage/exploratory-selection bias and are not guaranteed conservative. Those limitations are part of the claim. SourceA1.
+
+15. Does higher challenge accuracy prove better use?
+No. Corrections per opportunity equal requests per opportunity times success among requests under compatible weights. Fewer attempts can outweigh higher selected accuracy. Defense’s accounting is-7.84 frequency+2.43 selected success=-5.41 net, without causal mediation. SourceA1.
+
+16. Do spatial curves prove players move their threshold?
+No. Absolute probability gaps vary with the logistic link and baseline request rate even in an additive model. There is some broader working interaction evidence, but the directional location-only contrast is imprecise and internal fit does not improve. SourceA7.
+
+17. Can you say Feduccia behaves differently with one left?
+No. His receiving sample has43 catcher requests; the clearer-margin one-left subgroup has four opportunities. The interval for its comparison is extremely wide. The verified July30 review illustrates support/history, not a catcher effect. SourceA7/A8.
+
+18. Are teams excessively conservative?
+Not identified. The EV model requires success probabilities at the player’s information set, compatible call value and future opportunity value. Recalibration makes its tracking-scenario advantage over a simple50% rule tiny; information scenarios change it substantially. SeeE2/E5.
+
+19. Why reject a WP model with acceptable calibration?
+Its hypothetical call-value differences violate local ordering, including negative benefit for replacing strike three with a continued at-bat. Predicting observed outcomes adequately does not establish fitness for counterfactual transitions. We use run equivalents and make no wins-gained claim. SourceE3.
+
+20. What would you do with another week?
+Freeze a scientific target, certify eligibility and measurement timing, justify support/penalty choices, improve preprocessing-aware dependence analysis, and build a state-coherent value/player-information model before policy claims. New authorized data could test a frozen policy; the483 reserved games remain closed until explicitly authorized.

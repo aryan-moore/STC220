@@ -1,0 +1,633 @@
+# STC 220 — ABS Research: New Statistical Approaches to Existing and Emerging Findings
+
+We are continuing our Princeton STC 220 research into MLB's Automated Ball-Strike (ABS) Challenge System.
+
+**IMPORTANT: DO NOT CREATE, MODIFY, REDESIGN, OR EXPORT ANY POSTERS.**
+
+Our task is scientific research. Produce reproducible statistical analyses, meaningful figures, literature comparisons, and a detailed report.
+
+We have already explored hundreds of research ideas. This time, we will concentrate on five promising findings from our previous ABS work and investigate them using statistical methods covered in STC 220.
+
+## 1. Research philosophy — originality does not require a new hypothesis
+
+A completely new baseball hypothesis is NOT required.
+
+We are interested in three equally valid forms of contribution:
+
+**A. New findings**
+
+Discover a statistically supported relationship that has not been adequately established in previous research.
+
+**B. Methodological replication or extension**
+
+Investigate an existing hypothesis using a meaningfully different statistical method.
+
+For example:
+- A previous paper used logistic regression to establish an association.
+- We investigate the same association using Bayesian modeling, empirical probability grids, permutation testing, or another appropriate method.
+- We determine whether the previous conclusion survives the new approach and whether the new method reveals additional structure.
+
+Reaching the same conclusion through a distinct method can be a useful contribution, especially if it tests different assumptions or provides a clearer interpretation.
+
+**C. Challenging previous findings**
+
+Find evidence that a previous conclusion:
+- Does not generalize to a different population.
+- Changes after controlling for previously overlooked variables.
+- Depends on a particular statistical assumption.
+- Disappears under a more appropriate comparison.
+- Reverses under a different well-justified methodology.
+- Is not supported by independently evaluated predictive performance.
+
+We do not need to contradict existing research deliberately. Agreement is valuable too.
+
+**Crucial distinction:** Reanalyzing the same observations with a different method is methodological triangulation, not independent replication. Distinguish that from replication on new games, seasons, or independent populations.
+
+Our priority is statistically defensible research that contributes something beyond mechanically reproducing the same analysis.
+
+Do not introduce unnecessary statistical complexity just to make a study appear different.
+
+## 2. Starting findings
+
+Our previous exploratory ABS research identified five promising areas.
+
+### Finding A — Batting versus defensive inventory sensitivity
+
+With one rather than two challenges remaining:
+
+- Adjusted defensive challenge probability was approximately 40% lower.
+- Adjusted batting challenge probability was approximately 21% lower.
+- Both absolute declines were approximately one percentage point.
+- Between-role odds-ratio ratio: 0.64.
+- 95% interval: [0.52, 0.79].
+- The difference survived multiplicity correction across five tests.
+
+This is our strongest existing statistically supported result.
+
+### Finding B — Opponent inventory
+
+Adjusted defensive challenge probability was approximately 2.39% whether the opponent had challenges available or had exhausted them.
+
+Estimated difference: approximately zero.
+
+95% interval: [−0.31, +0.31] percentage points.
+
+This interval fell inside the predefined ±0.5-percentage-point practical margin under the fitted models.
+
+### Finding C — Catcher behavior
+
+Early- and later-period adjusted catcher tendencies had a correlation of 0.28, with considerable uncertainty.
+
+Including earlier catcher behavior did not improve later predictive performance.
+
+### Finding D — First failed challenge origin
+
+Subsequent defensive challenge probability was:
+
+- 2.01% after batting-side failure.
+- 1.62% after defensive-side failure.
+
+Difference: +0.39 percentage points.
+
+95% interval: [−0.02, +0.79].
+
+No conclusive evidence of teammate spillover.
+
+### Finding E — Pitch characteristics
+
+Pitch characteristics did not reliably improve defensive challenge predictions beyond geometry, context, and inventory.
+
+Uncertainty remained too large to establish practical equivalence.
+
+All findings are observational and exploratory.
+
+**Use these findings as the starting point. Do not conduct another unrestricted idea search.**
+
+## 3. Review existing analyses
+
+Locate the previous analyses and identify exactly which methods have already been used.
+
+For each of the five findings, document:
+
+- Original hypothesis.
+- Dataset and observation count.
+- Outcome and denominator.
+- Statistical methodology.
+- Model assumptions.
+- Estimated effects.
+- Confidence intervals.
+- Significance tests.
+- Covariate adjustment.
+- Dependence/clustering treatment.
+- Multiple-testing corrections.
+- Existing robustness checks.
+
+Avoid simply rerunning the same models.
+
+Identify which STC 220 methods offer genuinely different perspectives.
+
+Preserve all 483 protected games and all prior files.
+
+## 4. Direction A — Why is defense more sensitive to remaining inventory?
+
+**Highest priority.**
+
+Our prior result shows a stronger relative inventory association on defense than batting.
+
+Investigate whether this relationship persists under different statistical approaches and whether the shape of the relationship reveals additional information.
+
+### A1. Empirical probability grids and neighborhood smoothing
+
+Build empirical challenge-probability grids for:
+
+- Batting versus defense.
+- One versus two challenges remaining.
+- Count.
+- Pitch distance from the relevant strike-zone boundary.
+- Inning or game progression.
+
+Apply neighborhood smoothing to avoid unstable estimates in sparsely populated cells.
+
+Determine whether the defensive–batting difference is:
+- Consistent across common situations.
+- Concentrated near particular zone boundaries.
+- Driven by a small number of contexts.
+- Present on both relative and absolute probability scales.
+
+### A2. Bayesian modeling
+
+Construct a hierarchical model of challenge probability with:
+
+- Inventory.
+- Batting/defensive role.
+- Inventory × role interaction.
+- Appropriate contextual covariates.
+- Team or player variation where supported.
+
+Estimate the posterior distribution of the defensive–batting inventory difference.
+
+Compare the Bayesian result with our previous frequentist estimate.
+
+Report:
+- Posterior interval.
+- Posterior probability of a meaningful difference.
+- Sensitivity to priors.
+- Between-team variation.
+
+Do not interpret posterior probabilities as causal probabilities.
+
+### A3. Permutation testing
+
+Investigate whether a valid permutation test can assess the inventory × role relationship.
+
+Carefully define which labels are exchangeable under the null, recognizing that inventory is sequential and nonrandom.
+
+If naive shuffling violates exchangeability, do not use it.
+
+Consider a restricted permutation test or appropriate model-based alternative only if its assumptions can be defended.
+
+Compare the results with previous regression-based inference.
+
+### A4. Game leverage and innings
+
+Test a limited, prespecified set of interactions:
+
+- Inventory × role × leverage.
+- Inventory × role × game progression.
+
+Investigate whether defensive conservation is strongest early in games, in low-leverage situations, or elsewhere.
+
+Use appropriate regression models and bootstrap uncertainty.
+
+Avoid searching dozens of subgroups.
+
+### A5. Distributional comparison
+
+If an appropriate continuous measure is available, compare distributions of challenge opportunity characteristics between batting and defense.
+
+Consider:
+- Kolmogorov–Smirnov testing.
+- Earth Mover's Distance.
+- Pearson/Spearman correlations when appropriate.
+
+Determine whether the groups' opportunity distributions explain why their average inventory associations differ.
+
+Do not interpret an unconditional distributional difference as evidence of a causal mechanism.
+
+**Objective:** Determine whether the original role-asymmetry finding is robust across distinct methods and whether we uncover an interpretable new pattern.
+
+## 5. Direction B — Does opponent inventory matter?
+
+**Second priority.**
+
+Our earlier model suggested little adjusted association between opposing-team inventory and defensive challenge behavior.
+
+Investigate this conclusion using methods that do not depend entirely on the original regression specification.
+
+### B1. Empirical probability grids
+
+Construct opponent-inventory × own-inventory grids.
+
+Compare defensive challenge probabilities while accounting for:
+- Game context.
+- Count.
+- Inning.
+- Pitch geometry.
+- Available opportunities.
+
+Use smoothing or partial pooling for sparse groups.
+
+### B2. Bayesian practical equivalence
+
+Estimate the posterior distribution of opponent-inventory differences.
+
+Investigate whether meaningful differences can be ruled out within a predefined practical margin.
+
+Compare results with the original confidence-interval-based equivalence finding.
+
+Distinguish posterior probability within a margin from frequentist equivalence testing.
+
+### B3. Interactions
+
+Investigate:
+- Own inventory × opponent inventory.
+- Opponent inventory × leverage.
+- Opponent inventory × late-game context.
+
+Use only a few prespecified tests.
+
+### B4. Distributional robustness
+
+Determine whether opponent-inventory groups differ substantially in their opportunity characteristics.
+
+Use suitable distributional distances and adjusted comparisons.
+
+Investigate whether the apparent null reflects actual stability, limited overlap, or measurement uncertainty.
+
+**Objective:** Establish whether the earlier result is robust across methods and what new information those methods provide.
+
+## 6. Direction C — Are catcher challenge tendencies real skills or statistical noise?
+
+Our existing result shows limited repeatability and no proven predictive benefit.
+
+This is a natural setting for Bayesian inference, regression to the mean, and beta-binomial modeling.
+
+Investigate:
+
+### C1. Beta-binomial modeling
+
+Model catcher challenge frequencies while accounting for differing numbers of opportunities.
+
+Determine how much of the observed variation plausibly reflects sampling noise versus persistent individual differences.
+
+Because catcher opportunities differ in pitch geometry and context, use context-adjusted or stratified opportunities where necessary rather than assuming every trial has an identical probability.
+
+### C2. Bayesian hierarchical models
+
+Estimate catcher-specific challenge tendencies with partial pooling.
+
+Report:
+- Posterior means and intervals.
+- Estimated between-catcher variation.
+- Shrinkage relative to raw rates.
+- Reliability for different opportunity counts.
+
+### C3. Regression to the mean
+
+Test whether extreme early-period catchers regress toward league-average behavior later.
+
+Estimate how many opportunities are required before catcher-specific behavior becomes reasonably reliable.
+
+### C4. Predictive validation
+
+Compare:
+- League-average baseline.
+- Context-adjusted baseline.
+- Raw catcher-specific estimates.
+- Bayesian-shrunk catcher estimates.
+
+Use chronological validation.
+
+Report whether catcher identity provides actual predictive improvement.
+
+**Objective:** Determine whether catcher-specific challenge behavior is measurable, repeatable, and useful, even if earlier individual rankings were unreliable.
+
+Do not confuse decision tendencies with correctness or optimal strategy.
+
+## 7. Direction D — Does the first failed challenge affect future defensive behavior?
+
+Our previous result was inconclusive.
+
+Investigate whether the comparison becomes more informative under other justified methods.
+
+Potential approaches:
+
+- Matched or stratified descriptive comparisons.
+- Paired comparisons where genuinely comparable team-games exist.
+- Hierarchical modeling.
+- Bootstrap confidence intervals.
+- Permutation testing under valid exchangeability assumptions.
+
+Investigate whether the relationship varies by:
+- Time of the first failure.
+- Subsequent number of opportunities.
+- Role of the unsuccessful challenger.
+- Relevant catcher involvement.
+- Game situation.
+
+Avoid excessive subdivision.
+
+If estimates remain imprecise, report the uncertainty and stop.
+
+**Objective:** Determine whether the inconclusive result reflects genuinely weak evidence, heterogeneous behavior, or an inadequate original comparison.
+
+## 8. Direction E — Do pitch characteristics improve defensive challenge prediction?
+
+Our previous predictive models did not establish useful improvements from pitch characteristics.
+
+Compare distinct methods taught in STC 220.
+
+### Baseline
+
+Fit a model using:
+- Pitch geometry.
+- Count.
+- Game context.
+- Inventory.
+
+### Additional models
+
+Compare:
+- Logistic regression with pitch characteristics.
+- Decision trees.
+- Random forests.
+- Gradient boosting or XGBoost.
+
+Use chronological testing and proper cross-validation within training data.
+
+Use permutation feature importance on held-out data to determine whether pitch characteristics add predictive information.
+
+Evaluate:
+- Log loss.
+- Brier score.
+- Calibration.
+- Practical predictive improvement.
+- Model complexity.
+- Uncertainty in performance differences.
+
+Consider a small number of justified interactions rather than a broad feature search.
+
+**Objective:** Determine whether conclusions depend on model class and whether a different methodology reveals reliable incremental information that earlier regressions missed.
+
+Do not claim that machine learning is better unless actual out-of-sample results support it.
+
+## 9. Literature review — methodological contribution, replication, and disagreement
+
+**Originality of the underlying hypothesis is NOT mandatory.**
+
+Review the closest existing ABS research, including:
+
+- Lee et al., *When the Strike Zone Becomes Algorithmic*.
+- Pipping-Gamón et al., *Challenge or Pass?*
+- Relevant Baseball Savant ABS analyses.
+- Other credible statistical or behavioral research on ABS challenges.
+
+For each research direction, identify:
+
+1. What previous researchers studied.
+2. What they concluded.
+3. Which statistical methods they used.
+4. Their datasets, populations, and time periods.
+5. Which assumptions were required.
+6. Which of our proposed methods differ meaningfully.
+7. Whether our findings agree, disagree, qualify, or extend their conclusions.
+
+**All four outcomes are acceptable:**
+
+- **Agreement through a different method:** We independently apply a meaningfully different statistical approach and find consistent evidence, within the limits of any shared data.
+- **Disagreement:** We obtain materially different results and investigate whether methodological choices, populations, or assumptions explain the difference.
+- **Refinement:** We confirm the broad conclusion but reveal new heterogeneity, uncertainty, distributional structure, or reliability information.
+- **Well-supported null:** We establish a precise, practically meaningful null or equivalence result under defensible assumptions.
+
+Do not dismiss a research idea solely because a previous paper already examined the general hypothesis.
+
+Instead ask:
+
+**Can we contribute new evidence, a different test of assumptions, a more informative estimate, or a credible challenge to the previous conclusion?**
+
+However, applying another algorithm without changing the evidence, assumptions, target estimand, interpretation, or reliability of the conclusion is not automatically a meaningful methodological contribution.
+
+Also distinguish:
+- Replication using new observations.
+- Reanalysis of existing observations.
+- Robustness checks.
+- Alternative estimands.
+- Exploratory extensions.
+
+Explain these distinctions accurately in the report.
+
+## 10. Statistical integrity
+
+Before running a new test, document:
+- Hypothesis.
+- Outcome and denominator.
+- Comparison population.
+- Statistical method.
+- Assumptions.
+- Expected practical relevance.
+- Test family.
+- Uncertainty procedure.
+
+Use STC 220 methods where appropriate, including:
+
+- Regression.
+- Bayesian inference.
+- Beta-binomial modeling.
+- Empirical probability grids.
+- Neighborhood smoothing.
+- Bootstrap resampling.
+- Permutation testing.
+- Paired and unpaired comparisons.
+- Chi-squared testing.
+- Kolmogorov–Smirnov testing.
+- Earth Mover's Distance.
+- Regression to the mean.
+- PCA or clustering where substantively justified.
+- Decision trees.
+- Random forests.
+- Gradient boosting.
+- XGBoost.
+- Permutation feature importance.
+- Cross-validation.
+
+Prioritize method suitability rather than the number of techniques applied.
+
+Report:
+- Sample sizes.
+- Independent units.
+- Effect sizes.
+- Confidence or credible intervals.
+- Appropriate p-values.
+- Multiple-testing adjustment.
+- Predictive performance where relevant.
+- Robustness diagnostics.
+- Limitations.
+
+Use Holm or Bonferroni correction for prespecified families of frequentist hypothesis tests.
+
+Do not claim independent confirmation from previously explored observations.
+
+Do not search for significance by repeatedly changing methods.
+
+A nonsignificant result does not establish equivalence.
+
+Preserve the 483 protected games.
+
+## 11. Execution priorities
+
+Prioritize the five directions in this order:
+
+1. **Batting versus defensive inventory sensitivity.**
+2. **Opponent inventory effects.**
+3. **Catcher-specific behavioral reliability.**
+4. **First failed challenge origin.**
+5. **Pitch characteristics and defensive prediction.**
+
+Within each direction, identify the most informative alternative statistical methods.
+
+Do not automatically run every proposed method.
+
+Start with method and data feasibility, then select approximately 5–10 focused primary analyses across the five directions.
+
+Methods should test meaningfully different assumptions or answer different aspects of the question.
+
+If a finding is promising, run targeted robustness checks.
+
+If a finding is weak or impossible to identify, report that and move on.
+
+Compare conclusions with prior research.
+
+Keep a record of unsuccessful tests and discarded alternatives.
+
+Do not conduct another unrestricted 100-idea search.
+
+## 12. Scientific figures
+
+Generate standalone research figures, NOT poster panels.
+
+Potential figures:
+
+1. Empirical challenge-probability grids across role, inventory, and pitch geometry.
+2. Bayesian posterior distributions for the role × inventory association.
+3. Opponent-inventory response curves with uncertainty.
+4. Catcher-specific posterior shrinkage and reliability.
+5. Distributional comparisons using KS or Earth Mover's Distance.
+6. Predictive performance comparisons across regression and machine-learning models.
+
+Choose figures based on the actual results.
+
+Every figure should include:
+- Clearly labeled axes.
+- Units.
+- Population definitions.
+- Uncertainty where appropriate.
+- Sample sizes where useful.
+- Informative captions.
+
+Generate figures programmatically and preserve their source code.
+
+**DO NOT CREATE OR MODIFY A POSTER.**
+
+## 13. Deliverables
+
+Create:
+
+`abs_behavior_new_findings/`
+
+Include:
+
+- `README.md`
+- `prior_work_and_methods.md`
+- `hypotheses_and_analysis_plan.md`
+- `data_audit.md`
+- `statistical_results.md`
+- `method_comparison.md`
+- `robustness_checks.md`
+- `limitations.md`
+- `final_research_report.md`
+- `figures/`
+- `results/`
+- `scripts/`
+- `reproduction_instructions.md`
+
+### Final research report
+
+Produce a detailed technical report for my review, not a submitted STC 220 paper.
+
+For each tested hypothesis, discuss:
+
+1. Research question.
+2. Previous research and methods.
+3. Our alternative statistical methodology.
+4. Why our approach adds information.
+5. Data and sample sizes.
+6. Numerical findings.
+7. Statistical significance and uncertainty.
+8. Multiple-testing adjustment.
+9. Agreement or disagreement with prior work.
+10. Robustness.
+11. Practical baseball relevance.
+12. Limitations.
+
+Categorize findings as:
+
+**Category 1 — Strong methodological or empirical contribution**
+
+A robust, meaningful result that either extends existing knowledge, replicates earlier evidence with meaningfully different assumptions or data, or credibly challenges previous conclusions.
+
+**Category 2 — Interesting but unresolved**
+
+A potentially useful result with insufficient precision, robustness, or methodological support.
+
+**Category 3 — No meaningful additional contribution**
+
+Results that simply duplicate previous analyses without providing new evidence or insight.
+
+### Final questions
+
+Answer explicitly:
+
+1. Which finding is statistically strongest?
+2. Which alternative method provides the most meaningful additional information?
+3. Do any methods disagree with previous findings?
+4. If so, what explains the disagreement?
+5. Do Bayesian and frequentist approaches reach compatible conclusions?
+6. Which findings survive appropriate multiple-testing corrections?
+7. Do any methods establish practically meaningful null or equivalence findings?
+8. Are catcher-specific differences distinguishable from sampling noise?
+9. Do machine-learning models establish information beyond simpler statistical models?
+10. Which finding offers the most interesting contribution to baseball analytics?
+11. How would you explain that contribution to someone familiar with baseball but not advanced statistics?
+12. What further research would most strengthen it?
+
+## Non-negotiable requirements
+
+- DO NOT MAKE A POSTER.
+- DO NOT MODIFY AN EXISTING POSTER.
+- DO NOT CREATE POWERPOINT SLIDES.
+- Do not conduct another unrestricted idea search.
+- Do not use the 483 protected games.
+- Preserve previous research and outputs.
+- Do not fabricate numerical results.
+- Do not claim causation without credible identification.
+- Do not manufacture significance.
+- Do not hide inconclusive findings.
+- Do not reject an idea merely because its hypothesis has been studied before.
+- Do not treat a different algorithm as a contribution unless it provides genuinely additional information.
+- Do not write submitted course prose on my behalf.
+
+**Actually execute the feasible analyses, generate figures, and write a comprehensive technical report.**
+
+Our objective is to identify the strongest statistically credible contribution from the five existing ABS research directions, whether that contribution is a new finding, a methodological replication, a refinement, or a well-supported disagreement with earlier research.
+
+Prioritize scientific validity, interpretable baseball insights, and meaningful applications of the statistical methods taught in STC 220.

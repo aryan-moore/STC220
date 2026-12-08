@@ -1,0 +1,43 @@
+Is the last ABS challenge being wasted?
+
+What we can answer now
+
+We can quantify the trade-off inside a transparent expected-value model. We cannot establish that teams are too conservative with their final challenge. The observed combination of fewer requests, higher success and fewer corrections does not measure whether saving a challenge was strategically worthwhile.
+
+A challenge is attractive when its estimated immediate benefit exceeds the future value put at risk by an unsuccessful review. A successful review preserves the challenge. In compatible units, EV = pB - (1-p)C; the required success probability is C/(B+C). Here B and C use expected-run-equivalent rewards, not wins.
+
+The most informative numerical result
+
+The original ridge-logistic version appeared to improve on a simple 50% success-probability rule by 0.0272 run-equivalents per team-game. Its middle probability bins were underconfident. After monotone recalibration on actual training-review labels, the estimated advantage falls to 0.0012, with a working joint game-resampling interval [0.0004, 0.0017]. This is statistically detectable within the chosen model and practically very small. [E2, E5, E8]
+
+The model shows a much larger 0.456 [0.443,0.471] gap against the logged request schedule. That benchmark gives the model tracking-based information unavailable to players, holds future pitches fixed, and uses a generic run ruler. It is not evidence of actual runs or wins lost through mistakes. [E5]
+
+For a baseball operations executive
+
+Use the framework to ask what current call value and player confidence would justify a review. Do not deploy these thresholds as recommendations. The model needs a defensible player-information model and state-coherent valuation of game outcomes before it can grade decision quality.
+
+Sources: [E1] data_gate/cohort/policy_sample_exclusions; [E2] overturn_model_metrics, overturn_calibration, calibrated_overturn_metrics; [E3] all_288_run_transitions, win_value_fitness, state_transition_fixtures; [E4] calibrated_future_values/future_process_diagnostics; [E5] calibrated_policy_comparison/calibrated_joint_intervals; [E6] calibrated_decision_summary; [E7] calibrated_case_comparison/case_names; [E8] calibration_revision/paired_calibration_change; [E9] protocol/joint_uncertainty_scope. All are in results/. Scripts 01-10 reproduce them.
+
+
+--- PAGE BREAK ---
+
+
+What makes the result uncertain
+
+Official outcomes exist only for reviewed pitches. The model learns from those actual outcomes, then predicts for unreviewed calls under an unverified transport assumption. It does not assign official labels from reconstructed geometry. The game folds assess prediction among reviewed pitches; they do not validate the missing outcomes or what players perceived. [E2]
+
+An existing historical win-probability model had reasonable observed-state calibration but sometimes valued replacing a strikeout with a continued at-bat negatively. That local failure disqualifies it for the primary decision calculation. We instead use expected-run-equivalent call values and disclose that they are not a win-optimal objective, particularly at game endings. [E3]
+
+Assuming one or two inches of uncertainty around a tracking-centered margin changes the EV policy advantage over the fixed rule to approximately 0.063 or 0.098 run-equivalents per team-game. Those widths are scenarios, not estimated player errors. We cannot choose the favorable scenario and call it observed improvement. [E5]
+
+An actual review
+
+On July 30, Hunter Feduccia reviewed Steven Matz’s 3-2 pitch to Wyatt Langford in the top of the seventh, tied 2-2, one out and a runner on first. TB had one challenge after an earlier failed batting review. The official call changed from ball four to strike three. The call’s historical run-equivalent value is 0.712; the calibrated tracking model recommends a review. That hindsight calculation does not mean Feduccia knew the tracking coordinates. The same original examples are retained when calibration changes their recommendations. [E7]
+
+Presentation decision
+
+NO-GO for a headline that teams are excessively conservative or that this policy gains wins. CONDITIONAL GO for one clearly labeled model-based illustration explaining why correction yield alone cannot judge strategy. The sophisticated policy’s extra value over the simple rule is small in the better-calibrated tracking scenario and much more dependent on assumed information than on sampling uncertainty.
+
+The closest published ABS dynamic-policy work already studies this trade-off: Pipping-Gamón et al., Challenge or Pass? (2026), https://arxiv.org/html/2610.39452v1. This project is an exploratory implementation and model-fitness audit, not the first optimal-challenge theory. No poster was redesigned. All 483 reserved games remain excluded.
+
+Data: original 603 training games; previously explored evaluation 1338 games passing a recorded-completion proxy. Actual official completion is not separately certified. The original 1339-game poster cohort is unchanged. Complete numerical tables, code and seven diagnostic/research figure families accompany the reports.

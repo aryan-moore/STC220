@@ -1,0 +1,5 @@
+role,outcome,one_per1000,two_per1000,difference_per1000,uncertainty
+Batter,attempt,41.83784710547614,55.21919077363708,-13.381343668160934,not estimated; diagnostic point contrast with fold-fitted weights; target differs
+Batter,won_request,20.16467804684836,26.759167410763304,-6.594489363914949,not estimated; diagnostic point contrast with fold-fitted weights; target differs
+Defense,attempt,18.042057099541086,30.811723399146544,-12.769666299605458,not estimated; diagnostic point contrast with fold-fitted weights; target differs
+Defense,won_request,10.714088736869678,16.42976873918191,-5.715680002312233,not estimated; diagnostic point contrast with fold-fitted weights; target differs

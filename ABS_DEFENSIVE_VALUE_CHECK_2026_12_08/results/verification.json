@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "all_288_run_transitions_verified": true,
+  "all_values_joined": true,
+  "full_opportunities": 129786,
+  "favorable_opportunities": 2098,
+  "explored_games": 1339,
+  "reserved_games": 483,
+  "reserved_outcomes_read": false,
+  "original_files_unchanged": 2792,
+  "new_model_scope": "Only favorable-only simple models and their game-fold fits; all old models restored.",
+  "source_sha256": {
+    "abs_spatial_challenge_extension/data/Defense.pkl.gz": "30be83ee3c9eef2768d846e83e3ce51bb386afac5b59816d5a306d5a32608708",
+    "Research/abs/score_role_phase2/tables/historical_run_values.csv": "c29bc97a4e0259f9365a43cd4cc8e5c206121e0cd262547870bc034c691b3673",
+    "ABS_FINAL_SCIENTIFIC_AUDIT_2026_12_08/results/model_coefficients.csv": "6fa5388d713159461a3bca1fcb5346dd9331b3ddee2b7796456b5a03efc52402"
+  }
+}
