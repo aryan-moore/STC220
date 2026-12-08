@@ -1,0 +1,34 @@
+{
+  "poster_sha256": "e2031f2b0a0008a768d17d4386b10650a6f990d1376e02d4c354981face013b4",
+  "svg_sha256": "eaa0e588d8534ada7cc6f574d60ce668740d9a490daec0389a3a2f97f510bf52",
+  "reports": {
+    "methods_evaluation.pdf": "11d33cb06b76bc07d934f7fa44488fd452a43aaff718e130a40a80366b14ef35",
+    "case_study_analysis.pdf": "7b0dc0a703206f1fa1828394afdf7cd8cb26ef7b310cddcb983889902454e82c",
+    "editorial_review.pdf": "25dbe0c95951be5e95246ca0cd14064847e1079d69c34d8cf030580fcb87ae7b",
+    "feedback_response.pdf": "ebd635624652e1022e643acef344936a1ba74e9a9c675a131d76716a5896e4c4"
+  },
+  "full_page_and_all_columns_inspected": true,
+  "all_report_pages_inspected": true,
+  "report_pages": {
+    "methods_evaluation.pdf": 6,
+    "case_study_analysis.pdf": 3,
+    "editorial_review.pdf": 2,
+    "feedback_response.pdf": 1
+  },
+  "diagnostic_figure_inspected": true,
+  "review_method": "Actual final PDF renders: full-page, individual columns and report-page contact sheets; desk review, not a human-audience experiment",
+  "outstanding_student_wording_review": true,
+  "observations": [
+    "Three columns and six borderless sections preserved",
+    "Twelve retention percentages share one scale; group spacing reduced",
+    "Primary and retained cases use verified local source names and keys",
+    "Case image explicitly labels all counts, normalization, viewport and proxy geometry",
+    "Primary coordinates labeled Feduccia to avoid confusion with the retained case",
+    "All original behavior/count/estimate/sensitivity graphical elements are unchanged",
+    "Methods distinguish prediction fit from comparison fitness and disclose arbitrary support thresholds",
+    "No causal, optimal-strategy, publication-priority or independent-validation claim"
+  ],
+  "report_format": "All pages rendered; no text overlap or clipping; fonts embedded",
+  "prior_versions_preserved": true,
+  "protected_outcomes_read": false
+}

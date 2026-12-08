@@ -1,0 +1,13 @@
+role,outcome,recomputed
+Batter,request_two,58.211948204733545
+Batter,success_two,44.540030929544514
+Batter,yield_two,25.927619735078753
+Batter,request_one,42.34615193419616
+Batter,success_one,46.81202831030232
+Batter,yield_one,19.823092631759536
+Defense,request_two,33.031805497948696
+Defense,success_two,49.40547356973759
+Defense,yield_two,16.31951993489617
+Defense,request_one,18.547491111467927
+Defense,success_one,58.820090313319206
+Defense,yield_one,10.909651022620288

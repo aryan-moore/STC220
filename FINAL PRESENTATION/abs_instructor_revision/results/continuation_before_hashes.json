@@ -1,0 +1,13 @@
+{
+  "archive": "FINAL PRESENTATION/abs_instructor_revision_archives/revision_01_package.zip",
+  "archive_sha256": "4721759a35210af3962e779dae18e28da60381d9a909a2fb90159fb9cea46387",
+  "previous_files": {
+    "am3125_instructor_revision.pdf": "11502a5ba19ce872c80ee38ca61b88839215de5c4aa029147c462672f46c25f9",
+    "am3125_instructor_revision.svg": "b1945ec4defe95feea1778ba2716fe502d1e0b1f81a4529d9530874c79a13064",
+    "am3125_instructor_revision_preview.png": "cca5231e2337294eb88d496a2b687285afbdcfd02f572d385b2e68df53af39dc",
+    "FINAL PRESENTATION/abs_instructor_revision/author_review/poster_text.json": "e069772da6e3bf2dab5df2c1a16d6675d364c5e2205702010aea520c84fa4bea",
+    "FINAL PRESENTATION/abs_instructor_revision/scripts/build_poster.py": "94143b750b0363b0590fef84971ee2c6c71cc21ce5be0d7089829190169870fa",
+    "FINAL PRESENTATION/abs_instructor_revision/scripts/verify_revision.py": "588ef06ca266089b963dfe653de4826cc308e5a053ef0d73555461745b0abd35"
+  },
+  "purpose": "Preserve the completed revision before the targeted case-history addition."
+}

@@ -1,0 +1,70 @@
+PRESENTATION FACT CUES - WRITE THE SPOKEN EXPLANATION IN YOUR OWN WORDS
+
+These are factual prompts, not a proposed script or a claim of student authorship.
+
+1. Research question and comparison
+   Unit: an eligible ordinary original called pitch in regulation, with one or two
+   team challenges remaining. Batting opportunities are called strikes; defensive
+   opportunities are called balls. One remaining implies an earlier failed team
+   request. Explain association and the represented population before strategy.
+
+2. Explain the three defensive rates, using the same weights
+   Two remaining -> one remaining:
+   Requests: 33.0 -> 18.5 per 1,000 eligible called balls.
+   Selected success: 49.4% -> 58.8% of weighted requests.
+   Official overturns: 16.3 -> 10.9 per 1,000 eligible called balls.
+   Identity: correction yield = request rate times success fraction.
+   The batting success difference is uncertain; avoid claiming both roles
+   become more accurate. Success is observed only among requested reviews.
+
+3. Explain what the support rule does
+   Same inning, count, batter hand, score band and signed location band.
+   At EACH availability level: at least 5 eligible calls from at least 3 games.
+   The threshold uses all opportunities, not whether they were successful.
+   The original fitted weighting function remains fixed across populations.
+   Thresholds are exploratory heuristics; neither the threshold nor the resulting
+   target is established as uniquely optimal or a causal comparison.
+
+4. Use the actual shared-team sequence
+   TB vs TEX, July 30: Aranda's failed batting review in the bottom of the fifth
+   reduced TB from 2 to 1. Feduccia's successful defensive review in the top of
+   the seventh kept TB at 1. These are the same team's allowance.
+   Feduccia's 3-2 ball call became an official strikeout. His strict comparison
+   cell nevertheless contains 1 call from 1 game with one left and no call with
+   two left. Combining location bands gives 57 versus 56 calls from 53 versus
+   55 games. This illustrates support and prior history, not a player effect.
+   Larger exhibit: figures/06_team_challenge_history.pdf.
+
+5. Distinguish pitch coverage from success coverage
+   Strict retained / original: 114,908/129,786 calls (88.5%), 797/3,103 requests
+   (25.7%), and 198/1,799 official overturns (11.0%).
+   At 0-0, 181/482 successes are retained (37.6%). The same 181 account for
+   181/198 retained successes (91.4%). This is composition, not 91.4% accuracy.
+   Only 4.4% of eligible called balls have reconstructed locations favoring
+   overturn. Splitting these rare locations across context creates sparse cells.
+
+6. State what changes, and what does not follow
+   Defensive correction difference, one remaining minus two, per 1,000 calls:
+   Before support restriction: -5.41, 95% working CI [-6.78, -4.04].
+   Strict supported population: -0.44, 95% working CI [-1.07, +0.19].
+   Paired population change: +4.97 [3.66, 6.28]. Same original fitted weights.
+   The absolute rates also become smaller in the restricted population.
+   A smaller difference is not proof of reduced bias, reduced conservation or
+   a zero association. Coarser rules recover events and larger absolute gaps.
+
+Questions to be ready for
+   What is original? The quantified ABS success-coverage audit, mechanism and
+   fixed-fit target comparison. Prior conservation and general target changes
+   after restriction are established; publication priority is not demonstrated.
+   Why believe the CIs? Existing fit-aware ratio influences, candidate clustered
+   variances and t(29). Masks/preprocessing are fixed; dependence coverage is
+   not guaranteed and specification intervals are not simultaneous bands.
+   Is the case independent confirmation? No. It is a deterministic illustration
+   from previously audited cells, selected after population results were known.
+   Did you inspect the protected games? No; all 483 remain excluded.
+   What can an analyst use? Check both pitch and successful-review coverage and
+   state the comparison population before interpreting the resulting estimate.
+
+Exact values and source paths: results/quantitative_claims.csv,
+results/plotted_adjusted_behavior.csv, results/plotted_coverage_and_estimates.csv,
+results/tb_case_chronology.csv and the methods evaluation.

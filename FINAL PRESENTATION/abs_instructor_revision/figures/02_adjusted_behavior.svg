@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="13.5in" height="11.0417in" viewBox="0 0 972 795" role="img" aria-labelledby="title description">
+<title id="title">The Last Challenge</title>
+<desc id="description">Six sections read down each of three columns: research questions, methods flowchart, adjusted challenge behavior, coverage and sensitivity, an actual challenge and count-specific coverage, and conclusions. Exploratory observational results.</desc>
+<rect x="0" y="0" width="972" height="795" fill="#FAFAF7" stroke="none" stroke-width="1"/>
+<g id="figure-adjusted-challenge-behavior">
+<text x="26" y="47.06" font-family="Arial" font-size="26" font-weight="700" fill="#14263D">Adjusted rates before the comparison-group restriction [3]</text>
+<text x="26" y="83.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Batting: 58,503 called strikes. Defense: 129,786 called balls.</text>
+<circle cx="33" cy="117" r="5" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="51" y="123.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Batting</text>
+<polygon points="214,111 220,117 214,123 208,117" fill="#A84C00" stroke="#A84C00" stroke-width="2"/>
+<text x="234" y="123.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Defense</text>
+<text x="704.41015625" y="122.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">Bars: marginal 95% CIs</text>
+<text x="26" y="176.68" font-family="Arial" font-size="28" font-weight="700" fill="#14263D">Review requests</text>
+<text x="26" y="207.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">Requests / 1,000 eligible calls</text>
+<line x1="95" y1="305.0" x2="907" y2="305.0" stroke="#DCE0E3" stroke-width="1"/>
+<text x="69.7646484375" y="312.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">0</text>
+<line x1="95" y1="282.5" x2="907" y2="282.5" stroke="#DCE0E3" stroke-width="1"/>
+<text x="57.529296875" y="290.32" font-family="Arial" font-size="22" font-weight="400" fill="#111111">20</text>
+<line x1="95" y1="260.0" x2="907" y2="260.0" stroke="#DCE0E3" stroke-width="1"/>
+<text x="57.529296875" y="267.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">40</text>
+<line x1="95" y1="237.5" x2="907" y2="237.5" stroke="#DCE0E3" stroke-width="1"/>
+<text x="57.529296875" y="245.32" font-family="Arial" font-size="22" font-weight="400" fill="#111111">60</text>
+<text x="211.182734375" y="337.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Two remaining</text>
+<text x="633.411015625" y="337.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">One remaining</text>
+<line x1="275.88" y1="239.51155826967474" x2="698.12" y2="257.3605790740293" stroke="#14263D" stroke-width="2.5"/>
+<line x1="275.88" y1="244.26327073510072" x2="275.88" y2="234.75984580424878" stroke="#14263D" stroke-width="2.8"/>
+<line x1="268.88" y1="244.26327073510072" x2="282.88" y2="244.26327073510072" stroke="#14263D" stroke-width="2"/>
+<line x1="268.88" y1="234.75984580424878" x2="282.88" y2="234.75984580424878" stroke="#14263D" stroke-width="2"/>
+<circle cx="275.88" cy="239.51155826967474" r="4.5" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="212.2227734375" y="237.76155826967474" font-family="Arial" font-size="25" font-weight="700" fill="#111111">58.2</text>
+<line x1="698.12" y1="262.092827346242" x2="698.12" y2="252.62833080181662" stroke="#14263D" stroke-width="2.8"/>
+<line x1="691.12" y1="262.092827346242" x2="705.12" y2="262.092827346242" stroke="#14263D" stroke-width="2"/>
+<line x1="691.12" y1="252.62833080181662" x2="705.12" y2="252.62833080181662" stroke="#14263D" stroke-width="2"/>
+<circle cx="698.12" cy="257.3605790740293" r="4.5" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="634.4627734375" y="255.61057907402932" font-family="Arial" font-size="25" font-weight="700" fill="#111111">42.3</text>
+<line x1="303.88" y1="267.83921881480774" x2="726.12" y2="284.1340724995986" stroke="#A84C00" stroke-width="2.5"/>
+<line x1="303.88" y1="270.3228029080901" x2="303.88" y2="265.35563472152535" stroke="#A84C00" stroke-width="2.8"/>
+<line x1="296.88" y1="270.3228029080901" x2="310.88" y2="270.3228029080901" stroke="#A84C00" stroke-width="2"/>
+<line x1="296.88" y1="265.35563472152535" x2="310.88" y2="265.35563472152535" stroke="#A84C00" stroke-width="2"/>
+<polygon points="303.88,263.33921881480774 308.38,267.83921881480774 303.88,272.33921881480774 299.38,267.83921881480774" fill="#A84C00" stroke="#A84C00" stroke-width="2"/>
+<text x="318.88" y="297.08921881480774" font-family="Arial" font-size="25" font-weight="700" fill="#111111">33.0</text>
+<line x1="726.12" y1="286.4032313123557" x2="726.12" y2="281.8649136868415" stroke="#A84C00" stroke-width="2.8"/>
+<line x1="719.12" y1="286.4032313123557" x2="733.12" y2="286.4032313123557" stroke="#A84C00" stroke-width="2"/>
+<line x1="719.12" y1="281.8649136868415" x2="733.12" y2="281.8649136868415" stroke="#A84C00" stroke-width="2"/>
+<polygon points="726.12,279.6340724995986 730.62,284.1340724995986 726.12,288.6340724995986 721.62,284.1340724995986" fill="#A84C00" stroke="#A84C00" stroke-width="2"/>
+<text x="741.12" y="313.3840724995986" font-family="Arial" font-size="25" font-weight="700" fill="#111111">18.5</text>
+<text x="26" y="371.68" font-family="Arial" font-size="28" font-weight="700" fill="#14263D">Success among requested reviews</text>
+<text x="26" y="402.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">Official overturns / 100 weighted requests</text>
+<line x1="95" y1="500.0" x2="907" y2="500.0" stroke="#DCE0E3" stroke-width="1"/>
+<text x="69.7646484375" y="507.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">0</text>
+<line x1="95" y1="476.8571428571429" x2="907" y2="476.8571428571429" stroke="#DCE0E3" stroke-width="1"/>
+<text x="57.529296875" y="484.6771428571429" font-family="Arial" font-size="22" font-weight="400" fill="#111111">20</text>
+<line x1="95" y1="453.7142857142857" x2="907" y2="453.7142857142857" stroke="#DCE0E3" stroke-width="1"/>
+<text x="57.529296875" y="461.5342857142857" font-family="Arial" font-size="22" font-weight="400" fill="#111111">40</text>
+<line x1="95" y1="430.57142857142856" x2="907" y2="430.57142857142856" stroke="#DCE0E3" stroke-width="1"/>
+<text x="57.529296875" y="438.39142857142855" font-family="Arial" font-size="22" font-weight="400" fill="#111111">60</text>
+<text x="211.182734375" y="532.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Two remaining</text>
+<text x="633.411015625" y="532.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">One remaining</text>
+<line x1="275.88" y1="448.46082135295563" x2="698.12" y2="445.8317958123645" stroke="#14263D" stroke-width="2.5"/>
+<line x1="275.88" y1="451.87639143620066" x2="275.88" y2="445.0452512697106" stroke="#14263D" stroke-width="2.8"/>
+<line x1="268.88" y1="451.87639143620066" x2="282.88" y2="451.87639143620066" stroke="#14263D" stroke-width="2"/>
+<line x1="268.88" y1="445.0452512697106" x2="282.88" y2="445.0452512697106" stroke="#14263D" stroke-width="2"/>
+<circle cx="275.88" cy="448.46082135295563" r="4.5" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="189.99376953125" y="480.71082135295563" font-family="Arial" font-size="25" font-weight="700" fill="#111111">44.5%</text>
+<line x1="698.12" y1="450.1687067613042" x2="698.12" y2="441.4948848634248" stroke="#14263D" stroke-width="2.8"/>
+<line x1="691.12" y1="450.1687067613042" x2="705.12" y2="450.1687067613042" stroke="#14263D" stroke-width="2"/>
+<line x1="691.12" y1="441.4948848634248" x2="705.12" y2="441.4948848634248" stroke="#14263D" stroke-width="2"/>
+<circle cx="698.12" cy="445.8317958123645" r="4.5" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="612.23376953125" y="478.0817958123645" font-family="Arial" font-size="25" font-weight="700" fill="#111111">46.8%</text>
+<line x1="303.88" y1="442.83080915501796" x2="726.12" y2="431.9367526374449" stroke="#A84C00" stroke-width="2.5"/>
+<line x1="303.88" y1="446.3497930935725" x2="303.88" y2="439.3118252164634" stroke="#A84C00" stroke-width="2.8"/>
+<line x1="296.88" y1="446.3497930935725" x2="310.88" y2="446.3497930935725" stroke="#A84C00" stroke-width="2"/>
+<line x1="296.88" y1="439.3118252164634" x2="310.88" y2="439.3118252164634" stroke="#A84C00" stroke-width="2"/>
+<polygon points="303.88,438.33080915501796 308.38,442.83080915501796 303.88,447.33080915501796 299.38,442.83080915501796" fill="#A84C00" stroke="#A84C00" stroke-width="2"/>
+<text x="318.88" y="432.08080915501796" font-family="Arial" font-size="25" font-weight="700" fill="#111111">49.4%</text>
+<line x1="726.12" y1="436.536265157222" x2="726.12" y2="427.3372401176678" stroke="#A84C00" stroke-width="2.8"/>
+<line x1="719.12" y1="436.536265157222" x2="733.12" y2="436.536265157222" stroke="#A84C00" stroke-width="2"/>
+<line x1="719.12" y1="427.3372401176678" x2="733.12" y2="427.3372401176678" stroke="#A84C00" stroke-width="2"/>
+<polygon points="726.12,427.4367526374449 730.62,431.9367526374449 726.12,436.4367526374449 721.62,431.9367526374449" fill="#A84C00" stroke="#A84C00" stroke-width="2"/>
+<text x="741.12" y="421.1867526374449" font-family="Arial" font-size="25" font-weight="700" fill="#111111">58.8%</text>
+<text x="26" y="566.68" font-family="Arial" font-size="28" font-weight="700" fill="#14263D">Correction yield</text>
+<text x="26" y="597.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">Official overturns / 1,000 eligible calls</text>
+<line x1="95" y1="695.0" x2="907" y2="695.0" stroke="#DCE0E3" stroke-width="1"/>
+<text x="69.7646484375" y="702.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">0</text>
+<line x1="95" y1="671.1764705882352" x2="907" y2="671.1764705882352" stroke="#DCE0E3" stroke-width="1"/>
+<text x="57.529296875" y="678.9964705882353" font-family="Arial" font-size="22" font-weight="400" fill="#111111">10</text>
+<line x1="95" y1="647.3529411764706" x2="907" y2="647.3529411764706" stroke="#DCE0E3" stroke-width="1"/>
+<text x="57.529296875" y="655.1729411764707" font-family="Arial" font-size="22" font-weight="400" fill="#111111">20</text>
+<line x1="95" y1="623.5294117647059" x2="907" y2="623.5294117647059" stroke="#DCE0E3" stroke-width="1"/>
+<text x="57.529296875" y="631.3494117647059" font-family="Arial" font-size="22" font-weight="400" fill="#111111">30</text>
+<text x="211.182734375" y="727.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Two remaining</text>
+<text x="633.411015625" y="727.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">One remaining</text>
+<line x1="275.88" y1="633.23125886643" x2="698.12" y2="647.774396965514" stroke="#14263D" stroke-width="2.5"/>
+<line x1="275.88" y1="638.7931425770821" x2="275.88" y2="627.669375155778" stroke="#14263D" stroke-width="2.8"/>
+<line x1="268.88" y1="638.7931425770821" x2="282.88" y2="638.7931425770821" stroke="#14263D" stroke-width="2"/>
+<line x1="268.88" y1="627.669375155778" x2="282.88" y2="627.669375155778" stroke="#14263D" stroke-width="2"/>
+<circle cx="275.88" cy="633.23125886643" r="4.5" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="212.2227734375" y="624.48125886643" font-family="Arial" font-size="25" font-weight="700" fill="#111111">25.9</text>
+<line x1="698.12" y1="653.7680952382887" x2="698.12" y2="641.7806986927394" stroke="#14263D" stroke-width="2.8"/>
+<line x1="691.12" y1="653.7680952382887" x2="705.12" y2="653.7680952382887" stroke="#14263D" stroke-width="2"/>
+<line x1="691.12" y1="641.7806986927394" x2="705.12" y2="641.7806986927394" stroke="#14263D" stroke-width="2"/>
+<circle cx="698.12" cy="647.774396965514" r="4.5" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="634.4627734375" y="639.024396965514" font-family="Arial" font-size="25" font-weight="700" fill="#111111">19.8</text>
+<line x1="303.88" y1="656.121143684512" x2="726.12" y2="669.0093607990517" stroke="#A84C00" stroke-width="2.5"/>
+<line x1="303.88" y1="659.1034223294178" x2="303.88" y2="653.1388650396065" stroke="#A84C00" stroke-width="2.8"/>
+<line x1="296.88" y1="659.1034223294178" x2="310.88" y2="659.1034223294178" stroke="#A84C00" stroke-width="2"/>
+<line x1="296.88" y1="653.1388650396065" x2="310.88" y2="653.1388650396065" stroke="#A84C00" stroke-width="2"/>
+<polygon points="303.88,651.621143684512 308.38,656.121143684512 303.88,660.621143684512 299.38,656.121143684512" fill="#A84C00" stroke="#A84C00" stroke-width="2"/>
+<text x="318.88" y="685.371143684512" font-family="Arial" font-size="25" font-weight="700" fill="#111111">16.3</text>
+<line x1="726.12" y1="672.2955026672078" x2="726.12" y2="665.7232189308955" stroke="#A84C00" stroke-width="2.8"/>
+<line x1="719.12" y1="672.2955026672078" x2="733.12" y2="672.2955026672078" stroke="#A84C00" stroke-width="2"/>
+<line x1="719.12" y1="665.7232189308955" x2="733.12" y2="665.7232189308955" stroke="#A84C00" stroke-width="2"/>
+<polygon points="726.12,664.5093607990517 730.62,669.0093607990517 726.12,673.5093607990517 721.62,669.0093607990517" fill="#A84C00" stroke="#A84C00" stroke-width="2"/>
+<text x="741.12" y="698.2593607990517" font-family="Arial" font-size="25" font-weight="700" fill="#111111">10.9</text>
+<text x="237.216796875" y="764.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Team challenges remaining BEFORE the pitch</text>
+</g>
+</svg>

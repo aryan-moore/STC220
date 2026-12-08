@@ -1,0 +1,1898 @@
+{
+  "text": [
+    {
+      "text": "The Last Challenge",
+      "x": 64,
+      "y": 36,
+      "width": 916.845703125,
+      "height": 100,
+      "font_size": 100,
+      "color": "#14263D",
+      "bold": true
+    },
+    {
+      "text": "Aryan Moore  |  Princeton University  |  STC 220",
+      "x": 2262.0654296875,
+      "y": 78,
+      "width": 553.9345703125,
+      "height": 26,
+      "font_size": 26,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "Comparison rules and ABS challenge behavior",
+      "x": 64,
+      "y": 170,
+      "width": 829.375,
+      "height": 40,
+      "font_size": 40,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "Prior work studies conservation [1,2]; we examine successful-challenge coverage under comparison rules.",
+      "x": 64,
+      "y": 238,
+      "width": 1268.11669921875,
+      "height": 27,
+      "font_size": 27,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "1  Question and comparison",
+      "x": 64,
+      "y": 320,
+      "width": 457.19042968750006,
+      "height": 34,
+      "font_size": 34,
+      "color": "#14263D",
+      "bold": true
+    },
+    {
+      "text": "With one left, failure ends further challenges. Teams may be more",
+      "x": 64,
+      "y": 383,
+      "width": 701.66015625,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "selective. How do comparison rules change this association?",
+      "x": 64,
+      "y": 412,
+      "width": 647.00390625,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "Early 0\u20130 and late 3\u20132 pitches differ in stakes and opportunities.",
+      "x": 64,
+      "y": 454,
+      "width": 681.76171875,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "Automated Ball-Strike System (ABS): tracking checks calls. Two",
+      "x": 64,
+      "y": 496,
+      "width": 681.55078125,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "shared team challenges; overturns preserve them.",
+      "x": 64,
+      "y": 525,
+      "width": 534.9375,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "1,339 explored 2026 regular-season games, innings 1\u20139. Batting:",
+      "x": 64,
+      "y": 567,
+      "width": 695.1328125,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "58,503 called strikes; defense: 129,786 called balls. Success =",
+      "x": 64,
+      "y": 596,
+      "width": 667.74609375,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "official overturn.",
+      "x": 64,
+      "y": 625,
+      "width": 169.40625,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "Overlap weights give each pitch the modeled probability of the",
+      "x": 64,
+      "y": 667,
+      "width": 660.38671875,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "opposite availability level, emphasizing comparable measured",
+      "x": 64,
+      "y": 696,
+      "width": 657.69140625,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "situations [3].",
+      "x": 64,
+      "y": 725,
+      "width": 141.41015625,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "Strict groups: inning, ball-strike count, batter handedness,",
+      "x": 64,
+      "y": 767,
+      "width": 612.33984375,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "score-differential band, pitch-location band; \u22655 opportunities from \u22653",
+      "x": 64,
+      "y": 796,
+      "width": 724.078125,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "games at both levels.",
+      "x": 64,
+      "y": 825,
+      "width": 226.79296875,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "Full-sample defense: max |feature mean gap| / pooled SD,",
+      "x": 64,
+      "y": 867,
+      "width": 620.80078125,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "0.664\u21920.016 after weighting.",
+      "x": 64,
+      "y": 896,
+      "width": 313.546875,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "2  Fewer requests with one left",
+      "x": 64,
+      "y": 1030,
+      "width": 495.00878906250006,
+      "height": 34,
+      "font_size": 34,
+      "color": "#14263D",
+      "bold": true
+    },
+    {
+      "text": "Batting",
+      "x": 91,
+      "y": 1090,
+      "width": 74.71875,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "Defense",
+      "x": 255,
+      "y": 1090,
+      "width": 89.390625,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "Adjusted; marginal 95% CIs",
+      "x": 530.5341796875,
+      "y": 1090,
+      "width": 271.4658203125,
+      "height": 22,
+      "font_size": 22,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "Requests",
+      "x": 64,
+      "y": 1155,
+      "width": 130.54248046875,
+      "height": 29,
+      "font_size": 29,
+      "color": "#14263D",
+      "bold": true
+    },
+    {
+      "text": "Per 1,000 opportunities",
+      "x": 64,
+      "y": 1192,
+      "width": 237.82763671875,
+      "height": 23,
+      "font_size": 23,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "0",
+      "x": 113.7646484375,
+      "y": 1359.0,
+      "width": 12.2353515625,
+      "height": 22,
+      "font_size": 22,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "20",
+      "x": 101.529296875,
+      "y": 1321.5,
+      "width": 24.470703125,
+      "height": 22,
+      "font_size": 22,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "40",
+      "x": 101.529296875,
+      "y": 1284.0,
+      "width": 24.470703125,
+      "height": 22,
+      "font_size": 22,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "60",
+      "x": 101.529296875,
+      "y": 1246.5,
+      "width": 24.470703125,
+      "height": 22,
+      "font_size": 22,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "Two left",
+      "x": 254.48828125,
+      "y": 1388,
+      "width": 84.0234375,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "One left",
+      "x": 567.4765625,
+      "y": 1388,
+      "width": 84.046875,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "58.2",
+      "x": 216.8427734375,
+      "y": 1227.8525971161246,
+      "width": 48.6572265625,
+      "height": 25,
+      "font_size": 25,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "42.3",
+      "x": 529.8427734375,
+      "y": 1257.6009651233821,
+      "width": 48.6572265625,
+      "height": 25,
+      "font_size": 25,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "33.0",
+      "x": 327.5,
+      "y": 1319.065364691346,
+      "width": 48.6572265625,
+      "height": 25,
+      "font_size": 25,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "18.5",
+      "x": 640.5,
+      "y": 1346.2234541659977,
+      "width": 48.6572265625,
+      "height": 25,
+      "font_size": 25,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "Success rate",
+      "x": 64,
+      "y": 1422,
+      "width": 178.9560546875,
+      "height": 29,
+      "font_size": 29,
+      "color": "#14263D",
+      "bold": true
+    },
+    {
+      "text": "Official overturns per 100 requests",
+      "x": 64,
+      "y": 1459,
+      "width": 351.55859375,
+      "height": 23,
+      "font_size": 23,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "0",
+      "x": 113.7646484375,
+      "y": 1626.0,
+      "width": 12.2353515625,
+      "height": 22,
+      "font_size": 22,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "20",
+      "x": 101.529296875,
+      "y": 1587.4285714285713,
+      "width": 24.470703125,
+      "height": 22,
+      "font_size": 22,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "40",
+      "x": 101.529296875,
+      "y": 1548.857142857143,
+      "width": 24.470703125,
+      "height": 22,
+      "font_size": 22,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "60",
+      "x": 101.529296875,
+      "y": 1510.2857142857142,
+      "width": 24.470703125,
+      "height": 22,
+      "font_size": 22,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "Two left",
+      "x": 254.48828125,
+      "y": 1655,
+      "width": 84.0234375,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "One left",
+      "x": 567.4765625,
+      "y": 1655,
+      "width": 84.046875,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "44.5%",
+      "x": 194.61376953125,
+      "y": 1518.1013689215927,
+      "width": 70.88623046875,
+      "height": 25,
+      "font_size": 25,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "46.8%",
+      "x": 507.61376953125,
+      "y": 1558.719659687274,
+      "width": 70.88623046875,
+      "height": 25,
+      "font_size": 25,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "49.4%",
+      "x": 327.5,
+      "y": 1552.7180152583633,
+      "width": 70.88623046875,
+      "height": 25,
+      "font_size": 25,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "58.8%",
+      "x": 640.5,
+      "y": 1534.5612543957416,
+      "width": 70.88623046875,
+      "height": 25,
+      "font_size": 25,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "Successful challenges",
+      "x": 64,
+      "y": 1689,
+      "width": 311.08447265625,
+      "height": 29,
+      "font_size": 29,
+      "color": "#14263D",
+      "bold": true
+    },
+    {
+      "text": "Per 1,000 opportunities",
+      "x": 64,
+      "y": 1726,
+      "width": 237.82763671875,
+      "height": 23,
+      "font_size": 23,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "0",
+      "x": 113.7646484375,
+      "y": 1893.0,
+      "width": 12.2353515625,
+      "height": 22,
+      "font_size": 22,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "10",
+      "x": 101.529296875,
+      "y": 1853.2941176470588,
+      "width": 24.470703125,
+      "height": 22,
+      "font_size": 22,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "20",
+      "x": 101.529296875,
+      "y": 1813.5882352941176,
+      "width": 24.470703125,
+      "height": 22,
+      "font_size": 22,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "30",
+      "x": 101.529296875,
+      "y": 1773.8823529411766,
+      "width": 24.470703125,
+      "height": 22,
+      "font_size": 22,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "Two left",
+      "x": 254.48828125,
+      "y": 1922,
+      "width": 84.0234375,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "One left",
+      "x": 567.4765625,
+      "y": 1922,
+      "width": 84.046875,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "25.9",
+      "x": 216.8427734375,
+      "y": 1768.0520981107168,
+      "width": 48.6572265625,
+      "height": 25,
+      "font_size": 25,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "19.8",
+      "x": 529.8427734375,
+      "y": 1792.29066160919,
+      "width": 48.6572265625,
+      "height": 25,
+      "font_size": 25,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "16.3",
+      "x": 327.5,
+      "y": 1850.2019061408535,
+      "width": 48.6572265625,
+      "height": 25,
+      "font_size": 25,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "10.9",
+      "x": 640.5,
+      "y": 1871.6822679984195,
+      "width": 48.6572265625,
+      "height": 25,
+      "font_size": 25,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "Fewer requests outweigh higher success for defense.",
+      "x": 64,
+      "y": 1960,
+      "width": 544.62158203125,
+      "height": 23,
+      "font_size": 23,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "Batting success difference remains uncertain.",
+      "x": 64,
+      "y": 1989,
+      "width": 464.0654296875,
+      "height": 23,
+      "font_size": 23,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "Correction rate = request rate \u00d7 success fraction; same weights.",
+      "x": 64,
+      "y": 2018,
+      "width": 623.6162109375,
+      "height": 22,
+      "font_size": 22,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "3  Unequal retention",
+      "x": 850,
+      "y": 320,
+      "width": 326.818359375,
+      "height": 34,
+      "font_size": 34,
+      "color": "#14263D",
+      "bold": true
+    },
+    {
+      "text": "Defense; strict comparison",
+      "x": 850,
+      "y": 395,
+      "width": 307.78515625,
+      "height": 26,
+      "font_size": 26,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "Retained / original",
+      "x": 850,
+      "y": 434,
+      "width": 185.392578125,
+      "height": 23,
+      "font_size": 23,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "0%",
+      "x": 876.3125,
+      "y": 903.0,
+      "width": 34.6875,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "50%",
+      "x": 862.96484375,
+      "y": 723.0,
+      "width": 48.03515625,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "100%",
+      "x": 849.6171875,
+      "y": 543.0,
+      "width": 61.3828125,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "88.5%",
+      "x": 983.0841471354167,
+      "y": 510.26854976653885,
+      "width": 221.1650390625,
+      "height": 78,
+      "font_size": 78,
+      "color": "#14263D",
+      "bold": true
+    },
+    {
+      "text": "Eligible",
+      "x": 1048.5289713541667,
+      "y": 945,
+      "width": 90.275390625,
+      "height": 28,
+      "font_size": 28,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "called balls",
+      "x": 1018.1842447916667,
+      "y": 979,
+      "width": 150.96484375,
+      "height": 28,
+      "font_size": 28,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "114,908 / 129,786",
+      "x": 996.9108072916667,
+      "y": 1024,
+      "width": 193.51171875,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "25.7%",
+      "x": 1314.41748046875,
+      "y": 736.5346438930068,
+      "width": 221.1650390625,
+      "height": 78,
+      "font_size": 78,
+      "color": "#14263D",
+      "bold": true
+    },
+    {
+      "text": "Challenges",
+      "x": 1354.9521484375,
+      "y": 945,
+      "width": 140.095703125,
+      "height": 28,
+      "font_size": 28,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "requested",
+      "x": 1358.08984375,
+      "y": 979,
+      "width": 133.8203125,
+      "height": 28,
+      "font_size": 28,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "797 / 3,103",
+      "x": 1364.947265625,
+      "y": 1024,
+      "width": 120.10546875,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "11.0%",
+      "x": 1645.7508138020835,
+      "y": 789.3779877709839,
+      "width": 221.1650390625,
+      "height": 78,
+      "font_size": 78,
+      "color": "#A84C00",
+      "bold": true
+    },
+    {
+      "text": "Successful",
+      "x": 1688.6370442708335,
+      "y": 945,
+      "width": 135.392578125,
+      "height": 28,
+      "font_size": 28,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "challenges",
+      "x": 1683.9680989583335,
+      "y": 979,
+      "width": 144.73046875,
+      "height": 28,
+      "font_size": 28,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "198 / 1,799",
+      "x": 1696.2805989583335,
+      "y": 1024,
+      "width": 120.10546875,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "4  Why successful challenges are excluded",
+      "x": 850,
+      "y": 1100,
+      "width": 697.298828125,
+      "height": 34,
+      "font_size": 34,
+      "color": "#14263D",
+      "bold": true
+    },
+    {
+      "text": "Only 4.4% of called balls have reconstructed locations favoring overturn. Fine groups",
+      "x": 850,
+      "y": 1163,
+      "width": 1014.54345703125,
+      "height": 27,
+      "font_size": 27,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "often lack enough comparisons.",
+      "x": 850,
+      "y": 1197.02,
+      "width": 381.22998046875,
+      "height": 27,
+      "font_size": 27,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "Successful challenges retained (%)",
+      "x": 850,
+      "y": 1280,
+      "width": 421.716796875,
+      "height": 27,
+      "font_size": 27,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "Relax one grouping requirement",
+      "x": 850,
+      "y": 1321,
+      "width": 342.87890625,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "Strict comparison",
+      "x": 850,
+      "y": 1386,
+      "width": 200.83984375000003,
+      "height": 26,
+      "font_size": 26,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "11.0%",
+      "x": 1819.923828125,
+      "y": 1382,
+      "width": 102.07617187500001,
+      "height": 36,
+      "font_size": 36,
+      "color": "#14263D",
+      "bold": true
+    },
+    {
+      "text": "Combine innings",
+      "x": 850,
+      "y": 1499,
+      "width": 193.66699218750003,
+      "height": 26,
+      "font_size": 26,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "71.8%",
+      "x": 1819.923828125,
+      "y": 1495,
+      "width": 102.07617187500001,
+      "height": 36,
+      "font_size": 36,
+      "color": "#14263D",
+      "bold": true
+    },
+    {
+      "text": "Combine counts",
+      "x": 850,
+      "y": 1612,
+      "width": 187.87792968750003,
+      "height": 26,
+      "font_size": 26,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "76.8%",
+      "x": 1819.923828125,
+      "y": 1608,
+      "width": 102.07617187500001,
+      "height": 36,
+      "font_size": 36,
+      "color": "#14263D",
+      "bold": true
+    },
+    {
+      "text": "Combine pitch-location bands",
+      "x": 850,
+      "y": 1725,
+      "width": 342.53222656250006,
+      "height": 26,
+      "font_size": 26,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "98.1%",
+      "x": 1819.923828125,
+      "y": 1721,
+      "width": 102.07617187500001,
+      "height": 36,
+      "font_size": 36,
+      "color": "#A84C00",
+      "bold": true
+    },
+    {
+      "text": "Location stays in the weighting model.",
+      "x": 850,
+      "y": 1820,
+      "width": 456.27099609375,
+      "height": 27,
+      "font_size": 27,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "Pitches are selected without using success.",
+      "x": 850,
+      "y": 1885,
+      "width": 520.76513671875,
+      "height": 27,
+      "font_size": 27,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "5  Count-specific retention",
+      "x": 1970,
+      "y": 320,
+      "width": 416.2060546875,
+      "height": 33,
+      "font_size": 33,
+      "color": "#14263D",
+      "bold": true
+    },
+    {
+      "text": "Share retained within each ball-strike count",
+      "x": 1970,
+      "y": 385,
+      "width": 478.03955078125,
+      "height": 25,
+      "font_size": 25,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "Called balls",
+      "x": 2101.7509765625,
+      "y": 431,
+      "width": 144.498046875,
+      "height": 26,
+      "font_size": 26,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "n = 129,786",
+      "x": 2112.9287109375,
+      "y": 469,
+      "width": 122.142578125,
+      "height": 23,
+      "font_size": 23,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "Strikes",
+      "x": 2174.910400390625,
+      "y": 497,
+      "width": 64.17919921875,
+      "height": 21,
+      "font_size": 21,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "Balls",
+      "x": 1970.0,
+      "y": 530,
+      "width": 45.51708984375,
+      "height": 21,
+      "font_size": 21,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "0",
+      "x": 2087.160400390625,
+      "y": 530,
+      "width": 11.67919921875,
+      "height": 21,
+      "font_size": 21,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "1",
+      "x": 2201.160400390625,
+      "y": 530,
+      "width": 11.67919921875,
+      "height": 21,
+      "font_size": 21,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "2",
+      "x": 2315.160400390625,
+      "y": 530,
+      "width": 11.67919921875,
+      "height": 21,
+      "font_size": 21,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "0",
+      "x": 1996.160400390625,
+      "y": 587,
+      "width": 11.67919921875,
+      "height": 21,
+      "font_size": 21,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "94.1%",
+      "x": 2054.721435546875,
+      "y": 582,
+      "width": 76.55712890625,
+      "height": 27,
+      "font_size": 27,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "88.8%",
+      "x": 2168.721435546875,
+      "y": 582,
+      "width": 76.55712890625,
+      "height": 27,
+      "font_size": 27,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "91.5%",
+      "x": 2282.721435546875,
+      "y": 582,
+      "width": 76.55712890625,
+      "height": 27,
+      "font_size": 27,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "1",
+      "x": 1996.160400390625,
+      "y": 655,
+      "width": 11.67919921875,
+      "height": 21,
+      "font_size": 21,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "87.8%",
+      "x": 2054.721435546875,
+      "y": 650,
+      "width": 76.55712890625,
+      "height": 27,
+      "font_size": 27,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "88.7%",
+      "x": 2168.721435546875,
+      "y": 650,
+      "width": 76.55712890625,
+      "height": 27,
+      "font_size": 27,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "91.6%",
+      "x": 2282.721435546875,
+      "y": 650,
+      "width": 76.55712890625,
+      "height": 27,
+      "font_size": 27,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "2",
+      "x": 1996.160400390625,
+      "y": 723,
+      "width": 11.67919921875,
+      "height": 21,
+      "font_size": 21,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "72.5%",
+      "x": 2054.721435546875,
+      "y": 718,
+      "width": 76.55712890625,
+      "height": 27,
+      "font_size": 27,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "80.5%",
+      "x": 2168.721435546875,
+      "y": 718,
+      "width": 76.55712890625,
+      "height": 27,
+      "font_size": 27,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "89.0%",
+      "x": 2282.721435546875,
+      "y": 718,
+      "width": 76.55712890625,
+      "height": 27,
+      "font_size": 27,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "3",
+      "x": 1996.160400390625,
+      "y": 791,
+      "width": 11.67919921875,
+      "height": 21,
+      "font_size": 21,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "28.5%",
+      "x": 2054.721435546875,
+      "y": 786,
+      "width": 76.55712890625,
+      "height": 27,
+      "font_size": 27,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "62.7%",
+      "x": 2168.721435546875,
+      "y": 786,
+      "width": 76.55712890625,
+      "height": 27,
+      "font_size": 27,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "81.4%",
+      "x": 2282.721435546875,
+      "y": 786,
+      "width": 76.55712890625,
+      "height": 27,
+      "font_size": 27,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "Successful challenges",
+      "x": 2472.54833984375,
+      "y": 431,
+      "width": 278.9033203125,
+      "height": 26,
+      "font_size": 26,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "n = 1,799",
+      "x": 2563.72021484375,
+      "y": 469,
+      "width": 96.5595703125,
+      "height": 23,
+      "font_size": 23,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "Strikes",
+      "x": 2612.910400390625,
+      "y": 497,
+      "width": 64.17919921875,
+      "height": 21,
+      "font_size": 21,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "Balls",
+      "x": 2408.0,
+      "y": 530,
+      "width": 45.51708984375,
+      "height": 21,
+      "font_size": 21,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "0",
+      "x": 2525.160400390625,
+      "y": 530,
+      "width": 11.67919921875,
+      "height": 21,
+      "font_size": 21,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "1",
+      "x": 2639.160400390625,
+      "y": 530,
+      "width": 11.67919921875,
+      "height": 21,
+      "font_size": 21,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "2",
+      "x": 2753.160400390625,
+      "y": 530,
+      "width": 11.67919921875,
+      "height": 21,
+      "font_size": 21,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "0",
+      "x": 2434.160400390625,
+      "y": 587,
+      "width": 11.67919921875,
+      "height": 21,
+      "font_size": 21,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "37.6%",
+      "x": 2492.721435546875,
+      "y": 582,
+      "width": 76.55712890625,
+      "height": 27,
+      "font_size": 27,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "3.1%",
+      "x": 2614.2294921875,
+      "y": 582,
+      "width": 61.541015625,
+      "height": 27,
+      "font_size": 27,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "0.0%",
+      "x": 2728.2294921875,
+      "y": 582,
+      "width": 61.541015625,
+      "height": 27,
+      "font_size": 27,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "1",
+      "x": 2434.160400390625,
+      "y": 655,
+      "width": 11.67919921875,
+      "height": 21,
+      "font_size": 21,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "6.3%",
+      "x": 2500.2294921875,
+      "y": 650,
+      "width": 61.541015625,
+      "height": 27,
+      "font_size": 27,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "0.0%",
+      "x": 2614.2294921875,
+      "y": 650,
+      "width": 61.541015625,
+      "height": 27,
+      "font_size": 27,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "0.0%",
+      "x": 2728.2294921875,
+      "y": 650,
+      "width": 61.541015625,
+      "height": 27,
+      "font_size": 27,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "2",
+      "x": 2434.160400390625,
+      "y": 723,
+      "width": 11.67919921875,
+      "height": 21,
+      "font_size": 21,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "0.0%",
+      "x": 2500.2294921875,
+      "y": 718,
+      "width": 61.541015625,
+      "height": 27,
+      "font_size": 27,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "0.0%",
+      "x": 2614.2294921875,
+      "y": 718,
+      "width": 61.541015625,
+      "height": 27,
+      "font_size": 27,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "0.0%",
+      "x": 2728.2294921875,
+      "y": 718,
+      "width": 61.541015625,
+      "height": 27,
+      "font_size": 27,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "3",
+      "x": 2434.160400390625,
+      "y": 791,
+      "width": 11.67919921875,
+      "height": 21,
+      "font_size": 21,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "0.0%",
+      "x": 2500.2294921875,
+      "y": 786,
+      "width": 61.541015625,
+      "height": 27,
+      "font_size": 27,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "0.0%",
+      "x": 2614.2294921875,
+      "y": 786,
+      "width": 61.541015625,
+      "height": 27,
+      "font_size": 27,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "0.0%",
+      "x": 2728.2294921875,
+      "y": 786,
+      "width": 61.541015625,
+      "height": 27,
+      "font_size": 27,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "Shared scale",
+      "x": 1970,
+      "y": 867,
+      "width": 128.412109375,
+      "height": 22,
+      "font_size": 22,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "0%",
+      "x": 2226.82421875,
+      "y": 890,
+      "width": 30.351562500000004,
+      "height": 21,
+      "font_size": 21,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "50%",
+      "x": 2495.984619140625,
+      "y": 890,
+      "width": 42.03076171875,
+      "height": 21,
+      "font_size": 21,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "100%",
+      "x": 2765.14501953125,
+      "y": 890,
+      "width": 53.7099609375,
+      "height": 21,
+      "font_size": 21,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "0\u20130 retains 37.6% of its successes; its share of retained successes is 91.4%",
+      "x": 1970,
+      "y": 934,
+      "width": 844.873046875,
+      "height": 25,
+      "font_size": 25,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "(26.8% before).",
+      "x": 1970,
+      "y": 965.5,
+      "width": 172.314453125,
+      "height": 25,
+      "font_size": 25,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "6  The estimated association changes",
+      "x": 1970,
+      "y": 1042,
+      "width": 574.421875,
+      "height": 32,
+      "font_size": 32,
+      "color": "#14263D",
+      "bold": true
+    },
+    {
+      "text": "Defense: successful challenges / 1,000 called balls",
+      "x": 1970,
+      "y": 1097,
+      "width": 541.65234375,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "One remaining minus two remaining",
+      "x": 1970,
+      "y": 1132,
+      "width": 368.16845703125,
+      "height": 23,
+      "font_size": 23,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "\u22128",
+      "x": 2226.888427734375,
+      "y": 1349,
+      "width": 26.22314453125,
+      "height": 23,
+      "font_size": 23,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "\u22126",
+      "x": 2345.9995388454863,
+      "y": 1349,
+      "width": 26.22314453125,
+      "height": 23,
+      "font_size": 23,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "\u22124",
+      "x": 2465.110649956597,
+      "y": 1349,
+      "width": 26.22314453125,
+      "height": 23,
+      "font_size": 23,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "\u22122",
+      "x": 2584.2217610677085,
+      "y": 1349,
+      "width": 26.22314453125,
+      "height": 23,
+      "font_size": 23,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "0",
+      "x": 2710.0486924913193,
+      "y": 1349,
+      "width": 12.79150390625,
+      "height": 23,
+      "font_size": 23,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "Before restriction",
+      "x": 1970,
+      "y": 1198,
+      "width": 216.72167968750003,
+      "height": 26,
+      "font_size": 26,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "\u22125.41 [\u22126.78, \u22124.04]",
+      "x": 1970,
+      "y": 1239,
+      "width": 206.53955078125,
+      "height": 23,
+      "font_size": 23,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "Strict comparison",
+      "x": 1970,
+      "y": 1301,
+      "width": 221.05078125000003,
+      "height": 26,
+      "font_size": 26,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "\u22120.44 [\u22121.07, +0.19]",
+      "x": 1970,
+      "y": 1342,
+      "width": 206.53955078125,
+      "height": 23,
+      "font_size": 23,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "92% smaller estimated difference",
+      "x": 1970,
+      "y": 1395,
+      "width": 457.76953125,
+      "height": 29,
+      "font_size": 29,
+      "color": "#14263D",
+      "bold": true
+    },
+    {
+      "text": "Point-estimate magnitude; paired change +4.97 [3.66, 6.28].",
+      "x": 1970,
+      "y": 1438,
+      "width": 638.42578125,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "Fixed weighting function; different comparison populations.",
+      "x": 1970,
+      "y": 1476,
+      "width": 624.36328125,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "CI includes zero; neither zero association nor less bias is established.",
+      "x": 1970,
+      "y": 1514,
+      "width": 708.24951171875,
+      "height": 23,
+      "font_size": 23,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "Comparison-rule sensitivity",
+      "x": 1970,
+      "y": 1560,
+      "width": 381.927734375,
+      "height": 29,
+      "font_size": 29,
+      "color": "#14263D",
+      "bold": true
+    },
+    {
+      "text": "Defense: successes / 1,000 called balls; one minus two",
+      "x": 1970,
+      "y": 1599,
+      "width": 563.80322265625,
+      "height": 23,
+      "font_size": 23,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "0",
+      "x": 2045.88232421875,
+      "y": 1903,
+      "width": 12.2353515625,
+      "height": 22,
+      "font_size": 22,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "25",
+      "x": 2211.1932198660716,
+      "y": 1903,
+      "width": 24.470703125,
+      "height": 22,
+      "font_size": 22,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "50",
+      "x": 2382.6217912946427,
+      "y": 1903,
+      "width": 24.470703125,
+      "height": 22,
+      "font_size": 22,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "75",
+      "x": 2554.050362723214,
+      "y": 1903,
+      "width": 24.470703125,
+      "height": 22,
+      "font_size": 22,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "100",
+      "x": 2719.361258370536,
+      "y": 1903,
+      "width": 36.7060546875,
+      "height": 22,
+      "font_size": 22,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "\u22128",
+      "x": 2012.9169921875,
+      "y": 1879.0,
+      "width": 25.0830078125,
+      "height": 22,
+      "font_size": 22,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "\u22126",
+      "x": 2012.9169921875,
+      "y": 1824.5555555555557,
+      "width": 25.0830078125,
+      "height": 22,
+      "font_size": 22,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "\u22124",
+      "x": 2012.9169921875,
+      "y": 1770.111111111111,
+      "width": 25.0830078125,
+      "height": 22,
+      "font_size": 22,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "\u22122",
+      "x": 2012.9169921875,
+      "y": 1715.6666666666667,
+      "width": 25.0830078125,
+      "height": 22,
+      "font_size": 22,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "0",
+      "x": 2025.7646484375,
+      "y": 1661.2222222222222,
+      "width": 12.2353515625,
+      "height": 22,
+      "font_size": 22,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "Strict",
+      "x": 2100.4704994838403,
+      "y": 1721.195017659594,
+      "width": 58.79150390625,
+      "height": 23,
+      "font_size": 23,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "Combine innings",
+      "x": 2379.0829032001907,
+      "y": 1718.0655350253205,
+      "width": 171.32080078125,
+      "height": 23,
+      "font_size": 23,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "Combine counts",
+      "x": 2416.3876756928453,
+      "y": 1841.3263155574941,
+      "width": 166.19970703125,
+      "height": 23,
+      "font_size": 23,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "Combine location",
+      "x": 2567.3735408560315,
+      "y": 1733.9653717835445,
+      "width": 192.95068359375,
+      "height": 23,
+      "font_size": 23,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "Before",
+      "x": 2656.694754464286,
+      "y": 1862.490875945288,
+      "width": 76.01953125,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": true
+    },
+    {
+      "text": "Successful challenges retained (%)",
+      "x": 2224.5703125,
+      "y": 1952,
+      "width": 374.859375,
+      "height": 24,
+      "font_size": 24,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "Related comparisons, not independent experiments.",
+      "x": 1970,
+      "y": 2008,
+      "width": 531.875,
+      "height": 23,
+      "font_size": 23,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "High pitch retention can hide lost successful challenges. Audit both before interpreting an estimate.",
+      "x": 64,
+      "y": 2050,
+      "width": 1520.234375,
+      "height": 32,
+      "font_size": 32,
+      "color": "#14263D",
+      "bold": true
+    },
+    {
+      "text": "Exploratory; availability reflects prior failures. Causal effects unidentified. Eligibility/geometry are proxies; 483 reserved games untouched. 95% CIs: fitted-weight variation, game/player/team cluster candidates, t(29); grouping/preprocessing fixed.",
+      "x": 64,
+      "y": 2092,
+      "width": 1944.9667968750002,
+      "height": 18,
+      "font_size": 18,
+      "color": "#111111",
+      "bold": false
+    },
+    {
+      "text": "[1] Lee et al. (2026), \u00a76.3.3, arXiv:2609.25525.  [2] Pipping-Gam\u00f3n et al. (2026), \u00a75.2, arXiv:2610.39452.  [3] Li et al. (2018), JASA, doi:10.1080/01621459.2016.1260466.  [4] MLB, ABS Metrics Documentation, Baseball Savant.",
+      "x": 64,
+      "y": 2120,
+      "width": 1806.1523437500002,
+      "height": 18,
+      "font_size": 18,
+      "color": "#111111",
+      "bold": false
+    }
+  ],
+  "sections": 6,
+  "reading_order": "Down left column, down center column, down right column",
+  "visible_section_borders": false,
+  "visual_groups": 6
+}

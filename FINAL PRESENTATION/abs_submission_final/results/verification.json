@@ -1,0 +1,48 @@
+{
+  "all_checks_passed": true,
+  "foundation": "FINAL PRESENTATION/abs_mlb_poster_final/poster_abs_mlb_final.pdf",
+  "foundation_authorized_by_user": true,
+  "prior_file_records_preserved": 6822,
+  "prior_poster_hashes_verified": 114,
+  "source_hashes_verified": 14,
+  "source_hashes_linked_to_prior_raw_audit": 11,
+  "database_metadata_matches_prior_raw_audit": true,
+  "new_models": 0,
+  "new_hypothesis_tests": 0,
+  "protected_outcomes_read": false,
+  "protected_games": 483,
+  "sections": 6,
+  "visible_section_borders": false,
+  "behavior_level_CIs": 12,
+  "difference_CIs_in_support": 6,
+  "sensitivity_rules": 12,
+  "full_reference_point": true,
+  "heatmap_scale": [
+    0,
+    100
+  ],
+  "all_heatmap_denominators_positive": true,
+  "vector_coordinates_checked": true,
+  "body_text_black": true,
+  "text_box_overlaps": 0,
+  "prior_words": 563,
+  "final_words": 563,
+  "page_inches": [
+    40,
+    30
+  ],
+  "preview_pixels": [
+    12000,
+    9000
+  ],
+  "preview_dpi": 300,
+  "embedded_fonts": true,
+  "vector_pdf": true,
+  "editable_svg": true,
+  "actual_human_audience_test": false,
+  "artifacts": {
+    "am3125_finalposter.pdf": "9615c885437c293e5290b9459ad2287fede7f9ca40ec9db67e1c0c3c2781fc7d",
+    "am3125_finalposter.svg": "969889eb7dd56081689983ce414b57b9ddf8f0adfc5782a74757c4edecd0c0ae",
+    "am3125_finalposter_preview.png": "314a5024d884789e15bf5b4974a58293680f1d37aca74e8e346cb9d4c2302616"
+  }
+}

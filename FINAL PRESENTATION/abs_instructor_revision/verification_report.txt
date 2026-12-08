@@ -1,0 +1,46 @@
+Quantitative claims and verification
+
+Source and cohort: 1,339 explored games; 395,843 source pitch/event rows; 58,503 batting and 129,786 defensive opportunities
+Evidence: Prior raw_audit.json; results/recomputed_cohort_and_balance.csv; original eligibility code
+
+Observed raw events: Batting: 2,604 requests, 1,294 official overturns. Defense: 3,103 and 1,799.
+Evidence: Recomputed cohort CSV; exploration-only audited_rows_{role}.pkl.gz
+
+Adjusted defense request rate: Two: 33.03 [30.82,35.24]; one: 18.55 [16.53,20.56] per 1,000 calls
+Evidence: results/plotted_adjusted_behavior.csv, request_two / request_one
+
+Adjusted defense selected success: Two: 49.41% [46.36,52.45]; one: 58.82% [54.85,62.79]
+Evidence: Same CSV, success_two / success_one; weighted request denominators
+
+Adjusted defense correction yield: Two: 16.32 [15.07,17.57]; one: 10.91 [9.53,12.29] per 1,000 calls
+Evidence: Same CSV, yield_two / yield_one; original overlap weights
+
+Adjusted batting outcomes: Requests 58.21 to 42.35; success 44.54% to 46.81%; correction yield 25.93 to 19.82, two to one
+Evidence: Same CSV, Batter rows; all marginal and contrast 95% CIs included
+
+Defense full contrast: -5.4099 [-6.7847,-4.0350] per 1,000 calls, one minus two
+Evidence: sources/chart_data.json baseline yield_difference; original unified_outcomes.csv
+
+Strict contrast: -0.4398 [-1.0722,+0.1926], original fitted weights fixed
+Evidence: results/plotted_coverage_and_estimates.csv, F5; original bridge_results.csv
+
+Paired target change: +4.9701 [3.6620,6.2781] per 1,000 calls
+Evidence: abs_methods_extension/results/selection_bridge_changes.csv; analytic paired influence interval
+
+Strict raw retention: 114,908/129,786 = 88.5%; 797/3,103 = 25.7%; 198/1,799 = 11.0%
+Evidence: Rebuilt opportunity-only mask; results/plotted_coverage_and_estimates.csv, F5
+
+Rare geometry: 5,657/129,786 = 4.36%; every one of 1,799 official defense successes has proxy margin >0
+Evidence: Exploration-only rows; results/numerical_audit.json; prior geometry audit
+
+Count denominators: 0-0: 181/482 = 37.6%; retained composition 181/198 = 91.4%; original 482/1,799 = 26.8%
+Evidence: results/count_denominators.csv; all 12 cell denominators nonzero
+
+Measured balance: Maximum absolute standardized gap: defense 0.663993 to 0.015646; batting 0.658581 to 0.025450
+Evidence: Frozen saved coefficients recovered; original full-cohort pooled SD; recomputed cohort CSV
+
+Case and support: 822946 / PA53 / p6: B to S (strikeout). Strict: 1(1) vs 0(0); pooled: 57(53) vs 56(55). Earlier TB failure: Aranda, PA42 / p5, 2 to 1.
+Evidence: Raw case pitch/review CSVs; case_support.csv; results/tb_case_chronology.csv. Both TB requests replayed from cached records.
+
+All specification rows: Full + nine original rules + three one-field relaxations; all original estimates and intervals included
+Evidence: results/plotted_coverage_and_estimates.csv; sources/original_nine_rule_protocol.md

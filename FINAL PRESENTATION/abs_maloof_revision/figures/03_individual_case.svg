@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="15.6111in" height="12.5in" viewBox="0 0 1124 900" role="img" aria-labelledby="title description">
+<title id="title">The Last Challenge</title>
+<desc id="description">Three questions: how challenge availability relates to review decisions, which successful challenges survive a comparable-situation restriction, and how changing the comparison population changes the estimated association.</desc>
+<rect x="0" y="0" width="1124" height="900" fill="#FAFAF7" stroke="none" stroke-width="1"/>
+<g id="figure-3-individual-case">
+<text x="26" y="47.870000000000005" font-family="Arial" font-size="27" font-weight="700" fill="#14263D">TB vs TEX  |  July 30, 2026  |  Top 7  |  Tied 2–2</text>
+<text x="26" y="87.25" font-family="Arial" font-size="25" font-weight="400" fill="#111111">Steven Matz to Wyatt Langford  |  3–2  |  One challenge left</text>
+<text x="26" y="126.25" font-family="Arial" font-size="25" font-weight="400" fill="#111111">Ball 4 → strike 3 (official overturn)</text>
+<text x="26" y="166.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Cell: inning 7; 3–2; R batter; score ±2; margin (0, 0.5] inches</text>
+<text x="26" y="224.44" font-family="Arial" font-size="24" font-weight="700" fill="#111111">Location groups combined: n = 113</text>
+<text x="26" y="253.2" font-family="Arial" font-size="20" font-weight="400" fill="#111111">Height: 0 = zone bottom, 1 = top</text>
+<line x1="81.0" y1="266" x2="81.0" y2="614" stroke="#DCE0E3" stroke-width="1"/>
+<text x="64.037109375" y="644.2" font-family="Arial" font-size="20" font-weight="400" fill="#111111">−24</text>
+<line x1="182.25" y1="266" x2="182.25" y2="614" stroke="#DCE0E3" stroke-width="1"/>
+<text x="165.287109375" y="644.2" font-family="Arial" font-size="20" font-weight="400" fill="#111111">−12</text>
+<line x1="283.5" y1="266" x2="283.5" y2="614" stroke="#DCE0E3" stroke-width="1"/>
+<text x="277.9384765625" y="644.2" font-family="Arial" font-size="20" font-weight="400" fill="#111111">0</text>
+<line x1="384.75" y1="266" x2="384.75" y2="614" stroke="#DCE0E3" stroke-width="1"/>
+<text x="373.626953125" y="644.2" font-family="Arial" font-size="20" font-weight="400" fill="#111111">12</text>
+<line x1="486.0" y1="266" x2="486.0" y2="614" stroke="#DCE0E3" stroke-width="1"/>
+<text x="474.876953125" y="644.2" font-family="Arial" font-size="20" font-weight="400" fill="#111111">24</text>
+<line x1="81" y1="579.2" x2="486" y2="579.2" stroke="#DCE0E3" stroke-width="1"/>
+<text x="34.537109375" y="585.4000000000001" font-family="Arial" font-size="20" font-weight="400" fill="#111111">-0.5</text>
+<line x1="81" y1="509.6" x2="486" y2="509.6" stroke="#DCE0E3" stroke-width="1"/>
+<text x="57.876953125" y="515.8000000000001" font-family="Arial" font-size="20" font-weight="400" fill="#111111">0</text>
+<line x1="81" y1="440.0" x2="486" y2="440.0" stroke="#DCE0E3" stroke-width="1"/>
+<text x="41.197265625" y="446.2" font-family="Arial" font-size="20" font-weight="400" fill="#111111">0.5</text>
+<line x1="81" y1="370.4" x2="486" y2="370.4" stroke="#DCE0E3" stroke-width="1"/>
+<text x="57.876953125" y="376.59999999999997" font-family="Arial" font-size="20" font-weight="400" fill="#111111">1</text>
+<line x1="81" y1="300.8" x2="486" y2="300.8" stroke="#DCE0E3" stroke-width="1"/>
+<text x="41.197265625" y="307.0" font-family="Arial" font-size="20" font-weight="400" fill="#111111">1.5</text>
+<rect x="211.78125" y="370.4" width="143.4375" height="139.20000000000005" fill="none" stroke="#111111" stroke-width="1.8"/>
+<circle cx="469.2198157179252" cy="483.60385412770404" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="376.21643348567267" cy="310.0882212243097" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="383.2102734514535" cy="467.8305523729488" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="209.63505294288493" cy="536.2996406131334" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="191.01322293501238" cy="572.2128081662777" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="403.6241405289408" cy="493.44061720399884" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="368.0197364528148" cy="590.6780533398373" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="449.3831068671198" cy="490.08338890654653" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="370.706970449686" cy="369.23655295347254" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="151.9966560642627" cy="482.16415930209183" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="229.30597534384842" cy="329.80394836902576" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="398.16402521287824" cy="488.6081811141245" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="99.64055625397077" cy="529.0889186900295" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="217.0753059498775" cy="537.3348429787723" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="248.61614898478123" cy="526.4157153470401" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="294.8209984133425" cy="572.0839625900437" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="410.10506649246685" cy="533.578517441498" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="372.0006837693956" cy="543.3043847748937" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="404.6386676263456" cy="584.427180196119" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="411.058838052804" cy="543.2877631678015" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="380.21728682383264" cy="292.9276772442817" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="355.6288428529668" cy="524.1328382760528" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="143.27036632214882" cy="357.0569395074459" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="470.0915136448386" cy="422.0922823109649" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="366.3816556262659" cy="597.6386846085777" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="337.5841728277034" cy="583.7703268696702" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="122.68254796971485" cy="427.38259310213584" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="115.68658667790191" cy="358.7621928137478" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="174.18829817720456" cy="611.4900726274492" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="135.9346081456987" cy="409.1983951626481" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="436.25803294463816" cy="458.8512785275454" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="401.5815980568197" cy="564.3696663302912" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="341.23099305542024" cy="563.5183406711171" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="344.65879413272245" cy="560.8207327836122" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="409.56424746802196" cy="399.28632713727825" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="278.4679845529661" cy="354.4296003332882" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="237.15531374865472" cy="266.85876801249685" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="198.68678587533685" cy="423.175954190305" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="177.94009937709694" cy="526.8763595147182" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="130.87646471465058" cy="471.6600160465308" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="441.7773261447249" cy="502.17776774784" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="391.91125224759355" cy="585.3286857695134" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="268.9627141075223" cy="282.3906127474133" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="158.19209380566554" cy="436.05906740659174" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="240.8471773151031" cy="586.3581247446145" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="286.6432633857645" cy="542.1847600236327" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="422.93326902877385" cy="360.70646115744194" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="275.22897866935625" cy="604.5713782520085" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="121.38718124240577" cy="430.06364193953476" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="384.2868034863598" cy="283.2016489443484" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="135.09627748141318" cy="510.11320707630364" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="188.89245997751016" cy="399.18863031058703" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="148.1459838708635" cy="563.828788451824" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="417.9576058965673" cy="426.9117704381479" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="226.67859554367942" cy="338.9942550747554" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="214.433264999927" cy="283.7055330618025" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="189.53471817895365" cy="484.87595120702997" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="167.46775668945702" cy="454.0309346903381" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="421.22686334114854" cy="490.5152859142505" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="339.6011477804993" cy="602.9897290310801" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="317.8565490565004" cy="338.10567632812194" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="452.9182724976083" cy="564.9091181846857" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="336.39166753321274" cy="338.5742972757058" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="143.00893180644627" cy="444.13174425176214" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="204.2509900598788" cy="611.7954025060246" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="485.6517913277453" cy="517.6962955377812" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="446.39365965172743" cy="369.10044063204856" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="413.5262649520841" cy="522.6825077658253" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="156.1867558892045" cy="414.1297100893082" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="480.22364850182345" cy="470.34019772200884" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="398.1413406735826" cy="359.8533061955569" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="293.96449349018394" cy="286.63615937202155" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="386.25287972073204" cy="443.9214398348707" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="302.29392149614785" cy="335.20161728564585" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="403.9326329538542" cy="534.1295300585494" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="221.3963091179962" cy="554.3329441582058" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="454.8153980627569" cy="606.5214451737877" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="285.33602374026964" cy="354.9839286794084" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="180.19542726938852" cy="492.27396038073346" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="321.3118819689946" cy="522.7278824190333" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="164.3187297684987" cy="588.6738749629111" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="400.09080394131547" cy="584.5161790395381" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="322.7657213042645" cy="319.3378721132823" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="165.25218087950952" cy="371.6924533667044" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="337.06976404337564" cy="308.030352386804" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="276.4117823249496" cy="533.1463589803856" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="123.48106482233291" cy="459.22379058268945" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="154.31971756487036" cy="360.1996567699812" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="159.0024021893139" cy="342.05130591511204" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="247.3795693229317" cy="527.2558404624097" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="295.57079631662566" cy="304.4738345371258" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="185.42650032760093" cy="309.9550842835181" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="433.9810323632087" cy="337.915720669013" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="212.58687671618483" cy="589.9165763754193" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="150.18528549301845" cy="490.5841304534943" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="149.13862125974248" cy="387.1613931655672" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="437.93353760488714" cy="532.4846841002643" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="186.2787054789007" cy="489.04182518858136" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="133.25971079472254" cy="307.52239919063675" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="389.678962513404" cy="418.17972690288707" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="432.798253807265" cy="376.81443014150767" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="472.9473361351327" cy="568.6867141211771" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="379.4086618169378" cy="384.9568099570739" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="222.6217413143207" cy="566.8803909163903" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<ellipse cx="365.4083281971556" cy="364.9972805275256" rx="12.234375" ry="10.623928382282221" fill="none" stroke="#A84C00" stroke-width="2.2"/>
+<polygon points="365.4083281971556,358.9972805275256 371.4083281971556,364.9972805275256 365.4083281971556,370.9972805275256 359.4083281971556,364.9972805275256" fill="#A84C00" stroke="#A84C00" stroke-width="2"/>
+<text x="26" y="681.2" font-family="Arial" font-size="20" font-weight="400" fill="#111111">Horizontal location (inches from plate center)</text>
+<circle cx="35" cy="708" r="4" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<text x="51" y="713.01" font-family="Arial" font-size="21" font-weight="400" fill="#111111">One left</text>
+<circle cx="190" cy="708" r="4" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<text x="206" y="713.01" font-family="Arial" font-size="21" font-weight="400" fill="#111111">Two left</text>
+<polygon points="351,702 357,708 351,714 345,708" fill="#A84C00" stroke="#A84C00" stroke-width="2"/>
+<text x="369" y="713.01" font-family="Arial" font-size="21" font-weight="400" fill="#111111">Case</text>
+<text x="26" y="753.2" font-family="Arial" font-size="20" font-weight="400" fill="#111111">105/113 pitches shown; height scaled by batter's zone.</text>
+<text x="26" y="779.58" font-family="Arial" font-size="18" font-weight="400" fill="#111111">Reconstructed zone; case outcome official.</text>
+<text x="561" y="224.25" font-family="Arial" font-size="25" font-weight="700" fill="#14263D">Opportunities (distinct games)</text>
+<text x="880.95703125" y="262.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">One left</text>
+<text x="1020.978515625" y="262.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">Two left</text>
+<text x="561" y="305.44" font-family="Arial" font-size="24" font-weight="700" fill="#111111">Strict: excluded</text>
+<text x="898.37158203125" y="349.49" font-family="Arial" font-size="29" font-weight="700" fill="#A84C00">1 (1)</text>
+<text x="1038.37158203125" y="349.49" font-family="Arial" font-size="29" font-weight="700" fill="#A84C00">0 (0)</text>
+<text x="561" y="405.44" font-family="Arial" font-size="24" font-weight="700" fill="#111111">Location combined: included</text>
+<text x="866.11474609375" y="449.49" font-family="Arial" font-size="29" font-weight="700" fill="#14263D">57 (53)</text>
+<text x="1006.11474609375" y="449.49" font-family="Arial" font-size="29" font-weight="700" fill="#14263D">56 (55)</text>
+<text x="561" y="512.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">Location stays in the weighting model.</text>
+<text x="561" y="546.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">Pitches are selected without using success.</text>
+<text x="561" y="599.63" font-family="Arial" font-size="23" font-weight="700" fill="#14263D">Retained illustration: Tyler Heineman</text>
+<text x="561" y="633.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">TOR at MIL; Apr 16; bottom 7; tied 1–1</text>
+<text x="561" y="666.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">0–0; two left; ball → strike (official)</text>
+<text x="561" y="699.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">Strict cell: 12 pitches in 12 games at each level.</text>
+<text x="561" y="723.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">Same other grouping variables; count differs.</text>
+<text x="561" y="756.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">Feduccia: x = +0.809 ft; z = 3.258 ft</text>
+<text x="561" y="789.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">Feduccia proxy margin: +0.035 inches</text>
+<text x="26" y="827.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">Aranda, bottom 5: failed batting request, 2 → 1. Feduccia, top 7: success, 1 → 1.</text>
+<text x="26" y="864.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">Illustrative cases; no estimate of a player effect.</text>
+</g>
+</svg>

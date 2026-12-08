@@ -1,0 +1,69 @@
+Methods and methodological evaluation
+
+1. Data, timing and the statistical question
+
+The unit is an eligible tracked ordinary called pitch, with one or two challenges remaining for the side receiving the adverse call, in innings 1-9 of 1,339 previously explored 2026 regular-season games. The observed window is March 26-September 27. There are 58,503 batting opportunities (original called strikes), 2,604 batting requests and 1,294 official overturns; defense has 129,786 original called balls, 3,103 requests and 1,799 official overturns.
+
+Source: the local MLB.sqlite pitches, games, abs_challenges and abs_games tables. Review logs recover the original call when the final Statcast description incorporates the ruling. Swings, automatic calls, pitchouts, missing geometry and a conservative position-player-pitching proxy are excluded. Per-pitch ABS outages and every exceptional legal condition cannot be authenticated. Eligibility is a reproducible proxy, not a certified legal-opportunity census.
+
+Each team begins with two shared challenges. Replay reviews chronologically within game and team. Subtract a failed review only AFTER its pitch; successful requests preserve the bank. The current comparison therefore uses the pre-review state. One remaining challenge implies one earlier failed team request; two implies none. Prior successes may occur at either level. Zero states lack the legal ability to review, and extra innings introduce replenishment, so neither is part of this one-versus-two comparison.
+
+Evaluation: these choices produce a clear regulation-inning descriptive comparison, but availability is endogenous to earlier choices and outcomes. Conditioning on the full prior-failure history would make one-versus-two positivity impossible. Covariate adjustment does not identify the causal effect of an extra challenge. The named Feduccia sequence makes this history contrast explicit.
+
+2. Exact estimands and denominators
+
+Let Z=1 denote one challenge left, A a request, Y an observed official overturn, and e(X) the fitted probability of Z=1. Define w=1-e(X) for Z=1 and w=e(X) for Z=0. Within each availability level and support mask S, request rate R = sum(S w A)/sum(S w), correction yield C = sum(S w Y)/sum(S w), and selected success Q = sum(S w Y)/sum(S w A). Report R and C per 1,000 eligible opportunities; Q is a percentage of weighted requests. Every difference is ONE minus TWO. The identity C=R*Q holds using a success fraction and the same opportunity weights.
+
+Success is the official outcome of a requested review, not a label assigned to all unreviewed umpire errors. Conditional success compares selected reviews and does not measure player judgment at identical information. The full fitted-weight target emphasizes measured situations represented at both availability levels; it is not the unweighted full pitch population. Restriction renormalizes the same fitted weights over a different population.
+
+3. Frozen availability model: specification and fit
+
+The propensity model is a ridge logistic regression with fixed C=1. Numeric design columns are standardized, categorical player/team indicators are added, and the intercept is unpenalized. The saved coefficient vector and original feature ordering are recovered without refitting or tuning. There are 1,813 batting and 1,829 defensive design features, including identities and an intercept; the exact feature lists and coefficients remain in the original model JSON files.
+
+Measured predictors include inning, outs, base occupancy, clipped score categories, month, eligible team, batter stance, pitcher hand, count-by-stance, the opposing team’s availability, starter proxy, pitcher workload and its square, plate-appearance pitch number and square, zone height/missingness, tensor splines for location, signed boundary margin and fixed hinges, location sector, pitch type, speed and missingness. Batter, pitcher, catcher, eligible-team and home-team identities are included. No outcome regression is used in the primary estimator.
+
+These are descriptive same-cohort scores for predicting AVAILABILITY, not challenge outcomes. Calibration uses ten fixed probability-quantile bins. No never-examined data were used; these are not cross-validated or independent performance estimates. The constant Brier comparator predicts the observed one-challenge fraction at every opportunity. There is no new model selection, outcome test or p-value search.
+
+Evaluation: exposure discrimination and lower in-sample Brier loss do not establish fitness for the baseball question. Strong predictability can reflect separation by inning/history and little comparable data in some contexts. The relevant design checks are measured balance, weight concentration, effective sample sizes, represented events and an honestly stated target. Smooth models may assign nonzero overlap weight where a fine empirical cell has no opposite-state observation: Feduccia has original weight 0.5404 but fails the strict cell rule.
+
+Location is measured on the pitch just thrown, before the review, but may itself respond to challenge availability through pitch choice. Adjusting for it does not recover a total causal effect of availability. Umpire identity, private confidence, coaching and a fully observed pitching/challenge history are not controlled. A good fitted model cannot establish exchangeability for these omitted factors.
+
+4. Balance, effective sample sizes and weights
+
+For every nonconstant model feature, divide the one-minus-two mean gap by the fixed full-cohort pooled within-group standard deviation. Use the same scale before/after weighting and across masks. Report the largest absolute gap. Full-cohort batting improves from 0.6586 to 0.02545; defense from 0.6640 to 0.01565. These are maxima across many features and may refer to different features before and after weighting. Ridge fitting provides approximate, not exact, balance.
+
+ESS=(sum w)^2/sum(w^2). Request- and success-weight ESS replace w by wA or wY. These quantify concentration of weights, not independent games, players or Bernoulli trials; adding them does not create independent clusters. The strict defensive target still has tens of thousands of effective pitch rows but success-weight ESS is only about 50 with one left and 100 with two. Large pitch ESS alone does not establish useful rare-event support.
+
+Overlap weights are bounded by one and the largest normalized pitch weights are small. Nevertheless, 17.4% of batting opportunities and 16.2% of defensive opportunities have fitted e outside [0.05,0.95]. This is a descriptive tail diagnostic, not a trimming recommendation or a new inclusion threshold. Unmeasured history remains unbalanced regardless of the reported SMD. Low average feature gaps can coexist with severe event loss.
+
+5. Strict cells and whether their thresholds are justified
+
+Cells use exact inning, all 12 ball-strike counts, batter stance; score bands below -2, within +/-2, above +2; and right-closed signed-margin bands with cutpoints -3, -1, -0.5, 0, 0.5, 1 and 3 inches. A cell is retained only with at least five opportunities from at least three distinct games at EACH availability level. Build cells using all eligible opportunities, not requested or successful challenges. This is coarsened common-cell restriction, not nearest-neighbor propensity-score matching.
+
+The five-opportunity/three-game floors provide a simple exploratory stress test against cells supported by only one or a few observations or games. They were not selected by a power calculation, optimized for causal identification, or justified as unique baseball constants. Three games is not enough to certify reliable local inference. The rule and sensitivity choices were inspected after earlier results; they are not a new preregistered confirmatory design.
+
+All F3/F5/F10 rows retain the three-game minimum and the same fine partitions. All nine original rules and three individual pooling rules remain visible in the poster sensitivity plot; complete definitions and results are preserved in the source tables. Reducing the game minimum to one leaves the reference mask unchanged here. Reducing the opportunity minimum to one while retaining three games effectively requires at least three observations and retains 22.9% of successes. Thus partition granularity and the pitch floor matter; the three-game requirement adds no further exclusion under the current five-pitch reference rule.
+
+Evaluation: the reference retains 88.5% of defensive called balls, 25.7% of requests and 11.0% of official successes. Combining location bands retains 98.1% of successes while location remains in the fitted model. This refutes a general claim that comparable-situation restriction must remove nine-tenths of corrections; it diagnoses this particular grouping design. A support rule should be linked to a scientific target before being judged by event retention or a favorable estimate.
+
+The gap is absolute. Under restriction, the two-left adjusted yield falls from 16.32 to 2.16 per 1,000, and one-left from 10.91 to 1.72. The existing one/two yield ratio changes from 0.669 [0.595,0.752] to 0.796 [0.568,1.116]. Rarer outcomes in the new target help explain the smaller absolute gap. The 92% magnitude reduction is not a 92% reduction in conservation, bias or a causal effect.
+
+6. Uncertainty, robustness and unresolved weaknesses
+
+Primary confidence intervals use analytic first-order influences for empirical weighted ratios plus estimation of the original ridge propensity coefficients. Candidate dependence structures include game, actor, pitcher, batter, eligible team and specified crossed game/player/team combinations. The maximum marginal variance across candidates is paired with t(29), reflecting 30 teams. This is a stated sensitivity convention, not proof of conservative coverage under arbitrary dependence or a single coherent joint covariance for all reported quantities.
+
+Preprocessing, feature construction, support membership, penalty choice and prior hypothesis selection are treated as fixed. Shrinkage bias and research selection are not covered. Related specification intervals are not simultaneous confidence bands. A future full-pipeline uncertainty analysis would have to specify and rebuild the target/support and refit all intended stages, while addressing repeated teams and players across games; it cannot be replaced by an ordinary independent-pitch bootstrap.
+
+The main defensive bridge keeps the ORIGINAL fitted function: -5.4099 [-6.7847,-4.0350] before restriction versus -0.4398 [-1.0722,0.1926] after. The paired target change is +4.9701 [3.6620,6.2781], calculated with joint covariance rather than adding CI endpoints. The 92% figure is rounded reduction in point-estimate magnitude. A smaller magnitude does not establish less bias or greater accuracy; an interval including zero does not establish a zero association.
+
+Previously computed restricted refitting yields -0.6323 [-1.1822,-0.0824]; harmonic cell weighting gives -0.6882 [-1.2433,-0.1331]. These are different weighting/target choices, not an accuracy ranking. Their intervals caution against claiming a robust null. The existing 500 paired game resamples with fixed coefficients/preprocessing and rebuilt support put defensive success retention between 8.28% and 13.65% and the paired shift between 3.57 and 6.49 (percentile diagnostic ranges). They omit coefficient refitting and some across-game dependence, so they are not independent validation or substitutes for the primary intervals.
+
+The earlier raw audit reproduced joins, original calls, inventory timing and the support mask from exploration-only source queries. It disclosed one within-PA count-transition anomaly not involving a defensive review, and one excluded batting review with missing geometry; all 3,103 defensive regulation requests were included. The two new cases were checked against selected-game raw pitch, game and review records. Names use explicit batter_name, pitcher_name and challenging_player_name fields, not assumptions about the generic player_name field.
+
+All 483 reserved games remain excluded from outcome reads and were not used to tune or confirm this analysis. These 1,339 games were already explored for related questions. Publication priority, a causal scarcity effect, optimal challenge strategy, run value and generalization beyond this chosen support design are not established. The useful empirical contribution is a verified ABS example of why pitch coverage can misrepresent coverage of the events being studied. Conservation and target changes under restriction have prior literature.
+
+Sources: the original methods/literature audit is preserved under sources/. Lee et al. (2026), arXiv:2609.25525, section 6.3.3; Pipping-Gamón et al. (2026), arXiv:2610.39452, section 5.2; Li, Morgan and Zaslavsky (2018), JASA, doi:10.1080/01621459.2016.1260466; MLB ABS Metrics Documentation. No new claim of literature-search completeness is made.
+
+Diagnostic figure: prediction and comparison quality
+
+All panels use the same previously explored defensive cohort and frozen model. Quantile calibration and AUC are in-sample descriptions. The balance panel summarizes all model features in predeclared families; a family maximum may move between features. It is not a test of no confounding. Full numeric diagnostics are supplied as CSV files.

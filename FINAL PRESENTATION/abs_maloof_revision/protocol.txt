@@ -1,0 +1,9 @@
+Scope and case-selection protocol
+
+The current user feedback is treated as the supplied account of Professor Maloof’s priorities. Preserve existing narrative wording for the author’s review; do not claim generated text is student authored. New case labels are factual proposals for personal review. All existing files and 483 protected games remain unchanged.
+
+Primary case: the already documented defensive common cell (inning 7, right-handed batter, score within +/-2, reconstructed overturn-favoring signed margin (0, 0.5] inches, count 3-2). Select the earliest official successful request by game date, game ID, plate appearance and pitch. Comparator illustration: earliest retained official success in the same documented context at 0-0. These cells were chosen in the prior audit before this revision. They are illustrative, post-result examples, not random cases, matched controls or evidence of a player effect. No ranking by association, success value or player fame. Publish every candidate meeting these declared criteria.
+
+Reconstruct support using all exploration opportunities, not successful requests. Verify original records and chronology using read-only, explicit selected-game queries. Show support before/after pooling location; keep the original fitted weighting function. No protected outcome queries.
+
+Model evaluation: recover the saved weights and existing balance/ESS results. Descriptive in-sample exposure discrimination, Brier score, calibration bins and overlap/weight diagnostics only. No out-of-sample claim, no outcome search, no tuning, no reserved-game validation. The aim is fitness for a comparison target, not prediction performance. Use the already published sensitivity results; do not add arbitrary rules to seek significance.

@@ -1,0 +1,124 @@
+{
+  "passed": true,
+  "prior_file_records": 7039,
+  "prior_poster_hashes": 117,
+  "all_prior_files_preserved": true,
+  "actual_annotations": 13,
+  "brief_annotation_count": 12,
+  "all_actual_comments_in_checklist": true,
+  "protected_games": 483,
+  "protected_outcomes_read": false,
+  "raw_database_opened": false,
+  "new_model_fits": 0,
+  "new_hypothesis_tests": 0,
+  "independent_validation": false,
+  "all_13_displayed_support_rules_rebuilt": true,
+  "all_13_yield_points_recomputed": true,
+  "frozen_chart_data_unchanged": true,
+  "case_raw_fields_checked": true,
+  "case_support_rebuilt": true,
+  "sections": 6,
+  "reading_order": "Down left, down center, down right",
+  "no_text_overlaps": true,
+  "column_bounds": true,
+  "body_color": "black",
+  "minimum_poster_font": 18,
+  "main_prose_font": [
+    24,
+    26
+  ],
+  "font_sizes_not_reduced_to_fit": true,
+  "all_vector_poster": true,
+  "exported_coordinates_checked": true,
+  "page_inches": [
+    40,
+    30
+  ],
+  "preview_dpi": 300,
+  "student_wording_approved": false,
+  "poster_words": 1069,
+  "pdfs": [
+    {
+      "file": "am3125_instructor_revision.pdf",
+      "pages": 1,
+      "embedded_fonts": true,
+      "page_bounds": true
+    },
+    {
+      "file": "01_methods_flowchart.pdf",
+      "pages": 1,
+      "embedded_fonts": true,
+      "page_bounds": true
+    },
+    {
+      "file": "02_adjusted_behavior.pdf",
+      "pages": 1,
+      "embedded_fonts": true,
+      "page_bounds": true
+    },
+    {
+      "file": "03_coverage_sensitivity.pdf",
+      "pages": 1,
+      "embedded_fonts": true,
+      "page_bounds": true
+    },
+    {
+      "file": "04_actual_case.pdf",
+      "pages": 1,
+      "embedded_fonts": true,
+      "page_bounds": true
+    },
+    {
+      "file": "05_count_retention.pdf",
+      "pages": 1,
+      "embedded_fonts": true,
+      "page_bounds": true
+    },
+    {
+      "file": "06_team_challenge_history.pdf",
+      "pages": 1,
+      "embedded_fonts": true,
+      "page_bounds": true
+    },
+    {
+      "file": "07_weighting_diagnostics.pdf",
+      "pages": 1,
+      "embedded_fonts": true,
+      "page_bounds": true
+    },
+    {
+      "file": "annotation_response.pdf",
+      "pages": 3,
+      "embedded_fonts": true,
+      "page_bounds": true
+    },
+    {
+      "file": "verification_report.pdf",
+      "pages": 2,
+      "embedded_fonts": true,
+      "page_bounds": true
+    },
+    {
+      "file": "case_study_analysis.pdf",
+      "pages": 3,
+      "embedded_fonts": true,
+      "page_bounds": true
+    },
+    {
+      "file": "methods_evaluation.pdf",
+      "pages": 6,
+      "embedded_fonts": true,
+      "page_bounds": true
+    }
+  ],
+  "artifacts": {
+    "am3125_instructor_revision.pdf": "1fd6dc316cbcac3001a0287103b512b1cbfca396da82a930aef62d3ec9d133f0",
+    "am3125_instructor_revision.svg": "d768c504a009e51341e4ee72d1b49fc21c20efdeba06f9a8e65cc79a61b2c7c7",
+    "am3125_instructor_revision_preview.png": "1ce7980b95a633039d6e676dbda85b13b9dac6d4a267fab2f9d40e30b32346e7"
+  },
+  "uncertainty_limit": "Existing conditional working intervals and original endpoints verified; full influence derivation was audited previously, not rerun. No causal identification or independently confirmed novelty.",
+  "earlier_revision_archived": true,
+  "earlier_revision_archive": "FINAL PRESENTATION/abs_instructor_revision_archives/revision_01_package.zip",
+  "case_history_added_to_poster": true,
+  "all_plotted_numerical_tables_byte_identical_to_previous_revision": true
+}

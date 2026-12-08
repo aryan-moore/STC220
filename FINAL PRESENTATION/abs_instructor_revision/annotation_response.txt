@@ -1,0 +1,76 @@
+Response to the actual instructor annotations
+
+The supplied brief says 12 comments. The actual one-page PDF contains 13 unique substantive annotations by trevor (xref 64 through 88, every other object), including the final overall summary. Associated popup objects are not counted twice. Every /Contents field and the entire poster were read before editing.
+
+1. Definitely to take the time to make this more aesthetically pleasing, and more organized. It seems like a lot of text is running into each other
+Context: Overall spacing, section organization and text collisions.
+All six sections: Rebuilt three columns with explicit section boundaries and gutters. Added coordinate overlap checks and visual inspection. Kept text sizes; used shared chart axes to recover space.
+Implemented in review copy; personal wording approval pending
+
+2. What does this mean? This is pretty vague and should be clarified.
+Context: Question: "...and how does restricting comparable pitches change that relationship?"
+Section 1: two questions: Separated the association between challenge availability and review behavior from the effect of changing the included comparison population. Each question names what is compared and measured.
+Implemented in review copy; personal wording approval pending
+
+3. This sounds like Claude, reword this to be a less vague and more descriptive.
+Context: Mechanics: "Two shared team challenges; tracking checks the call. Overturn: keep it. Upheld call: lose one."
+Sections 1, 2 and 5: mechanics and actual history: States a shared team allowance, successful-review preservation and failed-review consumption in complete factual sentences. The case now names Aranda’s earlier failed batting review, which left one for Feduccia’s defensive review. The larger sequence graphic and supplement verify the timing. Final personal wording remains pending.
+Implemented in review copy; personal wording approval pending
+
+4. This is difficult to understand. This might make more sense as a flow chart
+Context: Paragraph combining one/two comparison, overlap weights and five-pitch/three-game floors.
+Section 2: data and methods: Replaced the compressed paragraph with a branching flowchart: source rows, allowance replay, eligible calls, one/two comparison, original model and weights, full/supported populations, rates and sensitivity. Added covariate families and observed balance.
+Implemented in review copy; personal wording approval pending
+
+5. Unclear what this means, need to be more descriptive.
+Context: "Same opportunity weights: corrections = requests × success fraction. Conservation is established prior work [1,2]."
+Section 3: worked calculation; Section 6: prior work: Names every rate and denominator. Shows defense with two left: 33.0 requests per 1,000 calls times 0.494 success = 16.3 overturns per 1,000; one left: 18.5 times 0.588 = 10.9. These use compatible original opportunity weights. Conservation is presented as corroboration, not a new result.
+Implemented in review copy; personal wording approval pending
+
+6. Is comparison rules a specific technique/approach to this type of problem? Expand on what this means.
+Context: Subtitle term "comparison rules".
+Subtitle; Methods; supporting rule table: Removed the undefined term from the title. Described a specific empirical grouping/support restriction, not a named universally optimal method. Exact five fields, floors, signed-margin cutpoints and alternatives are documented.
+Implemented in review copy; personal wording approval pending
+
+7. This is pretty vague and unclear, what section does this belong to?
+Context: Footer: "Fine location groups can exclude rare correction opportunities and change the estimated association."
+Section 6: Conclusions: Moved the takeaway into a dedicated conclusion section with behavior, contribution, rare-location/sparse-group mechanism, changed target, baseball relevance and observational limits.
+Implemented in review copy; personal wording approval pending
+
+8. What are the fine groups?
+Context: Mechanism paragraph term "Fine groups".
+Methods branch; Section 5 case; supplement: Replaced "fine groups" with same inning, count, batter hand, score band and signed location band. The actual 3-2 case gives the group definition and one-versus-zero support. Positive reconstructed margin is defined.
+Implemented in review copy; personal wording approval pending
+
+9. Definitely need to include descriptions of what all of these are, I feel a little lost.
+Context: Sticky note beside the alternative grouping bars: strict versus allowing different innings, counts or pitch-location bands.
+Section 4: coordinated rows; rule dictionary: All original nine rules and three single-field relaxations share axes with full reference. Labels name the changed field/floor. Legend identifies raw calls, requests and official overturns; right panel shows adjusted yield. Original model remains fixed. Full cutpoints and game floors are supplied.
+Implemented in review copy; personal wording approval pending
+
+10. This wording is also really vague
+Context: Heatmap description "Share retained".
+Section 5: count matrices: Uses "raw retained / original within each count". Both matrices identify the counted units and original totals. Separates 181/482 retained at 0-0 from 181/198 composition of retained successes; all cell denominators are in results/count_denominators.csv.
+Implemented in review copy; personal wording approval pending
+
+11. What does this mean?
+Context: Forest caption "one minus two".
+Section 4 caption and Conclusions: Defines difference as yield with one challenge remaining minus yield with two; a negative number means fewer official overturns with one left. States units per 1,000 eligible defensive called balls.
+Implemented in review copy; personal wording approval pending
+
+12. What is the scale for this?
+Context: Forest tick labels -8, -6, -4, -2, 0.
+Section 4: signed horizontal axis: Names the adjusted yield difference and its units. Zero is a reference line; horizontal bars are 95% working CIs. Full and strict endpoints and paired change are published in the claim table; inference limits remain visible.
+Implemented in review copy; personal wording approval pending
+
+13. Overall there is a good amount of work needed to be done. I am unclear about what methods were used, what the question was trying to answer, and what value the results bring to baseball. I think there should a distinct conclusions section, as well as an overhaul of the descriptions for the plots, and the text in each of the sections. Reach out and set up a time to meet if you need help with any of this.
+Context: Overall question/method/value criticism; request for a distinct conclusions section and clearer descriptions.
+Sections 1, 2, 5 and 6; all figure captions: Answers the stated question/method/baseball-value concerns through the split questions, flowchart, verified MLB case, explicit scales/denominators and dedicated conclusions. The annotated PDF did not require an automated meeting invitation; no external message was sent.
+Implemented in review copy; personal wording approval pending
+
+['Natural student-authored writing', 'Retained clear original factual sentences where usable. Changed unclear definitions and chart labels, with factual proposals rather than a replacement essay or polished slogans. author_review/wording_brief.csv identifies what each passage must communicate; editable wording remains unapproved.']
+
+['Developed methodology', 'Dedicated flowchart, role-specific logistic overlap weights, covariates, observed balance, support floors and target branches. Six-page methods supplement contains ESS, model diagnostics, all limitations and uncertainty details. The ≥5/≥3 rule is an exploratory design stress test, not a validated optimum.']
+
+['Population plus individual case', 'Population rates and event coverage are paired with an actual Feduccia pitch and raw support table. Source pitch/game/review fields and inventory chronology are checked. Companion case analysis also includes the retained Heineman example and Aranda transition. Cases are illustrative.']
+
+['Dense, readable scientific figures', 'Combined retention, three single-field relaxations and nine support specifications into shared rows with three retention encodings and a yield forest plot. Kept the three behavior outcomes and count matrices. No font reduction was used to recover space; repeated axes and whitespace were consolidated.']

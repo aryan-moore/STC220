@@ -1,0 +1,224 @@
+The Last Challenge
+Aryan Moore | Princeton University | STC 220
+ABS review decisions and coverage of successful challenges
+2026 MLB | 1,339 explored games | 188,289 eligible calls | Exploratory observational study
+1  Two research questions
+Baseball question. With one team challenge remaining rather than two, how
+often do teams request a review, and how often is a call overturned?
+Methods question. If we require enough similar pitches at both availability
+levels, which successful reviews remain, and how do the adjusted estimates
+change?
+Why it matters. Saving the last challenge may change review decisions. A
+baseball analyst also needs to know which situations a comparison actually
+represents.
+Automated Ball-Strike System (ABS). Each team starts regulation with two
+shared challenges. A review uses tracking: an overturned call preserves the
+challenge; an upheld call uses one [4].
+2  Data and methods
+1,339 explored games: 395,843 source pitch/event rows
+Combine original pitch records and official ABS review logs.
+Reconstruct the team's allowance before each pitch.
+Start at two; subtract a failed review AFTER its pitch.
+Eligible ordinary calls; innings 1–9; one or two remaining.
+58,503 batting opportunities; 129,786 defensive opportunities.
+Exclude swings, automatic calls and missing geometry.
+Fit a ridge logistic availability model ONCE, separately by role.
+e = modeled probability of one challenge remaining.
+Overlap weight: 1 − e with one remaining; e with two.
+Emphasize measured situations represented at both levels.
+Model inputs: count, inning, score, bases/outs, pitch location/type/speed,
+workload, and player/team identities. Full specification in the methods supplement.
+Defense: largest feature mean gap in pooled standard-deviation units, 0.664
+before weighting → 0.016 after. Unmeasured differences can remain.
+All eligible calls
+No extra support
+restriction; keep the
+original overlap weights.
+Supported groups only
+Same inning, count, batter hand,
+score band and signed location band.
+≥5 pitches from ≥3 games at EACH
+availability level (one and two).
+Estimate request rate, review success and correction yield.
+Renormalize ORIGINAL fitted weights in each population.
+Sensitivity: vary support floors or combine grouping fields.
+Keep the same weighting function; report every specified rule.
+Opportunities: called strikes for batting, called balls for defense. Success = official
+overturn. Use the original call before review.
+3  Challenge behavior before restriction
+Adjusted rates before the comparison-group restriction [3]
+Batting: 58,503 called strikes. Defense: 129,786 called balls.
+Batting
+Defense
+Bars: marginal 95% CIs
+Review requests
+Requests / 1,000 eligible calls
+0
+20
+40
+60
+Two remaining
+One remaining
+58.2
+42.3
+33.0
+18.5
+Success among requested reviews
+Official overturns / 100 weighted requests
+0
+20
+40
+60
+Two remaining
+One remaining
+44.5%
+46.8%
+49.4%
+58.8%
+Correction yield
+Official overturns / 1,000 eligible calls
+0
+10
+20
+30
+Two remaining
+One remaining
+25.9
+19.8
+16.3
+10.9
+Team challenges remaining BEFORE the pitch
+Same weights and population: request rate × success fraction = correction yield.
+Defense, two left: 33.0 × 0.494 = 16.3 overturns / 1,000 called balls.
+Defense, one left: 18.5 × 0.588 = 10.9 overturns / 1,000 called balls.
+4  Coverage and estimate sensitivity
+Strict rule: 114,908 / 129,786 called balls; 797 / 3,103 requests;
+198 / 1,799 official overturns retained: 88.5%, 25.7%, 11.0%, respectively.
+Called balls
+Requests
+Official overturns
+Defense; bars: 95% CIs
+Retained (%)
+Adjusted yield difference
+0
+50
+100
+−6
+−3
+0
+All eligible calls
+Strict: ≥5 pitches / level
+Strict: ≥3 pitches / level
+Strict: ≥10 pitches / level
+Wider location, ≥3 pitches
+Wider location, ≥5 pitches
+Wider location, ≥10 pitches
+Three-inning bands
+Score bands combined
+Wider location + inning bands
+All innings combined
+All counts combined
+All location bands combined
+Difference = yield with one challenge remaining minus yield with two.
+Negative = fewer overturns with one left, per 1,000 called balls.
+Paired full-to-strict change: +4.97 [3.66, 6.28]; 95% working CIs.
+Grouped rows: ≥3 games at each level; ≥5 pitches unless specified.
+Wider bands remove ±0.5-inch cuts; inning bands = 1–3 / 4–6 / 7–9.
+5  Which successes remain?
+Hunter Feduccia: an excluded successful review
+TEX at TB | July 30, 2026 | Top 7 | Tied 2–2
+Steven Matz to Wyatt Langford | 3–2 | One challenge left
+Feduccia challenged ball four; ABS changed it to strike three.
+Aranda's failed batting review in the fifth left TB with one challenge (2 → 1).
+Height (feet above ground)
+1.5
+2.5
+3.5
+-1.5
+0
+1.5
+x: feet from plate center
+Reconstructed zone; ball radius ≈1.45 in.
+Comparison support: calls (games)
+One left
+Two left
+Strict group: excluded
+1 (1)
+0 (0)
+Location bands combined
+57 (53)
+56 (55)
+Actual center: x = +0.809 ft; z = 3.258 ft
+Proxy signed margin = +0.035 inches
+Group: inning 7; 3–2; R batter; score ±2; signed margin (0, 0.5] in. Positive
+margin means the reconstructed location favors overturn.
+Pitch location remains in the fitted weighting model; only the comparison
+groups change. This case illustrates exclusion, not a player effect.
+Strict rule: raw retained / original within each count
+Called balls (n = 129,786)
+Strikes
+Balls
+0
+1
+2
+0
+94.1%
+88.8%
+91.5%
+1
+87.8%
+88.7%
+91.6%
+2
+72.5%
+80.5%
+89.0%
+3
+28.5%
+62.7%
+81.4%
+Official overturns (n = 1,799)
+Strikes
+Balls
+0
+1
+2
+0
+37.6%
+3.1%
+0.0%
+1
+6.3%
+0.0%
+0.0%
+2
+0.0%
+0.0%
+0.0%
+3
+0.0%
+0.0%
+0.0%
+Same color scale
+0%
+50%
+100%
+At 0–0: 181 / 482 successes retained (37.6%). Those 181 are 91.4% of all 198
+retained successes; before restriction, 26.8%.
+6  Conclusions
+Challenge use. With one left, teams request fewer reviews. Defense has
+higher success among requests but fewer overturns per opportunity. Batting
+success difference remains uncertain. This agrees with prior conservation
+research [1,2].
+Added evidence. We trace disproportionate exclusion of official overturns to
+sparse groups of rare pitch locations. Only 4.4% of called balls have
+reconstructed locations favoring overturn.
+Different populations. With the original weighting function fixed, the defensive
+gap changes from −5.41 to −0.44 overturns per 1,000 calls. A different
+population does not establish less bias.
+Baseball use and limits. Check coverage of both pitches and successful
+reviews. These data do not identify an effect of saving a challenge, an optimal
+policy, or all umpire errors. An interval crossing zero does not establish no
+association.
+95% working CIs: fitted-weight and empirical-ratio influences; largest candidate game/player/team clustered variance; t(29). Grouping/preprocessing fixed. Not simultaneous bands. Eligibility/geometry are proxies; availability reflects prior failures. All 483 reserved games untouched.
+[1] Lee et al. (2026), §6.3.3, arXiv:2609.25525. [2] Pipping-Gamón et al. (2026), §5.2, arXiv:2610.39452. [3] Li et al. (2018), JASA, doi:10.1080/01621459.2016.1260466. [4] MLB, ABS Metrics Documentation.

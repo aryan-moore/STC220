@@ -1,0 +1,47 @@
+{
+  "database": "Data/MLB.sqlite",
+  "read_only": true,
+  "game_ids": [
+    822946,
+    823801
+  ],
+  "guard": "Both IDs must belong to the 1,339 exploration games before any pitch/review query",
+  "pitch_rows": 531,
+  "review_rows": 13,
+  "protected_outcomes_read": false,
+  "database_metadata_unchanged": true,
+  "columns": [
+    "game_pk",
+    "at_bat_number",
+    "pitch_number",
+    "year",
+    "game_type",
+    "game_date",
+    "home_team",
+    "away_team",
+    "inning",
+    "inning_topbot",
+    "batter",
+    "batter_name",
+    "pitcher",
+    "pitcher_name",
+    "fielder_2",
+    "balls",
+    "strikes",
+    "plate_x",
+    "plate_z",
+    "sz_bot",
+    "sz_top",
+    "bat_score",
+    "fld_score",
+    "stand",
+    "description",
+    "events"
+  ],
+  "query_conditions": "year=2026 AND game_type='R' AND game_pk IN (explicit selected-game IDs)",
+  "name_fields": [
+    "challenging_player_name",
+    "batter_name",
+    "pitcher_name"
+  ]
+}

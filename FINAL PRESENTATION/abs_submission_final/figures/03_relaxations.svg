@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="15.6111in" height="7.70833in" viewBox="0 0 1124 555" role="img" aria-labelledby="title description">
+<title id="title">The Last Challenge</title>
+<desc id="description">Three questions: how challenge availability relates to review decisions, which successful challenges survive a comparable-situation restriction, and how changing the comparison population changes the estimated association.</desc>
+<rect x="0" y="0" width="1124" height="555" fill="#FAFAF7" stroke="none" stroke-width="1"/>
+<g id="figure-3-rule-relaxations">
+<text x="26" y="47.870000000000005" font-family="Arial" font-size="27" font-weight="400" fill="#111111">Successful challenges retained (%)</text>
+<text x="26" y="86.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Relax one grouping requirement</text>
+<text x="26" y="153.06" font-family="Arial" font-size="26" font-weight="400" fill="#111111">Strict comparison</text>
+<rect x="411" y="119" width="62.404669260700395" height="61" fill="#14263D" stroke="none" stroke-width="1"/>
+<text x="995.923828125" y="157.16" font-family="Arial" font-size="36" font-weight="700" fill="#14263D">11.0%</text>
+<text x="26" y="266.06" font-family="Arial" font-size="26" font-weight="400" fill="#111111">Combine innings</text>
+<rect x="411" y="232" width="406.89105058365755" height="61" fill="#14263D" stroke="none" stroke-width="1"/>
+<text x="995.923828125" y="270.16" font-family="Arial" font-size="36" font-weight="700" fill="#14263D">71.8%</text>
+<text x="26" y="379.06" font-family="Arial" font-size="26" font-weight="400" fill="#111111">Combine counts</text>
+<rect x="411" y="345" width="435.25680933852146" height="61" fill="#14263D" stroke="none" stroke-width="1"/>
+<text x="995.923828125" y="383.16" font-family="Arial" font-size="36" font-weight="700" fill="#14263D">76.8%</text>
+<text x="26" y="492.06" font-family="Arial" font-size="26" font-weight="400" fill="#111111">Combine pitch-location bands</text>
+<rect x="411" y="458" width="555.9688715953307" height="61" fill="#A84C00" stroke="none" stroke-width="1"/>
+<text x="995.923828125" y="496.16" font-family="Arial" font-size="36" font-weight="700" fill="#A84C00">98.1%</text>
+</g>
+</svg>

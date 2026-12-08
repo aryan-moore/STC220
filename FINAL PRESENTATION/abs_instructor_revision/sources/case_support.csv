@@ -1,0 +1,9 @@
+case_role,scope,bank,opportunities,games,requests,successes
+Excluded,Strict,1,1,1,1,1
+Excluded,Strict,2,0,0,0,0
+Excluded,Location combined,1,57,53,4,1
+Excluded,Location combined,2,56,55,4,0
+Retained,Strict,1,12,12,3,3
+Retained,Strict,2,12,12,3,3
+Retained,Location combined,1,445,297,12,5
+Retained,Location combined,2,575,374,18,7

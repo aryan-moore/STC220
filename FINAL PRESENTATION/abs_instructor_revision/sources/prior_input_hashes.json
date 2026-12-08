@@ -1,0 +1,16 @@
+{
+  "results/exploratory_directions/game_split.csv": "7f746f81b561b01f72cc0376e262485612f592390aa0ce7a7d72ef8d82d378a9",
+  "abs_inventory_paper/tables/unified_outcomes.csv": "cfcc4d73e8ec4f82d751caff6d7ee1afae233cda20200aa164dc8661fef84eb1",
+  "abs_poster_final/tables/bridge_results.csv": "44fa3d72343cdfc21e298c35f7d2884ac1736cdf959a4e2eabafa69e6b578089",
+  "abs_methods_extension/results/selection_bridge_changes.csv": "6784000447272dfd3e3df6fcfef59b5429a2649047bdbf3949c0fb7797edc9d0",
+  "FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv": "226c8d5d7bf1f427870bffd46f684cc7785c85f7b9c0f702ee793b1dd0ac4ba2",
+  "FINAL PRESENTATION/abs_hostile_review/results/relaxation_estimates.csv": "ef8c9ed6aaa3bbc5059b8ad54ebf8b9bcfc67b481fcf4476dec5ee26dcd4bb04",
+  "FINAL PRESENTATION/abs_hostile_review/results/raw_audit.json": "306e01da05f071fe56d139ba29b08593d7fa8c16814e60959396e6c60cd394a2",
+  "abs_poster_final/logs/audited_rows_Batter.pkl.gz": "d0c879010d72833617a6a77834092d94cd693e75cef0b13a0fe7c57fe79bfde9",
+  "analysis/abs_inventory_discovery_2026_12_01/methods.py": "e2264ad94fea9373d5d4e1f5a6dcd3a9fc4d86deb99cf0c7ebab5a27fde69a01",
+  "abs_inventory_paper/logs/model_overlap_geometry_Batter.json": "94bb7819ac842281b0640b97d34c7f4c0367bfff632cbc4273d540fcc4ccd853",
+  "abs_inventory_paper/logs/weights_overlap_geometry_Batter.pkl.gz": "cc3ac5c04569b584f1f9f04f344ccd88dbcd8a21c79c8a57d4306a6d7cf06402",
+  "abs_poster_final/logs/audited_rows_Defense.pkl.gz": "a9053501f5c6c44fe442e1e0640f770b8aec3760842d9ab7a2073f9728171168",
+  "abs_inventory_paper/logs/model_overlap_geometry_Defense.json": "e45b0469bbe2cbec161bfa3c59f79e0fb4cc131497e7cff9292d2b0d148000b7",
+  "abs_inventory_paper/logs/weights_overlap_geometry_Defense.pkl.gz": "670844578461e21e7755dbffa1c3061ef90b4e60d7b1e170c3f244384a97670b"
+}

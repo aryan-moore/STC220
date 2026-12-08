@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="12.9444in" height="15.8333in" viewBox="0 0 932 1140" role="img" aria-labelledby="title description">
+<title id="title">The Last Challenge</title>
+<desc id="description">Six sections read down each of three columns: research questions, methods flowchart, adjusted challenge behavior, coverage and sensitivity, an actual challenge and count-specific coverage, and conclusions. Exploratory observational results.</desc>
+<rect x="0" y="0" width="932" height="1140" fill="#FAFAF7" stroke="none" stroke-width="1"/>
+<g id="figure-methods-flowchart">
+<rect x="26" y="26" width="880" height="74" fill="#F0F3F5" stroke="#DCE0E3" stroke-width="1"/>
+<text x="40" y="57.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">1,339 explored games: 395,843 source pitch/event rows</text>
+<text x="40" y="86.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Combine original pitch records and official ABS review logs.</text>
+<line x1="466.0" y1="100" x2="466.0" y2="120" stroke="#14263D" stroke-width="1.7"/>
+<polygon points="466.0,120 460.0,110 472.0,110" fill="#14263D" stroke="none" stroke-width="1"/>
+<rect x="26" y="120" width="880" height="74" fill="#F0F3F5" stroke="#DCE0E3" stroke-width="1"/>
+<text x="40" y="151.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Reconstruct the team's allowance before each pitch.</text>
+<text x="40" y="180.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Start at two; subtract a failed review AFTER its pitch.</text>
+<line x1="466.0" y1="194" x2="466.0" y2="214" stroke="#14263D" stroke-width="1.7"/>
+<polygon points="466.0,214 460.0,204 472.0,204" fill="#14263D" stroke="none" stroke-width="1"/>
+<rect x="26" y="214" width="880" height="103" fill="#F0F3F5" stroke="#DCE0E3" stroke-width="1"/>
+<text x="40" y="245.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Eligible ordinary calls; innings 1–9; one or two remaining.</text>
+<text x="40" y="274.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">58,503 batting opportunities; 129,786 defensive opportunities.</text>
+<text x="40" y="303.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Exclude swings, automatic calls and missing geometry.</text>
+<line x1="466.0" y1="317" x2="466.0" y2="337" stroke="#14263D" stroke-width="1.7"/>
+<polygon points="466.0,337 460.0,327 472.0,327" fill="#14263D" stroke="none" stroke-width="1"/>
+<rect x="26" y="337" width="880" height="132" fill="#F0F3F5" stroke="#DCE0E3" stroke-width="1"/>
+<text x="40" y="368.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Fit a ridge logistic availability model ONCE, separately by role.</text>
+<text x="40" y="397.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">e = modeled probability of one challenge remaining.</text>
+<text x="40" y="426.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Overlap weight: 1 − e with one remaining; e with two.</text>
+<text x="40" y="455.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Emphasize measured situations represented at both levels.</text>
+<text x="26" y="504.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Model inputs: count, inning, score, bases/outs, pitch location/type/speed,</text>
+<text x="26" y="533.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">workload, and player/team identities. Full specification in the methods supplement.</text>
+<text x="26" y="575.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Defense: largest feature mean gap in pooled standard-deviation units, 0.664</text>
+<text x="26" y="604.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">before weighting → 0.016 after. Unmeasured differences can remain.</text>
+<line x1="466.0" y1="622" x2="466.0" y2="659" stroke="#14263D" stroke-width="1.7"/>
+<line x1="185.5" y1="659" x2="639.5" y2="659" stroke="#14263D" stroke-width="1.7"/>
+<line x1="185.5" y1="659" x2="185.5" y2="674" stroke="#14263D" stroke-width="1.7"/>
+<polygon points="185.5,674 179.5,664 191.5,664" fill="#14263D" stroke="none" stroke-width="1"/>
+<line x1="639.5" y1="659" x2="639.5" y2="674" stroke="#14263D" stroke-width="1.7"/>
+<polygon points="639.5,674 633.5,664 645.5,664" fill="#14263D" stroke="none" stroke-width="1"/>
+<rect x="26" y="674" width="319" height="161" fill="#F0F3F5" stroke="#DCE0E3" stroke-width="1"/>
+<text x="40" y="705.44" font-family="Arial" font-size="24" font-weight="700" fill="#14263D">All eligible calls</text>
+<text x="40" y="734.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">No extra support</text>
+<text x="40" y="763.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">restriction; keep the</text>
+<text x="40" y="792.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">original overlap weights.</text>
+<rect x="373" y="674" width="533" height="161" fill="#F0F3F5" stroke="#DCE0E3" stroke-width="1"/>
+<text x="387" y="705.44" font-family="Arial" font-size="24" font-weight="700" fill="#14263D">Supported groups only</text>
+<text x="387" y="734.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Same inning, count, batter hand,</text>
+<text x="387" y="763.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">score band and signed location band.</text>
+<text x="387" y="792.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">≥5 pitches from ≥3 games at EACH</text>
+<text x="387" y="821.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">availability level (one and two).</text>
+<line x1="185.5" y1="835" x2="185.5" y2="847" stroke="#14263D" stroke-width="1.7"/>
+<line x1="639.5" y1="835" x2="639.5" y2="847" stroke="#14263D" stroke-width="1.7"/>
+<line x1="185.5" y1="847" x2="639.5" y2="847" stroke="#14263D" stroke-width="1.7"/>
+<line x1="466.0" y1="847" x2="466.0" y2="859" stroke="#14263D" stroke-width="1.7"/>
+<polygon points="466.0,859 460.0,849 472.0,849" fill="#14263D" stroke="none" stroke-width="1"/>
+<rect x="26" y="859" width="880" height="74" fill="#F0F3F5" stroke="#DCE0E3" stroke-width="1"/>
+<text x="40" y="890.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Estimate request rate, review success and correction yield.</text>
+<text x="40" y="919.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Renormalize ORIGINAL fitted weights in each population.</text>
+<line x1="466.0" y1="933" x2="466.0" y2="953" stroke="#14263D" stroke-width="1.7"/>
+<polygon points="466.0,953 460.0,943 472.0,943" fill="#14263D" stroke="none" stroke-width="1"/>
+<rect x="26" y="953" width="880" height="74" fill="#F0F3F5" stroke="#DCE0E3" stroke-width="1"/>
+<text x="40" y="984.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Sensitivity: vary support floors or combine grouping fields.</text>
+<text x="40" y="1013.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Keep the same weighting function; report every specified rule.</text>
+<text x="26" y="1068.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Opportunities: called strikes for batting, called balls for defense. Success = official</text>
+<text x="26" y="1097.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">overturn. Use the original call before review.</text>
+</g>
+</svg>

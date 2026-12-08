@@ -1,0 +1,210 @@
+location,claim,value,units,source
+Section 2 / supporting difference intervals,Batter request_one estimate,42.346151934196165,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Batter request_one ci_low,38.13970902556265,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Batter request_one ci_high,46.55259484282968,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Batter request_two estimate,58.21194820473355,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Batter request_two ci_low,53.98820379102157,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Batter request_two ci_high,62.435692618445536,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Batter success_one estimate,46.81202831030232,per100_challenges_or_percentage_points,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Batter success_one ci_low,43.06408057665073,per100_challenges_or_percentage_points,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Batter success_one ci_high,50.5599760439539,per100_challenges_or_percentage_points,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Batter success_two estimate,44.54003092954451,per100_challenges_or_percentage_points,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Batter success_two ci_low,41.588303697110526,per100_challenges_or_percentage_points,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Batter success_two ci_high,47.49175816197849,per100_challenges_or_percentage_points,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Batter yield_one estimate,19.82309263175954,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Batter yield_one ci_low,17.307219282693634,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Batter yield_one ci_high,22.338965980825446,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Batter yield_two estimate,25.92761973507875,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Batter yield_two ci_low,23.59300188122481,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Batter yield_two ci_high,28.26223758893269,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Batter request_difference estimate,-15.865796270537386,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Batter request_difference ci_low,-20.21890693406641,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Batter request_difference ci_high,-11.512685607008361,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Batter success_difference estimate,2.2719973807578118,per100_challenges_or_percentage_points,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Batter success_difference ci_low,-2.08325295782942,per100_challenges_or_percentage_points,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Batter success_difference ci_high,6.627247719345044,per100_challenges_or_percentage_points,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Batter yield_difference estimate,-6.104527103319209,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Batter yield_difference ci_low,-8.850728537574044,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Batter yield_difference ci_high,-3.358325669064375,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Defense request_one estimate,18.547491111467927,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Defense request_one ci_low,16.530461055683844,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Defense request_one ci_high,20.56452116725201,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Defense request_two estimate,33.031805497948696,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Defense request_two ci_low,30.82417519280881,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Defense request_two ci_high,35.23943580308858,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Defense success_one estimate,58.82009031331922,per100_challenges_or_percentage_points,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Defense success_one ci_low,54.84520295054889,per100_challenges_or_percentage_points,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Defense success_one ci_high,62.79497767608955,per100_challenges_or_percentage_points,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Defense success_two estimate,49.405473569737595,per100_challenges_or_percentage_points,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Defense success_two ci_low,46.364376338887986,per100_challenges_or_percentage_points,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Defense success_two ci_high,52.4465708005872,per100_challenges_or_percentage_points,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Defense yield_one estimate,10.90965102262029,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Defense yield_one ci_low,9.53028283104859,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Defense yield_one ci_high,12.28901921419199,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Defense yield_two estimate,16.31951993489617,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Defense yield_two ci_low,15.067699269133309,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Defense yield_two ci_high,17.571340600659035,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Defense request_difference estimate,-14.484314386480765,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Defense request_difference ci_low,-16.56117722740267,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Defense request_difference ci_high,-12.407451545558862,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Defense success_difference estimate,9.414616743581622,per100_challenges_or_percentage_points,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Defense success_difference ci_low,5.3662626453613305,per100_challenges_or_percentage_points,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Defense success_difference ci_high,13.462970841801912,per100_challenges_or_percentage_points,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Defense yield_difference estimate,-5.409868912275882,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Defense yield_difference ci_low,-6.784710894954264,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 2 / supporting difference intervals,Defense yield_difference ci_high,-4.0350269295975,per1000_opportunities,abs_inventory_paper/tables/unified_outcomes.csv
+Section 3,eligible defensive called balls retained,114908.0,pitches or requests,abs_poster_final/logs/audited_rows_Defense.pkl.gz; scripts/audit_numbers.py
+Section 3,eligible defensive called balls original,129786.0,pitches or requests,abs_poster_final/logs/audited_rows_Defense.pkl.gz; scripts/audit_numbers.py
+Section 3,eligible defensive called balls retention,88.53651395373923,%,abs_poster_final/logs/audited_rows_Defense.pkl.gz; scripts/audit_numbers.py
+Section 3,defensive requests retained,797.0,pitches or requests,abs_poster_final/logs/audited_rows_Defense.pkl.gz; scripts/audit_numbers.py
+Section 3,defensive requests original,3103.0,pitches or requests,abs_poster_final/logs/audited_rows_Defense.pkl.gz; scripts/audit_numbers.py
+Section 3,defensive requests retention,25.684821140831453,%,abs_poster_final/logs/audited_rows_Defense.pkl.gz; scripts/audit_numbers.py
+Section 3,defensive successful challenges retained,198.0,pitches or requests,abs_poster_final/logs/audited_rows_Defense.pkl.gz; scripts/audit_numbers.py
+Section 3,defensive successful challenges original,1799.0,pitches or requests,abs_poster_final/logs/audited_rows_Defense.pkl.gz; scripts/audit_numbers.py
+Section 3,defensive successful challenges retention,11.006114508060033,%,abs_poster_final/logs/audited_rows_Defense.pkl.gz; scripts/audit_numbers.py
+Section 5 / count denominator supplement,0-0 n,35713.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,0-0 retained_n,33591.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,0-0 corrections,482.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,0-0 retained_corrections,181.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,0-0 opportunity_pct,94.05818609469941,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,0-0 correction_pct,37.551867219917014,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,0-1 n,18653.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,0-1 retained_n,16559.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,0-1 corrections,224.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,0-1 retained_corrections,7.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,0-1 opportunity_pct,88.77392376561411,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,0-1 correction_pct,3.125,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,0-2 n,11077.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,0-2 retained_n,10132.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,0-2 corrections,111.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,0-2 retained_corrections,0.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,0-2 opportunity_pct,91.46880924438025,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,0-2 correction_pct,0.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,1-0 n,12081.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,1-0 retained_n,10602.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,1-0 corrections,159.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,1-0 retained_corrections,10.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,1-0 opportunity_pct,87.7576359572883,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,1-0 correction_pct,6.289308176100629,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,1-1 n,12397.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,1-1 retained_n,10990.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,1-1 corrections,178.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,1-1 retained_corrections,0.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,1-1 opportunity_pct,88.65047995482779,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,1-1 correction_pct,0.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,1-2 n,13504.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,1-2 retained_n,12373.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,1-2 corrections,146.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,1-2 retained_corrections,0.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,1-2 opportunity_pct,91.62470379146919,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,1-2 correction_pct,0.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,2-0 n,3790.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,2-0 retained_n,2747.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,2-0 corrections,65.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,2-0 retained_corrections,0.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,2-0 opportunity_pct,72.4802110817942,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,2-0 correction_pct,0.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,2-1 n,5526.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,2-1 retained_n,4447.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,2-1 corrections,96.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,2-1 retained_corrections,0.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,2-1 opportunity_pct,80.47412233079986,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,2-1 correction_pct,0.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,2-2 n,9246.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,2-2 retained_n,8227.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,2-2 corrections,134.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,2-2 retained_corrections,0.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,2-2 opportunity_pct,88.97901795370971,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,2-2 correction_pct,0.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,3-0 n,1268.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,3-0 retained_n,361.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,3-0 corrections,23.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,3-0 retained_corrections,0.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,3-0 opportunity_pct,28.470031545741325,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,3-0 correction_pct,0.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,3-1 n,2350.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,3-1 retained_n,1474.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,3-1 corrections,58.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,3-1 retained_corrections,0.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,3-1 opportunity_pct,62.723404255319146,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,3-1 correction_pct,0.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,3-2 n,4181.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,3-2 retained_n,3405.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,3-2 corrections,123.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,3-2 retained_corrections,0.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,3-2 opportunity_pct,81.43984692657259,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 5 / count denominator supplement,3-2 correction_pct,0.0,count or within-count %,results/count_denominators.csv; scripts/audit_numbers.py
+Section 6 scatter,F5 retention_pct,11.006114508060033,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,F5 estimate,-0.4398169752503893,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,F5 ci_low,-1.072216019025125,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,F5 ci_high,0.19258206852434645,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,F3 retention_pct,22.901612006670373,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,F3 estimate,-1.386868409927142,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,F3 ci_low,-2.2932715947543816,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,F3 ci_high,-0.4804652250999023,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,F10 retention_pct,1.8343524180100057,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,F10 estimate,0.01742060472951411,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,F10 ci_low,-0.279586122705848,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,F10 ci_high,0.3144273321648762,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,M3 retention_pct,32.0733740967204,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,M3 estimate,-1.89574194435908,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,M3 ci_low,-3.029665730036055,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,M3 ci_high,-0.7618181586821049,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,M5 retention_pct,18.28793774319066,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,M5 estimate,-0.9329569858042129,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,M5 ci_low,-1.7641173634569118,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,M5 ci_high,-0.10179660815151403,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,M10 retention_pct,6.5036131183991115,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,M10 estimate,-0.348771817799177,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,M10 ci_low,-0.8302919098755505,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,M10 ci_high,0.1327482742771965,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,I5 retention_pct,35.29738743746526,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,I5 estimate,-1.922987922877619,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,I5 ci_low,-3.0106744951835553,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,I5 ci_high,-0.8353013505716826,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,S5 retention_pct,25.79210672595887,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,S5 estimate,-1.4847333801675753,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,S5 ci_low,-2.5761681778796035,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,S5 ci_high,-0.39329858245554683,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,IM5 retention_pct,46.803779877709836,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,IM5 estimate,-2.7510355834397373,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,IM5 ci_low,-3.9982647647360086,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,IM5 ci_high,-1.5038064021434658,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/final_robustness_audit/results/matching_sensitivity.csv
+Section 6 scatter,omit_inning retention_pct,71.7620900500278,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/abs_hostile_review/results/relaxation_estimates.csv
+Section 6 scatter,omit_inning estimate,-3.5942441437872876,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/abs_hostile_review/results/relaxation_estimates.csv
+Section 6 scatter,omit_inning ci_low,-4.853551899179578,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/abs_hostile_review/results/relaxation_estimates.csv
+Section 6 scatter,omit_inning ci_high,-2.334936388394997,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/abs_hostile_review/results/relaxation_estimates.csv
+Section 6 scatter,omit_count retention_pct,76.76486937187326,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/abs_hostile_review/results/relaxation_estimates.csv
+Section 6 scatter,omit_count estimate,-4.852803428642638,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/abs_hostile_review/results/relaxation_estimates.csv
+Section 6 scatter,omit_count ci_low,-6.186539860002188,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/abs_hostile_review/results/relaxation_estimates.csv
+Section 6 scatter,omit_count ci_high,-3.5190669972830864,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/abs_hostile_review/results/relaxation_estimates.csv
+Section 6 scatter,omit_geometry retention_pct,98.05447470817121,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/abs_hostile_review/results/relaxation_estimates.csv
+Section 6 scatter,omit_geometry estimate,-5.317095290007751,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/abs_hostile_review/results/relaxation_estimates.csv
+Section 6 scatter,omit_geometry ci_low,-6.67004343315355,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/abs_hostile_review/results/relaxation_estimates.csv
+Section 6 scatter,omit_geometry ci_high,-3.9641471468619525,% or one-minus-two successes / 1000 called balls,FINAL PRESENTATION/abs_hostile_review/results/relaxation_estimates.csv
+Section 4,reference successful-challenge retention,11.006114508060033,%,results/recomputed_success_retention.csv
+Section 4,omit_inning successful-challenge retention,71.7620900500278,%,results/recomputed_success_retention.csv
+Section 4,omit_count successful-challenge retention,76.76486937187327,%,results/recomputed_success_retention.csv
+Section 4,omit_geometry successful-challenge retention,98.0544747081712,%,results/recomputed_success_retention.csv
+Section 6,full_overlap estimate,-5.409868912275885,one-minus-two successes / 1000 called balls,abs_poster_final/tables/bridge_results.csv
+Section 6,full_overlap ci_low,-6.784710894954268,one-minus-two successes / 1000 called balls,abs_poster_final/tables/bridge_results.csv
+Section 6,full_overlap ci_high,-4.035026929597503,one-minus-two successes / 1000 called balls,abs_poster_final/tables/bridge_results.csv
+Section 6,full_fit_matched_target estimate,-0.4398169752503893,one-minus-two successes / 1000 called balls,abs_poster_final/tables/bridge_results.csv
+Section 6,full_fit_matched_target ci_low,-1.0722160190251309,one-minus-two successes / 1000 called balls,abs_poster_final/tables/bridge_results.csv
+Section 6,full_fit_matched_target ci_high,0.19258206852435233,one-minus-two successes / 1000 called balls,abs_poster_final/tables/bridge_results.csv
+Section 6,paired change,4.970051937025491,successes / 1000 called balls,abs_methods_extension/results/selection_bridge_changes.csv
+Section 6,paired CI low,3.662025417300929,successes / 1000 called balls,abs_methods_extension/results/selection_bridge_changes.csv
+Section 6,paired CI high,6.278078456750053,successes / 1000 called balls,abs_methods_extension/results/selection_bridge_changes.csv
+Sections 4-6,point-magnitude reduction,91.87009921345096,%,results/chart_data.json; 100*(1-abs(restricted/full))
+Sections 4-6,0-0 retention,37.551867219917014,%,results/count_denominators.csv
+Sections 4-6,0-0 original composition,26.79266259032796,%,results/count_denominators.csv
+Sections 4-6,0-0 retained composition,91.41414141414141,%,results/count_denominators.csv
+Sections 4-6,overturn-favoring geometry,4.3587135746536605,%,abs_poster_final/logs/audited_rows_Defense.pkl.gz
+Section 1,defense maximum absolute standardized mean gap unweighted,0.6639930353469329,fixed full-cohort pooled within-group SD units,results/recomputed_cohort_and_balance.csv; frozen model feature design
+Section 1,defense maximum absolute standardized mean gap weighted,0.015645972698984663,fixed full-cohort pooled within-group SD units,results/recomputed_cohort_and_balance.csv; frozen model feature design
+Section 1 / footer,explored games,1339.0,count,results/numerical_audit.json; scripts/audit_numbers.py; game split metadata
+Section 1 / footer,batting opportunities,58503.0,count,results/numerical_audit.json; scripts/audit_numbers.py; game split metadata
+Section 1 / footer,defense opportunities,129786.0,count,results/numerical_audit.json; scripts/audit_numbers.py; game split metadata
+Section 1 / footer,protected games,483.0,count,results/numerical_audit.json; scripts/audit_numbers.py; game split metadata
+Section 1 / footer,minimum opportunities per level,5.0,count,results/numerical_audit.json; scripts/audit_numbers.py; game split metadata
+Section 1 / footer,minimum distinct games per level,3.0,count,results/numerical_audit.json; scripts/audit_numbers.py; game split metadata

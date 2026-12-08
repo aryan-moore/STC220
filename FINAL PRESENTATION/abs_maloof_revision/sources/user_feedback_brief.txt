@@ -1,0 +1,130 @@
+# Final Revision Based on Professor Maloof's Feedback
+
+Professor Maloof has provided the following priorities for the final STC 220 posters:
+
+1. Natural, accessible, student-authored text rather than ambiguous AI-generated writing.
+2. Well-developed and justified methodology, including sensitivity analysis and model evaluation.
+3. Both population-level findings and individual player/team case studies.
+4. High information density in figures without wasted space.
+
+Revise our current ABS research poster accordingly. Preserve the three-column, six-section design direction, but reconsider figure selection and space allocation in light of these requirements.
+
+## 1. Student-authored writing
+
+Do not automatically rewrite the entire poster.
+
+Instead, flag unclear terminology, ambiguous headings, unnatural sentences, and inconsistent labels.
+
+Provide a separate concise editorial review explaining which passages need improvement and what information they should communicate.
+
+Leave the final wording available for me to write and approve personally.
+
+Prioritize ordinary baseball language and precise statistical terminology.
+
+## 2. Strengthen the methods section
+
+Our methodology must be sufficiently developed to withstand a skeptical scientific review.
+
+Clearly document:
+
+- Data source and sample construction.
+- Challenge availability reconstruction.
+- Definition of batting and defensive opportunities.
+- Official challenge outcomes.
+- Model specification and covariates.
+- Overlap weighting and its purpose.
+- Covariate balance before and after weighting.
+- Effective sample sizes and weight diagnostics.
+- Strict comparison-group construction.
+- Justification for the minimum five pitches and three games in each challenge group.
+- Sensitivity to alternative group definitions.
+- Confidence interval construction.
+- Important limitations and sources of uncertainty.
+
+Evaluate the methodological choices rather than merely describing them.
+
+Distinguish model fit from fitness for answering the research question. A model that predicts challenge availability well is not necessarily a model that produces useful, balanced comparison populations.
+
+Preserve the reserved validation games and do not use them for exploratory specification searching.
+
+## 3. Add a meaningful individual baseball case study
+
+This is a major new priority.
+
+Search the underlying dataset for actual player-, team-, or game-level examples illustrating our population findings.
+
+Potential case studies include:
+
+- A successful defensive challenge excluded by the strict comparison rule.
+- A similar successful challenge retained under the rule.
+- A specific catcher whose challenge behavior illustrates the frequency-success trade-off.
+- An actual game sequence illustrating the difference between having one and two challenges remaining.
+
+Prioritize case studies that directly explain our original research contribution, rather than merely provide an interesting baseball anecdote.
+
+For the strongest example, identify the actual player, team, opponent, game date, inning, score, ball-strike count, pitch location, challenges remaining, original call, and official outcome wherever available.
+
+Reconstruct the relevant comparison group and explain why the pitch is retained or excluded.
+
+Show the number of comparable opportunities and games at each challenge-availability level.
+
+Consider a compact strike-zone visualization with the actual pitch location and relevant comparison pitches.
+
+Do not fabricate game details or select a case solely because it produces an exaggerated conclusion.
+
+Explain that an illustrative case study demonstrates how the method operates, not that an individual example establishes a population-level effect.
+
+## 4. Improve figure information density
+
+Maloof specifically criticized figures that waste substantial space and suggested layering more information onto existing axes.
+
+Evaluate every figure for information density.
+
+Consider whether the retention analysis and sensitivity analysis can be presented more efficiently through coordinated or combined figures.
+
+Investigate:
+
+- Grouped retention bars across multiple comparison rules.
+- Directly annotated uncertainty estimates.
+- A compact covariate-balance plot.
+- A pitch-location visualization combining support and successful-challenge information.
+- Coordinated figures comparing opportunity retention, correction retention, and changes in estimated associations.
+- A case-study figure with actual pitch locations and comparison-group support.
+
+Do not add information merely to make a figure complicated.
+
+Every additional visual encoding should answer a meaningful scientific question.
+
+Remove redundant titles, repeated numbers, excessively large empty plotting regions, and unnecessary captions.
+
+Use the recovered space for methodology and the individual case study.
+
+## 5. Preserve our original empirical contributions
+
+Maintain the strongest findings:
+
+- Strict comparison retains 88.5% of eligible defensive called balls but only 11.0% of successful challenges.
+- Fine-grained pitch-location grouping disproportionately excludes rare correction opportunities.
+- Combining pitch-location groups increases successful-challenge retention to 98.1%.
+- Successful challenges become heavily concentrated at the first-pitch count in the restricted population.
+- The estimated association changes from −5.41 to −0.44 corrections per 1,000 opportunities while the fitted weighting function remains fixed.
+
+Clearly differentiate these results from previously established research on challenge conservation.
+
+Use the individual case study to make the population-level results more tangible.
+
+## 6. Scientific and professional standards
+
+Maintain the existing restrained professional design, with large black text, consistent typography, meaningful figures, and an invisible three-column alignment grid.
+
+Make every number, interval, axis label, denominator, statistical definition, and comparison direction clear.
+
+Verify all numerical claims against the underlying analysis.
+
+Do not imply that the observational results establish causal effects or optimal challenge strategy.
+
+Review the poster against Maloof's actual feedback, the assignment requirements, and Princeton's poster printing instructions.
+
+Produce the revised poster, editable source, case-study analysis, and a concise explanation of how each of Maloof's four criticisms has been addressed.
+
+Prioritize stronger scientific communication and methodology over superficial design changes.

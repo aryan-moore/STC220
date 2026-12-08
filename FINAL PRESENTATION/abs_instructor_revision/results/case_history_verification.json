@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "read_only_cached_exploration_extracts": true,
+  "raw_database_opened": false,
+  "protected_outcomes_read": false,
+  "protected_games": 483,
+  "game_pk": 822946,
+  "team": "TB",
+  "all_team_requests_through_focal_pitch": 2,
+  "before": [
+    2,
+    1
+  ],
+  "after": [
+    1,
+    1
+  ],
+  "original_sequence_reproduced": true,
+  "new_model_fits": 0,
+  "new_hypothesis_tests": 0,
+  "source_hashes": {
+    "case_game_reviews.csv": "ebcaf6ac669eec2e7f24a2b97b9031c358569eba36dfe58f0f07fccbca3514ed",
+    "case_game_pitches.csv": "fe39b3430a424e8f1ffa8c287519ad97fb61589dff74b54887484a680c45612e",
+    "case_sequence.csv": "8f3ca717a306434ce191012ce8a0cf0ff94d84582fe7947c286f56952bac6820",
+    "case_support.csv": "4f400944d86c88ba25b17d6cf67ca09a71a0c9332eea74f192f2fc3478b6019a"
+  }
+}

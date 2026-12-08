@@ -1,0 +1,12 @@
+{
+  "student_approved": false,
+  "student_authorship_claimed": false,
+  "approach": "Factual definitions, labels and evidence blocks; no replacement essay supplied. Retain useful original sentences. Student writes or approves final transitions.",
+  "exact_original_sentences_retained": [
+    "Opportunities: called strikes for batting, called balls for defense. Success = official overturn.",
+    "Pitch location remains in the fitted weighting model; only the comparison groups change.",
+    "A different population does not establish less bias."
+  ],
+  "edit_file": "poster_text.json",
+  "all_svg_text_editable": true
+}

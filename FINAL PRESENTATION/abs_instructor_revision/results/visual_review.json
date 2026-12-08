@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "poster_sha256": "1fd6dc316cbcac3001a0287103b512b1cbfca396da82a930aef62d3ec9d133f0",
+  "poster_proof_sha256": "780b28c27bf0804cd37e8db0d0dcd6f6b86dee0761584809752a93bd91924559",
+  "renderers": [
+    "PyMuPDF: full poster, column proofs and 300-dpi export",
+    "Poppler: independent final whole-poster proof"
+  ],
+  "inspected": [
+    "Final whole poster with the added Aranda sentence",
+    "Right column: the shifted case plot, raw support table, heatmaps and conclusions",
+    "New team-allowance chronology exhibit, including singular/plural labels",
+    "Updated annotation checklist, all three pages",
+    "Updated quantitative verification page; unchanged methods/limits page retained"
+  ],
+  "observations": [
+    "Main poster text sizes are unchanged.",
+    "No clipping, text collisions or column intrusions remain.",
+    "The case now explains how TB reached one challenge remaining.",
+    "Both raw TB requests are independently replayed from cached exploration records.",
+    "All plotted rate, contrast and confidence-interval tables match the previous archived revision byte for byte."
+  ],
+  "standalone_chronology_sha256": "f828907bb81c6436e862fd7973cf1bf9ea4da8da85ecebd3a2f25b759fe32d59",
+  "previous_revision_archived": true,
+  "student_wording_approval": false
+}

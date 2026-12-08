@@ -1,0 +1,25 @@
+Two actual challenges, different comparison support
+
+Selection and scope
+
+The cells were already documented in the prior audit: inning 7, right-handed batter, score within +/-2 and reconstructed overturn-favoring margin (0,0.5] inches, at either 3-2 or 0-0. This revision takes the earliest successful request in each cell by date, game ID, PA and pitch. There is 1 excluded-cell candidate and 6 retained-cell candidates; all are listed in all_case_candidates.csv. No ranking by run value, effect estimate, player fame or a dramatic outcome was used. This remains a post-result illustrative choice, not random sampling or independent confirmation.
+
+Feduccia’s review replaced ball four with strike three in a tied game. That is a factual change in the call at 3-2; no run/win value is estimated. Heineman’s example is a successful first-pitch review, not evidence that first-pitch challenges are better. The two cases differ in pitcher, batter, team, date and count; they are not matched controls for a player or strategy effect.
+
+Why one is excluded and the other retained
+
+The strict Feduccia cell contains only his one-challenge opportunity and no two-challenge opportunity. It therefore fails both the five-opportunity and three-game requirements at the second level, and fails the pitch floor at the first. It would remain excluded even with one pitch and one game as the floors: the opposite-level cell is empty. Pooling location bands while preserving inning, count, handedness and score gives 57 versus 56 opportunities from 53 versus 55 games, enough to pass the reference support floors. It does not remove location from the weighting model.
+
+Heineman’s 0-0 cell has 12 opportunities from 12 distinct games at EACH level and passes. The other coarsened grouping variables are identical to the Feduccia cell: seventh inning, R-handed batter, score within +/-2, proxy margin (0,0.5] inches. The count differs. Exact raw score, batter height and physical location are not identical within these broad bands. Games counted at the two availability levels need not be independent or disjoint; they remain clustered in population inference.
+
+Actual Tampa Bay chronology
+
+Jonathan Aranda’s unsuccessful batting request in the bottom of the fifth reduced the SAME team bank from two to one before Feduccia’s defensive request in the top of the seventh. Feduccia’s success preserved the final challenge. This verifies the pre-review availability reconstruction and illustrates why one and two remaining challenges encode different prior histories, rather than a randomized resource change.
+
+Case figure and pitch geometry
+
+The plot shows 105/113 context pitches within x [-24,24] inches and batter-relative height [-0.75,1.75]. The eight outside remain in the cell counts and CSV. Height=(plate_z-sz_bot)/(sz_top-sz_bot) uses each batter’s estimated zone. The rectangle is 17 inches wide; the focal ball radius is 1.45 inches. The official edge distance, about 0.0331 inches, differs from the reconstructed +0.0350-inch margin. The official overturn is verified from the review log; comparison pitches are not labeled official errors.
+
+Verification: unique source keys; exploration IDs checked before selected-game queries; names, count, scores, coordinates, calls and outcomes checked against raw case-game records. The database is read-only and unchanged. Queries and complete case-game source records are included. No reserved outcomes were read. This verifies local source records, not an independent live-boxscore audit.
+
+An individual example explains the algorithm. It cannot establish a population effect, a catcher’s ability, or an optimal challenge policy. The relevant population findings and their uncertainty remain unchanged in the poster and original source tables.

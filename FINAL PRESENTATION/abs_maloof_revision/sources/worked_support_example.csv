@@ -1,0 +1,3 @@
+role,cell,n_1,n_2,games_1,games_2,requests_1,requests_2,corrections_1,corrections_2,reason,keep,inning,count,stance,score,geometry,count_label,selection
+Defense,1839,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,no_opposite_group,False,7,11,R,0,4,3–2,"Illustrative fixed context: inning 7, R batter, score within 2, margin (0, 0.5] inches. Not a representative cell."
+Defense,1989,12.0,12.0,12.0,12.0,3.0,3.0,3.0,3.0,retained,True,7,0,R,0,4,0–0,"Illustrative fixed context: inning 7, R batter, score within 2, margin (0, 0.5] inches. Not a representative cell."

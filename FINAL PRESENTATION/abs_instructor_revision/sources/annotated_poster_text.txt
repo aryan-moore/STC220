@@ -1,0 +1,180 @@
+The Last Challenge
+Aryan Moore  |  Princeton University  |  STC 220
+How comparison rules change estimates of ABS challenge behavior
+1  Question and comparison
+How does challenge availability relate to requests, success
+and corrections—and how does restricting comparable
+pitches change that relationship?
+Automated Ball-Strike System (ABS)
+Two shared team challenges; tracking checks the call.
+Overturn: keep it. Upheld call: lose one.
+2026 regulation  ·  1,339 explored games
+58,503 batting; 129,786 defensive opportunities
+Compare one vs two left. Overlap weights balance measured
+game, player and pitch characteristics. Strict groups require ≥5
+pitches in ≥3 games at both levels.
+Opportunities: called strikes for batting, called balls for defense.
+Success = official overturn.
+2  Fewer requests with one left
+Batting
+Defense
+Adjusted; 95% CIs
+Requests
+Per 1,000 opportunities
+0
+20
+40
+60
+Two left
+One left
+58.2
+42.3
+33.0
+18.5
+Success
+Official overturns per 100 requests
+0
+20
+40
+60
+Two left
+One left
+44.5%
+46.8%
+49.4%
+58.8%
+Corrections
+Per 1,000 opportunities
+0
+10
+20
+30
+Two left
+One left
+25.9
+19.8
+16.3
+10.9
+Same opportunity weights: corrections = requests × success fraction.
+Conservation is established prior work [1,2].
+3  The comparison retains few successes
+Share retained by the strict comparison
+Defense; n is the original denominator
+0%
+50%
+100%
+88.5%
+Eligible
+called balls
+n = 129,786
+25.7%
+Challenges
+requested
+n = 3,103
+11.0%
+Successful
+challenges
+n = 1,799
+4  Why successful challenges disappear
+Only 4.4% of called balls have estimated locations favoring an overturn. Fine groups split
+these rare calls by inning, count, handedness and score.
+Successful challenges retained (%)
+Relax one comparison requirement at a time
+Strict comparison
+11.0%
+Allow different innings
+71.8%
+Allow different ball-strike counts
+76.8%
+Allow different pitch-location bands
+98.1%
+Pitch location remains in the fitted weighting model; only the comparison groups change.
+Support requirements apply to all opportunities. Successful challenges are not filtered
+separately.
+5  Count-specific retention
+Share retained within each ball-strike count
+Called balls
+n = 129,786
+0 strikes
+1 strike
+2 strikes
+0 balls
+94.1%
+88.8%
+91.5%
+1 ball
+87.8%
+88.7%
+91.6%
+2 balls
+72.5%
+80.5%
+89.0%
+3 balls
+28.5%
+62.7%
+81.4%
+Successful challenges
+n = 1,799
+0 strikes
+1 strike
+2 strikes
+0 balls
+37.6%
+3.1%
+0.0%
+1 ball
+6.3%
+0.0%
+0.0%
+2 balls
+0.0%
+0.0%
+0.0%
+3 balls
+0.0%
+0.0%
+0.0%
+Same 0–100% scale
+0%
+50%
+100%
+The 0–0 share of successes rises from 26.8% to 91.4% (181/198 retained).
+6  The estimated association changes
+Corrections / 1,000 called balls; one minus two
+−8
+−6
+−4
+−2
+0
+Before restriction
+−5.41 [−6.78, −4.04]
+Strict comparison
+−0.44 [−1.07, +0.19]
+91.9% smaller estimated magnitude
+Change +4.97 [3.66, 6.28]; fitted weights held fixed.
+A different population does not establish less bias.
+Sensitivity across comparison rules
+Same units; vertical bars show 95% intervals
+0
+25
+50
+75
+100
+−8
+−6
+−4
+−2
+0
+Strict
+Allow innings
+Allow counts
+Combine location
+Before
+Successful challenges retained (%)
+Other original rules
+Individual relaxations
+Related specifications from the same data and fitted weights.
+Fine location groups can exclude rare correction opportunities and change the estimated association.
+Exploratory associations; causal scarcity effects are unidentified. Prior failures determine availability. Eligibility/zone are proxies. 483 validation games excluded. 95% working CIs use fitted-weight variation and game/player/team cluster candidates, t(29); grouping/preprocessing fixed.
+[1] Lee et al. (2026), §6.3.3, arXiv:2609.25525.  [2] Pipping-Gamón et al. (2026), §5.2, arXiv:2610.39452.  [3] Li et al. (2018), JASA, doi:10.1080/01621459.2016.1260466.  [4] MLB, ABS Metrics Documentation, Baseball Savant.

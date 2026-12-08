@@ -1,0 +1,133 @@
+# Mandatory Poster Revision Based on Actual Instructor Feedback
+
+Review moorearyan_posterdraft_STFcomments.pdf, including all embedded annotations from Trevor. Read the entire set of comments before making changes.
+
+Also incorporate Professor Adam Maloof's general feedback concerning natural student-authored writing, developed methodology, population-level and individual case studies, and high figure information density.
+
+Prioritize this actual instructor feedback over all previous speculative design and grading instructions.
+
+The instructor's central criticism is that he cannot clearly understand our research question, methodology, or the value of our results to baseball.
+
+This must be resolved before submission.
+
+## 1. Address every annotation
+
+Create a table of all 12 instructor comments, the poster content they refer to, and the specific change needed to address each.
+
+Do not treat these comments as optional suggestions.
+
+## 2. Clarify the research question
+
+Separate the original baseball question from our methodological investigation.
+
+Explain that we are investigating how teams use their remaining ABS challenges and how methods for comparing similar pitches influence estimates of that behavior.
+
+Establish why this is relevant to baseball analytics.
+
+## 3. Create a dedicated methods section
+
+Trevor explicitly suggested a flowchart.
+
+Create a clear, professional methodology flowchart showing the progression from the original pitch data to:
+
+- Challenge availability reconstruction.
+- Eligible challenge opportunities.
+- One versus two challenges remaining.
+- Statistical adjustment.
+- Comparison-group construction.
+- Minimum support requirements.
+- Restricted and unrestricted populations.
+- Estimated challenge behavior.
+- Sensitivity analysis.
+
+Ensure that the flowchart accurately reflects the implemented analysis.
+
+Explain overlap weighting, its purpose, its covariates, and the evidence that it improves measured covariate balance.
+
+Provide an actual example of a comparison group so readers understand what is being restricted and why.
+
+Explain what the alternative grouping rules change.
+
+## 4. Add an actual MLB case study
+
+Find a verified pitch, player, or game sequence illustrating the methodological problem uncovered by our population-level analysis.
+
+Preferably show a successful defensive challenge excluded by the strict comparison.
+
+Include its actual game context, pitch location, remaining challenges, original call, official challenge outcome, and comparison-group support.
+
+Use this case study to explain what the statistical restriction does in concrete baseball terms.
+
+Do not fabricate details or imply that a single case establishes a population-level finding.
+
+## 5. Improve figure descriptions
+
+Trevor repeatedly criticized vague terminology and unclear scales.
+
+Ensure every figure is understandable independently.
+
+Explicitly define:
+
+- What is being counted.
+- Which observations are included.
+- The denominator.
+- The units.
+- The comparison direction.
+- The meaning of negative values.
+- The meaning of confidence intervals.
+- Whether the result is observed or statistically adjusted.
+
+Replace shorthand such as "one minus two," "fine groups," and "share retained" with sufficiently descriptive labels.
+
+Preserve the major visualizations, but consolidate related information onto common axes where this improves information density.
+
+## 6. Add a distinct conclusions section
+
+Trevor explicitly requested a conclusions section.
+
+Create a clearly identifiable section explaining:
+
+- What the data suggest about challenge conservation.
+- What our original research adds to previous ABS research.
+- Why strict comparison rules exclude successful challenges disproportionately.
+- How this changes estimates of challenge behavior.
+- What MLB analysts should learn from these results.
+- What our observational analysis cannot establish.
+
+Do not leave the conclusion as a vague sentence in the footer.
+
+## 7. Student-authored text
+
+Maloof and Trevor specifically criticized AI-generated writing.
+
+Do not automatically generate a new collection of polished slogans or replace the entire poster with AI-authored prose.
+
+Identify unclear passages and provide the factual information that each passage needs to communicate. Maintain an editable text source so I can write and approve the final wording myself.
+
+Avoid ambiguous shorthand, unnatural sentence fragments, and undefined statistical terminology.
+
+## 8. Visual design
+
+Maintain a professional three-column layout with six organized sections.
+
+Use large, dark text and clear statistical graphics.
+
+Improve alignment and organization. Avoid text running into adjacent sections.
+
+Increase useful information density in the figures without sacrificing readability.
+
+Make room for the methods flowchart, actual case study, and dedicated conclusion by removing redundant information and consolidating related figures.
+
+Do not solve space constraints by reducing font sizes.
+
+## 9. Final review
+
+Check the revised poster against every individual instructor comment and each of Maloof's four general remarks.
+
+Verify all numerical and statistical claims against the underlying data and code.
+
+Render the revised poster and inspect it visually.
+
+Deliver the revised poster, editable source, annotation-response checklist, and case-study analysis.
+
+The final poster must communicate the research question, methodology, findings, original contribution, and relevance to baseball without requiring me to explain the entire project verbally.

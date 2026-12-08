@@ -1,0 +1,25 @@
+Response to the four feedback priorities
+
+1. Natural student-authored text
+
+Existing narrative blocks were retained; no wholesale stylistic rewrite. Editorial review flags ambiguous phrases and the facts each passage needs. Narrative JSON and editable SVG leave the final wording to the student. New factual labels are proposed, not represented as personally authored.
+
+Personal wording and approval remain with the student.
+
+2. Developed, justified methods
+
+Methods evaluation documents source construction, inventory timing, target estimands, the frozen model, measured balance, ESS, weights, sensitivity and conditional inference. Same-cohort AUC/Brier/calibration are explicitly separated from comparison fitness. Five-pitch/three-game floors are evaluated as exploratory heuristics, with existing threshold sensitivity shown.
+
+No causal identification, independently validated model or uniquely optimal support rule is established.
+
+3. Population plus individual baseball
+
+Verified Feduccia/TB vs TEX, July 30, with batter/pitcher, inning, count, score, actual coordinates and official B-to-S outcome. Rebuilt the strict 1/0 opportunity cell and location-pooled 57/56 cell. Added the retained Heineman 12/12 example and Aranda’s actual 2-to-1 team-bank transition.
+
+Cases are deterministic illustrations from already explored cells, not player-effect estimates or independent confirmation.
+
+4. Figure information density
+
+Combined the old retention and pooling exhibits into one shared 0-100% plot with pitches, requests and successes across four existing rules. Reduced group spacing and used recovered area for the individual case plot, exact support table and game sequence. Kept the role-specific rate graphs, count heatmaps and full sensitivity evidence.
+
+Additional encodings answer coverage/support questions; original intervals and unfavorable limits remain visible.

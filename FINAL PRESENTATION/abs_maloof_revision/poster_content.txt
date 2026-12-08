@@ -1,0 +1,229 @@
+The Last Challenge
+Aryan Moore  |  Princeton University  |  STC 220
+Comparison rules and ABS challenge behavior
+Prior work studies conservation [1,2]; we examine successful-challenge coverage under comparison rules.
+1  Question and comparison
+With one left, failure ends further challenges. Teams may be more
+selective. How do comparison rules change this association?
+Early 0–0 and late 3–2 pitches differ in stakes and opportunities.
+Automated Ball-Strike System (ABS): tracking checks calls. Two
+shared team challenges; overturns preserve them.
+1,339 explored 2026 regular-season games, innings 1–9. Batting:
+58,503 called strikes; defense: 129,786 called balls. Success =
+official overturn.
+Overlap weights give each pitch the modeled probability of the
+opposite availability level, emphasizing comparable measured
+situations [3].
+Strict groups: inning, ball-strike count, batter handedness,
+score-differential band, pitch-location band; ≥5 opportunities from ≥3
+games at both levels.
+Full-sample defense: max |feature mean gap| / pooled SD,
+0.664→0.016 after weighting.
+Ridge logistic model; effective n = (Σw)² / Σw²
+Defense, 1 / 2 left: 32,082 / 52,721; strict 29,247 / 47,193
+2  Fewer requests with one left
+Batting
+Defense
+Adjusted; marginal 95% CIs
+Requests
+Per 1,000 opportunities
+0
+20
+40
+60
+Two left
+One left
+58.2
+42.3
+33.0
+18.5
+Success rate
+Official overturns per 100 requests
+0
+20
+40
+60
+Two left
+One left
+44.5%
+46.8%
+49.4%
+58.8%
+Successful challenges
+Per 1,000 opportunities
+0
+10
+20
+30
+Two left
+One left
+25.9
+19.8
+16.3
+10.9
+Fewer requests outweigh higher success for defense.
+Batting success difference remains uncertain.
+Correction rate = request rate × success fraction; same weights.
+3  Unequal retention
+Only 4.4% of called balls have reconstructed locations favoring overturn. Fine groups
+often lack enough comparisons.
+Called balls
+Requests
+Successful challenges
+0%
+50%
+100%
+Strict comparison
+88.5%
+25.7%
+11.0%
+Combine innings
+98.8%
+80.8%
+71.8%
+Combine counts
+98.5%
+85.4%
+76.8%
+Combine pitch-location
+bands
+98.5%
+98.2%
+98.1%
+Strict retained / original: 114,908 / 129,786 called balls;
+797 / 3,103 requests; 198 / 1,799 successful challenges.
+4  Hunter Feduccia: an excluded success
+TB vs TEX  |  July 30, 2026  |  Top 7  |  Tied 2–2
+Steven Matz to Wyatt Langford  |  3–2  |  One challenge left
+Ball 4 → strike 3 (official overturn)
+Cell: inning 7; 3–2; R batter; score ±2; margin (0, 0.5] inches
+Location groups combined: n = 113
+Height: 0 = zone bottom, 1 = top
+−24
+−12
+0
+12
+24
+-0.5
+0
+0.5
+1
+1.5
+Horizontal location (inches from plate center)
+One left
+Two left
+Case
+105/113 pitches shown; height scaled by batter's zone.
+Reconstructed zone; case outcome official.
+Opportunities (distinct games)
+One left
+Two left
+Strict: excluded
+1 (1)
+0 (0)
+Location combined: included
+57 (53)
+56 (55)
+Location stays in the weighting model.
+Pitches are selected without using success.
+Retained illustration: Tyler Heineman
+TOR at MIL; Apr 16; bottom 7; tied 1–1
+0–0; two left; ball → strike (official)
+Strict cell: 12 pitches in 12 games at each level.
+Same other grouping variables; count differs.
+Feduccia: x = +0.809 ft; z = 3.258 ft
+Feduccia proxy margin: +0.035 inches
+Aranda, bottom 5: failed batting request, 2 → 1. Feduccia, top 7: success, 1 → 1.
+Illustrative cases; no estimate of a player effect.
+5  Count-specific retention
+Share retained within each ball-strike count
+Called balls
+n = 129,786
+Strikes
+Balls
+0
+1
+2
+0
+94.1%
+88.8%
+91.5%
+1
+87.8%
+88.7%
+91.6%
+2
+72.5%
+80.5%
+89.0%
+3
+28.5%
+62.7%
+81.4%
+Successful challenges
+n = 1,799
+Strikes
+Balls
+0
+1
+2
+0
+37.6%
+3.1%
+0.0%
+1
+6.3%
+0.0%
+0.0%
+2
+0.0%
+0.0%
+0.0%
+3
+0.0%
+0.0%
+0.0%
+Shared scale
+0%
+50%
+100%
+0–0 retains 37.6% of its successes; its share of retained successes is 91.4%
+(26.8% before).
+6  The estimated association changes
+Defense: successful challenges / 1,000 called balls
+One remaining minus two remaining
+−8
+−6
+−4
+−2
+0
+Before restriction
+−5.41 [−6.78, −4.04]
+Strict comparison
+−0.44 [−1.07, +0.19]
+92% smaller estimated difference
+Point-estimate magnitude; paired change +4.97 [3.66, 6.28].
+Fixed weighting function; different comparison populations.
+CI includes zero; neither zero association nor less bias is established.
+Comparison-rule sensitivity
+Defense: successes / 1,000 called balls; one minus two
+0
+25
+50
+75
+100
+−8
+−6
+−4
+−2
+0
+Strict
+Combine innings
+Combine counts
+Combine location
+Before
+Successful challenges retained (%)
+Related comparisons, not independent experiments.
+High pitch retention can hide lost successful challenges. Audit both before interpreting an estimate.
+Exploratory; availability reflects prior failures. Causal effects unidentified. Eligibility/geometry are proxies; 483 reserved games untouched. 95% CIs: fitted-weight variation, game/player/team cluster candidates, t(29); grouping/preprocessing fixed.
+[1] Lee et al. (2026), §6.3.3, arXiv:2609.25525.  [2] Pipping-Gamón et al. (2026), §5.2, arXiv:2610.39452.  [3] Li et al. (2018), JASA, doi:10.1080/01621459.2016.1260466.  [4] MLB, ABS Metrics Documentation, Baseball Savant.

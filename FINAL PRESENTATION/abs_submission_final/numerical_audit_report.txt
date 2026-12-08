@@ -1,0 +1,41 @@
+THE LAST CHALLENGE - NUMERICAL AUDIT
+
+Status: complete. The user authorized poster_abs_mlb_final.pdf as the foundation; the final export is am3125_finalposter.pdf.
+
+PASS: Reconstructed strict support from the exploration-only pitch rows using
+inning, count, batter handedness, score band and signed-location-margin band;
+at least five opportunities from three games at each challenge level.
+PASS: Re-evaluated saved propensity coefficients, reproduced weights, all 12
+adjusted means and maximum absolute standardized mean differences. No model fit.
+PASS: Recomputed defense retention: 114,908/129,786 called balls; 797/3,103
+requests; 198/1,799 official successes. Rounded: 88.5%, 25.7%, 11.0%.
+PASS: Combining location bands retains 1,764/1,799 successes = 98.1%.
+PASS: 0-0 success retention is 181/482 = 37.6%; 0-0 composition among retained
+successes is 181/198 = 91.4%. All heatmap denominators are positive; its zero
+retention cells are observed zeros, not missing data.
+PASS: Original fixed-fit defense difference -5.4099; restricted -0.4398 per
+1,000 called balls. Paired change +4.9701, CI [3.6620, 6.2781]. Magnitude
+reduction 91.87%, appropriately rounded to 92%.
+PASS: All 18 baseline intervals match the original output and t(29) arithmetic;
+all 12 sensitivity estimates, intervals and retention coordinates match sources.
+PASS: Defense maximum absolute measured-feature standardized mean difference
+0.663993 before -> 0.015646 weighted, using a fixed full-cohort pooled within-group
+SD. This is approximate measured balance, not proof of no confounding.
+PASS: 2026 regular-season source queries, March 26-September 27, innings 1-9.
+PASS: All 483 reserved games excluded from outcome reads; only exploration
+row files opened. The existing raw-query audit was inspected and hash checked.
+PASS: Every prior project file size/mtime and prior poster hash remains unchanged.
+
+Scientific limits to retain in the submission:
+One remaining challenge encodes a prior failed review. Weighting does not identify
+a causal scarcity effect. Support thresholds are an exploratory design choice;
+different masks describe different populations. The restricted interval includes
+zero but establishes neither a zero association nor improved accuracy. Existing
+working intervals condition on preprocessing and masks and do not account for all
+research-selection uncertainty. Eligibility and zone geometry are proxies.
+No independent confirmation is claimed. Conservation and the general principle
+of target-population change are prior work; the contribution is this measured ABS
+event-coverage mechanism, not a new statistical method or an optimal policy.
+
+Full machine-readable checks: results/numerical_audit.json.
+Reproduction: scripts/audit_numbers.py, using the existing analysis environment.

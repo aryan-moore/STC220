@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="15.6111in" height="10.6944in" viewBox="0 0 1124 770" role="img" aria-labelledby="title description">
+<title id="title">The Last Challenge</title>
+<desc id="description">Three questions: how challenge availability relates to review decisions, which successful challenges survive a comparable-situation restriction, and how changing the comparison population changes the estimated association.</desc>
+<rect x="0" y="0" width="1124" height="770" fill="#FAFAF7" stroke="none" stroke-width="1"/>
+<g id="figure-2-coordinated-retention">
+<text x="26" y="47.870000000000005" font-family="Arial" font-size="27" font-weight="400" fill="#111111">Only 4.4% of called balls have reconstructed locations favoring overturn. Fine groups</text>
+<text x="26" y="81.89" font-family="Arial" font-size="27" font-weight="400" fill="#111111">often lack enough comparisons.</text>
+<rect x="26" y="122" width="22" height="16" fill="#14263D" stroke="none" stroke-width="1"/>
+<text x="60" y="136.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Called balls</text>
+<rect x="311" y="122" width="22" height="16" fill="#7F8993" stroke="none" stroke-width="1"/>
+<text x="345" y="136.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Requests</text>
+<rect x="566" y="122" width="22" height="16" fill="#A84C00" stroke="none" stroke-width="1"/>
+<text x="600" y="136.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Successful challenges</text>
+<line x1="326.0" y1="172" x2="326.0" y2="604" stroke="#DCE0E3" stroke-width="1"/>
+<text x="309.37890625" y="643.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">0%</text>
+<line x1="647.0" y1="172" x2="647.0" y2="604" stroke="#DCE0E3" stroke-width="1"/>
+<text x="623.983154296875" y="643.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">50%</text>
+<line x1="968.0" y1="172" x2="968.0" y2="604" stroke="#DCE0E3" stroke-width="1"/>
+<text x="938.58740234375" y="643.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">100%</text>
+<text x="26" y="223.06" font-family="Arial" font-size="26" font-weight="400" fill="#111111">Strict comparison</text>
+<rect x="326" y="184" width="568.4044195830058" height="16" fill="#14263D" stroke="none" stroke-width="1"/>
+<text x="1024.2783203125" y="200.06" font-family="Arial" font-size="26" font-weight="700" fill="#111111">88.5%</text>
+<rect x="326" y="212" width="164.89655172413794" height="16" fill="#7F8993" stroke="none" stroke-width="1"/>
+<text x="1024.2783203125" y="228.06" font-family="Arial" font-size="26" font-weight="700" fill="#111111">25.7%</text>
+<rect x="326" y="240" width="70.65925514174542" height="16" fill="#A84C00" stroke="none" stroke-width="1"/>
+<text x="1024.2783203125" y="256.06" font-family="Arial" font-size="26" font-weight="700" fill="#A84C00">11.0%</text>
+<text x="26" y="335.06" font-family="Arial" font-size="26" font-weight="400" fill="#111111">Combine innings</text>
+<rect x="326" y="296" width="634.1992048448985" height="16" fill="#14263D" stroke="none" stroke-width="1"/>
+<text x="1024.2783203125" y="312.06" font-family="Arial" font-size="26" font-weight="700" fill="#111111">98.8%</text>
+<rect x="326" y="324" width="518.6896551724137" height="16" fill="#7F8993" stroke="none" stroke-width="1"/>
+<text x="1024.2783203125" y="340.06" font-family="Arial" font-size="26" font-weight="700" fill="#111111">80.8%</text>
+<rect x="326" y="352" width="460.7126181211785" height="16" fill="#A84C00" stroke="none" stroke-width="1"/>
+<text x="1024.2783203125" y="368.06" font-family="Arial" font-size="26" font-weight="700" fill="#A84C00">71.8%</text>
+<text x="26" y="447.06" font-family="Arial" font-size="26" font-weight="400" fill="#111111">Combine counts</text>
+<rect x="326" y="408" width="632.3640146086635" height="16" fill="#14263D" stroke="none" stroke-width="1"/>
+<text x="1024.2783203125" y="424.06" font-family="Arial" font-size="26" font-weight="700" fill="#111111">98.5%</text>
+<rect x="326" y="436" width="548.0689655172413" height="16" fill="#7F8993" stroke="none" stroke-width="1"/>
+<text x="1024.2783203125" y="452.06" font-family="Arial" font-size="26" font-weight="700" fill="#111111">85.4%</text>
+<rect x="326" y="464" width="492.8304613674264" height="16" fill="#A84C00" stroke="none" stroke-width="1"/>
+<text x="1024.2783203125" y="480.06" font-family="Arial" font-size="26" font-weight="700" fill="#A84C00">76.8%</text>
+<text x="26" y="559.06" font-family="Arial" font-size="26" font-weight="400" fill="#111111">Combine pitch-location</text>
+<text x="26" y="591.8199999999999" font-family="Arial" font-size="26" font-weight="400" fill="#111111">bands</text>
+<rect x="326" y="520" width="632.6707040821043" height="16" fill="#14263D" stroke="none" stroke-width="1"/>
+<text x="1024.2783203125" y="536.06" font-family="Arial" font-size="26" font-weight="700" fill="#111111">98.5%</text>
+<rect x="326" y="548" width="630.6206896551724" height="16" fill="#7F8993" stroke="none" stroke-width="1"/>
+<text x="1024.2783203125" y="564.06" font-family="Arial" font-size="26" font-weight="700" fill="#111111">98.2%</text>
+<rect x="326" y="576" width="629.509727626459" height="16" fill="#A84C00" stroke="none" stroke-width="1"/>
+<text x="1024.2783203125" y="592.06" font-family="Arial" font-size="26" font-weight="700" fill="#A84C00">98.1%</text>
+<text x="26" y="692.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Strict retained / original: 114,908 / 129,786 called balls;</text>
+<text x="26" y="726.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">797 / 3,103 requests; 198 / 1,799 successful challenges.</text>
+</g>
+</svg>

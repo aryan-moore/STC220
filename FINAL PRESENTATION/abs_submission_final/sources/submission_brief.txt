@@ -1,0 +1,297 @@
+# The Last Challenge — Final Submission Refinement
+
+Use am3125_DRAFT_finalposter.pdf as the foundation for the final submission.
+
+The current three-column, six-section layout is successful. Preserve it. Do not revert to earlier poster designs, introduce a fundamentally different layout, or add unnecessary analyses.
+
+Your task is to elevate this version to professional MLB research presentation standards while ensuring it withstands a demanding academic review by Professor Adam Maloof.
+
+## 1. Clarify the original research contribution
+
+The poster should explicitly distinguish established findings from our original research.
+
+Previous ABS research has investigated challenge conservation. Our contribution is the empirical investigation of how comparison rules change which successful challenges are represented and how this changes estimated associations.
+
+Add a concise statement establishing this distinction. Do not use exaggerated claims of novelty or repetitive phrases such as "our novel contribution."
+
+The most important original findings are:
+
+- Strict comparison retains 88.5% of eligible defensive pitches but only 11.0% of successful challenges.
+- Fine-grained comparison groups disproportionately exclude rare pitches whose reconstructed geometry favors an overturn.
+- Combining pitch-location groups increases successful challenge retention to 98.1%.
+- The strict comparison substantially changes the distribution of successful challenges across ball-strike counts.
+- The estimated association changes from −5.41 to −0.44 corrections per 1,000 eligible called balls despite retaining the original fitted weighting function.
+
+These findings should remain the primary focus of the poster.
+
+## 2. Refine Section 1: Research question and methods
+
+Make the original baseball question and motivation explicit.
+
+Explain why a team with one challenge remaining might be more selective than a team with two.
+
+Explain why directly comparing different game situations could be misleading. A brief contrast between an early-inning 0–0 pitch and a late-inning 3–2 pitch would be sufficient.
+
+Explicitly define the strict comparison groups using the actual variables:
+
+- Inning.
+- Ball-strike count.
+- Batter handedness.
+- Score differential band.
+- Pitch-location band.
+
+Clearly state that each group must contain at least five opportunities from at least three games at both challenge-availability levels.
+
+Explain overlap weighting in one concise, intuitive sentence while preserving its statistical meaning.
+
+Include a compact covariate-balance diagnostic if it can be accommodated without creating clutter. Define exactly what the diagnostic measures.
+
+Replace "2026 regulation" with "2026 regular season" if that accurately describes the analyzed sample.
+
+## 3. Refine Section 2: Challenge behavior
+
+Preserve the three existing graphs. They communicate the relationship between challenge frequency, success, and corrections effectively.
+
+Ensure:
+
+- Batting and defense are consistently distinguished through colors and marker shapes.
+- Two challenges remaining appears on the left and one remaining on the right.
+- Numerical labels cannot be mistaken for the other series.
+- Confidence intervals are clearly visible.
+- All denominators and units are unambiguous.
+- The distinction between marginal rate intervals and intervals for differences is clear.
+
+Add one concise takeaway explaining that the higher defensive success rate does not compensate for the lower frequency of reviews.
+
+Do not imply that batting challenge success increases conclusively if its difference interval includes zero.
+
+Maintain the distinction between an observed association and a causal effect.
+
+## 4. Refine Section 3: Retention of successful challenges
+
+Preserve the large three-bar chart. This is one of the strongest figures and should remain the visual centerpiece.
+
+Ensure that the reader understands the difference between:
+
+- Eligible defensive called balls.
+- Challenge requests.
+- Successful challenges.
+
+Include the retained and original counts where space permits:
+
+- 114,908 of 129,786 eligible called balls.
+- 797 of 3,103 requests.
+- 198 of 1,799 successful challenges.
+
+Do not repeat these numbers unnecessarily elsewhere.
+
+Use a straightforward heading about unequal retention.
+
+The reader should immediately recognize why retaining approximately 89% of pitches does not imply retaining approximately 89% of the relevant correction events.
+
+## 5. Refine Section 4: Explaining the loss of successful challenges
+
+Preserve the four horizontal bars. This is arguably the most important original scientific investigation on the poster.
+
+Explain the mechanism clearly:
+
+Potentially overturnable called balls are comparatively rare. Dividing them into highly specific groups causes many groups to fail the minimum support requirements.
+
+Explicitly state that successful challenges are not directly filtered according to their outcomes.
+
+Explain that relaxing the pitch-location grouping requirement does not remove pitch location from the fitted weighting model.
+
+Use the actual verified retention statistics.
+
+Improve the visual balance of this section. There are currently some large gaps between the explanatory text and figure components. Use that space to improve the size and readability of the visualization rather than filling it with additional paragraphs.
+
+Consider a small strike-zone illustration or data-based pitch-location visualization if it genuinely improves understanding of the mechanism. Do not include one if it distracts from the existing result.
+
+## 6. Refine Section 5: Count-specific retention
+
+Preserve the two adjacent heatmaps.
+
+They effectively demonstrate the contrast between retaining eligible pitches and retaining successful challenges.
+
+Ensure:
+
+- Both heatmaps use the same color scale.
+- Ball and strike counts are clearly labeled.
+- Every percentage refers to retention within that particular count.
+- The denominator for each panel is clear.
+- Zero retention is visually distinguishable from missing data.
+- Count-specific denominators are available in supporting materials.
+
+Clearly distinguish the percentage of successful challenges retained at 0–0 from the percentage of all retained successful challenges occurring at 0–0.
+
+These are different quantities.
+
+The former is 37.6%. The latter is 91.4%.
+
+Explain the significance without implying that first-pitch challenges are more successful or valuable.
+
+## 7. Refine Section 6: Estimated association and sensitivity
+
+Preserve both the confidence-interval comparison and sensitivity scatterplot.
+
+For the confidence-interval comparison, clearly define the estimate:
+
+Difference in successful defensive challenges per 1,000 eligible called balls, comparing one challenge remaining with two.
+
+Replace "91.9% smaller estimated magnitude" with the more natural phrase "92% smaller estimated difference," while ensuring that the reduction refers to the magnitude of the point estimate.
+
+Explain that the fitted weighting function remains fixed while the comparison population changes.
+
+Preserve the confidence intervals and paired-change estimate.
+
+Explicitly clarify that:
+
+- The restricted interval includes zero.
+- This does not establish that the association is zero.
+- The smaller estimate does not establish that the analysis is less biased or more accurate.
+- The two estimates describe different comparison populations.
+
+The sensitivity scatterplot is valuable and should remain.
+
+Make sure:
+
+- The y-axis units and comparison direction are immediately clear.
+- The x-axis clearly measures successful-challenge retention.
+- The important specifications are directly labeled.
+- Secondary specifications remain visible without creating clutter.
+- Confidence intervals are legible.
+- The points near 98% and 100% retention are distinguishable.
+- The reader understands that the specifications use related data and are not independent experiments.
+
+Do not claim that correction retention causally determines the estimated difference.
+
+## 8. Strengthen the conclusion and practical significance
+
+The conclusion must communicate what this research teaches a baseball analytics department.
+
+Our research does not establish when players should challenge or identify an optimal challenge strategy.
+
+Instead, it demonstrates that comparison methods can disproportionately exclude rare but important events and substantially change estimates of challenge behavior.
+
+Explain why analysts should evaluate both pitch retention and successful-challenge retention when constructing comparable samples.
+
+Use a concise, natural conclusion. Avoid grandiose or overly technical language.
+
+Make the practical research contribution clear enough that an MLB executive understands why this analysis is worth discussing.
+
+## 9. Natural writing and terminology
+
+Review every sentence and heading.
+
+Write like a knowledgeable Princeton undergraduate presenting original baseball research.
+
+Use direct, concise, ordinary academic language.
+
+Avoid:
+
+- AI-sounding phrases and headings.
+- Excessive rhetorical questions.
+- Dramatic claims such as "corrections disappear" where more precise wording is appropriate.
+- Unnecessary adjectives.
+- Repeated descriptions of the same finding.
+- Overly polished or marketing-like language.
+- Undefined statistical jargon.
+
+Define terms consistently and use the same terminology throughout.
+
+Prefer "successful challenges" or "corrected calls" where appropriate, rather than switching unpredictably between successes, reviews, corrections, overturns, and events.
+
+Maintain important distinctions between these quantities.
+
+## 10. Professional visual refinement
+
+Preserve the current three-column, six-section composition.
+
+Use an invisible alignment grid without visible section borders.
+
+Maintain the existing restrained navy, orange, white, and black palette.
+
+Use black or near-black text for all explanatory content. No gray text.
+
+Improve:
+
+- Figure alignment.
+- Font consistency.
+- Section spacing.
+- Axis-label readability.
+- Confidence-interval visibility.
+- Caption placement.
+- Color consistency.
+- Overall balance.
+
+Give figures sufficient space and avoid overcrowding them.
+
+Do not increase the total amount of displayed information. When adding a necessary explanation, remove redundant text elsewhere.
+
+The poster should feel like professional sports research, not a statistical report, dashboard, or corporate presentation.
+
+## 11. Final statistical and academic audit
+
+Independently verify every displayed number against the source data and analysis code.
+
+Check:
+
+- Sample sizes.
+- Raw counts.
+- Adjusted estimates.
+- Percentages.
+- Percentage-point differences.
+- Relative changes.
+- Confidence intervals.
+- Comparison directions.
+- Denominators.
+- Figure coordinates and labels.
+- Statistical terminology.
+- Citation accuracy.
+
+Verify that the original empirical contributions are honestly distinguished from prior research.
+
+Preserve the exploratory status of the analysis and the separation of the 483 reserved validation games.
+
+Do not perform unnecessary additional analyses or introduce unsupported claims to make the poster appear more impressive.
+
+Review as a demanding Princeton professor. Identify any remaining scientific weakness that would materially affect the credibility of the research.
+
+Resolve genuine errors before submission. Document unresolved limitations honestly.
+
+## 12. Final acceptance tests
+
+Evaluate the completed poster from three perspectives.
+
+**MLB executive:** Can I understand the important finding and its relevance to baseball analytics within 30 seconds?
+
+**Baseball analytics researcher:** Can I understand the data, methods, numerical results, uncertainty, original contribution, and limitations?
+
+**Professor Maloof:** Is the research scientifically defensible, clearly communicated, original within its stated scope, and professionally presented?
+
+Also evaluate it as a graphic designer.
+
+Is the poster visually balanced? Are the figures sufficiently large? Is the typography legible? Is there unnecessary clutter? Does the reading order make sense?
+
+Follow Princeton's poster guidelines:
+
+https://libguides.princeton.edu/posters
+
+## 13. Submission deliverables
+
+Produce:
+
+- am3125_finalposter.pdf
+- Editable source file
+- High-resolution preview
+- A concise final verification checklist
+
+Preserve all previous versions.
+
+Render and visually inspect the actual final PDF at full-page and close-up scale. Fix every identifiable formatting, readability, or numerical issue.
+
+Ensure there are no draft labels, placeholders, clipped elements, overlapping text, inconsistent terminology, or submission errors.
+
+Do not stop after providing recommendations. Implement the refinements and deliver the final submission-ready poster.
+
+The goal is not more research or another redesign. The goal is to present the excellent research we already have with maximum clarity, scientific credibility, and professional polish.

@@ -1,0 +1,34 @@
+{
+  "pdf_sha256": "9615c885437c293e5290b9459ad2287fede7f9ca40ec9db67e1c0c3c2781fc7d",
+  "svg_sha256": "969889eb7dd56081689983ce414b57b9ddf8f0adfc5782a74757c4edecd0c0ae",
+  "full_page_inspected": true,
+  "all_columns_inspected": true,
+  "header_footer_inspected": true,
+  "review_type": "Rendered PDF desk review, not actual audience testing",
+  "reading_order": "Down left, down center, down right",
+  "format_findings": [
+    "Six borderless sections preserved",
+    "No clipped PDF elements or overlapping text",
+    "Behavior markers reduced so interval caps remain visible",
+    "Retention counts unambiguously retained/original",
+    "Both heatmaps share a 0-100% scale and observed zero labels",
+    "Full-sample balance diagnostic identified",
+    "98.1% and 100% retention markers distinct without jitter",
+    "Same total displayed word count as foundation"
+  ],
+  "audience_assessments": {
+    "MLB executive": "Large pitch-versus-success retention values and 98.1% location pooling result explain why event coverage matters; conclusion gives an analytic practice, not a policy claim.",
+    "Baseball analytics researcher": "Exact support variables/minima, role denominators, overlap weighting, balance, marginal CIs and fixed-function population bridge are visible; complete models, differences, count denominators and all rules in supporting notes.",
+    "Professor Maloof perspective": "The empirical case is distinguished from prior conservation research and general weighting theory. Exploratory design choices, endogenous availability, proxy geometry and conditional intervals remain limits; no grade guarantee.",
+    "Graphic designer": "Three columns, aligned sections, navy/orange encoding, black explanatory text and substantial figure areas; secondary scatter rules remain readable but subordinate."
+  },
+  "remaining_scientific_limits": [
+    "Chosen support rule is not uniquely justified or optimized",
+    "Prior failed review makes availability endogenous",
+    "Different targets do not establish less bias or greater accuracy",
+    "No independent confirmation or publication-priority proof",
+    "Intervals condition on preprocessing/support and omit research selection"
+  ],
+  "checklist_render_inspected": true,
+  "checklist_pdf_sha256": "7b4ff51fe9f9f223368947bcb510bb5e6a6bf3639e9201a8b6625f4cdba1ca97"
+}

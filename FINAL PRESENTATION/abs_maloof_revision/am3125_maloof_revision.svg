@@ -1,0 +1,669 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40in" height="30in" viewBox="0 0 2880 2160" role="img" aria-labelledby="title description">
+<title id="title">The Last Challenge</title>
+<desc id="description">Three questions: how challenge availability relates to review decisions, which successful challenges survive a comparable-situation restriction, and how changing the comparison population changes the estimated association.</desc>
+<rect x="0" y="0" width="2880" height="2160" fill="#FAFAF7" stroke="none" stroke-width="1"/>
+<g id="header">
+<text x="64" y="117.0" font-family="Arial" font-size="100" font-weight="700" fill="#14263D">The Last Challenge</text>
+<text x="2262.0654296875" y="99.06" font-family="Arial" font-size="26" font-weight="400" fill="#111111">Aryan Moore  |  Princeton University  |  STC 220</text>
+<text x="64" y="202.4" font-family="Arial" font-size="40" font-weight="400" fill="#111111">Comparison rules and ABS challenge behavior</text>
+<text x="64" y="259.87" font-family="Arial" font-size="27" font-weight="400" fill="#111111">Prior work studies conservation [1,2]; we examine successful-challenge coverage under comparison rules.</text>
+</g>
+<g id="section-1-question-methods">
+<text x="64" y="347.54" font-family="Arial" font-size="34" font-weight="700" fill="#14263D">1  Question and comparison</text>
+<text x="64" y="402.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">With one left, failure ends further challenges. Teams may be more</text>
+<text x="64" y="431.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">selective. How do comparison rules change this association?</text>
+<text x="64" y="473.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Early 0–0 and late 3–2 pitches differ in stakes and opportunities.</text>
+<text x="64" y="515.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Automated Ball-Strike System (ABS): tracking checks calls. Two</text>
+<text x="64" y="544.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">shared team challenges; overturns preserve them.</text>
+<text x="64" y="586.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">1,339 explored 2026 regular-season games, innings 1–9. Batting:</text>
+<text x="64" y="615.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">58,503 called strikes; defense: 129,786 called balls. Success =</text>
+<text x="64" y="644.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">official overturn.</text>
+<text x="64" y="686.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Overlap weights give each pitch the modeled probability of the</text>
+<text x="64" y="715.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">opposite availability level, emphasizing comparable measured</text>
+<text x="64" y="744.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">situations [3].</text>
+<text x="64" y="786.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Strict groups: inning, ball-strike count, batter handedness,</text>
+<text x="64" y="815.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">score-differential band, pitch-location band; ≥5 opportunities from ≥3</text>
+<text x="64" y="844.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">games at both levels.</text>
+<text x="64" y="886.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Full-sample defense: max |feature mean gap| / pooled SD,</text>
+<text x="64" y="915.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">0.664→0.016 after weighting.</text>
+<text x="64" y="963.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">Ridge logistic model; effective n = (Σw)² / Σw²</text>
+<text x="64" y="996.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">Defense, 1 / 2 left: 32,082 / 52,721; strict 29,247 / 47,193</text>
+</g>
+<g id="section-2-challenge-behavior">
+<text x="64" y="1057.54" font-family="Arial" font-size="34" font-weight="700" fill="#14263D">2  Fewer requests with one left</text>
+<g id="figure-1-behavior">
+<circle cx="72" cy="1102" r="6" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="91" y="1109.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Batting</text>
+<polygon points="236,1096 242,1102 236,1108 230,1102" fill="#A84C00" stroke="#A84C00" stroke-width="2"/>
+<text x="255" y="1109.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Defense</text>
+<text x="530.5341796875" y="1107.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">Adjusted; marginal 95% CIs</text>
+<text x="64" y="1178.49" font-family="Arial" font-size="29" font-weight="700" fill="#14263D">Requests</text>
+<text x="64" y="1210.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">Per 1,000 opportunities</text>
+<line x1="140" y1="1370.0" x2="766" y2="1370.0" stroke="#DCE0E3" stroke-width="1"/>
+<text x="113.7646484375" y="1376.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">0</text>
+<line x1="140" y1="1332.5" x2="766" y2="1332.5" stroke="#DCE0E3" stroke-width="1"/>
+<text x="101.529296875" y="1339.32" font-family="Arial" font-size="22" font-weight="400" fill="#111111">20</text>
+<line x1="140" y1="1295.0" x2="766" y2="1295.0" stroke="#DCE0E3" stroke-width="1"/>
+<text x="101.529296875" y="1301.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">40</text>
+<line x1="140" y1="1257.5" x2="766" y2="1257.5" stroke="#DCE0E3" stroke-width="1"/>
+<text x="101.529296875" y="1264.32" font-family="Arial" font-size="22" font-weight="400" fill="#111111">60</text>
+<text x="254.48828125" y="1407.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Two left</text>
+<text x="567.4765625" y="1407.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">One left</text>
+<line x1="279.5" y1="1260.8525971161246" x2="592.5" y2="1290.6009651233821" stroke="#14263D" stroke-width="2.8"/>
+<line x1="279.5" y1="1268.7721178918346" x2="279.5" y2="1252.9330763404146" stroke="#14263D" stroke-width="3"/>
+<line x1="271.5" y1="1268.7721178918346" x2="287.5" y2="1268.7721178918346" stroke="#14263D" stroke-width="2.4"/>
+<line x1="271.5" y1="1252.9330763404146" x2="287.5" y2="1252.9330763404146" stroke="#14263D" stroke-width="2.4"/>
+<circle cx="279.5" cy="1260.8525971161246" r="4" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="216.8427734375" y="1248.1025971161246" font-family="Arial" font-size="25" font-weight="700" fill="#111111">58.2</text>
+<line x1="592.5" y1="1298.4880455770701" x2="592.5" y2="1282.7138846696944" stroke="#14263D" stroke-width="3"/>
+<line x1="584.5" y1="1298.4880455770701" x2="600.5" y2="1298.4880455770701" stroke="#14263D" stroke-width="2.4"/>
+<line x1="584.5" y1="1282.7138846696944" x2="600.5" y2="1282.7138846696944" stroke="#14263D" stroke-width="2.4"/>
+<circle cx="592.5" cy="1290.6009651233821" r="4" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="529.8427734375" y="1277.8509651233821" font-family="Arial" font-size="25" font-weight="700" fill="#111111">42.3</text>
+<line x1="313.5" y1="1308.065364691346" x2="626.5" y2="1335.2234541659977" stroke="#A84C00" stroke-width="2.8"/>
+<line x1="313.5" y1="1312.2046715134834" x2="313.5" y2="1303.926057869209" stroke="#A84C00" stroke-width="3"/>
+<line x1="305.5" y1="1312.2046715134834" x2="321.5" y2="1312.2046715134834" stroke="#A84C00" stroke-width="2.4"/>
+<line x1="305.5" y1="1303.926057869209" x2="321.5" y2="1303.926057869209" stroke="#A84C00" stroke-width="2.4"/>
+<polygon points="313.5,1304.065364691346 317.5,1308.065364691346 313.5,1312.065364691346 309.5,1308.065364691346" fill="#A84C00" stroke="#A84C00" stroke-width="2"/>
+<text x="327.5" y="1339.315364691346" font-family="Arial" font-size="25" font-weight="700" fill="#111111">33.0</text>
+<line x1="626.5" y1="1339.0053855205929" x2="626.5" y2="1331.4415228114026" stroke="#A84C00" stroke-width="3"/>
+<line x1="618.5" y1="1339.0053855205929" x2="634.5" y2="1339.0053855205929" stroke="#A84C00" stroke-width="2.4"/>
+<line x1="618.5" y1="1331.4415228114026" x2="634.5" y2="1331.4415228114026" stroke="#A84C00" stroke-width="2.4"/>
+<polygon points="626.5,1331.2234541659977 630.5,1335.2234541659977 626.5,1339.2234541659977 622.5,1335.2234541659977" fill="#A84C00" stroke="#A84C00" stroke-width="2"/>
+<text x="640.5" y="1366.4734541659977" font-family="Arial" font-size="25" font-weight="700" fill="#111111">18.5</text>
+<text x="64" y="1445.49" font-family="Arial" font-size="29" font-weight="700" fill="#14263D">Success rate</text>
+<text x="64" y="1477.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">Official overturns per 100 requests</text>
+<line x1="140" y1="1637.0" x2="766" y2="1637.0" stroke="#DCE0E3" stroke-width="1"/>
+<text x="113.7646484375" y="1643.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">0</text>
+<line x1="140" y1="1598.4285714285713" x2="766" y2="1598.4285714285713" stroke="#DCE0E3" stroke-width="1"/>
+<text x="101.529296875" y="1605.2485714285713" font-family="Arial" font-size="22" font-weight="400" fill="#111111">20</text>
+<line x1="140" y1="1559.857142857143" x2="766" y2="1559.857142857143" stroke="#DCE0E3" stroke-width="1"/>
+<text x="101.529296875" y="1566.6771428571428" font-family="Arial" font-size="22" font-weight="400" fill="#111111">40</text>
+<line x1="140" y1="1521.2857142857142" x2="766" y2="1521.2857142857142" stroke="#DCE0E3" stroke-width="1"/>
+<text x="101.529296875" y="1528.1057142857142" font-family="Arial" font-size="22" font-weight="400" fill="#111111">60</text>
+<text x="254.48828125" y="1674.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Two left</text>
+<text x="567.4765625" y="1674.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">One left</text>
+<line x1="279.5" y1="1551.1013689215927" x2="592.5" y2="1546.719659687274" stroke="#14263D" stroke-width="2.8"/>
+<line x1="279.5" y1="1556.7939857270012" x2="279.5" y2="1545.4087521161844" stroke="#14263D" stroke-width="3"/>
+<line x1="271.5" y1="1556.7939857270012" x2="287.5" y2="1556.7939857270012" stroke="#14263D" stroke-width="2.4"/>
+<line x1="271.5" y1="1545.4087521161844" x2="287.5" y2="1545.4087521161844" stroke="#14263D" stroke-width="2.4"/>
+<circle cx="279.5" cy="1551.1013689215927" r="4" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="194.61376953125" y="1538.3513689215927" font-family="Arial" font-size="25" font-weight="700" fill="#111111">44.5%</text>
+<line x1="592.5" y1="1553.9478446021735" x2="592.5" y2="1539.4914747723747" stroke="#14263D" stroke-width="3"/>
+<line x1="584.5" y1="1553.9478446021735" x2="600.5" y2="1553.9478446021735" stroke="#14263D" stroke-width="2.4"/>
+<line x1="584.5" y1="1539.4914747723747" x2="600.5" y2="1539.4914747723747" stroke="#14263D" stroke-width="2.4"/>
+<circle cx="592.5" cy="1546.719659687274" r="4" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="507.61376953125" y="1578.969659687274" font-family="Arial" font-size="25" font-weight="700" fill="#111111">46.8%</text>
+<line x1="313.5" y1="1541.7180152583633" x2="626.5" y2="1523.5612543957416" stroke="#A84C00" stroke-width="2.8"/>
+<line x1="313.5" y1="1547.5829884892873" x2="313.5" y2="1535.853042027439" stroke="#A84C00" stroke-width="3"/>
+<line x1="305.5" y1="1547.5829884892873" x2="321.5" y2="1547.5829884892873" stroke="#A84C00" stroke-width="2.4"/>
+<line x1="305.5" y1="1535.853042027439" x2="321.5" y2="1535.853042027439" stroke="#A84C00" stroke-width="2.4"/>
+<polygon points="313.5,1537.7180152583633 317.5,1541.7180152583633 313.5,1545.7180152583633 309.5,1541.7180152583633" fill="#A84C00" stroke="#A84C00" stroke-width="2"/>
+<text x="327.5" y="1572.9680152583633" font-family="Arial" font-size="25" font-weight="700" fill="#111111">49.4%</text>
+<line x1="626.5" y1="1531.22710859537" x2="626.5" y2="1515.895400196113" stroke="#A84C00" stroke-width="3"/>
+<line x1="618.5" y1="1531.22710859537" x2="634.5" y2="1531.22710859537" stroke="#A84C00" stroke-width="2.4"/>
+<line x1="618.5" y1="1515.895400196113" x2="634.5" y2="1515.895400196113" stroke="#A84C00" stroke-width="2.4"/>
+<polygon points="626.5,1519.5612543957416 630.5,1523.5612543957416 626.5,1527.5612543957416 622.5,1523.5612543957416" fill="#A84C00" stroke="#A84C00" stroke-width="2"/>
+<text x="640.5" y="1554.8112543957416" font-family="Arial" font-size="25" font-weight="700" fill="#111111">58.8%</text>
+<text x="64" y="1712.49" font-family="Arial" font-size="29" font-weight="700" fill="#14263D">Successful challenges</text>
+<text x="64" y="1744.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">Per 1,000 opportunities</text>
+<line x1="140" y1="1904.0" x2="766" y2="1904.0" stroke="#DCE0E3" stroke-width="1"/>
+<text x="113.7646484375" y="1910.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">0</text>
+<line x1="140" y1="1864.2941176470588" x2="766" y2="1864.2941176470588" stroke="#DCE0E3" stroke-width="1"/>
+<text x="101.529296875" y="1871.1141176470587" font-family="Arial" font-size="22" font-weight="400" fill="#111111">10</text>
+<line x1="140" y1="1824.5882352941176" x2="766" y2="1824.5882352941176" stroke="#DCE0E3" stroke-width="1"/>
+<text x="101.529296875" y="1831.4082352941175" font-family="Arial" font-size="22" font-weight="400" fill="#111111">20</text>
+<line x1="140" y1="1784.8823529411766" x2="766" y2="1784.8823529411766" stroke="#DCE0E3" stroke-width="1"/>
+<text x="101.529296875" y="1791.7023529411765" font-family="Arial" font-size="22" font-weight="400" fill="#111111">30</text>
+<text x="254.48828125" y="1941.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Two left</text>
+<text x="567.4765625" y="1941.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">One left</text>
+<line x1="279.5" y1="1801.0520981107168" x2="592.5" y2="1825.29066160919" stroke="#14263D" stroke-width="2.8"/>
+<line x1="279.5" y1="1810.3219042951368" x2="279.5" y2="1791.7822919262967" stroke="#14263D" stroke-width="3"/>
+<line x1="271.5" y1="1810.3219042951368" x2="287.5" y2="1810.3219042951368" stroke="#14263D" stroke-width="2.4"/>
+<line x1="271.5" y1="1791.7822919262967" x2="287.5" y2="1791.7822919262967" stroke="#14263D" stroke-width="2.4"/>
+<circle cx="279.5" cy="1801.0520981107168" r="4" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="216.8427734375" y="1788.3020981107168" font-family="Arial" font-size="25" font-weight="700" fill="#111111">25.9</text>
+<line x1="592.5" y1="1835.2801587304812" x2="592.5" y2="1815.3011644878989" stroke="#14263D" stroke-width="3"/>
+<line x1="584.5" y1="1835.2801587304812" x2="600.5" y2="1835.2801587304812" stroke="#14263D" stroke-width="2.4"/>
+<line x1="584.5" y1="1815.3011644878989" x2="600.5" y2="1815.3011644878989" stroke="#14263D" stroke-width="2.4"/>
+<circle cx="592.5" cy="1825.29066160919" r="4" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="529.8427734375" y="1812.54066160919" font-family="Arial" font-size="25" font-weight="700" fill="#111111">19.8</text>
+<line x1="313.5" y1="1839.2019061408535" x2="626.5" y2="1860.6822679984195" stroke="#A84C00" stroke-width="2.8"/>
+<line x1="313.5" y1="1844.1723705490294" x2="313.5" y2="1834.2314417326775" stroke="#A84C00" stroke-width="3"/>
+<line x1="305.5" y1="1844.1723705490294" x2="321.5" y2="1844.1723705490294" stroke="#A84C00" stroke-width="2.4"/>
+<line x1="305.5" y1="1834.2314417326775" x2="321.5" y2="1834.2314417326775" stroke="#A84C00" stroke-width="2.4"/>
+<polygon points="313.5,1835.2019061408535 317.5,1839.2019061408535 313.5,1843.2019061408535 309.5,1839.2019061408535" fill="#A84C00" stroke="#A84C00" stroke-width="2"/>
+<text x="327.5" y="1870.4519061408535" font-family="Arial" font-size="25" font-weight="700" fill="#111111">16.3</text>
+<line x1="626.5" y1="1866.159171112013" x2="626.5" y2="1855.205364884826" stroke="#A84C00" stroke-width="3"/>
+<line x1="618.5" y1="1866.159171112013" x2="634.5" y2="1866.159171112013" stroke="#A84C00" stroke-width="2.4"/>
+<line x1="618.5" y1="1855.205364884826" x2="634.5" y2="1855.205364884826" stroke="#A84C00" stroke-width="2.4"/>
+<polygon points="626.5,1856.6822679984195 630.5,1860.6822679984195 626.5,1864.6822679984195 622.5,1860.6822679984195" fill="#A84C00" stroke="#A84C00" stroke-width="2"/>
+<text x="640.5" y="1891.9322679984195" font-family="Arial" font-size="25" font-weight="700" fill="#111111">10.9</text>
+</g>
+<text x="64" y="1978.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">Fewer requests outweigh higher success for defense.</text>
+<text x="64" y="2007.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">Batting success difference remains uncertain.</text>
+<text x="64" y="2035.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">Correction rate = request rate × success fraction; same weights.</text>
+</g>
+<g id="section-3-event-retention">
+<text x="850" y="347.54" font-family="Arial" font-size="34" font-weight="700" fill="#14263D">3  Unequal retention</text>
+<g id="figure-2-coordinated-retention">
+<text x="850" y="404.87" font-family="Arial" font-size="27" font-weight="400" fill="#111111">Only 4.4% of called balls have reconstructed locations favoring overturn. Fine groups</text>
+<text x="850" y="438.89" font-family="Arial" font-size="27" font-weight="400" fill="#111111">often lack enough comparisons.</text>
+<rect x="850" y="479" width="22" height="16" fill="#14263D" stroke="none" stroke-width="1"/>
+<text x="884" y="493.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Called balls</text>
+<rect x="1135" y="479" width="22" height="16" fill="#7F8993" stroke="none" stroke-width="1"/>
+<text x="1169" y="493.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Requests</text>
+<rect x="1390" y="479" width="22" height="16" fill="#A84C00" stroke="none" stroke-width="1"/>
+<text x="1424" y="493.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Successful challenges</text>
+<line x1="1150.0" y1="529" x2="1150.0" y2="961" stroke="#DCE0E3" stroke-width="1"/>
+<text x="1133.37890625" y="1000.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">0%</text>
+<line x1="1471.0" y1="529" x2="1471.0" y2="961" stroke="#DCE0E3" stroke-width="1"/>
+<text x="1447.983154296875" y="1000.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">50%</text>
+<line x1="1792.0" y1="529" x2="1792.0" y2="961" stroke="#DCE0E3" stroke-width="1"/>
+<text x="1762.58740234375" y="1000.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">100%</text>
+<text x="850" y="580.06" font-family="Arial" font-size="26" font-weight="400" fill="#111111">Strict comparison</text>
+<rect x="1150" y="541" width="568.4044195830058" height="16" fill="#14263D" stroke="none" stroke-width="1"/>
+<text x="1848.2783203125" y="557.06" font-family="Arial" font-size="26" font-weight="700" fill="#111111">88.5%</text>
+<rect x="1150" y="569" width="164.89655172413794" height="16" fill="#7F8993" stroke="none" stroke-width="1"/>
+<text x="1848.2783203125" y="585.06" font-family="Arial" font-size="26" font-weight="700" fill="#111111">25.7%</text>
+<rect x="1150" y="597" width="70.65925514174542" height="16" fill="#A84C00" stroke="none" stroke-width="1"/>
+<text x="1848.2783203125" y="613.06" font-family="Arial" font-size="26" font-weight="700" fill="#A84C00">11.0%</text>
+<text x="850" y="692.06" font-family="Arial" font-size="26" font-weight="400" fill="#111111">Combine innings</text>
+<rect x="1150" y="653" width="634.1992048448985" height="16" fill="#14263D" stroke="none" stroke-width="1"/>
+<text x="1848.2783203125" y="669.06" font-family="Arial" font-size="26" font-weight="700" fill="#111111">98.8%</text>
+<rect x="1150" y="681" width="518.6896551724137" height="16" fill="#7F8993" stroke="none" stroke-width="1"/>
+<text x="1848.2783203125" y="697.06" font-family="Arial" font-size="26" font-weight="700" fill="#111111">80.8%</text>
+<rect x="1150" y="709" width="460.7126181211785" height="16" fill="#A84C00" stroke="none" stroke-width="1"/>
+<text x="1848.2783203125" y="725.06" font-family="Arial" font-size="26" font-weight="700" fill="#A84C00">71.8%</text>
+<text x="850" y="804.06" font-family="Arial" font-size="26" font-weight="400" fill="#111111">Combine counts</text>
+<rect x="1150" y="765" width="632.3640146086635" height="16" fill="#14263D" stroke="none" stroke-width="1"/>
+<text x="1848.2783203125" y="781.06" font-family="Arial" font-size="26" font-weight="700" fill="#111111">98.5%</text>
+<rect x="1150" y="793" width="548.0689655172413" height="16" fill="#7F8993" stroke="none" stroke-width="1"/>
+<text x="1848.2783203125" y="809.06" font-family="Arial" font-size="26" font-weight="700" fill="#111111">85.4%</text>
+<rect x="1150" y="821" width="492.8304613674264" height="16" fill="#A84C00" stroke="none" stroke-width="1"/>
+<text x="1848.2783203125" y="837.06" font-family="Arial" font-size="26" font-weight="700" fill="#A84C00">76.8%</text>
+<text x="850" y="916.06" font-family="Arial" font-size="26" font-weight="400" fill="#111111">Combine pitch-location</text>
+<text x="850" y="948.8199999999999" font-family="Arial" font-size="26" font-weight="400" fill="#111111">bands</text>
+<rect x="1150" y="877" width="632.6707040821043" height="16" fill="#14263D" stroke="none" stroke-width="1"/>
+<text x="1848.2783203125" y="893.06" font-family="Arial" font-size="26" font-weight="700" fill="#111111">98.5%</text>
+<rect x="1150" y="905" width="630.6206896551724" height="16" fill="#7F8993" stroke="none" stroke-width="1"/>
+<text x="1848.2783203125" y="921.06" font-family="Arial" font-size="26" font-weight="700" fill="#111111">98.2%</text>
+<rect x="1150" y="933" width="629.509727626459" height="16" fill="#A84C00" stroke="none" stroke-width="1"/>
+<text x="1848.2783203125" y="949.06" font-family="Arial" font-size="26" font-weight="700" fill="#A84C00">98.1%</text>
+<text x="850" y="1049.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Strict retained / original: 114,908 / 129,786 called balls;</text>
+<text x="850" y="1083.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">797 / 3,103 requests; 198 / 1,799 successful challenges.</text>
+</g>
+</g>
+<g id="section-4-individual-case">
+<text x="850" y="1148.73" font-family="Arial" font-size="33" font-weight="700" fill="#14263D">4  Hunter Feduccia: an excluded success</text>
+<g id="figure-3-individual-case">
+<text x="850" y="1205.87" font-family="Arial" font-size="27" font-weight="700" fill="#14263D">TB vs TEX  |  July 30, 2026  |  Top 7  |  Tied 2–2</text>
+<text x="850" y="1245.25" font-family="Arial" font-size="25" font-weight="400" fill="#111111">Steven Matz to Wyatt Langford  |  3–2  |  One challenge left</text>
+<text x="850" y="1284.25" font-family="Arial" font-size="25" font-weight="400" fill="#111111">Ball 4 → strike 3 (official overturn)</text>
+<text x="850" y="1324.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Cell: inning 7; 3–2; R batter; score ±2; margin (0, 0.5] inches</text>
+<text x="850" y="1382.44" font-family="Arial" font-size="24" font-weight="700" fill="#111111">Location groups combined: n = 113</text>
+<text x="850" y="1411.2" font-family="Arial" font-size="20" font-weight="400" fill="#111111">Height: 0 = zone bottom, 1 = top</text>
+<line x1="905.0" y1="1424" x2="905.0" y2="1772" stroke="#DCE0E3" stroke-width="1"/>
+<text x="888.037109375" y="1802.2" font-family="Arial" font-size="20" font-weight="400" fill="#111111">−24</text>
+<line x1="1006.25" y1="1424" x2="1006.25" y2="1772" stroke="#DCE0E3" stroke-width="1"/>
+<text x="989.287109375" y="1802.2" font-family="Arial" font-size="20" font-weight="400" fill="#111111">−12</text>
+<line x1="1107.5" y1="1424" x2="1107.5" y2="1772" stroke="#DCE0E3" stroke-width="1"/>
+<text x="1101.9384765625" y="1802.2" font-family="Arial" font-size="20" font-weight="400" fill="#111111">0</text>
+<line x1="1208.75" y1="1424" x2="1208.75" y2="1772" stroke="#DCE0E3" stroke-width="1"/>
+<text x="1197.626953125" y="1802.2" font-family="Arial" font-size="20" font-weight="400" fill="#111111">12</text>
+<line x1="1310.0" y1="1424" x2="1310.0" y2="1772" stroke="#DCE0E3" stroke-width="1"/>
+<text x="1298.876953125" y="1802.2" font-family="Arial" font-size="20" font-weight="400" fill="#111111">24</text>
+<line x1="905" y1="1737.2" x2="1310" y2="1737.2" stroke="#DCE0E3" stroke-width="1"/>
+<text x="858.537109375" y="1743.4" font-family="Arial" font-size="20" font-weight="400" fill="#111111">-0.5</text>
+<line x1="905" y1="1667.6" x2="1310" y2="1667.6" stroke="#DCE0E3" stroke-width="1"/>
+<text x="881.876953125" y="1673.8" font-family="Arial" font-size="20" font-weight="400" fill="#111111">0</text>
+<line x1="905" y1="1598.0" x2="1310" y2="1598.0" stroke="#DCE0E3" stroke-width="1"/>
+<text x="865.197265625" y="1604.2" font-family="Arial" font-size="20" font-weight="400" fill="#111111">0.5</text>
+<line x1="905" y1="1528.4" x2="1310" y2="1528.4" stroke="#DCE0E3" stroke-width="1"/>
+<text x="881.876953125" y="1534.6000000000001" font-family="Arial" font-size="20" font-weight="400" fill="#111111">1</text>
+<line x1="905" y1="1458.8" x2="1310" y2="1458.8" stroke="#DCE0E3" stroke-width="1"/>
+<text x="865.197265625" y="1465.0" font-family="Arial" font-size="20" font-weight="400" fill="#111111">1.5</text>
+<rect x="1035.78125" y="1528.4" width="143.4375" height="139.19999999999982" fill="none" stroke="#111111" stroke-width="1.8"/>
+<circle cx="1293.2198157179253" cy="1641.603854127704" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1200.2164334856727" cy="1468.0882212243096" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1207.2102734514535" cy="1625.830552372949" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1033.6350529428848" cy="1694.2996406131333" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1015.0132229350124" cy="1730.2128081662777" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1227.6241405289409" cy="1651.440617203999" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1192.0197364528149" cy="1748.6780533398373" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1273.3831068671197" cy="1648.0833889065466" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1194.706970449686" cy="1527.2365529534725" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="975.9966560642627" cy="1640.1641593020918" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1053.3059753438483" cy="1487.8039483690259" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1222.1640252128782" cy="1646.6081811141246" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="923.6405562539708" cy="1687.0889186900295" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1041.0753059498775" cy="1695.3348429787723" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1072.6161489847811" cy="1684.41571534704" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1118.8209984133425" cy="1730.0839625900437" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1234.105066492467" cy="1691.578517441498" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1196.0006837693957" cy="1701.3043847748936" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1228.6386676263455" cy="1742.427180196119" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1235.058838052804" cy="1701.2877631678016" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1204.2172868238326" cy="1450.9276772442818" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1179.6288428529667" cy="1682.1328382760528" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="967.2703663221488" cy="1515.0569395074458" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1294.0915136448386" cy="1580.092282310965" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1190.381655626266" cy="1755.6386846085777" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1161.5841728277035" cy="1741.77032686967" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="946.6825479697148" cy="1585.3825931021358" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="939.6865866779019" cy="1516.7621928137478" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="998.1882981772046" cy="1769.490072627449" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="959.9346081456987" cy="1567.198395162648" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1260.2580329446382" cy="1616.8512785275454" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1225.5815980568198" cy="1722.3696663302912" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1165.2309930554202" cy="1721.5183406711171" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1168.6587941327225" cy="1718.8207327836121" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1233.564247468022" cy="1557.2863271372782" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1102.467984552966" cy="1512.4296003332881" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1061.1553137486546" cy="1424.858768012497" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1022.6867858753369" cy="1581.175954190305" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1001.940099377097" cy="1684.8763595147182" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="954.8764647146505" cy="1629.6600160465307" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1265.7773261447248" cy="1660.1777677478399" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1215.9112522475934" cy="1743.3286857695134" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1092.9627141075223" cy="1440.3906127474133" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="982.1920938056655" cy="1594.0590674065918" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1064.8471773151032" cy="1744.3581247446145" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1110.6432633857646" cy="1700.1847600236329" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1246.9332690287738" cy="1518.706461157442" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1099.2289786693564" cy="1762.5713782520083" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="945.3871812424057" cy="1588.0636419395348" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1208.2868034863598" cy="1441.2016489443483" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="959.0962774814132" cy="1668.1132070763035" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1012.8924599775102" cy="1557.188630310587" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="972.1459838708635" cy="1721.828788451824" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1241.9576058965672" cy="1584.9117704381479" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1050.6785955436794" cy="1496.9942550747555" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1038.433264999927" cy="1441.7055330618025" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1013.5347181789537" cy="1642.8759512070299" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="991.467756689457" cy="1612.0309346903382" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1245.2268633411486" cy="1648.5152859142506" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1163.6011477804993" cy="1760.98972903108" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1141.8565490565004" cy="1496.105676328122" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1276.9182724976083" cy="1722.9091181846857" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1160.3916675332127" cy="1496.5742972757057" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="967.0089318064463" cy="1602.1317442517623" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1028.2509900598789" cy="1769.7954025060246" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1309.6517913277453" cy="1675.6962955377812" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1270.3936596517274" cy="1527.1004406320485" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1237.5262649520841" cy="1680.6825077658254" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="980.1867558892045" cy="1572.1297100893082" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1304.2236485018234" cy="1628.3401977220087" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1222.1413406735826" cy="1517.853306195557" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1117.964493490184" cy="1444.6361593720217" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1210.252879720732" cy="1601.9214398348706" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1126.293921496148" cy="1493.2016172856459" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1227.9326329538542" cy="1692.1295300585493" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1045.3963091179962" cy="1712.332944158206" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1278.815398062757" cy="1764.5214451737877" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1109.3360237402696" cy="1512.9839286794083" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1004.1954272693885" cy="1650.2739603807336" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1145.3118819689946" cy="1680.7278824190334" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="988.3187297684988" cy="1746.6738749629112" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1224.0908039413155" cy="1742.5161790395382" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1146.7657213042644" cy="1477.3378721132822" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="989.2521808795095" cy="1529.6924533667043" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1161.0697640433757" cy="1466.030352386804" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1100.4117823249496" cy="1691.1463589803857" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="947.4810648223329" cy="1617.2237905826894" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="978.3197175648704" cy="1518.1996567699812" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="983.0024021893139" cy="1500.0513059151122" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1071.3795693229317" cy="1685.2558404624097" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1119.5707963166255" cy="1462.4738345371259" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1009.4265003276009" cy="1467.955084283518" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1257.9810323632087" cy="1495.915720669013" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1036.5868767161849" cy="1747.9165763754193" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="974.1852854930185" cy="1648.5841304534943" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="973.1386212597424" cy="1545.1613931655672" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1261.933537604887" cy="1690.4846841002643" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1010.2787054789006" cy="1647.0418251885815" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="957.2597107947225" cy="1465.5223991906369" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1213.678962513404" cy="1576.179726902887" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1256.798253807265" cy="1534.8144301415077" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1296.9473361351327" cy="1726.6867141211771" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1203.4086618169379" cy="1542.9568099570738" r="2.7" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<circle cx="1046.6217413143206" cy="1724.8803909163903" r="2.7" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<ellipse cx="1189.4083281971557" cy="1522.9972805275256" rx="12.234375" ry="10.623928382282221" fill="none" stroke="#A84C00" stroke-width="2.2"/>
+<polygon points="1189.4083281971557,1516.9972805275256 1195.4083281971557,1522.9972805275256 1189.4083281971557,1528.9972805275256 1183.4083281971557,1522.9972805275256" fill="#A84C00" stroke="#A84C00" stroke-width="2"/>
+<text x="850" y="1839.2" font-family="Arial" font-size="20" font-weight="400" fill="#111111">Horizontal location (inches from plate center)</text>
+<circle cx="859" cy="1866" r="4" fill="#FAFAF7" stroke="#7F8993" stroke-width="2"/>
+<text x="875" y="1871.01" font-family="Arial" font-size="21" font-weight="400" fill="#111111">One left</text>
+<circle cx="1014" cy="1866" r="4" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<text x="1030" y="1871.01" font-family="Arial" font-size="21" font-weight="400" fill="#111111">Two left</text>
+<polygon points="1175,1860 1181,1866 1175,1872 1169,1866" fill="#A84C00" stroke="#A84C00" stroke-width="2"/>
+<text x="1193" y="1871.01" font-family="Arial" font-size="21" font-weight="400" fill="#111111">Case</text>
+<text x="850" y="1911.2" font-family="Arial" font-size="20" font-weight="400" fill="#111111">105/113 pitches shown; height scaled by batter's zone.</text>
+<text x="850" y="1937.58" font-family="Arial" font-size="18" font-weight="400" fill="#111111">Reconstructed zone; case outcome official.</text>
+<text x="1385" y="1382.25" font-family="Arial" font-size="25" font-weight="700" fill="#14263D">Opportunities (distinct games)</text>
+<text x="1704.95703125" y="1420.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">One left</text>
+<text x="1844.978515625" y="1420.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">Two left</text>
+<text x="1385" y="1463.44" font-family="Arial" font-size="24" font-weight="700" fill="#111111">Strict: excluded</text>
+<text x="1722.37158203125" y="1507.49" font-family="Arial" font-size="29" font-weight="700" fill="#A84C00">1 (1)</text>
+<text x="1862.37158203125" y="1507.49" font-family="Arial" font-size="29" font-weight="700" fill="#A84C00">0 (0)</text>
+<text x="1385" y="1563.44" font-family="Arial" font-size="24" font-weight="700" fill="#111111">Location combined: included</text>
+<text x="1690.11474609375" y="1607.49" font-family="Arial" font-size="29" font-weight="700" fill="#14263D">57 (53)</text>
+<text x="1830.11474609375" y="1607.49" font-family="Arial" font-size="29" font-weight="700" fill="#14263D">56 (55)</text>
+<text x="1385" y="1670.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">Location stays in the weighting model.</text>
+<text x="1385" y="1704.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">Pitches are selected without using success.</text>
+<text x="1385" y="1757.63" font-family="Arial" font-size="23" font-weight="700" fill="#14263D">Retained illustration: Tyler Heineman</text>
+<text x="1385" y="1791.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">TOR at MIL; Apr 16; bottom 7; tied 1–1</text>
+<text x="1385" y="1824.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">0–0; two left; ball → strike (official)</text>
+<text x="1385" y="1857.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">Strict cell: 12 pitches in 12 games at each level.</text>
+<text x="1385" y="1881.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">Same other grouping variables; count differs.</text>
+<text x="1385" y="1914.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">Feduccia: x = +0.809 ft; z = 3.258 ft</text>
+<text x="1385" y="1947.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">Feduccia proxy margin: +0.035 inches</text>
+<text x="850" y="1985.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">Aranda, bottom 5: failed batting request, 2 → 1. Feduccia, top 7: success, 1 → 1.</text>
+<text x="850" y="2022.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">Illustrative cases; no estimate of a player effect.</text>
+</g>
+</g>
+<g id="section-5-count-composition">
+<text x="1970" y="346.73" font-family="Arial" font-size="33" font-weight="700" fill="#14263D">5  Count-specific retention</text>
+<g id="figure-4-count-heatmaps">
+<text x="1970" y="405.25" font-family="Arial" font-size="25" font-weight="400" fill="#111111">Share retained within each ball-strike count</text>
+<text x="2101.7509765625" y="452.06" font-family="Arial" font-size="26" font-weight="700" fill="#111111">Called balls</text>
+<text x="2112.9287109375" y="487.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">n = 129,786</text>
+<text x="2174.910400390625" y="514.01" font-family="Arial" font-size="21" font-weight="400" fill="#111111">Strikes</text>
+<text x="1970.0" y="547.01" font-family="Arial" font-size="21" font-weight="400" fill="#111111">Balls</text>
+<text x="2087.160400390625" y="547.01" font-family="Arial" font-size="21" font-weight="400" fill="#111111">0</text>
+<text x="2201.160400390625" y="547.01" font-family="Arial" font-size="21" font-weight="400" fill="#111111">1</text>
+<text x="2315.160400390625" y="547.01" font-family="Arial" font-size="21" font-weight="400" fill="#111111">2</text>
+<text x="1996.160400390625" y="604.01" font-family="Arial" font-size="21" font-weight="400" fill="#111111">0</text>
+<rect x="2036.0" y="565" width="110.0" height="64" fill="#8ea5ba" stroke="#DCE0E3" stroke-width="0.5"/>
+<text x="2054.721435546875" y="603.87" font-family="Arial" font-size="27" font-weight="700" fill="#111111">94.1%</text>
+<rect x="2150.0" y="565" width="110.0" height="64" fill="#94aabd" stroke="#DCE0E3" stroke-width="0.5"/>
+<text x="2168.721435546875" y="603.87" font-family="Arial" font-size="27" font-weight="700" fill="#111111">88.8%</text>
+<rect x="2264.0" y="565" width="110.0" height="64" fill="#91a8bc" stroke="#DCE0E3" stroke-width="0.5"/>
+<text x="2282.721435546875" y="603.87" font-family="Arial" font-size="27" font-weight="700" fill="#111111">91.5%</text>
+<text x="1996.160400390625" y="672.01" font-family="Arial" font-size="21" font-weight="400" fill="#111111">1</text>
+<rect x="2036.0" y="633" width="110.0" height="64" fill="#95abbe" stroke="#DCE0E3" stroke-width="0.5"/>
+<text x="2054.721435546875" y="671.87" font-family="Arial" font-size="27" font-weight="700" fill="#111111">87.8%</text>
+<rect x="2150.0" y="633" width="110.0" height="64" fill="#94aabd" stroke="#DCE0E3" stroke-width="0.5"/>
+<text x="2168.721435546875" y="671.87" font-family="Arial" font-size="27" font-weight="700" fill="#111111">88.7%</text>
+<rect x="2264.0" y="633" width="110.0" height="64" fill="#91a8bb" stroke="#DCE0E3" stroke-width="0.5"/>
+<text x="2282.721435546875" y="671.87" font-family="Arial" font-size="27" font-weight="700" fill="#111111">91.6%</text>
+<text x="1996.160400390625" y="740.01" font-family="Arial" font-size="21" font-weight="400" fill="#111111">2</text>
+<rect x="2036.0" y="701" width="110.0" height="64" fill="#a7b9c8" stroke="#DCE0E3" stroke-width="0.5"/>
+<text x="2054.721435546875" y="739.87" font-family="Arial" font-size="27" font-weight="700" fill="#111111">72.5%</text>
+<rect x="2150.0" y="701" width="110.0" height="64" fill="#9db2c3" stroke="#DCE0E3" stroke-width="0.5"/>
+<text x="2168.721435546875" y="739.87" font-family="Arial" font-size="27" font-weight="700" fill="#111111">80.5%</text>
+<rect x="2264.0" y="701" width="110.0" height="64" fill="#94aabd" stroke="#DCE0E3" stroke-width="0.5"/>
+<text x="2282.721435546875" y="739.87" font-family="Arial" font-size="27" font-weight="700" fill="#111111">89.0%</text>
+<text x="1996.160400390625" y="808.01" font-family="Arial" font-size="21" font-weight="400" fill="#111111">3</text>
+<rect x="2036.0" y="769" width="110.0" height="64" fill="#d9e0e4" stroke="#DCE0E3" stroke-width="0.5"/>
+<text x="2054.721435546875" y="807.87" font-family="Arial" font-size="27" font-weight="700" fill="#111111">28.5%</text>
+<rect x="2150.0" y="769" width="110.0" height="64" fill="#b2c2ce" stroke="#DCE0E3" stroke-width="0.5"/>
+<text x="2168.721435546875" y="807.87" font-family="Arial" font-size="27" font-weight="700" fill="#111111">62.7%</text>
+<rect x="2264.0" y="769" width="110.0" height="64" fill="#9cb1c2" stroke="#DCE0E3" stroke-width="0.5"/>
+<text x="2282.721435546875" y="807.87" font-family="Arial" font-size="27" font-weight="700" fill="#111111">81.4%</text>
+<text x="2472.54833984375" y="452.06" font-family="Arial" font-size="26" font-weight="700" fill="#111111">Successful challenges</text>
+<text x="2563.72021484375" y="487.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">n = 1,799</text>
+<text x="2612.910400390625" y="514.01" font-family="Arial" font-size="21" font-weight="400" fill="#111111">Strikes</text>
+<text x="2408.0" y="547.01" font-family="Arial" font-size="21" font-weight="400" fill="#111111">Balls</text>
+<text x="2525.160400390625" y="547.01" font-family="Arial" font-size="21" font-weight="400" fill="#111111">0</text>
+<text x="2639.160400390625" y="547.01" font-family="Arial" font-size="21" font-weight="400" fill="#111111">1</text>
+<text x="2753.160400390625" y="547.01" font-family="Arial" font-size="21" font-weight="400" fill="#111111">2</text>
+<text x="2434.160400390625" y="604.01" font-family="Arial" font-size="21" font-weight="400" fill="#111111">0</text>
+<rect x="2474.0" y="565" width="110.0" height="64" fill="#cfd8df" stroke="#DCE0E3" stroke-width="0.5"/>
+<text x="2492.721435546875" y="603.87" font-family="Arial" font-size="27" font-weight="700" fill="#111111">37.6%</text>
+<rect x="2588.0" y="565" width="110.0" height="64" fill="#f6f7f5" stroke="#DCE0E3" stroke-width="0.5"/>
+<text x="2614.2294921875" y="603.87" font-family="Arial" font-size="27" font-weight="700" fill="#111111">3.1%</text>
+<rect x="2702.0" y="565" width="110.0" height="64" fill="#fafaf7" stroke="#DCE0E3" stroke-width="0.5"/>
+<text x="2728.2294921875" y="603.87" font-family="Arial" font-size="27" font-weight="700" fill="#111111">0.0%</text>
+<text x="2434.160400390625" y="672.01" font-family="Arial" font-size="21" font-weight="400" fill="#111111">1</text>
+<rect x="2474.0" y="633" width="110.0" height="64" fill="#f3f4f3" stroke="#DCE0E3" stroke-width="0.5"/>
+<text x="2500.2294921875" y="671.87" font-family="Arial" font-size="27" font-weight="700" fill="#111111">6.3%</text>
+<rect x="2588.0" y="633" width="110.0" height="64" fill="#fafaf7" stroke="#DCE0E3" stroke-width="0.5"/>
+<text x="2614.2294921875" y="671.87" font-family="Arial" font-size="27" font-weight="700" fill="#111111">0.0%</text>
+<rect x="2702.0" y="633" width="110.0" height="64" fill="#fafaf7" stroke="#DCE0E3" stroke-width="0.5"/>
+<text x="2728.2294921875" y="671.87" font-family="Arial" font-size="27" font-weight="700" fill="#111111">0.0%</text>
+<text x="2434.160400390625" y="740.01" font-family="Arial" font-size="21" font-weight="400" fill="#111111">2</text>
+<rect x="2474.0" y="701" width="110.0" height="64" fill="#fafaf7" stroke="#DCE0E3" stroke-width="0.5"/>
+<text x="2500.2294921875" y="739.87" font-family="Arial" font-size="27" font-weight="700" fill="#111111">0.0%</text>
+<rect x="2588.0" y="701" width="110.0" height="64" fill="#fafaf7" stroke="#DCE0E3" stroke-width="0.5"/>
+<text x="2614.2294921875" y="739.87" font-family="Arial" font-size="27" font-weight="700" fill="#111111">0.0%</text>
+<rect x="2702.0" y="701" width="110.0" height="64" fill="#fafaf7" stroke="#DCE0E3" stroke-width="0.5"/>
+<text x="2728.2294921875" y="739.87" font-family="Arial" font-size="27" font-weight="700" fill="#111111">0.0%</text>
+<text x="2434.160400390625" y="808.01" font-family="Arial" font-size="21" font-weight="400" fill="#111111">3</text>
+<rect x="2474.0" y="769" width="110.0" height="64" fill="#fafaf7" stroke="#DCE0E3" stroke-width="0.5"/>
+<text x="2500.2294921875" y="807.87" font-family="Arial" font-size="27" font-weight="700" fill="#111111">0.0%</text>
+<rect x="2588.0" y="769" width="110.0" height="64" fill="#fafaf7" stroke="#DCE0E3" stroke-width="0.5"/>
+<text x="2614.2294921875" y="807.87" font-family="Arial" font-size="27" font-weight="700" fill="#111111">0.0%</text>
+<rect x="2702.0" y="769" width="110.0" height="64" fill="#fafaf7" stroke="#DCE0E3" stroke-width="0.5"/>
+<text x="2728.2294921875" y="807.87" font-family="Arial" font-size="27" font-weight="700" fill="#111111">0.0%</text>
+<text x="1970" y="884.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">Shared scale</text>
+<rect x="2242.0" y="867" width="5.6" height="13" fill="#f9faf7" stroke="none" stroke-width="1"/>
+<rect x="2247.5" y="867" width="5.6" height="13" fill="#f8f9f6" stroke="none" stroke-width="1"/>
+<rect x="2253.0" y="867" width="5.6" height="13" fill="#f7f8f5" stroke="none" stroke-width="1"/>
+<rect x="2258.5" y="867" width="5.6" height="13" fill="#f6f7f5" stroke="none" stroke-width="1"/>
+<rect x="2264.0" y="867" width="5.6" height="13" fill="#f5f6f4" stroke="none" stroke-width="1"/>
+<rect x="2269.5" y="867" width="5.6" height="13" fill="#f4f5f3" stroke="none" stroke-width="1"/>
+<rect x="2275.0" y="867" width="5.6" height="13" fill="#f3f4f3" stroke="none" stroke-width="1"/>
+<rect x="2280.5" y="867" width="5.6" height="13" fill="#f1f3f2" stroke="none" stroke-width="1"/>
+<rect x="2286.0" y="867" width="5.6" height="13" fill="#f0f2f1" stroke="none" stroke-width="1"/>
+<rect x="2291.5" y="867" width="5.6" height="13" fill="#eff1f1" stroke="none" stroke-width="1"/>
+<rect x="2297.0" y="867" width="5.6" height="13" fill="#eef1f0" stroke="none" stroke-width="1"/>
+<rect x="2302.5" y="867" width="5.6" height="13" fill="#edf0f0" stroke="none" stroke-width="1"/>
+<rect x="2308.0" y="867" width="5.6" height="13" fill="#ecefef" stroke="none" stroke-width="1"/>
+<rect x="2313.5" y="867" width="5.6" height="13" fill="#eaeeee" stroke="none" stroke-width="1"/>
+<rect x="2319.0" y="867" width="5.6" height="13" fill="#e9edee" stroke="none" stroke-width="1"/>
+<rect x="2324.5" y="867" width="5.6" height="13" fill="#e8eced" stroke="none" stroke-width="1"/>
+<rect x="2330.0" y="867" width="5.6" height="13" fill="#e7ebec" stroke="none" stroke-width="1"/>
+<rect x="2335.5" y="867" width="5.6" height="13" fill="#e6eaec" stroke="none" stroke-width="1"/>
+<rect x="2341.0" y="867" width="5.6" height="13" fill="#e5e9eb" stroke="none" stroke-width="1"/>
+<rect x="2346.5" y="867" width="5.6" height="13" fill="#e4e8ea" stroke="none" stroke-width="1"/>
+<rect x="2352.0" y="867" width="5.6" height="13" fill="#e2e8ea" stroke="none" stroke-width="1"/>
+<rect x="2357.5" y="867" width="5.6" height="13" fill="#e1e7e9" stroke="none" stroke-width="1"/>
+<rect x="2363.0" y="867" width="5.6" height="13" fill="#e0e6e8" stroke="none" stroke-width="1"/>
+<rect x="2368.5" y="867" width="5.6" height="13" fill="#dfe5e8" stroke="none" stroke-width="1"/>
+<rect x="2374.0" y="867" width="5.6" height="13" fill="#dee4e7" stroke="none" stroke-width="1"/>
+<rect x="2379.5" y="867" width="5.6" height="13" fill="#dde3e6" stroke="none" stroke-width="1"/>
+<rect x="2385.0" y="867" width="5.6" height="13" fill="#dce2e6" stroke="none" stroke-width="1"/>
+<rect x="2390.5" y="867" width="5.6" height="13" fill="#dae1e5" stroke="none" stroke-width="1"/>
+<rect x="2396.0" y="867" width="5.6" height="13" fill="#d9e0e4" stroke="none" stroke-width="1"/>
+<rect x="2401.5" y="867" width="5.6" height="13" fill="#d8dfe4" stroke="none" stroke-width="1"/>
+<rect x="2407.0" y="867" width="5.6" height="13" fill="#d7dfe3" stroke="none" stroke-width="1"/>
+<rect x="2412.5" y="867" width="5.6" height="13" fill="#d6dee3" stroke="none" stroke-width="1"/>
+<rect x="2418.0" y="867" width="5.6" height="13" fill="#d5dde2" stroke="none" stroke-width="1"/>
+<rect x="2423.5" y="867" width="5.6" height="13" fill="#d3dce1" stroke="none" stroke-width="1"/>
+<rect x="2429.0" y="867" width="5.6" height="13" fill="#d2dbe1" stroke="none" stroke-width="1"/>
+<rect x="2434.5" y="867" width="5.6" height="13" fill="#d1dae0" stroke="none" stroke-width="1"/>
+<rect x="2440.0" y="867" width="5.6" height="13" fill="#d0d9df" stroke="none" stroke-width="1"/>
+<rect x="2445.5" y="867" width="5.6" height="13" fill="#cfd8df" stroke="none" stroke-width="1"/>
+<rect x="2451.0" y="867" width="5.6" height="13" fill="#ced7de" stroke="none" stroke-width="1"/>
+<rect x="2456.5" y="867" width="5.6" height="13" fill="#cdd6dd" stroke="none" stroke-width="1"/>
+<rect x="2462.0" y="867" width="5.6" height="13" fill="#cbd6dd" stroke="none" stroke-width="1"/>
+<rect x="2467.5" y="867" width="5.6" height="13" fill="#cad5dc" stroke="none" stroke-width="1"/>
+<rect x="2473.0" y="867" width="5.6" height="13" fill="#c9d4db" stroke="none" stroke-width="1"/>
+<rect x="2478.5" y="867" width="5.6" height="13" fill="#c8d3db" stroke="none" stroke-width="1"/>
+<rect x="2484.0" y="867" width="5.6" height="13" fill="#c7d2da" stroke="none" stroke-width="1"/>
+<rect x="2489.5" y="867" width="5.6" height="13" fill="#c6d1d9" stroke="none" stroke-width="1"/>
+<rect x="2495.0" y="867" width="5.6" height="13" fill="#c5d0d9" stroke="none" stroke-width="1"/>
+<rect x="2500.5" y="867" width="5.6" height="13" fill="#c3cfd8" stroke="none" stroke-width="1"/>
+<rect x="2506.0" y="867" width="5.6" height="13" fill="#c2ced7" stroke="none" stroke-width="1"/>
+<rect x="2511.5" y="867" width="5.6" height="13" fill="#c1cdd7" stroke="none" stroke-width="1"/>
+<rect x="2517.0" y="867" width="5.6" height="13" fill="#c0cdd6" stroke="none" stroke-width="1"/>
+<rect x="2522.5" y="867" width="5.6" height="13" fill="#bfccd6" stroke="none" stroke-width="1"/>
+<rect x="2528.0" y="867" width="5.6" height="13" fill="#becbd5" stroke="none" stroke-width="1"/>
+<rect x="2533.5" y="867" width="5.6" height="13" fill="#bccad4" stroke="none" stroke-width="1"/>
+<rect x="2539.0" y="867" width="5.6" height="13" fill="#bbc9d4" stroke="none" stroke-width="1"/>
+<rect x="2544.5" y="867" width="5.6" height="13" fill="#bac8d3" stroke="none" stroke-width="1"/>
+<rect x="2550.0" y="867" width="5.6" height="13" fill="#b9c7d2" stroke="none" stroke-width="1"/>
+<rect x="2555.5" y="867" width="5.6" height="13" fill="#b8c6d2" stroke="none" stroke-width="1"/>
+<rect x="2561.0" y="867" width="5.6" height="13" fill="#b7c5d1" stroke="none" stroke-width="1"/>
+<rect x="2566.5" y="867" width="5.6" height="13" fill="#b6c4d0" stroke="none" stroke-width="1"/>
+<rect x="2572.0" y="867" width="5.6" height="13" fill="#b4c4d0" stroke="none" stroke-width="1"/>
+<rect x="2577.5" y="867" width="5.6" height="13" fill="#b3c3cf" stroke="none" stroke-width="1"/>
+<rect x="2583.0" y="867" width="5.6" height="13" fill="#b2c2ce" stroke="none" stroke-width="1"/>
+<rect x="2588.5" y="867" width="5.6" height="13" fill="#b1c1ce" stroke="none" stroke-width="1"/>
+<rect x="2594.0" y="867" width="5.6" height="13" fill="#b0c0cd" stroke="none" stroke-width="1"/>
+<rect x="2599.5" y="867" width="5.6" height="13" fill="#afbfcc" stroke="none" stroke-width="1"/>
+<rect x="2605.0" y="867" width="5.6" height="13" fill="#aebecc" stroke="none" stroke-width="1"/>
+<rect x="2610.5" y="867" width="5.6" height="13" fill="#acbdcb" stroke="none" stroke-width="1"/>
+<rect x="2616.0" y="867" width="5.6" height="13" fill="#abbcca" stroke="none" stroke-width="1"/>
+<rect x="2621.5" y="867" width="5.6" height="13" fill="#aabbca" stroke="none" stroke-width="1"/>
+<rect x="2627.0" y="867" width="5.6" height="13" fill="#a9bbc9" stroke="none" stroke-width="1"/>
+<rect x="2632.5" y="867" width="5.6" height="13" fill="#a8bac9" stroke="none" stroke-width="1"/>
+<rect x="2638.0" y="867" width="5.6" height="13" fill="#a7b9c8" stroke="none" stroke-width="1"/>
+<rect x="2643.5" y="867" width="5.6" height="13" fill="#a5b8c7" stroke="none" stroke-width="1"/>
+<rect x="2649.0" y="867" width="5.6" height="13" fill="#a4b7c7" stroke="none" stroke-width="1"/>
+<rect x="2654.5" y="867" width="5.6" height="13" fill="#a3b6c6" stroke="none" stroke-width="1"/>
+<rect x="2660.0" y="867" width="5.6" height="13" fill="#a2b5c5" stroke="none" stroke-width="1"/>
+<rect x="2665.5" y="867" width="5.6" height="13" fill="#a1b4c5" stroke="none" stroke-width="1"/>
+<rect x="2671.0" y="867" width="5.6" height="13" fill="#a0b3c4" stroke="none" stroke-width="1"/>
+<rect x="2676.5" y="867" width="5.6" height="13" fill="#9fb2c3" stroke="none" stroke-width="1"/>
+<rect x="2682.0" y="867" width="5.6" height="13" fill="#9db2c3" stroke="none" stroke-width="1"/>
+<rect x="2687.5" y="867" width="5.6" height="13" fill="#9cb1c2" stroke="none" stroke-width="1"/>
+<rect x="2693.0" y="867" width="5.6" height="13" fill="#9bb0c1" stroke="none" stroke-width="1"/>
+<rect x="2698.5" y="867" width="5.6" height="13" fill="#9aafc1" stroke="none" stroke-width="1"/>
+<rect x="2704.0" y="867" width="5.6" height="13" fill="#99aec0" stroke="none" stroke-width="1"/>
+<rect x="2709.5" y="867" width="5.6" height="13" fill="#98adbf" stroke="none" stroke-width="1"/>
+<rect x="2715.0" y="867" width="5.6" height="13" fill="#97acbf" stroke="none" stroke-width="1"/>
+<rect x="2720.5" y="867" width="5.6" height="13" fill="#95abbe" stroke="none" stroke-width="1"/>
+<rect x="2726.0" y="867" width="5.6" height="13" fill="#94aabd" stroke="none" stroke-width="1"/>
+<rect x="2731.5" y="867" width="5.6" height="13" fill="#93a9bd" stroke="none" stroke-width="1"/>
+<rect x="2737.0" y="867" width="5.6" height="13" fill="#92a9bc" stroke="none" stroke-width="1"/>
+<rect x="2742.5" y="867" width="5.6" height="13" fill="#91a8bc" stroke="none" stroke-width="1"/>
+<rect x="2748.0" y="867" width="5.6" height="13" fill="#90a7bb" stroke="none" stroke-width="1"/>
+<rect x="2753.5" y="867" width="5.6" height="13" fill="#8ea6ba" stroke="none" stroke-width="1"/>
+<rect x="2759.0" y="867" width="5.6" height="13" fill="#8da5ba" stroke="none" stroke-width="1"/>
+<rect x="2764.5" y="867" width="5.6" height="13" fill="#8ca4b9" stroke="none" stroke-width="1"/>
+<rect x="2770.0" y="867" width="5.6" height="13" fill="#8ba3b8" stroke="none" stroke-width="1"/>
+<rect x="2775.5" y="867" width="5.6" height="13" fill="#8aa2b8" stroke="none" stroke-width="1"/>
+<rect x="2781.0" y="867" width="5.6" height="13" fill="#89a1b7" stroke="none" stroke-width="1"/>
+<rect x="2786.5" y="867" width="5.6" height="13" fill="#88a0b6" stroke="none" stroke-width="1"/>
+<text x="2226.82421875" y="907.01" font-family="Arial" font-size="21" font-weight="400" fill="#111111">0%</text>
+<text x="2495.984619140625" y="907.01" font-family="Arial" font-size="21" font-weight="400" fill="#111111">50%</text>
+<text x="2765.14501953125" y="907.01" font-family="Arial" font-size="21" font-weight="400" fill="#111111">100%</text>
+</g>
+<text x="1970" y="954.25" font-family="Arial" font-size="25" font-weight="400" fill="#111111">0–0 retains 37.6% of its successes; its share of retained successes is 91.4%</text>
+<text x="1970" y="985.75" font-family="Arial" font-size="25" font-weight="400" fill="#111111">(26.8% before).</text>
+</g>
+<g id="section-6-estimate-and-sensitivity">
+<text x="1970" y="1067.92" font-family="Arial" font-size="32" font-weight="700" fill="#14263D">6  The estimated association changes</text>
+<g id="figure-5-estimate-change">
+<text x="1970" y="1116.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Defense: successful challenges / 1,000 called balls</text>
+<text x="1970" y="1150.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">One remaining minus two remaining</text>
+<line x1="2240.0" y1="1187" x2="2240.0" y2="1332" stroke="#DCE0E3" stroke-width="1"/>
+<text x="2226.888427734375" y="1367.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">−8</text>
+<line x1="2359.1111111111113" y1="1187" x2="2359.1111111111113" y2="1332" stroke="#DCE0E3" stroke-width="1"/>
+<text x="2345.9995388454863" y="1367.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">−6</text>
+<line x1="2478.222222222222" y1="1187" x2="2478.222222222222" y2="1332" stroke="#DCE0E3" stroke-width="1"/>
+<text x="2465.110649956597" y="1367.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">−4</text>
+<line x1="2597.3333333333335" y1="1187" x2="2597.3333333333335" y2="1332" stroke="#DCE0E3" stroke-width="1"/>
+<text x="2584.2217610677085" y="1367.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">−2</text>
+<line x1="2716.4444444444443" y1="1187" x2="2716.4444444444443" y2="1332" stroke="#111111" stroke-width="1"/>
+<text x="2710.0486924913193" y="1367.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">0</text>
+<text x="1970" y="1219.06" font-family="Arial" font-size="26" font-weight="700" fill="#111111">Before restriction</text>
+<text x="1970" y="1257.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">−5.41 [−6.78, −4.04]</text>
+<line x1="2312.3772178116124" y1="1212" x2="2476.1361739706376" y2="1212" stroke="#14263D" stroke-width="3.2"/>
+<line x1="2312.3772178116124" y1="1205" x2="2312.3772178116124" y2="1219" stroke="#14263D" stroke-width="2.3"/>
+<line x1="2476.1361739706376" y1="1205" x2="2476.1361739706376" y2="1219" stroke="#14263D" stroke-width="2.3"/>
+<circle cx="2394.256695891125" cy="1212" r="9" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<text x="1970" y="1322.06" font-family="Arial" font-size="26" font-weight="700" fill="#111111">Strict comparison</text>
+<text x="1970" y="1360.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">−0.44 [−1.07, +0.19]</text>
+<line x1="2652.5880237558367" y1="1315" x2="2727.9137765254504" y2="1315" stroke="#A84C00" stroke-width="3.2"/>
+<line x1="2652.5880237558367" y1="1308" x2="2652.5880237558367" y2="1322" stroke="#A84C00" stroke-width="2.3"/>
+<line x1="2727.9137765254504" y1="1308" x2="2727.9137765254504" y2="1322" stroke="#A84C00" stroke-width="2.3"/>
+<polygon points="2690.2509001406434,1306 2699.2509001406434,1315 2690.2509001406434,1324 2681.2509001406434,1315" fill="#A84C00" stroke="#A84C00" stroke-width="2"/>
+</g>
+<text x="1970" y="1418.49" font-family="Arial" font-size="29" font-weight="700" fill="#14263D">92% smaller estimated difference</text>
+<text x="1970" y="1457.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Point-estimate magnitude; paired change +4.97 [3.66, 6.28].</text>
+<text x="1970" y="1495.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Fixed weighting function; different comparison populations.</text>
+<text x="1970" y="1532.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">CI includes zero; neither zero association nor less bias is established.</text>
+<g id="figure-6-specification-sensitivity">
+<text x="1970" y="1583.49" font-family="Arial" font-size="29" font-weight="700" fill="#14263D">Comparison-rule sensitivity</text>
+<text x="1970" y="1617.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">Defense: successes / 1,000 called balls; one minus two</text>
+<line x1="2052.0" y1="1645" x2="2052.0" y2="1890" stroke="#DCE0E3" stroke-width="1"/>
+<text x="2045.88232421875" y="1920.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">0</text>
+<line x1="2223.4285714285716" y1="1645" x2="2223.4285714285716" y2="1890" stroke="#DCE0E3" stroke-width="1"/>
+<text x="2211.1932198660716" y="1920.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">25</text>
+<line x1="2394.8571428571427" y1="1645" x2="2394.8571428571427" y2="1890" stroke="#DCE0E3" stroke-width="1"/>
+<text x="2382.6217912946427" y="1920.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">50</text>
+<line x1="2566.285714285714" y1="1645" x2="2566.285714285714" y2="1890" stroke="#DCE0E3" stroke-width="1"/>
+<text x="2554.050362723214" y="1920.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">75</text>
+<line x1="2737.714285714286" y1="1645" x2="2737.714285714286" y2="1890" stroke="#DCE0E3" stroke-width="1"/>
+<text x="2719.361258370536" y="1920.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">100</text>
+<line x1="2052" y1="1890.0" x2="2772" y2="1890.0" stroke="#DCE0E3" stroke-width="1"/>
+<text x="2012.9169921875" y="1896.82" font-family="Arial" font-size="22" font-weight="400" fill="#111111">−8</text>
+<line x1="2052" y1="1835.5555555555557" x2="2772" y2="1835.5555555555557" stroke="#DCE0E3" stroke-width="1"/>
+<text x="2012.9169921875" y="1842.3755555555556" font-family="Arial" font-size="22" font-weight="400" fill="#111111">−6</text>
+<line x1="2052" y1="1781.111111111111" x2="2772" y2="1781.111111111111" stroke="#DCE0E3" stroke-width="1"/>
+<text x="2012.9169921875" y="1787.931111111111" font-family="Arial" font-size="22" font-weight="400" fill="#111111">−4</text>
+<line x1="2052" y1="1726.6666666666667" x2="2772" y2="1726.6666666666667" stroke="#DCE0E3" stroke-width="1"/>
+<text x="2012.9169921875" y="1733.4866666666667" font-family="Arial" font-size="22" font-weight="400" fill="#111111">−2</text>
+<line x1="2052" y1="1672.2222222222222" x2="2772" y2="1672.2222222222222" stroke="#111111" stroke-width="1"/>
+<text x="2025.7646484375" y="1679.042222222222" font-family="Arial" font-size="22" font-weight="400" fill="#111111">0</text>
+<line x1="2127.4704994838403" y1="1701.4103249623506" x2="2127.4704994838403" y2="1666.9797103568371" stroke="#A84C00" stroke-width="2.8"/>
+<line x1="2122.4704994838403" y1="1701.4103249623506" x2="2132.4704994838403" y2="1701.4103249623506" stroke="#A84C00" stroke-width="2.8"/>
+<line x1="2122.4704994838403" y1="1666.9797103568371" x2="2132.4704994838403" y2="1666.9797103568371" stroke="#A84C00" stroke-width="2.8"/>
+<polygon points="2127.4704994838403,1678.195017659594 2133.4704994838403,1684.195017659594 2127.4704994838403,1690.195017659594 2121.4704994838403,1684.195017659594" fill="#A84C00" stroke="#A84C00" stroke-width="2"/>
+<line x1="2121.4704994838403" y1="1690.195017659594" x2="2105.4704994838403" y2="1717.195017659594" stroke="#111111" stroke-width="1"/>
+<text x="2100.4704994838403" y="1739.825017659594" font-family="Arial" font-size="23" font-weight="700" fill="#111111">Strict</text>
+<line x1="2209.039625188597" y1="1734.650171190536" x2="2209.039625188597" y2="1685.3015533499417" stroke="#7F8993" stroke-width="1.5"/>
+<line x1="2204.039625188597" y1="1734.650171190536" x2="2214.039625188597" y2="1734.650171190536" stroke="#7F8993" stroke-width="1.5"/>
+<line x1="2204.039625188597" y1="1685.3015533499417" x2="2214.039625188597" y2="1685.3015533499417" stroke="#7F8993" stroke-width="1.5"/>
+<circle cx="2209.039625188597" cy="1709.9758622702388" r="4" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<line x1="2064.57841658064" y1="1679.8331777847702" x2="2064.57841658064" y2="1663.6628115132894" stroke="#7F8993" stroke-width="1.5"/>
+<line x1="2059.57841658064" y1="1679.8331777847702" x2="2069.57841658064" y2="1679.8331777847702" stroke="#7F8993" stroke-width="1.5"/>
+<line x1="2059.57841658064" y1="1663.6628115132894" x2="2069.57841658064" y2="1663.6628115132894" stroke="#7F8993" stroke-width="1.5"/>
+<circle cx="2064.57841658064" cy="1671.7479946490298" r="4" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<line x1="2271.931708091797" y1="1754.6964559843148" x2="2271.931708091797" y2="1692.9606054307906" stroke="#7F8993" stroke-width="1.5"/>
+<line x1="2266.931708091797" y1="1754.6964559843148" x2="2276.931708091797" y2="1754.6964559843148" stroke="#7F8993" stroke-width="1.5"/>
+<line x1="2266.931708091797" y1="1692.9606054307906" x2="2276.931708091797" y2="1692.9606054307906" stroke="#7F8993" stroke-width="1.5"/>
+<circle cx="2271.931708091797" cy="1723.8285307075528" r="4" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<line x1="2177.403001667593" y1="1720.245417116327" x2="2177.403001667593" y2="1674.9933521107912" stroke="#7F8993" stroke-width="1.5"/>
+<line x1="2172.403001667593" y1="1720.245417116327" x2="2182.403001667593" y2="1720.245417116327" stroke="#7F8993" stroke-width="1.5"/>
+<line x1="2172.403001667593" y1="1674.9933521107912" x2="2182.403001667593" y2="1674.9933521107912" stroke="#7F8993" stroke-width="1.5"/>
+<circle cx="2177.403001667593" cy="1697.619384613559" r="4" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<line x1="2096.5962042404512" y1="1694.8246131021679" x2="2096.5962042404512" y2="1668.608519200232" stroke="#7F8993" stroke-width="1.5"/>
+<line x1="2091.5962042404512" y1="1694.8246131021679" x2="2101.5962042404512" y2="1694.8246131021679" stroke="#7F8993" stroke-width="1.5"/>
+<line x1="2091.5962042404512" y1="1668.608519200232" x2="2101.5962042404512" y2="1668.608519200232" stroke="#7F8993" stroke-width="1.5"/>
+<circle cx="2096.5962042404512" cy="1681.7165661512" r="4" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<line x1="2294.039228142619" y1="1754.1794723688856" x2="2294.039228142619" y2="1694.9609812100068" stroke="#7F8993" stroke-width="1.5"/>
+<line x1="2289.039228142619" y1="1754.1794723688856" x2="2299.039228142619" y2="1754.1794723688856" stroke="#7F8993" stroke-width="1.5"/>
+<line x1="2289.039228142619" y1="1694.9609812100068" x2="2299.039228142619" y2="1694.9609812100068" stroke="#7F8993" stroke-width="1.5"/>
+<circle cx="2294.039228142619" cy="1724.5702267894462" r="4" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<line x1="2228.8601604065752" y1="1742.351244842278" x2="2228.8601604065752" y2="1682.928683633512" stroke="#7F8993" stroke-width="1.5"/>
+<line x1="2223.8601604065752" y1="1742.351244842278" x2="2233.8601604065752" y2="1742.351244842278" stroke="#7F8993" stroke-width="1.5"/>
+<line x1="2223.8601604065752" y1="1682.928683633512" x2="2233.8601604065752" y2="1682.928683633512" stroke="#7F8993" stroke-width="1.5"/>
+<circle cx="2228.8601604065752" cy="1712.6399642378951" r="4" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<line x1="2372.9402048757247" y1="1781.0638741511468" x2="2372.9402048757247" y2="1713.1591742805722" stroke="#7F8993" stroke-width="1.5"/>
+<line x1="2367.9402048757247" y1="1781.0638741511468" x2="2377.9402048757247" y2="1781.0638741511468" stroke="#7F8993" stroke-width="1.5"/>
+<line x1="2367.9402048757247" y1="1713.1591742805722" x2="2377.9402048757247" y2="1713.1591742805722" stroke="#7F8993" stroke-width="1.5"/>
+<circle cx="2372.9402048757247" cy="1747.1115242158596" r="4" fill="#7F8993" stroke="#7F8993" stroke-width="2"/>
+<line x1="2544.0829032001907" y1="1804.3466905887774" x2="2544.0829032001907" y2="1735.7843794618639" stroke="#14263D" stroke-width="2.8"/>
+<line x1="2539.0829032001907" y1="1804.3466905887774" x2="2549.0829032001907" y2="1804.3466905887774" stroke="#14263D" stroke-width="2.8"/>
+<line x1="2539.0829032001907" y1="1735.7843794618639" x2="2549.0829032001907" y2="1735.7843794618639" stroke="#14263D" stroke-width="2.8"/>
+<polygon points="2544.0829032001907,1764.0655350253205 2550.0829032001907,1770.0655350253205 2544.0829032001907,1776.0655350253205 2538.0829032001907,1770.0655350253205" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<line x1="2538.0829032001907" y1="1764.0655350253205" x2="2504.0829032001907" y2="1745.0655350253205" stroke="#111111" stroke-width="1"/>
+<text x="2379.0829032001907" y="1736.6955350253206" font-family="Arial" font-size="23" font-weight="400" fill="#111111">Combine innings</text>
+<line x1="2578.3876756928453" y1="1840.6335850778373" x2="2578.3876756928453" y2="1768.0190460371507" stroke="#14263D" stroke-width="2.8"/>
+<line x1="2573.3876756928453" y1="1840.6335850778373" x2="2583.3876756928453" y2="1840.6335850778373" stroke="#14263D" stroke-width="2.8"/>
+<line x1="2573.3876756928453" y1="1768.0190460371507" x2="2583.3876756928453" y2="1768.0190460371507" stroke="#14263D" stroke-width="2.8"/>
+<polygon points="2578.3876756928453,1798.3263155574941 2584.3876756928453,1804.3263155574941 2578.3876756928453,1810.3263155574941 2572.3876756928453,1804.3263155574941" fill="#14263D" stroke="#14263D" stroke-width="2"/>
+<line x1="2572.3876756928453" y1="1810.3263155574941" x2="2554.3876756928453" y2="1837.3263155574941" stroke="#111111" stroke-width="1"/>
+<text x="2416.3876756928453" y="1859.9563155574942" font-family="Arial" font-size="23" font-weight="400" fill="#111111">Combine counts</text>
+<line x1="2724.3735408560315" y1="1853.7956267914021" x2="2724.3735408560315" y2="1780.1351167756866" stroke="#A84C00" stroke-width="2.8"/>
+<line x1="2719.3735408560315" y1="1853.7956267914021" x2="2729.3735408560315" y2="1853.7956267914021" stroke="#A84C00" stroke-width="2.8"/>
+<line x1="2719.3735408560315" y1="1780.1351167756866" x2="2729.3735408560315" y2="1780.1351167756866" stroke="#A84C00" stroke-width="2.8"/>
+<polygon points="2724.3735408560315,1810.9653717835445 2730.3735408560315,1816.9653717835445 2724.3735408560315,1822.9653717835445 2718.3735408560315,1816.9653717835445" fill="#A84C00" stroke="#A84C00" stroke-width="2"/>
+<line x1="2718.3735408560315" y1="1810.9653717835445" x2="2684.3735408560315" y2="1760.9653717835445" stroke="#111111" stroke-width="1"/>
+<text x="2567.3735408560315" y="1752.5953717835446" font-family="Arial" font-size="23" font-weight="700" fill="#111111">Combine location</text>
+<line x1="2737.714285714286" y1="1856.9171299181994" x2="2737.714285714286" y2="1782.0646219723765" stroke="#14263D" stroke-width="2.5"/>
+<circle cx="2737.714285714286" cy="1819.490875945288" r="7" fill="#FAFAF7" stroke="#14263D" stroke-width="2"/>
+<text x="2656.694754464286" y="1881.930875945288" font-family="Arial" font-size="24" font-weight="700" fill="#111111">Before</text>
+<text x="2224.5703125" y="1971.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Successful challenges retained (%)</text>
+<text x="1970" y="2026.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">Related comparisons, not independent experiments.</text>
+</g>
+</g>
+<g id="conclusion-and-source-note">
+<text x="64" y="2075.92" font-family="Arial" font-size="32" font-weight="700" fill="#14263D">High pitch retention can hide lost successful challenges. Audit both before interpreting an estimate.</text>
+<text x="64" y="2106.58" font-family="Arial" font-size="18" font-weight="400" fill="#111111">Exploratory; availability reflects prior failures. Causal effects unidentified. Eligibility/geometry are proxies; 483 reserved games untouched. 95% CIs: fitted-weight variation, game/player/team cluster candidates, t(29); grouping/preprocessing fixed.</text>
+<text x="64" y="2134.58" font-family="Arial" font-size="18" font-weight="400" fill="#111111">[1] Lee et al. (2026), §6.3.3, arXiv:2609.25525.  [2] Pipping-Gamón et al. (2026), §5.2, arXiv:2610.39452.  [3] Li et al. (2018), JASA, doi:10.1080/01621459.2016.1260466.  [4] MLB, ABS Metrics Documentation, Baseball Savant.</text>
+</g>
+</svg>

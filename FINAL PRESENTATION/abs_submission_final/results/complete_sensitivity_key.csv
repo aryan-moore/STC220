@@ -1,0 +1,13 @@
+label,rule,retention_pct,estimate,ci_low,ci_high,type,description
+1,F5,11.006114508060033,-0.4398169752503893,-1.072216019025125,0.19258206852434645,original_nine,"Strict: fine location bands, exact inning/count/hand, score bands; ≥5 pitches/group"
+2,F3,22.901612006670373,-1.386868409927142,-2.2932715947543816,-0.4804652250999023,original_nine,Same as strict; minimum 3 pitches/group
+3,F10,1.8343524180100057,0.01742060472951411,-0.279586122705848,0.3144273321648762,original_nine,Same as strict; minimum 10 pitches/group
+4,M3,32.0733740967204,-1.89574194435908,-3.029665730036055,-0.7618181586821049,original_nine,Wider location bands; minimum 3 pitches/group
+5,M5,18.28793774319066,-0.9329569858042129,-1.7641173634569118,-0.10179660815151403,original_nine,Wider location bands; minimum 5 pitches/group
+6,M10,6.5036131183991115,-0.348771817799177,-0.8302919098755505,0.1327482742771965,original_nine,Wider location bands; minimum 10 pitches/group
+7,I5,35.29738743746526,-1.922987922877619,-3.0106744951835553,-0.8353013505716826,original_nine,"Innings grouped 1–3, 4–6, 7–9; fine location; minimum 5"
+8,S5,25.79210672595887,-1.4847333801675753,-2.5761681778796035,-0.39329858245554683,original_nine,Score bands combined; fine location; minimum 5
+9,IM5,46.803779877709836,-2.7510355834397373,-3.9982647647360086,-1.5038064021434658,original_nine,Wider location bands and grouped innings; minimum 5
+A,omit_inning,71.7620900500278,-3.5942441437872876,-4.853551899179578,-2.334936388394997,previously_audited_individual_relaxation,Combine all innings for support; other requirements unchanged
+B,omit_count,76.76486937187326,-4.852803428642638,-6.186539860002188,-3.5190669972830864,previously_audited_individual_relaxation,Combine ball-strike counts for support; other requirements unchanged
+C,omit_geometry,98.05447470817121,-5.317095290007751,-6.67004343315355,-3.9641471468619525,previously_audited_individual_relaxation,Combine all pitch-location bands for support; other requirements unchanged

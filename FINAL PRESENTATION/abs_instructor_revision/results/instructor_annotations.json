@@ -1,0 +1,236 @@
+[
+  {
+    "number": 1,
+    "page": 1,
+    "xref": 64,
+    "id": "dbbe198b-5de0-2145-9c4a-7c3ddcb5726c",
+    "author": "trevor",
+    "comment": "Definitely to take the time to make this more aesthetically pleasing, and more organized. It seems like a lot of text is running into each other",
+    "type": "Text",
+    "rect": [
+      1101.3699951171875,
+      74.27001953125,
+      1125.3699951171875,
+      98.27001953125
+    ],
+    "highlighted_text": "",
+    "created": "D:20261207130944-05'00'",
+    "modified": "D:20261207131014-05'00'"
+  },
+  {
+    "number": 2,
+    "page": 1,
+    "xref": 66,
+    "id": "a6bfb237-2cae-034c-97c5-d24f9942e68a",
+    "author": "trevor",
+    "comment": "What does this mean? This is pretty vague and should be clarified.",
+    "type": "Highlight",
+    "rect": [
+      62.87699890136719,
+      410.6099853515625,
+      717.9609985351562,
+      482.81005859375
+    ],
+    "highlighted_text": "and how does restricting comparable pitches change that relation",
+    "created": "D:20261207131039-05'00'",
+    "modified": "D:20261207131055-05'00'"
+  },
+  {
+    "number": 3,
+    "page": 1,
+    "xref": 68,
+    "id": "069429ff-b145-c74d-8d25-df0e90e1e322",
+    "author": "trevor",
+    "comment": "This sounds like Claude, reword this to be a less vague and more descriptive.",
+    "type": "Highlight",
+    "rect": [
+      62.91859817504883,
+      552.8199462890625,
+      687.9390258789062,
+      630.5899658203125
+    ],
+    "highlighted_text": "Two shared team challenges; tracking checks the call. Overturn: keep it. Upheld call: lose one.",
+    "created": "D:20261207131110-05'00'",
+    "modified": "D:20261207131129-05'00'"
+  },
+  {
+    "number": 4,
+    "page": 1,
+    "xref": 70,
+    "id": "fcd6f133-e935-4245-9111-1f9d8d93b6fe",
+    "author": "trevor",
+    "comment": "This is difficult to understand. This might make more sense as a flow chart",
+    "type": "Highlight",
+    "rect": [
+      62.960201263427734,
+      764.06005859375,
+      758.2410278320312,
+      862.4100341796875
+    ],
+    "highlighted_text": "Compare one vs two left. Overlap weights balance measured game, player and pitch characteristics. Strict groups require ≥5 pitches in ≥3 games at both levels.",
+    "created": "D:20261207131150-05'00'",
+    "modified": "D:20261207131208-05'00'"
+  },
+  {
+    "number": 5,
+    "page": 1,
+    "xref": 72,
+    "id": "3ad51ae9-6fbb-ad4a-b361-55f42980adba",
+    "author": "trevor",
+    "comment": "Unclear what this means, need to be more descriptive.",
+    "type": "Highlight",
+    "rect": [
+      63.043399810791016,
+      1974.5350341796875,
+      766.7940063476562,
+      2036.0419921875
+    ],
+    "highlighted_text": "Same opportunity weights: corrections = requests × success fraction. Conservation is established prior work [1,2].",
+    "created": "D:20261207131256-05'00'",
+    "modified": "D:20261207131309-05'00'"
+  },
+  {
+    "number": 6,
+    "page": 1,
+    "xref": 74,
+    "id": "b81608d0-22a4-9e48-9124-7f779b2a03c8",
+    "author": "trevor",
+    "comment": "Is comparison rules a specific technique/approach to this type of problem? Expand on what this means.",
+    "type": "Highlight",
+    "rect": [
+      153.468994140625,
+      160.5,
+      461.36700439453125,
+      217.06005859375
+    ],
+    "highlighted_text": "comparison rules",
+    "created": "D:20261207131326-05'00'",
+    "modified": "D:20261207131350-05'00'"
+  },
+  {
+    "number": 7,
+    "page": 1,
+    "xref": 76,
+    "id": "1d8f8e2e-7f12-8b46-b22c-a3a877b8ae45",
+    "author": "trevor",
+    "comment": "This is pretty vague and unclear, what section does this belong to?",
+    "type": "Highlight",
+    "rect": [
+      62.61399841308594,
+      2042.2139892578125,
+      1615.949951171875,
+      2089.337646484375
+    ],
+    "highlighted_text": "Fine location groups can exclude rare correction opportunities and change the estimated association.",
+    "created": "D:20261207131404-05'00'",
+    "modified": "D:20261207131418-05'00'"
+  },
+  {
+    "number": 8,
+    "page": 1,
+    "xref": 78,
+    "id": "726c888c-5882-1a46-81aa-eff04390ed68",
+    "author": "trevor",
+    "comment": "What are the fine groups?",
+    "type": "Highlight",
+    "rect": [
+      1711.8499755859375,
+      1156.590087890625,
+      1856.6800537109375,
+      1194.76806640625
+    ],
+    "highlighted_text": "Fine groups",
+    "created": "D:20261207131454-05'00'",
+    "modified": "D:20261207131502-05'00'"
+  },
+  {
+    "number": 9,
+    "page": 1,
+    "xref": 80,
+    "id": "6f4626a6-890f-6245-b3e0-b81bbe3fc9e7",
+    "author": "trevor",
+    "comment": "Definitely need to include descriptions of what all of these are, I feel a little lost.",
+    "type": "Text",
+    "rect": [
+      961.3880004882812,
+      1527.840087890625,
+      985.3880004882812,
+      1551.840087890625
+    ],
+    "highlighted_text": "",
+    "created": "D:20261207131520-05'00'",
+    "modified": "D:20261207131543-05'00'"
+  },
+  {
+    "number": 10,
+    "page": 1,
+    "xref": 82,
+    "id": "f7746ec5-0832-ab40-b409-9d630102606b",
+    "author": "trevor",
+    "comment": "This wording is also really vague",
+    "type": "Highlight",
+    "rect": [
+      1968.9599609375,
+      379.06005859375,
+      2135.0400390625,
+      414.4100341796875
+    ],
+    "highlighted_text": "Share retained",
+    "created": "D:20261207131613-05'00'",
+    "modified": "D:20261207131621-05'00'"
+  },
+  {
+    "number": 11,
+    "page": 1,
+    "xref": 84,
+    "id": "cf23a865-d0af-c24d-a158-590d895093c9",
+    "author": "trevor",
+    "comment": "What does this mean?",
+    "type": "Highlight",
+    "rect": [
+      2324.699951171875,
+      1091.06005859375,
+      2487.969970703125,
+      1126.4100341796875
+    ],
+    "highlighted_text": "one minus two",
+    "created": "D:20261207131647-05'00'",
+    "modified": "D:20261207131653-05'00'"
+  },
+  {
+    "number": 12,
+    "page": 1,
+    "xref": 86,
+    "id": "f9a4a0a2-c945-1f41-9e33-8b588bbbe72c",
+    "author": "trevor",
+    "comment": "What is the scale for this?",
+    "type": "Highlight",
+    "rect": [
+      2225.929931640625,
+      1335.534912109375,
+      2723.800048828125,
+      1368.06201171875
+    ],
+    "highlighted_text": "−8 −6 −4 −2 0",
+    "created": "D:20261207131707-05'00'",
+    "modified": "D:20261207131714-05'00'"
+  },
+  {
+    "number": 13,
+    "page": 1,
+    "xref": 88,
+    "id": "a7301b63-169d-7c4e-ad5d-36c3cdb9cce3",
+    "author": "trevor",
+    "comment": "Overall there is a good amount of work needed to be done. I am unclear about what methods were used, what the question was trying to answer, and what value the results bring to baseball. I think there should a distinct conclusions section, as well as an overhaul of the descriptions for the plots, and the text in each of the sections. Reach out and set up a time to meet if you need help with any of this.",
+    "type": "Text",
+    "rect": [
+      2152.889892578125,
+      2069.87744140625,
+      2176.889892578125,
+      2093.87744140625
+    ],
+    "highlighted_text": "",
+    "created": "D:20261207131721-05'00'",
+    "modified": "D:20261207131914-05'00'"
+  }
+]

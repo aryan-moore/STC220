@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="13.8889in" height="11.8056in" viewBox="0 0 1000 850" role="img" aria-labelledby="title description">
+<title id="title">The Last Challenge</title>
+<desc id="description">Six sections read down each of three columns: research questions, methods flowchart, adjusted challenge behavior, coverage and sensitivity, an actual challenge and count-specific coverage, and conclusions. Exploratory observational results.</desc>
+<rect x="0" y="0" width="1000" height="850" fill="#FAFAF7" stroke="none" stroke-width="1"/>
+<text x="30" y="57.540000000000006" font-family="Arial" font-size="34" font-weight="700" fill="#14263D">How Tampa Bay reached one challenge remaining</text>
+<text x="30" y="103.25" font-family="Arial" font-size="25" font-weight="400" fill="#111111">TEX at TB | July 30, 2026 | Shared batting and defensive allowance</text>
+<text x="38.052734374999986" y="169.06" font-family="Arial" font-size="26" font-weight="700" fill="#14263D">Start of regulation</text>
+<text x="41.333984375" y="204.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">Two team challenges</text>
+<circle cx="150" cy="266" r="39" fill="#FAFAF7" stroke="#14263D" stroke-width="2"/>
+<text x="138.042724609375" y="279.83" font-family="Arial" font-size="43" font-weight="700" fill="#14263D">2</text>
+<text x="393.81640625" y="169.06" font-family="Arial" font-size="26" font-weight="700" fill="#14263D">Jonathan Aranda</text>
+<text x="376.63330078125" y="204.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">Batting review: bottom 5</text>
+<circle cx="500" cy="266" r="39" fill="#FAFAF7" stroke="#14263D" stroke-width="2"/>
+<text x="488.042724609375" y="279.83" font-family="Arial" font-size="43" font-weight="700" fill="#14263D">1</text>
+<text x="748.1455078125" y="169.06" font-family="Arial" font-size="26" font-weight="700" fill="#14263D">Hunter Feduccia</text>
+<text x="730.468505859375" y="204.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">Defensive review: top 7</text>
+<circle cx="850" cy="266" r="39" fill="#FAFAF7" stroke="#14263D" stroke-width="2"/>
+<text x="838.042724609375" y="279.83" font-family="Arial" font-size="43" font-weight="700" fill="#14263D">1</text>
+<line x1="195" y1="266" x2="455" y2="266" stroke="#14263D" stroke-width="2"/>
+<polygon points="455,266 443,259 443,273" fill="#14263D" stroke="none" stroke-width="1"/>
+<line x1="545" y1="266" x2="805" y2="266" stroke="#14263D" stroke-width="2"/>
+<polygon points="805,266 793,259 793,273" fill="#14263D" stroke="none" stroke-width="1"/>
+<text x="253.638671875" y="246.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Unsuccessful</text>
+<text x="616.974609375" y="246.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Successful</text>
+<text x="287.6484375" y="309.68" font-family="Arial" font-size="28" font-weight="700" fill="#A84C00">2 → 1</text>
+<text x="637.6484375" y="309.68" font-family="Arial" font-size="28" font-weight="700" fill="#14263D">1 → 1</text>
+<text x="38.767822265625" y="348.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">Challenges remaining</text>
+<text x="67.529052734375" y="381.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">after each stage</text>
+<text x="392.603515625" y="349.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Pre-pitch count: 0–2</text>
+<text x="421.98828125" y="382.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Strike → strike</text>
+<text x="742.603515625" y="349.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Pre-pitch count: 3–2</text>
+<text x="782.65234375" y="382.44" font-family="Arial" font-size="24" font-weight="400" fill="#111111">Ball → strike</text>
+<line x1="30" y1="413" x2="970" y2="413" stroke="#14263D" stroke-width="1.4"/>
+<text x="30" y="463.06" font-family="Arial" font-size="26" font-weight="400" fill="#111111">Feduccia’s review changed ball four to strike three. His pitch is excluded because</text>
+<text x="30" y="495.06" font-family="Arial" font-size="26" font-weight="400" fill="#111111">its group has no calls with two challenges remaining.</text>
+<text x="30" y="546.25" font-family="Arial" font-size="25" font-weight="700" fill="#14263D">Grouping for Feduccia’s pitch</text>
+<text x="597.65625" y="545.44" font-family="Arial" font-size="24" font-weight="700" fill="#111111">One left</text>
+<text x="879.34375" y="545.44" font-family="Arial" font-size="24" font-weight="700" fill="#111111">Two left</text>
+<text x="30" y="595.25" font-family="Arial" font-size="25" font-weight="400" fill="#111111">Strict comparison group</text>
+<text x="514.69775390625" y="595.25" font-family="Arial" font-size="25" font-weight="700" fill="#A84C00">1 call (1 game)</text>
+<text x="769.89013671875" y="595.25" font-family="Arial" font-size="25" font-weight="700" fill="#A84C00">0 calls (0 games)</text>
+<text x="30" y="643.25" font-family="Arial" font-size="25" font-weight="400" fill="#111111">Location bands combined</text>
+<text x="459.08251953125" y="643.25" font-family="Arial" font-size="25" font-weight="700" fill="#14263D">57 calls (53 games)</text>
+<text x="742.08251953125" y="643.25" font-family="Arial" font-size="25" font-weight="700" fill="#14263D">56 calls (55 games)</text>
+<text x="30" y="705.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">Strict cell: inning 7; count 3–2; R batter; score within ±2 runs; signed location margin (0, 0.5]</text>
+<text x="30" y="733.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">inches. Each level needs ≥5 calls from ≥3 games.</text>
+<text x="30" y="771.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">Location stays in the fitted weighting model. This illustrates empirical support and earlier</text>
+<text x="30" y="799.63" font-family="Arial" font-size="23" font-weight="400" fill="#111111">review history, not a causal effect or a player-effect estimate.</text>
+</svg>

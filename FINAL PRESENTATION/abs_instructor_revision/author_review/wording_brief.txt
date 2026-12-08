@@ -1,0 +1,60 @@
+Factual wording brief - for your own final language
+
+This is an information checklist, not a replacement essay. Rewrite or approve the needed blocks in poster_text.json, then rebuild. All final wording remains pending your personal review. Numerical values and denominators should stay tied to the frozen results.
+
+baseball_question
+FACTS TO COMMUNICATE: State remaining team challenges (one or two), eligible called-pitch denominator, requests and observed official overturns. Use association language.
+
+methods_question
+FACTS TO COMMUNICATE: State that a second step restricts groups using opportunity/game counts at BOTH availability levels. It changes the population, even if the fitted weights remain fixed.
+
+baseball_relevance
+FACTS TO COMMUNICATE: A successful review changes a recorded call. Estimates about conservation depend on which eligible calls and successful reviews are represented. No runs/wins or optimal policy has been estimated.
+
+mechanics
+FACTS TO COMMUNICATE: Regulation starts with two shared team challenges. Failed requests consume one after that pitch; successful ones preserve the allowance. One left implies a prior failed team request. Extra innings are outside the analysis.
+
+methods_covariates
+FACTS TO COMMUNICATE: Name context, location/pitch traits, workload and player/team predictors. Saved ridge C=1 model is evaluated, never refit in this revision. Detailed feature specification and IDs are in the methods supplement and original model JSON.
+
+methods_balance
+FACTS TO COMMUNICATE: Largest absolute feature mean gap divided by a fixed pooled within-level SD: defense 0.664 to 0.016. This tests measured marginal balance, not unmeasured history or local rare-event support.
+
+methods_scope
+FACTS TO COMMUNICATE: An opportunity is an original ordinary called strike for batting or called ball for defense, with tracked geometry and one/two available challenges, in regulation. Official overturns are observed only among requested reviews.
+
+identity_intro
+FACTS TO COMMUNICATE: Define frequency R=sum(w A)/sum(w), selected success Q=sum(w Y)/sum(w A), correction yield C=sum(w Y)/sum(w). Then C=R Q within the SAME role, availability level, population and opportunity weights. Percentage Q must be divided by 100.
+
+restriction_counts
+FACTS TO COMMUNICATE: 129,786 original defensive opportunities; strict 114,908. Requests 3,103 to 797. Official overturns 1,799 to 198. These are raw counts; adjusted rates are separate quantities.
+
+restriction_direction
+FACTS TO COMMUNICATE: Weighted defensive correction yield with one remaining minus with two, per 1,000 eligible original called balls. Full -5.41 [-6.78,-4.04], strict -0.44 [-1.07,+0.19]; paired change +4.97 [3.66,6.28].
+
+restriction_key
+FACTS TO COMMUNICATE: The ≥5 pitches and ≥3 distinct games are required at EACH level, using all opportunities before considering outcomes. Each original support variant still requires ≥3 games per level. Thresholds are exploratory heuristics, not optimal or preregistered.
+
+case_group
+FACTS TO COMMUNICATE: Feduccia/TB, July 30, top 7 tied 2-2, Matz to Langford, 3-2, one left, ball four officially changed to strike three. Strict group: inning7/count3-2/R/score[-2,+2]/signed margin(0,0.5]in. One-left 1 pitch/1 game; two-left 0/0.
+
+case_history
+FACTS TO COMMUNICATE: The same TB team allowance had already fallen from two to one after Jonathan Aranda’s failed batting request in the bottom of the fifth (PA42, pitch5, 0-2, official S-to-S). Feduccia’s later successful defensive review kept one (PA53, pitch6, 3-2, B-to-S). Availability reflects earlier choices and outcomes, so this is not randomized one-versus-two assignment.
+
+case_pool
+FACTS TO COMMUNICATE: Pooling ONLY location bands gives 57 vs 56 pitches from 53 vs 55 games, same original weighting function. Case was selected deterministically from already-audited cells after results were known. It illustrates support, not a causal or individual effect.
+
+heat_composition
+FACTS TO COMMUNICATE: 181/482=37.6% of original 0-0 successes remain. The same 181 constitute 181/198=91.4% of all retained successes; originally 482/1799=26.8%. This says nothing about 0-0 challenge value or accuracy.
+
+conclusion_behavior
+FACTS TO COMMUNICATE: Lower request frequency and correction yield with one left are adjusted associations. Defense selected success increases; batting success difference is uncertain. Prior conservation literature already exists.
+
+conclusion_contribution
+FACTS TO COMMUNICATE: The measured ABS contribution is the event-coverage audit, rare-geometry/count explanation, verified case and fixed-fit target bridge. General population changes after restriction are established methodology. Publication priority is unproven.
+
+conclusion_targets
+FACTS TO COMMUNICATE: The primary bridge holds original fitted coefficients fixed; the gap changes because observations/normalizations change. Rarer outcomes contribute to the smaller absolute gap. A smaller estimate does not prove lower bias, a zero association or less conservation.
+
+conclusion_use
+FACTS TO COMMUNICATE: Audit pitch counts AND official-success coverage before interpreting a comparison. Availability reflects prior failures; location may be a mediator; unmeasured information remains. No causal effect, optimal strategy or complete umpire-error census follows.

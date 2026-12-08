@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "source_hashes": 14,
+  "protected_games": 483,
+  "protected_outcomes_read": false,
+  "cohort": [
+    {
+      "role": "Batter",
+      "n": 58503,
+      "games": 1339,
+      "requests": 2604,
+      "successes": 1294,
+      "retained": 41612,
+      "retained_requests": 639,
+      "retained_successes": 178,
+      "max_abs_smd_before": 0.6585813543573176,
+      "max_abs_smd_weighted": 0.025449846580214264,
+      "min_date": "2026-03-26 00:00:00",
+      "max_date": "2026-09-27 00:00:00"
+    },
+    {
+      "role": "Defense",
+      "n": 129786,
+      "games": 1339,
+      "requests": 3103,
+      "successes": 1799,
+      "retained": 114908,
+      "retained_requests": 797,
+      "retained_successes": 198,
+      "max_abs_smd_before": 0.6639930353469329,
+      "max_abs_smd_weighted": 0.015645972698984663,
+      "min_date": "2026-03-26 00:00:00",
+      "max_date": "2026-09-27 00:00:00"
+    }
+  ],
+  "independent_support_reconstruction": true,
+  "frozen_coefficients_recovered": true,
+  "full_rates_recomputed": true,
+  "balance_recomputed": true,
+  "all_18_baseline_intervals_checked": true,
+  "all_12_sensitivity_points_checked": true,
+  "both_count_percentages_checked": true,
+  "all_heatmap_denominators_nonzero": true,
+  "new_model_fits": 0,
+  "new_hypothesis_tests": 0,
+  "uncertainty_limit": "Existing conditional fit-aware working intervals checked against original outputs and t(29); full influence calculations were previously audited and were not rerun here.",
+  "raw_database_limit": "Existing raw-query audit verified by hashes/code; source pitch rows and masks independently rechecked here. No new raw database query."
+}

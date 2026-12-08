@@ -1,0 +1,45 @@
+scope,bank,quantity,value,source
+Excluded Strict,1,opportunities,1.0,results/case_support.csv; sources/case_game_pitches.csv; exploration-only audited rows
+Excluded Strict,1,games,1.0,results/case_support.csv; sources/case_game_pitches.csv; exploration-only audited rows
+Excluded Strict,1,requests,1.0,results/case_support.csv; sources/case_game_pitches.csv; exploration-only audited rows
+Excluded Strict,1,successes,1.0,results/case_support.csv; sources/case_game_pitches.csv; exploration-only audited rows
+Excluded Strict,2,opportunities,0.0,results/case_support.csv; sources/case_game_pitches.csv; exploration-only audited rows
+Excluded Strict,2,games,0.0,results/case_support.csv; sources/case_game_pitches.csv; exploration-only audited rows
+Excluded Strict,2,requests,0.0,results/case_support.csv; sources/case_game_pitches.csv; exploration-only audited rows
+Excluded Strict,2,successes,0.0,results/case_support.csv; sources/case_game_pitches.csv; exploration-only audited rows
+Excluded Location combined,1,opportunities,57.0,results/case_support.csv; sources/case_game_pitches.csv; exploration-only audited rows
+Excluded Location combined,1,games,53.0,results/case_support.csv; sources/case_game_pitches.csv; exploration-only audited rows
+Excluded Location combined,1,requests,4.0,results/case_support.csv; sources/case_game_pitches.csv; exploration-only audited rows
+Excluded Location combined,1,successes,1.0,results/case_support.csv; sources/case_game_pitches.csv; exploration-only audited rows
+Excluded Location combined,2,opportunities,56.0,results/case_support.csv; sources/case_game_pitches.csv; exploration-only audited rows
+Excluded Location combined,2,games,55.0,results/case_support.csv; sources/case_game_pitches.csv; exploration-only audited rows
+Excluded Location combined,2,requests,4.0,results/case_support.csv; sources/case_game_pitches.csv; exploration-only audited rows
+Excluded Location combined,2,successes,0.0,results/case_support.csv; sources/case_game_pitches.csv; exploration-only audited rows
+Retained Strict,1,opportunities,12.0,results/case_support.csv; sources/case_game_pitches.csv; exploration-only audited rows
+Retained Strict,1,games,12.0,results/case_support.csv; sources/case_game_pitches.csv; exploration-only audited rows
+Retained Strict,1,requests,3.0,results/case_support.csv; sources/case_game_pitches.csv; exploration-only audited rows
+Retained Strict,1,successes,3.0,results/case_support.csv; sources/case_game_pitches.csv; exploration-only audited rows
+Retained Strict,2,opportunities,12.0,results/case_support.csv; sources/case_game_pitches.csv; exploration-only audited rows
+Retained Strict,2,games,12.0,results/case_support.csv; sources/case_game_pitches.csv; exploration-only audited rows
+Retained Strict,2,requests,3.0,results/case_support.csv; sources/case_game_pitches.csv; exploration-only audited rows
+Retained Strict,2,successes,3.0,results/case_support.csv; sources/case_game_pitches.csv; exploration-only audited rows
+Retained Location combined,1,opportunities,445.0,results/case_support.csv; sources/case_game_pitches.csv; exploration-only audited rows
+Retained Location combined,1,games,297.0,results/case_support.csv; sources/case_game_pitches.csv; exploration-only audited rows
+Retained Location combined,1,requests,12.0,results/case_support.csv; sources/case_game_pitches.csv; exploration-only audited rows
+Retained Location combined,1,successes,5.0,results/case_support.csv; sources/case_game_pitches.csv; exploration-only audited rows
+Retained Location combined,2,opportunities,575.0,results/case_support.csv; sources/case_game_pitches.csv; exploration-only audited rows
+Retained Location combined,2,games,374.0,results/case_support.csv; sources/case_game_pitches.csv; exploration-only audited rows
+Retained Location combined,2,requests,18.0,results/case_support.csv; sources/case_game_pitches.csv; exploration-only audited rows
+Retained Location combined,2,successes,7.0,results/case_support.csv; sources/case_game_pitches.csv; exploration-only audited rows
+Batter,,n,58503.0,results/model_fit_diagnostics.csv; scripts/analyze_revision.py
+Batter,,games,1339.0,results/model_fit_diagnostics.csv; scripts/analyze_revision.py
+Batter,,auc,0.825141615076394,results/model_fit_diagnostics.csv; scripts/analyze_revision.py
+Batter,,brier,0.14753290147034837,results/model_fit_diagnostics.csv; scripts/analyze_revision.py
+Batter,,constant_brier,0.20298998047773906,results/model_fit_diagnostics.csv; scripts/analyze_revision.py
+Batter,,outside_05_95,0.17359793514862484,results/model_fit_diagnostics.csv; scripts/analyze_revision.py
+Defense,,n,129786.0,results/model_fit_diagnostics.csv; scripts/analyze_revision.py
+Defense,,games,1339.0,results/model_fit_diagnostics.csv; scripts/analyze_revision.py
+Defense,,auc,0.8169702098252142,results/model_fit_diagnostics.csv; scripts/analyze_revision.py
+Defense,,brier,0.15105671820017239,results/model_fit_diagnostics.csv; scripts/analyze_revision.py
+Defense,,constant_brier,0.20486838816359276,results/model_fit_diagnostics.csv; scripts/analyze_revision.py
+Defense,,outside_05_95,0.16162760236080934,results/model_fit_diagnostics.csv; scripts/analyze_revision.py

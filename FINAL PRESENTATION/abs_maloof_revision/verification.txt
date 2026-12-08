@@ -1,0 +1,47 @@
+VERIFICATION - MALOOF FEEDBACK REVIEW COPY
+
+{
+  "passed": true,
+  "prior_file_records": 6903,
+  "prior_poster_hashes": 116,
+  "source_hashes": 15,
+  "protected_outcomes_read": false,
+  "protected_games": 483,
+  "case_source_queries": [
+    822946,
+    823801
+  ],
+  "case_source_verification": true,
+  "case_support_rebuilt": true,
+  "cases_post_result_illustrative": true,
+  "independent_validation": false,
+  "new_model_fits": 0,
+  "new_hypothesis_tests": 0,
+  "in_sample_availability_diagnostics_only": true,
+  "existing_narrative_blocks_preserved": 22,
+  "changed_narrative_keys": [],
+  "author_approved_wording": false,
+  "sections": 6,
+  "body_text_black": true,
+  "no_text_overlaps": true,
+  "reused_exhibits_identical": [
+    "figure-1-behavior",
+    "figure-4-count-heatmaps",
+    "figure-5-estimate-change",
+    "figure-6-specification-sensitivity"
+  ],
+  "vector_geometry_checked": true,
+  "page_inches": [
+    40,
+    30
+  ],
+  "preview_dpi": 300,
+  "poster_words": 767,
+  "artifacts": {
+    "am3125_maloof_revision.pdf": "e2031f2b0a0008a768d17d4386b10650a6f990d1376e02d4c354981face013b4",
+    "am3125_maloof_revision.svg": "eaa0e588d8534ada7cc6f574d60ce668740d9a490daec0389a3a2f97f510bf52",
+    "am3125_maloof_revision_preview.png": "dd34f2a48442412152042c5846e84be6696fa330e4affa71bafac35d14218c73"
+  }
+}
+
+Remaining limits: post-result support choices; endogenous availability; proxy eligibility/geometry; conditional working CIs; no causal or optimal-strategy identification; no independent validation. Existing prose is preserved for personal authorship review. The four priorities are addressed in feedback_response.pdf. All case sources, selections, masks and diagnostics are reproducible.
