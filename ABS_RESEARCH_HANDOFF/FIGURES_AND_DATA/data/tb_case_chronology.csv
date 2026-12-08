@@ -1,0 +1,3 @@
+game_pk,at_bat_number,pitch_number,team,challenger,role,inning,half,balls,strikes,original,final,official_overturn,before,after
+822946,42,5,TB,Jonathan Aranda,batter,5,Bot,0,2,S,S,0,2,1
+822946,53,6,TB,Hunter Feduccia,catcher,7,Top,3,2,B,S,1,1,1

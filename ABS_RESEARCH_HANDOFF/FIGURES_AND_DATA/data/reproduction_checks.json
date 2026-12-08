@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "original_saved_influences": true,
+  "no_refitting": true,
+  "reference_mask_independently_rebuilt": true,
+  "all_18_primary_means_and_contrasts_match": true,
+  "paired_defensive_change_matches": true,
+  "protected_outcomes_read": false
+}

@@ -1,0 +1,15 @@
+claim,location,evidence,interpretation_limit
+"Primary sample, requests, official overturns",Research p1; Methods p1,data/eligible_opportunities_Batter.pkl.gz; data/eligible_opportunities_Defense.pkl.gz; data/cohort_and_balance.csv,All exploration; regulation proxy; no reserved outcomes.
+Six adjusted differences and intervals,Research p1,data/primary_six_contrasts.csv; data/reproduced_primary_estimates.csv,One minus two; original overlap target; pointwise working CIs.
+Raw/adjusted levels and compatible identity,Research p1; Methods p1,data/all_original_rate_estimates.csv; data/reproduced_primary_estimates.csv,Same opportunity weights for request and correction; success is their ratio.
+"88.5%,25.7%,11.0%; alternative grouping coverage",Research p2,data/defensive_coverage_and_estimates.csv; data/reproduced_retention_counts.csv,"Raw counts retained/original, not weight ESS."
+Retained/excluded rates and 4.4% positive geometry,Research p2,ADDITIONAL_SUPPORTING_MATERIAL/data/retained_vs_excluded_rates.csv; data/eligible_opportunities_Defense.pkl.gz,Official overturns only on actual reviews; positive margin is reconstructed.
+Fixed-fit full/restricted and paired target change,Research p2; Methods p3,data/target_bridge_estimates.csv; data/paired_target_changes.csv; data/reproduced_paired_target_changes.csv,Original fitted function fixed; masks/population/normalization change.
+"26.8%,91.4%,37.6% count quantities",Research p2,data/count_specific_retention.csv,"482/1799,181/198,181/482 have different denominators."
+Verified Feduccia case and Aranda history,Research p2; Methods p3,data/verified_case_details.json; data/case_support.csv; data/tb_case_chronology.csv,Actual reviews/game/pitch; illustrative post-result case.
+Balance and ESS,"Methods p2,p4",data/cohort_and_balance.csv; data/effective_sample_sizes.csv; ADDITIONAL_SUPPORTING_MATERIAL/data/balance_by_family.csv,"Fixed pooled-SD balance; ESS is weight concentration, not independent games."
+Frequency-success components and CIs,Methods p3; Figure05,data/frequency_accuracy_decomposition.csv,Compatible symmetric identity; joint covariance.
+Alternative estimators,Methods p3,ADDITIONAL_SUPPORTING_MATERIAL/data/alternative_estimators.csv,Full standardization and AIPW target the full empirical covariates; no causal identification.
+Survival supplement methods/cohort,Methods p4,ADDITIONAL_SUPPORTING_MATERIAL/data/survival_spells.csv; ADDITIONAL_SUPPORTING_MATERIAL/data/survival_summary.csv,11946 spells;1922 already-explored games; different selected cohort.
+"Direct spatial findings, model checks and catcher precision",Methods p5,ADDITIONAL_SUPPORTING_MATERIAL/spatial_extension/results_and_interpretation.txt; ADDITIONAL_SUPPORTING_MATERIAL/spatial_extension/results/,New pooled within-region target; all fixed specifications and unfavorable checks retained.
+Literature/originality claims,Research p3,Research report references[1]-[6]; ADDITIONAL_SUPPORTING_MATERIAL/spatial_extension/literature_comparison.txt,"Focused comparison, not proof of first publication."

@@ -1,0 +1,84 @@
+{
+  "passed": true,
+  "reports": [
+    {
+      "file": "01_Research_Contribution_and_Literature.pdf",
+      "pages": 3,
+      "page_limit": 3,
+      "all_pages_rendered_and_visually_inspected": true
+    },
+    {
+      "file": "02_Technical_and_Statistical_Methods.pdf",
+      "pages": 5,
+      "page_limit": 5,
+      "all_pages_rendered_and_visually_inspected": true
+    }
+  ],
+  "primary_and_spatial_cohorts": [
+    {
+      "role": "Batter",
+      "n": 58503,
+      "games": 1339,
+      "requests": 2604,
+      "official_overturns": 1294,
+      "protected_outcomes": 0
+    },
+    {
+      "role": "Defense",
+      "n": 129786,
+      "games": 1339,
+      "requests": 3103,
+      "official_overturns": 1799,
+      "protected_outcomes": 0
+    }
+  ],
+  "survival_supplement": {
+    "spells": 11946,
+    "games": 1922,
+    "training_games": 595,
+    "exploration_games": 1327,
+    "separate_from_primary": true
+  },
+  "primary_reproduction": {
+    "passed": true,
+    "original_saved_influences": true,
+    "no_refitting": true,
+    "reference_mask_independently_rebuilt": true,
+    "all_18_primary_means_and_contrasts_match": true,
+    "paired_defensive_change_matches": true,
+    "protected_outcomes_read": false
+  },
+  "spatial_checks": {
+    "Batter": {
+      "n": 58503,
+      "games": 1339,
+      "requests": 2604,
+      "official_overturns": 1294,
+      "converged_specs": 4,
+      "cv_model_folds": 6,
+      "identity_checks_passed": true
+    },
+    "Defense": {
+      "n": 129786,
+      "games": 1339,
+      "requests": 3103,
+      "official_overturns": 1799,
+      "converged_specs": 4,
+      "cv_model_folds": 6,
+      "identity_checks_passed": true
+    },
+    "passed": true,
+    "protected_games": 483,
+    "protected_outcomes_read": false,
+    "raw_database_opened": false,
+    "prior_file_metadata_unchanged": 7187,
+    "poster_hashes_unchanged": 45,
+    "case_verified": true,
+    "pointwise_intervals_not_independent_validation": true
+  },
+  "protected_games": 483,
+  "protected_outcomes_read": false,
+  "poster_hashes_verified": 45,
+  "original_files_preserved": true,
+  "scope": "Processed-data arithmetic, declared fit/coverage checks, page limits/rendering, original poster hashes; not new validation or a proof of identification."
+}

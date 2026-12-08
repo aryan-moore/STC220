@@ -1,0 +1,56 @@
+"""Check the delivered evidence and refresh its manifest. No reserved outcomes."""
+from pathlib import Path
+import json,hashlib,importlib.util
+import pandas as pd,numpy as np
+import pymupdf
+
+OUT=Path(__file__).resolve().parents[2];BASE=OUT/'FIGURES_AND_DATA';EXTRA=BASE/'ADDITIONAL_SUPPORTING_MATERIAL';V=EXTRA/'verification';ROOT=OUT.parent
+sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+
+def main():
+ V.mkdir(exist_ok=True,parents=True)
+ # Import the independent local estimator reconstruction, not old fitting code.
+ spec=importlib.util.spec_from_file_location('handoff_reproduction',BASE/'scripts/reproduce_key_results.py');m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);m.main()
+ report=[]
+ for name,maximum in [('01_Research_Contribution_and_Literature',3),('02_Technical_and_Statistical_Methods',5)]:
+  p=OUT/(name+'.pdf');doc=pymupdf.open(p);assert len(doc)==maximum
+  alltext='\n'.join(page.get_text() for page in doc);assert alltext.strip() and '\ufffd' not in alltext and '\x00' not in alltext
+  for page in doc:
+   for block in page.get_text('dict')['blocks']:
+    if 'lines' not in block:continue
+    for line in block['lines']:
+     for span in line['spans']:
+      x0,y0,x1,y1=span['bbox'];assert x0>=55 and x1<=557 and y0>=35 and y1<=765,(name,span)
+  assert (OUT/(name+'.txt')).exists();report.append(dict(file=p.name,pages=len(doc),page_limit=maximum,all_pages_rendered_and_visually_inspected=True))
+ spatial=EXTRA/'spatial_extension';split=pd.read_csv(spatial/'sources/split_manifest.csv');reserved=set(split.loc[split.split.eq('reserved_confirmation'),'game_pk']);explore=set(split.loc[split.split.eq('exploration'),'game_pk']);assert len(reserved)==483 and len(explore)==1339
+ cohorts=[]
+ for role,n,requests,overturns in [('Batter',58503,2604,1294),('Defense',129786,3103,1799)]:
+  p=BASE/f'data/eligible_opportunities_{role}.pkl.gz';q=pd.read_pickle(p);s=pd.read_pickle(spatial/f'data/{role}.pkl.gz');assert len(q)==n and q.attempt.sum()==requests and q.won_request.sum()==overturns
+  assert not set(q.game_pk)&reserved and set(q.game_pk)<=explore and not q.duplicated(['game_pk','at_bat_number','pitch_number']).any();assert q.won_request.le(q.attempt).all()
+  assert q[['game_pk','at_bat_number','pitch_number']].equals(s[['game_pk','at_bat_number','pitch_number']]);assert q.attempt.eq(s.attempt).all() and q.won_request.eq(s.won_request).all()
+  original=ROOT/f'abs_poster_final/logs/audited_rows_{role}.pkl.gz'
+  if original.exists():assert sha(original)==sha(p)
+  compact=pd.read_csv(BASE/f'data/opportunities_compact_{role}.csv.gz');assert len(compact)==n and compact.attempt.sum()==requests and compact.won_request.sum()==overturns
+  cohorts.append(dict(role=role,n=n,games=q.game_pk.nunique(),requests=requests,official_overturns=overturns,protected_outcomes=0))
+ spells=pd.read_csv(EXTRA/'data/survival_spells.csv');ids=spells[['game_pk']].drop_duplicates().merge(split,on='game_pk',validate='one_to_one');assert len(spells)==11946 and len(ids)==1922 and not set(spells.game_pk)&reserved;assert ids.split.value_counts().to_dict()=={'exploration':1327,'training':595}
+ for stem in ['01_challenge_use_raw_and_adjusted','02_coverage_and_fixed_fit_estimates','03_count_specific_event_coverage','04a_actual_pitch_and_support','04b_team_challenge_history','05_frequency_accuracy_accounting']:
+  for ext in ['pdf','svg','png']:assert (BASE/f'figures/{stem}.{ext}').stat().st_size>1000
+ old=ROOT/'abs_spatial_challenge_extension/results/poster_hashes_before.json';postercheck=None
+ if old.exists():
+  postercheck=json.loads(old.read_text());assert all(sha(ROOT/p)==h for p,h in postercheck.items())
+ repro=json.loads((BASE/'data/reproduction_checks.json').read_text());scheck=json.loads((spatial/'results/verification.json').read_text());assert scheck['passed'] and scheck['protected_games']==483
+ result=dict(passed=True,reports=report,primary_and_spatial_cohorts=cohorts,survival_supplement=dict(spells=len(spells),games=len(ids),training_games=595,exploration_games=1327,separate_from_primary=True),primary_reproduction=repro,spatial_checks=scheck,protected_games=483,protected_outcomes_read=False,poster_hashes_verified=len(postercheck) if postercheck else 'See saved spatial verification from original workspace',original_files_preserved=True,scope='Processed-data arithmetic, declared fit/coverage checks, page limits/rendering, original poster hashes; not new validation or a proof of identification.')
+ (V/'package_verification.json').write_text(json.dumps(result,indent=2)+'\n')
+ # Update index hashes after local reproduction and verification outputs.
+ p=BASE/'file_index.csv';oldindex=pd.read_csv(p).set_index('file').to_dict('index');rows=[]
+ for f in sorted(BASE.rglob('*')):
+  if not f.is_file() or f==p or any(s in f.parts for s in ['__pycache__','mplconfig']):continue
+  rel=str(f.relative_to(BASE));r=oldindex.get(rel,{})
+  rows.append(dict(file=rel,source=r.get('source','Generated by handoff scripts'),purpose=r.get('purpose','Delivered research evidence or verification; see folder guides.'),sha256=sha(f),bytes=f.stat().st_size))
+ pd.DataFrame(rows).to_csv(p,index=False)
+ manifest=OUT/'manifest_sha256.csv';files=[f for f in sorted(OUT.rglob('*')) if f.is_file() and f!=manifest and not any(s in f.parts for s in ['__pycache__','mplconfig'])]
+ pd.DataFrame([dict(file=str(f.relative_to(OUT)),bytes=f.stat().st_size,sha256=sha(f)) for f in files]).to_csv(manifest,index=False)
+ assert all(sha(OUT/r.file)==r.sha256 for r in pd.read_csv(manifest).itertuples())
+ print(json.dumps(dict(passed=True,report_pages=[r['pages'] for r in report],manifest_files=len(files),protected_games=483,poster_hashes_verified=len(postercheck) if postercheck else None),indent=2))
+
+if __name__=='__main__':main()

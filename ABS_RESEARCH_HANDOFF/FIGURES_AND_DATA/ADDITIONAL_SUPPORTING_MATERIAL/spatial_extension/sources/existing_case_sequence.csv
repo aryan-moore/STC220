@@ -1,0 +1,4 @@
+case_role,game_pk,at_bat_number,pitch_number,challenger,role,team,inning,half,balls,strikes,original,final,overturn,before,after
+Excluded,822946,42,5,Jonathan Aranda,batter,TB,5,Bot,0,2,S,S,0,2,1
+Excluded,822946,53,6,Hunter Feduccia,catcher,TB,7,Top,3,2,B,S,1,1,1
+Retained,823801,54,1,Tyler Heineman,catcher,TOR,7,Bot,0,0,B,S,1,2,2

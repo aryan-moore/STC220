@@ -1,0 +1,111 @@
+Technical and statistical methods
+
+1. Observations, eligibility and timing
+
+The observational unit is an ordinary tracked called pitch, in regulation innings 1-9, with one or two challenges remaining for the side receiving the adverse original call. Batting opportunities are original called strikes; defensive opportunities are original called balls. Defense includes catcher- and pitcher-initiated requests. Each pitch belongs to one side’s opportunity set. The analysis uses only the 1,339 exploration games, March 26-September 27, 2026; 603 earlier training games and 483 reserved games are not additional primary observations.
+
+Pitch, game and ABS-review records were joined by game, plate appearance and pitch number. Official review logs restore the original umpire call when Statcast records the corrected call. Source-key duplicates and unmatched reviews were audited. Each team starts regulation with two shared challenges. Reviews are replayed chronologically; only an unsuccessful review reduces the allowance, and the reduction is applied after its pitch. Successful reviews retain the challenge. Zero-allowance calls and extra innings are excluded from the one-versus-two comparison.
+
+Swings, automatic calls, pitchouts, invalid geometry and a conservative position-player-pitching proxy are excluded. One batting overturn lacks usable geometry and is consistently excluded; all 3,103 defensive regulation requests are included. Per-pitch ABS outages and every exceptional legal condition are not independently authenticated. The denominator is therefore a reproducible eligibility proxy, qualified against MLB’s definition [3].
+
+2. Outcomes, denominators and estimands
+
+Let A indicate an actual request and Y an official overturn, with Y <= A. For availability level s and included population S, request probability r_s = sum(SwA)/sum(Sw); correction yield c_s = sum(SwY)/sum(Sw); selected success q_s = sum(SwY)/sum(SwA). Report requests and corrections per 1,000 eligible opportunities, and selected success per 100 weighted requests. Every contrast is one remaining minus two remaining.
+
+With the same opportunity weights and population, c_s = r_s × q_s when q_s is a fraction. Independently standardizing success among selected reviews and multiplying it by a separately standardized request rate need not preserve this identity. Official success is observed only on reviewed calls; reconstructed geometry does not create an official result for an unreviewed pitch.
+
+One remaining challenge entails an earlier failed team review. Exact prior failure history cannot be adjusted away while retaining a one-versus-two comparison. The estimands are descriptive or adjusted associations in stated populations, not identified causal effects.
+
+
+--- PAGE BREAK ---
+
+
+3. Reconstructed geometry
+
+All geometry uses physical pitch-center coordinates and the recorded batter-specific lower and upper zone limits. The reference rectangle is 17 inches wide. With q_x = |x| - 8.5 and q_z = max(bottom - z, z - top), in inches, signed distance is D = sqrt(max(q_x,0)^2 + max(q_z,0)^2) + min(max(q_x,q_z),0) - 1.45. This is the signed distance to a rectangle expanded by a modeled 1.45-inch ball, including rounded corners. Positive D is outside. The challenger-oriented margin is M = D for batting and M = -D for defense, so positive M favors overturn in the reconstruction.
+
+These are public-data reconstructed locations, not official ABS determinations for unreviewed pitches or a measure of players’ private confidence. For display, normalized height is (plate_z - sz_bot)/(sz_top - sz_bot). The spatial extension also scales horizontal position by 8.5 inches and mirrors it using actual batting stance. Physical distance is calculated before normalization; no average-height rectangle is substituted for each batter’s geometry.
+
+4. Original overlap weighting
+
+A separate ridge logistic model for each role predicts e(X), the probability that one challenge remains. The original penalty is fixed at C=1, equivalent to one-half the squared coefficient norm added to the summed Bernoulli loss; the intercept is unpenalized. Numeric predictors are standardized. The recorded feature basis and coefficients are preserved. The original models have 1,813 batting and 1,829 defensive design features, including participant and team indicators.
+
+Predictors include count-by-stance, inning, outs, bases, score, month, eligible team, opposing allowance, batter/pitcher hands, starter and workload proxies, plate-appearance pitch number, zone height, location tensor splines, oriented-margin hinges, sector, pitch type, speed and missingness. Batter, pitcher, catcher, team and home-team identity indicators are included. The primary overlap estimate does not fit an outcome regression.
+
+The cubic location splines use physical-x knots -1, -0.5, 0, 0.5, 1 feet, and normalized-height knots 0, 0.25, 0.5, 0.75, 1, with their tensor products. Coordinates are clipped to [-2.5,2.5] feet and [-0.75,1.75] normalized height for fitting. Margin is clipped to +/-12 inches, with hinges at -6,-3,-1,-0.5,0,0.5,1,3,6 and an indicator for positive margin.
+
+Weights are 1-e(X) with one remaining and e(X) with two. This emphasizes measured situations represented at both levels, rather than standardizing to the entire unweighted pitch population [4]. It requires a sufficiently useful availability specification for that target interpretation; ridge balance is approximate.
+
+Measured balance is checked using the same full-cohort pooled within-level standard deviation before and after weighting. Maximum absolute standardized feature gaps fall from 0.659 to 0.025 for batting and from 0.664 to 0.016 for defense. Good average feature balance does not establish local support for rare correction events, eliminate omitted history, or identify a causal effect. Current-pitch location may itself respond to availability, so conditioning on it is not a total causal-effect design.
+
+
+--- PAGE BREAK ---
+
+
+5. Support restriction and changing the target
+
+The reference groups share exact inning, all 12 ball-strike counts, batter handedness, score band (below -2, within +/-2, above +2) and signed-margin band. Margin cutpoints are -3, -1, -0.5, 0, 0.5, 1 and 3 inches between infinite endpoints, with right-closed intervals. A group is retained only when EACH availability level contains at least five eligible opportunities from at least three distinct games. Support is constructed from all opportunities, never from request or success counts.
+
+This is an exploratory common-cell restriction, not nearest-neighbor propensity matching. Five pitches and three games are heuristic floors, not optimized baseball constants, a power calculation or proof of reliable local inference. The original nine rules vary opportunity floors (3/5/10), location-band widths, inning bands and score pooling. Three additional checks pool inning, count or location separately. All results are supplied; related specifications are not independent experiments.
+
+The main bridge keeps the ORIGINAL fitted weighting function, preprocessing and outcomes fixed, applies each support mask, and renormalizes those weights within availability level. The defensive correction contrast changes from -5.4099 to -0.4398 per 1,000; its paired target change is +4.9701 [3.6620,6.2781]. Because no model is refitted in that bridge, it isolates an estimator change due to included observations and normalization, not a causal population-selection effect.
+
+Refitting the availability model only on the selected sample gives -0.6323 [-1.1822,-0.0824]. Harmonic common-cell weighting gives -0.6882 [-1.2433,-0.1331]. These are different estimators/targets, not an accuracy ranking. Under the fixed-fit restriction, yields also fall from 10.91/16.32 to 1.72/2.16 per 1,000 with one/two remaining. Much rarer outcomes help explain the smaller absolute difference; a confidence interval crossing zero is not equivalence.
+
+Full-sample standardization averages outcome predictions over all observed opportunities. AIPW averages mu_s(X) + I(allowance=s)[Y-mu_s(X)]/e_s(X), where e_s is the modeled probability of that allowance, without propensity clipping. Request and correction models are fitted separately; success is their ratio. These full-target sensitivity estimators neither create overlap nor establish causal identification.
+
+6. Compatible frequency-success accounting
+
+For each fixed role and target, the symmetric identity is Δc = Δr × (q_1+q_2)/2 + (r_1+r_2)/2 × Δq. With rates expressed per 1,000 and success as a fraction, defense’s frequency contribution is -7.84 [-9.00,-6.68] and its selected-success contribution is +2.43 [+1.35,+3.50], giving -5.41 overall. Shared observations and fitted weights create covariance; components are not independent and are not causal pathways.
+
+The Feduccia case was chosen from already-audited cells after results were known, using a documented deterministic rule. Its raw call, official ruling, pitch geometry and team allowance were rechecked. One case explains the algorithm; it neither estimates an individual player effect nor supplies independent confirmation.
+
+
+--- PAGE BREAK ---
+
+
+7. Dependence, confidence intervals and information
+
+Primary intervals use analytic first-order influences for empirical weighted ratios plus estimation of the original ridge availability coefficients. Ratio derivatives preserve dependence among request rate, selected success, correction yield and accounting components. Target-change intervals use paired influences; they are not obtained by subtracting confidence-interval endpoints.
+
+Candidate covariance structures include game, decision actor, pitcher, batter and team clusters, two-way game/actor and game/team, and three-way game/actor/pitcher. For each marginal quantity the largest candidate variance is paired with t(29), reflecting 30 teams. This is a working dependence sensitivity, not a guaranteed conservative procedure under arbitrary correlation or a single coherent joint covariance across all displayed quantities.
+
+Feature construction, support masks, penalty, eligibility decisions and prior research choices are treated as fixed. Shrinkage bias, complete preprocessing uncertainty and exploratory selection are not covered. Intervals across support specifications are pointwise, not simultaneous bands. The existing six-comparison Holm and simultaneous results are retained in the data, but they cannot correct the project’s full earlier search history.
+
+Effective sample size is ESS = (sum w)^2 / sum(w^2). Request- and success-weight ESS use wA and wY. ESS describes weight concentration, not independent games or extra observations. Full defensive opportunity ESS is 32,082 with one left and 52,721 with two; the restricted values are 29,247 and 47,193. Restricted success-weight ESS is only 50 and 100, despite the large pitch totals.
+
+8. Audits and limits of model fitness
+
+The audits check unique keys, restored calls, pre-review inventory, denominators, all count cells, independently reconstructed geometry and support masks. A documented count-transition anomaly outside a defensive review remains disclosed; it was not silently repaired.
+
+The availability model’s same-sample AUC/Brier/calibration describe prediction of availability, not successful adjustment or challenge decision quality. A high AUC can reflect strong separation of one- and two-challenge histories. Relevant fitness checks are measured balance, event-level support, weight concentration, stability of a stated target and explicit unmeasured differences. No classifier score establishes exchangeability.
+
+The separate survival supplement uses 11,946 spells from 1,922 already explored games (595 training, 1,327 exploration), unlike the primary cohort. Follow-up starts after a review and counts role-specific eligible opportunities. Game/regulation endings and inventory transitions are competing exits. Aalen-Johansen challenge-incidence curves use 500 game-cluster resamples. A discrete logistic hazard includes log(opportunity), allowance, their interaction, start inning and score. These selected-landmark comparisons are descriptive.
+
+The 483 reserved games were not read, tuned on or used for confirmation. All reported results remain exploratory. Missing legal-eligibility flags, uncertain geometry, umpire identity and private information limit interpretation. No causal scarcity effect, optimal policy or complete missed-error rate is identified.
+
+
+--- PAGE BREAK ---
+
+
+9. Direct spatial extension: a separate request model
+
+The new location question uses the same exploration cohort but fits actual request outcomes. Prior location controls in an availability model do not answer it. The repository audit found earlier one-versus-two models within reconstructed correct-call and missed-call subsets, plus a broad near-boundary restriction; the new maps and continuous-location interactions are an extension of that work, not a completely unexamined hypothesis.
+
+Raw cell probabilities are requests divided by eligible opportunities, separately by role and availability. Horizontal position is scaled by half-plate width and mirrored toward the batter; height is normalized within the reported zone. Distance windows span +/-0.5 inches around centers -3 to +3 by 0.25. Primary regions are M<-3, -3<=M<-1, |M|<=1 and M>1; the >3-inch tail is descriptive. Displays require at least 20 calls from five games at EACH level, without event-based filtering. All coverage losses are reported.
+
+Separate C=1 ridge logistic request models include context, pitch traits, participant indicators, history and a location basis. Availability interacts with count/inning and with signed-distance hinges and edge sector. Prespecified sensitivities add full spatial interactions or game intercepts. An additive comparator omits availability-by-location interactions while retaining context heterogeneity. A larger probability difference in a high-baseline region can occur under the same conditional odds shift; it does not by itself demonstrate distinct location selectivity.
+
+Adjusted cell/window rates average the two availability predictions over the SAME pooled empirical covariates within that cell/window. Only availability changes; distance is not artificially changed while incompatible coordinates stay fixed. This pooled target differs from the original overlap target. Intervals include fitted request-model and empirical-target influences, condition on preprocessing/penalty/support, and use the declared working cluster convention. Zero-event raw cells are not treated as precise zero probabilities.
+
+Three-fold game-grouped internal checks compare calibration, log loss and Brier score with the comparator. These games were already explored, so the checks are not fresh validation. The prechosen Feduccia receiving context is compared with other catchers using catcher-initiated requests and all eligible defensive opportunities; pitcher initiations are reported separately. Sparse individual data are not replaced with a more favorable case.
+
+10. Reproduction and evidence files
+
+FIGURES_AND_DATA contains complete audited exploration rows, compact CSVs, original weights, fitted-estimator influences, coefficient/feature lists and the main numerical tables. Run scripts/reproduce_key_results.py to rebuild primary rates, working intervals, reference masks and the paired target change without refitting. It reproduces all 18 primary mean/contrast intervals to numerical tolerance. Original fitting/covariance code and broader exploratory material are in ADDITIONAL_SUPPORTING_MATERIAL. The spatial folder contains its frozen protocol, code, maps and diagnostics.
+
+Literature and definitions: references [1]-[6] in the research report. All numerical claims map to named CSVs in file_index.csv; complete machine checks and file hashes accompany the package.
+
+
+[Page break]
+

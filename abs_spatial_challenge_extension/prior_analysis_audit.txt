@@ -1,0 +1,12 @@
+PRIOR-ANALYSIS AUDIT
+
+Directly asked before, in a coarse form:
+analysis/abs_inventory_discovery_2026_12_01/analyze.py, line 25, models actual request outcomes within reconstructed wrong-call and correct-call subsets, comparing one with two remaining. These are genuine opportunity-denominator comparisons, not merely location adjustment. The archived challenge_models.csv provides those estimates. followup.py, line 30, also models requests within three inches of the boundary and outside a 0.5-inch ambiguity buffer.
+
+Those prior estimates already suggested different absolute availability associations in broad geometric subsets. We cannot describe the entire location-choice hypothesis as new to our project or treat this follow-up as independent confirmation.
+
+The old availability weighting model controlled for location to balance one/two populations. That alone did not estimate request probability by location. The ABS boundary and score/phase tables examined other questions; location-retention profiles described selection, not the location-by-availability request surface. A distribution of challenged pitches alone has the wrong denominator for the present question.
+
+What was not found in the audited code: the requested stance-normalized two-dimensional eligible-opportunity probability maps, continuous signed-distance request curves with explicit availability interactions, common-within-region standardization, and this prechosen catcher-versus-peer denominator analysis. This is a focused extension of known related analyses, not an exhaustive claim about every prior research idea or publication.
+
+The new specification was written down before inspecting its new outputs. Prior findings and many related exploratory results were already known; protocol.txt is a frozen analysis declaration, not preregistration. No threshold, window or catcher was substituted after the results.

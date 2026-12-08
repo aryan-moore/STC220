@@ -1,0 +1,26 @@
+[
+  {
+    "file": "01_Research_Contribution_and_Literature.pdf",
+    "pages": 3,
+    "maximum_pages": 3,
+    "body_font_points": 12,
+    "page_word_counts": [
+      309,
+      328,
+      405
+    ]
+  },
+  {
+    "file": "02_Technical_and_Statistical_Methods.pdf",
+    "pages": 5,
+    "maximum_pages": 5,
+    "body_font_points": 12,
+    "page_word_counts": [
+      379,
+      454,
+      429,
+      425,
+      443
+    ]
+  }
+]

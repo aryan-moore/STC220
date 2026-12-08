@@ -1,0 +1,9 @@
+SPATIAL EXTENSION: SUPPORTING RESEARCH
+
+Read decision.txt, then results_and_interpretation.txt. This is an exploratory extension of earlier direct coarse-region request analyses, not independent confirmation or the central novelty claim. Four figures have PDF, editable SVG and PNG versions. All cells/targets and model/CV checks are in results/.
+
+Processed data in data/ contain only the 1,339 exploration games. sources/split_manifest.csv has split IDs, never reserved outcomes. To refit from these packaged processed data, execute scripts/analyze.py --role Batter, then --role Defense, with the documented Python packages. This is computationally substantial. To rebuild only postprocessing/figures and prose, execute scripts/finish_outputs.py and scripts/write_research_notes.py. Each locates its own local data/results. Existing full-fit caches are checked against feature names and score gradients; CV fits never use them.
+
+scripts/prepare.py is the original workspace-dependent ingestion stage; it expects the original STC220 audited rows, not a new Statcast download. scripts/verify.py is the original full-workspace preservation check and expects its original pre-task inventories. The saved verification.json records that run. Those large metadata inventories are left in the original extension folder, not duplicated here. Use the handoff's verify_package.py for the delivered folder.
+
+Geometry is reconstructed and is not an official ruling for unreviewed pitches. All probabilities use eligible adverse calls as denominator. The prechosen Feduccia sample is too small for an individual scarcity-response conclusion. Pointwise CIs, prior-failure endogeneity, shrinkage, sparse map coverage and no independent validation are disclosed. All 483 reserved games remain untouched. No poster was changed.

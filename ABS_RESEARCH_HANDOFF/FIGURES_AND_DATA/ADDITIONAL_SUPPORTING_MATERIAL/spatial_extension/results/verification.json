@@ -1,0 +1,28 @@
+{
+  "Batter": {
+    "n": 58503,
+    "games": 1339,
+    "requests": 2604,
+    "official_overturns": 1294,
+    "converged_specs": 4,
+    "cv_model_folds": 6,
+    "identity_checks_passed": true
+  },
+  "Defense": {
+    "n": 129786,
+    "games": 1339,
+    "requests": 3103,
+    "official_overturns": 1799,
+    "converged_specs": 4,
+    "cv_model_folds": 6,
+    "identity_checks_passed": true
+  },
+  "passed": true,
+  "protected_games": 483,
+  "protected_outcomes_read": false,
+  "raw_database_opened": false,
+  "prior_file_metadata_unchanged": 7187,
+  "poster_hashes_unchanged": 45,
+  "case_verified": true,
+  "pointwise_intervals_not_independent_validation": true
+}

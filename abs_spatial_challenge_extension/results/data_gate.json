@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "exploration_games": 1339,
+  "protected_games": 483,
+  "protected_outcomes_read": false,
+  "raw_database_opened": false,
+  "independent_geometry": true,
+  "normalization_before_distance": false,
+  "geometry_distance_before_normalization": true,
+  "eligibility": "Existing ordinary tracked regulation adverse-call proxy; outages/exceptional legal eligibility not independently certified.",
+  "duplicate_keys": 0
+}

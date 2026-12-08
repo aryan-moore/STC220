@@ -1,0 +1,58 @@
+{
+  "status": "Exploratory bounded follow-up. Existing related outcomes and broad correct/missed-call comparisons are already known; not preregistration or independent confirmation.",
+  "created_local_date": "2026-12-07",
+  "question": "Does the one-versus-two remaining-challenge association with request probability vary by location, beyond differences in offered pitches and measured context?",
+  "data": "Only the existing audited exploration rows: 58,503 batting called strikes and 129,786 defensive called balls from 1,339 2026 regulation games. No training or reserved outcomes; all 483 reserved games remain closed. No raw database query.",
+  "outcome": "Any actual request by eligible side, attempt, using ALL eligible opportunities as denominator. Defense includes catcher- and pitcher-initiated requests. Official success is used only in descriptive retention/geometry audits.",
+  "geometry": "Independently recompute signed distance in inches to 17-inch reported rectangle expanded by a radius-1.45-inch ball, including rounded corners. D positive outside. Oriented M=D for batting, -D for defense, so M positive favors overturn in reconstructed geometry; not an official ruling on an unreviewed pitch. No inferred true-umpire-error labels.",
+  "normalization": "X=plate_x/(17/24) mirrored by actual stance so positive is batter-inside; Z=(plate_z-sz_bot)/(sz_top-sz_bot). Physical distance is computed BEFORE normalization. Plot rectangle denotes reported normalized zone; expanded ball-center boundary depends on zone height.",
+  "region_estimand": "Within each fixed role/location region, compare observed raw request proportions and model-standardized request probabilities with one versus two remaining challenges. Adjusted target is the same pooled empirical opportunity/covariate distribution WITHIN THAT region, using both states. It is not the earlier overlap-weighted target. Only availability is changed in model predictions; locations and derived geometry are kept jointly consistent.",
+  "primary_regions": [
+    "M<-3: call-favoring, far",
+    "-3<=M<-1: call-favoring, near",
+    "-1<=M<=1: borderline",
+    "M>1: more clearly overturn-favoring"
+  ],
+  "tail_description": "M>3 shown separately for support/precision, never substituted as a more favorable primary threshold.",
+  "spatial_grid": {
+    "x_edges_start": -1.75,
+    "x_edges_stop": 1.75,
+    "x_step": 0.25,
+    "z_edges_start": -0.5,
+    "z_edges_stop": 1.5,
+    "z_step": 0.125
+  },
+  "support": "Show spatial contrasts and distance-window curves only with >=20 eligible calls from >=5 distinct games at EACH state. No support rule uses request/success counts. All counts and excluded opportunity/request/official-success coverage published. Raw all-zero/all-one event cells have undefined cluster intervals and are marked uncertain, never presented as precise zero risk.",
+  "distance_curves": "Centers -3 through +3 inches by 0.25; fixed +/-0.5-inch windows. Raw curves use state-specific opportunities; adjusted curves standardize over pooled observed covariates in each window. No inconsistent intervention on distance alone while holding coordinates fixed. Pointwise intervals, not simultaneous bands.",
+  "model_primary": "Separate role-specific ridge logistic request models, C=1 objective (sum Bernoulli loss + one-half sum squared standardized coefficients, intercept unpenalized). Context: count-by-stance, inning, outs, base state, clipped score, month, team, home-team proxy, hands, opposite allowance, starter/workload, PA pitch index, zone height, type/speed and missingness; prior successes and prior-opportunity history. Penalized batter/pitcher/catcher intercepts. Main geometry: fixed continuous margin hinges and fixed x/z cubic tensor basis plus edge sector. Availability interacts with count/inning to allow context heterogeneity, and with continuous margin hinges and edge sector to test location variation. No current review result, future state or exact prior failures used as a predictor.",
+  "hinge_knots_inches": [
+    -6,
+    -3,
+    -1,
+    -0.5,
+    0,
+    0.5,
+    1,
+    3,
+    6
+  ],
+  "coordinate_basis": "Cubic B-splines: mirrored X clipped [-2.5,2.5], knots [-1,-0.5,0,0.5,1]; Z clipped [-0.75,1.75], knots [0,0.25,0.5,0.75,1]; main effects and tensor products. Margin clipped [-12,12] for fitting only; raw coordinates/distances retained.",
+  "additive_comparator": "Same model/context interactions with all availability-by-location terms omitted. Risk-difference variation can occur under a constant conditional availability odds ratio; do not interpret that alone as location-specific selectivity.",
+  "sensitivities": [
+    "Add availability by full x/z basis interactions, holding remaining primary choices fixed.",
+    "Add ridge game intercepts to the primary model to address game-constant differences.",
+    "Use the fixed primary fitted function on a target omitting |M|<=0.25 inches, as a geometry-ambiguity target sensitivity. No chosen threshold/refit search."
+  ],
+  "primary_summaries": [
+    "For each role: adjusted one-minus-two risk difference at borderline and M>1, and M>1-minus-borderline difference in these contrasts.",
+    "For each role: mean location-interaction log-odds contribution at M>1 minus borderline, plus a joint working location-interaction Wald diagnostic.",
+    "Formal defense-minus-batting difference of the risk-difference specificity, using shared-game covariance."
+  ],
+  "uncertainty": "Analytic empirical-target and fitted-logistic-score influences. Publish game, actor, team and two-way game/team candidates. Working primary CIs use largest candidate marginal variance with t(29); this is a dependence sensitivity convention, not guaranteed conservative coverage. Model standardization rates use logit-transformed intervals; differences use direct-scale intervals. Masks, preprocessing, chosen penalty and research history fixed; shrinkage bias excluded. Individual catcher uses game clusters only, conditional on that catcher. No p-value selection or significance stars.",
+  "model_fitness": "Fixed 3-fold game-grouped internal cross-validation of primary versus additive comparator. All these games were previously explored; not fresh validation. Report log loss/Brier and request calibration by distance/availability, local support, original saved availability-propensity separation as a diagnostic, convergence and consistency across prespecified sensitivities. Prediction accuracy alone does not validate adjusted contrasts.",
+  "raw_composition_accounting": "Symmetric four-region Kitagawa identity for the raw overall one-minus-two request gap: location-distribution component plus within-region rate component. Clustered uncertainty and all region contributions. Descriptive accounting, not causal mediation.",
+  "case": "Hunter Feduccia, catcher ID676439, fixed because of the existing verified poster case, before looking at this new case pattern. Compare catcher-initiated request probability while he receives versus other catchers, separately by availability and three broad geometry bands (<-1, +/-1, >1), using all their eligible defensive opportunities. Report pitcher requests separately. Do not swap in a better-looking catcher if sparse; no individual causal comparison or fitted individualized slope. Include the already verified 822946/PA53/p6 review and team sequence as an illustration.",
+  "connection_to_poster": "Tabulate fine-rule opportunity/request/official-success retention by distance region and state. Compare pooled targets under the fixed FULL new request model before and after the old support mask; do not refit restricted data or equate the new pooled target/request outcome to the old overlap-target correction contrast.",
+  "practical_yardstick": "Two percentage points in a conditional request probability is an explicit descriptive planning yardstick (20 requests per 1,000 such opportunities), not an optimal-strategy or run-value threshold. A useful null requires precision around a stated margin; p>0.05 is insufficient.",
+  "stopping": "No additional hypotheses, threshold/window search or poster edits. Report unfavorable, sparse and model-dependent results. Judge originality against the existing direct coarse-region results and public literature. Recommend GO/CONDITIONAL GO/NO-GO based on distinct information, fitness, precision and baseball meaning, not significance alone."
+}

@@ -1,0 +1,28 @@
+field,definition
+game_pk,MLB game identifier; all included game outcomes belong to the original exploration split.
+at_bat_number,"Within-game plate-appearance identifier. Together with game_pk and pitch_number, uniquely identifies a pitch."
+pitch_number,Within-plate-appearance pitch identifier; not an independent observation number.
+role,"Batter = original called strike; Defense = original called ball, with that side able to request a review."
+own_inventory,Eligible team challenges remaining BEFORE the current pitch/review; one or two.
+other_inventory,Opposing team pre-pitch challenge allowance.
+attempt,Observed request by the eligible side; 0/1. Defense includes catcher or pitcher initiation.
+won_request,Observed official overturn; 0/1 and <= attempt. Not an imputed error label on unreviewed pitches.
+lost_request,Observed unsuccessful request; attempt = won_request + lost_request.
+plate_x,"Physical horizontal pitch-center location in feet, as recorded by Statcast."
+plate_z,Pitch-center height in feet.
+sz_bot,Batter-specific reported lower zone height in feet.
+sz_top,Batter-specific reported upper zone height in feet.
+z_norm,(plate_z - sz_bot)/(sz_top - sz_bot). Geometry is calculated in physical units before this plotting normalization.
+distance,"Signed distance in inches to the rectangle expanded by a radius-1.45-inch ball, with rounded corners. Positive outside, negative inside."
+margin,"Oriented distance: distance for batting, minus distance for defense. Positive favors overturn in the reconstruction; not an official determination on unreviewed pitches."
+full_propensity,"Saved model probability of one challenge remaining, conditional on the original measured predictors."
+full_overlap_weight,1-propensity with one remaining; propensity with two remaining.
+retained,"Membership of the reference five-field, five-opportunity/three-game support restriction."
+reason,"Reference support decision, including missing opposite-level support or insufficient counts/games."
+actor,Batter identity for batting; receiving-catcher identity for defense. It is not always the defensive request initiator.
+score,"Original clipped score covariate. For reference support the three score bands are below -2, within +/-2, above +2."
+bases,Three-bit base-occupancy state; outs_when_up supplies the separate outs count.
+influence_0,Original estimator influence for request probability with one remaining.
+influence_1,Original estimator influence for correction probability with one remaining.
+influence_2,Original estimator influence for request probability with two remaining.
+influence_3,Original estimator influence for correction probability with two remaining.

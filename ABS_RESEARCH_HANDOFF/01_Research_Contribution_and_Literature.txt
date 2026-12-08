@@ -1,0 +1,78 @@
+ABS challenge use and comparison populations
+
+What we researched
+
+The project asks how teams use ABS reviews with one rather than two challenges remaining, and whether that answer changes when the analysis keeps only comparable pitch situations. The adjusted comparison finds fewer requests and fewer official overturns per eligible pitch with one remaining. Conservation itself is already studied. The project’s narrower contribution is an audited example of how a comparison can retain most pitches while excluding most successful reviews.
+
+The sample contains 1,339 previously explored 2026 regular-season games, innings 1-9: 58,503 batting opportunities (original called strikes) and 129,786 defensive opportunities (original called balls). There were 2,604 batting requests and 1,294 official overturns, versus 3,103 defensive requests and 1,799 overturns. These are tracked, ordinary-call eligibility proxies, not a certified census of every legally challengeable pitch.
+
+What the comparison shows
+
+The table reports adjusted differences with one challenge remaining minus two. Overlap weighting emphasizes opportunities whose measured characteristics are represented at both levels. All three outcomes use compatible weights. Brackets are pointwise 95% working clustered confidence intervals.
+
+Side	Requests per 1,000 opportunities	Selected success, percentage points	Overturns per 1,000 opportunities
+Batting	-15.9 [-20.2, -11.5]	+2.3 [-2.1, +6.6]	-6.1 [-8.9, -3.4]
+Defense	-14.5 [-16.6, -12.4]	+9.4 [+5.4, +13.5]	-5.4 [-6.8, -4.0]
+
+Raw comparisons tell a different story. Batting requests occur at 45.6 versus 44.1 per 1,000 opportunities with one versus two remaining; after weighting, the rates are 42.3 versus 58.2. Adjustment therefore changes the comparison population as well as the estimate. It does not establish that the raw difference is a causal effect.
+
+For defense, the adjusted request rate falls from 33.0 to 18.5 per 1,000, while selected success rises from 49.4% to 58.8%. Their product gives correction yield: 16.3 versus 10.9 overturns per 1,000. Higher success among selected reviews does not imply more corrected calls overall. Batting’s success difference remains uncertain.
+
+
+--- PAGE BREAK ---
+
+
+The project’s distinct contribution
+
+The reference restriction keeps only groups with enough observations at both availability levels, sharing inning, count, batter handedness, score band and pitch-location band. Its coverage looks adequate if measured only by pitch count. It looks very different when the events of interest are counted.
+
+Defensive observation	Original	Retained	Retained / original
+Eligible called balls	129,786	114,908	88.5%
+Review requests	3,103	797	25.7%
+Official overturns	1,799	198	11.0%
+
+Retained calls contain 1.7 official overturns per 1,000 pitches; excluded calls contain 107.6. The restriction is therefore not a smaller version of the original opportunity population. With the original fitted weighting function held fixed, the defensive correction-yield difference moves from -5.41 [-6.78, -4.04] to -0.44 [-1.07, +0.19] per 1,000. The paired change is +4.97 [3.66, 6.28]. A smaller absolute difference does not establish less bias or a zero association.
+
+The mechanism is joint sparsity. Only 4.4% of defensive called balls have reconstructed locations favoring an overturn. Splitting those rare calls by count, inning, handedness and score leaves many groups without enough observations at both availability levels. Combining location bands retains 98.1% of official overturns while location remains in the weighting model. The result diagnoses this particular restriction; it does not show that comparable-situation analysis is generally invalid.
+
+The count composition also changes: 0-0 pitches supply 482 of 1,799 original successes (26.8%), but 181 of 198 retained successes (91.4%). Those are composition percentages, not challenge accuracy or proof that first-pitch reviews are more valuable.
+
+Why the result matters in baseball
+
+Hunter Feduccia’s July 30 review against Texas illustrates what can disappear. In a tied game, top seven, Steven Matz’s 3-2 pitch to Wyatt Langford was changed from ball four to strike three. TB had one challenge after Jonathan Aranda’s earlier failed batting review. Feduccia’s strict group contains one opportunity with one remaining and none with two; combining location bands supplies 57 versus 56 opportunities. This explains the restriction in baseball terms without treating one case as population proof.
+
+
+--- PAGE BREAK ---
+
+
+What existing research already says
+
+Lee and colleagues already estimate opportunity-based challenge use by geometric margin and compare one- and two-challenge states by predicted overturn probability [1]. Pipping-Gamón and colleagues model the future value of preserving a challenge and the frequency-success trade-off [2]. MLB defines opportunity-based metrics [3] and uses location, availability and game context in expected challenge statistics [6]. Overlap weighting and changing statistical targets are established methodology [4]. Public hitter analyses also combine geometry, count, context and inventory [5].
+
+The contribution is consequently empirical and specific: documenting the size of successful-event loss, verifying its geometry/count mechanism, and separating a changed population from refitting the weighting model. No exact public duplicate of that audit was identified in the sources inspected, but this is not proof of publication priority or a new statistical theorem.
+
+Scope, usefulness and remaining limits
+
+An analyst comparing ABS behavior should report how many eligible calls, requests and official overturns each method represents, and which counts and locations are lost. The same lesson matters when evaluating players on selected successes or restricting rare-event comparisons. The study does not estimate an optimal challenge policy, runs or wins gained, every unreviewed umpire mistake, or a causal effect of an extra challenge. Availability reflects prior failed reviews; private confidence and other unmeasured differences remain.
+
+The newer spatial follow-up directly studies opportunity-denominator request probabilities rather than merely controlling for location. It extends earlier coarse correct/missed-call comparisons, so it is retained as supporting research rather than used to inflate the main originality claim. Its maps, uncertainty and model checks are packaged separately. All results are exploratory after extensive prior analysis; all 483 reserved games remain untouched. There is no independent confirmation.
+
+Sources and evidence
+
+[1] Lee, Han, Lee and Ko (2026). When the Strike Zone Becomes Algorithmic, sections 6.2-6.3 and Figure 9. Preprint. https://arxiv.org/html/2609.25525v1#S6
+
+[2] Pipping-Gamón, Sissman, Dodson and Wyner (2026). Challenge or Pass? A Dynamic Policy for MLB’s Automated Ball-Strike System, section 5.2 and Appendix A.4. Preprint. https://arxiv.org/html/2610.39452v1
+
+[3] MLB. ABS Metrics Documentation and the ABS leaderboard methodology overview. Accessed December 7, 2026. https://baseballsavant.mlb.com/abs-metrics-documentation
+
+[4] Li, Morgan and Zaslavsky (2018). Balancing Covariates via Propensity Score Weighting. JASA 113, 390-400. https://doi.org/10.1080/01621459.2016.1260466
+
+[5] Pascal Institute (2026). The Challenge Threshold: ABS Challenge-Decision Methodology. Public analysis; not established here as peer reviewed. https://www.pascalinitiative.com/insights/the-challenge-threshold/methodology/
+
+[6] MLB (2026). New ABS dashboard and ABS challenge leaderboard, February 26; expected-challenge model inputs. https://baseballsavant.mlb.com/changelog/2026-02-26-abs-challenge-dashboard-leaderboard
+
+Numerical evidence: FIGURES_AND_DATA/data. Start with primary_six_contrasts.csv, defensive_coverage_and_estimates.csv, count_specific_retention.csv and case_support.csv. Figures 01-05 explain the main findings; the file index identifies each source.
+
+
+[Page break]
+

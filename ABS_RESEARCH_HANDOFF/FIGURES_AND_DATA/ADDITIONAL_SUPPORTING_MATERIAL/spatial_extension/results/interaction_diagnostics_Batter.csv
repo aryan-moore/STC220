@@ -1,0 +1,4 @@
+role,spec,working_wald,df,p_value,scope
+Batter,primary,24.059843441353404,14,0.04506554297341257,Game-clustered working Wald diagnostic of the predeclared availability-by-location coefficient block; penalty/preprocessing fixed; no project-selection rule.
+Batter,spatial,191.01533711390175,93,9.527217307968606e-09,Game-clustered working Wald diagnostic of the predeclared availability-by-location coefficient block; penalty/preprocessing fixed; no project-selection rule.
+Batter,game,24.364850286696495,14,0.04138057301884816,Game-clustered working Wald diagnostic of the predeclared availability-by-location coefficient block; penalty/preprocessing fixed; no project-selection rule.
