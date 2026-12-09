@@ -1,0 +1,88 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "all report source hashes still match",
+      "passed": true,
+      "detail": "47 source files"
+    },
+    {
+      "check": "25 substantive PDF pages",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "23 bookmarked sections",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "each final PDF page rendered",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "all four raw denominator rows match recorded counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "raw source totals align with report",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Batter M1 numerical example matches source",
+      "passed": true,
+      "detail": "-12.64 [-16.11, -9.17]"
+    },
+    {
+      "check": "Batter M2 numerical example matches source",
+      "passed": true,
+      "detail": "-11.81 [-15.14, -8.49]"
+    },
+    {
+      "check": "Batter M3 numerical example matches source",
+      "passed": true,
+      "detail": "-11.90 [-15.23, -8.58]"
+    },
+    {
+      "check": "Defense M1 numerical example matches source",
+      "passed": true,
+      "detail": "-11.11 [-12.81, -9.42]"
+    },
+    {
+      "check": "Defense M2 numerical example matches source",
+      "passed": true,
+      "detail": "-11.56 [-13.10, -10.01]"
+    },
+    {
+      "check": "Defense M3 numerical example matches source",
+      "passed": true,
+      "detail": "-11.66 [-13.19, -10.12]"
+    },
+    {
+      "check": "distinct methods and hierarchy disclosure present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no placeholder or corrupted-glyph text",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no PDF text outside safe page bounds",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "pages": 25,
+  "word_count": 9075,
+  "source_files": 47,
+  "source_hashes_unchanged": true,
+  "visual_review": "All 25 pages inspected in seven contact sheets; no clipping, table overlap, blank spill pages or glyph defects observed.",
+  "new_models_fitted": 0,
+  "protected_outcomes_read": false,
+  "scope": "Report and source consistency only; no new scientific validation or independent confirmation."
+}

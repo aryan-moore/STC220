@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="792pt" height="562.68pt" viewBox="0 0 792 562.68" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-08T23:29:07.792891</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 562.68 
+L 792 562.68 
+L 792 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 25.2 530.28 
+L 257.76 530.28 
+Q 264.96 530.28 264.96 523.08 
+L 264.96 62.64 
+Q 264.96 55.44 257.76 55.44 
+L 25.2 55.44 
+Q 18 55.44 18 62.64 
+L 18 523.08 
+Q 18 530.28 25.2 530.28 
+z
+" clip-path="url(#p7ff204c359)" style="fill: #ffffff; stroke: #333333; stroke-width: 2.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 32.4 120.24 
+L 250.56 120.24 
+" clip-path="url(#p7ff204c359)" style="fill: none; stroke: #b8b8b8; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 281.52 530.28 
+L 514.08 530.28 
+Q 521.28 530.28 521.28 523.08 
+L 521.28 62.64 
+Q 521.28 55.44 514.08 55.44 
+L 281.52 55.44 
+Q 274.32 55.44 274.32 62.64 
+L 274.32 523.08 
+Q 274.32 530.28 281.52 530.28 
+z
+" clip-path="url(#p7ff204c359)" style="fill: #ffffff; stroke: #333333; stroke-width: 2.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 288.72 120.24 
+L 506.88 120.24 
+" clip-path="url(#p7ff204c359)" style="fill: none; stroke: #b8b8b8; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 537.84 530.28 
+L 770.4 530.28 
+Q 777.6 530.28 777.6 523.08 
+L 777.6 62.64 
+Q 777.6 55.44 770.4 55.44 
+L 537.84 55.44 
+Q 530.64 55.44 530.64 62.64 
+L 530.64 523.08 
+Q 530.64 530.28 537.84 530.28 
+z
+" clip-path="url(#p7ff204c359)" style="fill: #ffffff; stroke-dasharray: 8.8,5.5; stroke-dashoffset: 0; stroke: #333333; stroke-width: 2.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 545.04 120.24 
+L 763.2 120.24 
+" clip-path="url(#p7ff204c359)" style="fill: none; stroke: #b8b8b8; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="33.84" y="85.223" transform="rotate(-0 33.84 85.223)">Statistical uncertainty</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #555555" x="33.84" y="107.312" transform="rotate(-0 33.84 107.312)">how precise is R?</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="33.84" y="147.229" transform="rotate(-0 33.84 147.229)">Clustered 95% CIs</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #555555" transform="translate(33.84 170.7747)">pitches in one game are</text>
+    <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #555555" transform="translate(33.84 195.9091)">not independent</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="33.84" y="231.469" transform="rotate(-0 33.84 231.469)">Development CIs</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #555555" transform="translate(33.84 255.11095)">widest of game-only and</text>
+    <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #555555" transform="translate(33.84 280.1491)">game + team / catcher /</text>
+    <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #555555" transform="translate(33.84 305.2835)">pitcher clustering</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="33.84" y="337.669" transform="rotate(-0 33.84 337.669)">Reserved-test CIs</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #555555" transform="translate(33.84 361.2147)">clustered by game;</text>
+    <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #555555" transform="translate(33.84 388.2691)">set before access</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="33.84" y="421.909" transform="rotate(-0 33.84 421.909)">Cluster sign-flip test</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #555555" transform="translate(33.84 445.4547)">3,999 draws: p = 0.00025,</text>
+    <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #555555" transform="translate(33.84 470.5891)">the smallest possible</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="290.16" y="85.223" transform="rotate(-0 290.16 85.223)">Robustness</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #555555" x="290.16" y="107.312" transform="rotate(-0 290.16 107.312)">same development games</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="290.16" y="147.229" transform="rotate(-0 290.16 147.229)">10 alternative models</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #555555" transform="translate(290.16 171.67095)">R from 0.637 to 0.674;</text>
+    <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #555555" transform="translate(290.16 197.68535)">all CIs below 1</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="290.16" y="231.469" transform="rotate(-0 290.16 231.469)">Stricter eligibility</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #555555" transform="translate(290.16 256.79095)">240 calls removed:</text>
+    <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #555555" transform="translate(290.16 281.68535)">R = 0.640</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="290.16" y="315.709" transform="rotate(-0 290.16 315.709)">Leave one team out</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #555555" transform="translate(290.16 341.1272)">30 refits: R from</text>
+    <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #555555" transform="translate(290.16 365.92535)">0.624 to 0.666</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="290.16" y="399.949" transform="rotate(-0 290.16 399.949)">Bayesian team model</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #555555" x="290.16" y="423.97595" transform="rotate(-0 290.16 423.97595)">0.622 [0.512, 0.754]</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="290.16" y="462.229" transform="rotate(-0 290.16 462.229)">Original smoother</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(290.16 486.7022)">risk-ratio ratio 0.823;</text>
+    <text style="font-weight: 700; font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(290.16 511.0616)">p = 0.144, not significant</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="546.48" y="85.223" transform="rotate(-0 546.48 85.223)">Reserved validation</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #555555" x="546.48" y="107.312" transform="rotate(-0 546.48 107.312)">483 games · 67,743 calls</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="546.48" y="147.229" transform="rotate(-0 546.48 147.229)">Frozen procedure</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #555555" transform="translate(546.48 172.59845)">model and rule sealed</text>
+    <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #555555" transform="translate(546.48 196.80535)">before access; run once</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="546.48" y="231.469" transform="rotate(-0 546.48 231.469)">Decision rule</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #555555" transform="translate(546.48 256.78345)">entire 95% CI for R</text>
+    <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #555555" transform="translate(546.48 281.97285)">below 1</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="546.48" y="315.709" transform="rotate(-0 546.48 315.709)">Result: met</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #555555" x="546.48" y="339.73595" transform="rotate(-0 546.48 339.73595)">R = 0.666 [0.502, 0.883]</text>
+   </g>
+   <g id="text_31">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="546.48" y="377.989" transform="rotate(-0 546.48 377.989)">Scope</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #555555" transform="translate(546.48 401.5347)">tests R only, not the</text>
+    <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #555555" transform="translate(546.48 426.6691)">−21% / −40% changes</text>
+   </g>
+   <g id="text_33">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="546.48" y="462.229" transform="rotate(-0 546.48 462.229)">Limits</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #555555" transform="translate(546.48 486.5747)">same season and teams;</text>
+    <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #555555" transform="translate(546.48 511.00535)">self-sealed protocol</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 15px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #555555" x="18" y="553.035" transform="rotate(-0 18 553.035)">Robustness and Bayesian checks reuse the development games: supporting evidence, not new samples.</text>
+   </g>
+  </g>
+  <g id="text_36">
+   <text style="font-weight: 700; font-size: 27px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="30.24" y="28.8" transform="rotate(-0 30.24 28.8)">Testing the Reliability of Our Findings</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p7ff204c359">
+   <rect x="0" y="51.84" width="792" height="510.84"/>
+  </clipPath>
+ </defs>
+</svg>

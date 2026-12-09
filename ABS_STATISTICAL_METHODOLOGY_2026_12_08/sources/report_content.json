@@ -1,0 +1,1524 @@
+[
+  {
+    "title": "1. Study purpose and the analysis that was actually performed",
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "Our final project studies how the number of ABS challenges available to a team is associated with its decisions to request reviews, the success of the reviews it selects, and the official corrections it obtains. The central comparison is one versus two remaining challenges in tracked regulation adverse-call opportunities. We analyze batting and defense separately because their original-call populations and information sets differ. This is an observational study with extensive prior exploration."
+      },
+      {
+        "kind": "paragraph",
+        "text": "The project developed in stages. The original analysis used a rich availability model and overlap weights to compare review frequency, selected success and correction yield. A common-support audit then examined how fine comparison cells changed the represented opportunities and correction events. A spatial extension modeled request probability directly. The final audit supplied simpler nested request models and common game folds. Value analyses and five later focused investigations examined specific extensions. These stages are complementary, but they do not all estimate the same quantity."
+      },
+      {
+        "kind": "table",
+        "headers": [
+          "Analysis family",
+          "Statistical question",
+          "Role in this report"
+        ],
+        "rows": [
+          [
+            "Core opportunity accounting",
+            "How do request rates, selected success and official correction yield differ?",
+            "Primary descriptive framework"
+          ],
+          [
+            "Simple request regressions",
+            "Does the request association persist after context and continuous geometry adjustment?",
+            "Preferred baseline for request behavior"
+          ],
+          [
+            "Overlap and strict support",
+            "Which population is being compared, and how does restriction change it?",
+            "Target and methodology sensitivity"
+          ],
+          [
+            "Location, value and focused checks",
+            "Does the association vary by location or role; is there incremental predictive or strategic information?",
+            "Separately labeled extensions"
+          ]
+        ],
+        "widths": [
+          0.25,
+          0.45,
+          0.3
+        ]
+      },
+      {
+        "kind": "note",
+        "text": "This report explains completed analyses and their recorded specifications. It does not conduct new hypothesis tests, refit models, open reserved outcomes, or redesign the poster. Results are included to make the methods concrete, rather than to replace the project's full result ledgers."
+      },
+      {
+        "kind": "source",
+        "text": "Core source packages: abs_inventory_paper; abs_poster_final; ABS_METHODS_AUDIT_2026_12_08; ABS_FINAL_SCIENTIFIC_AUDIT_2026_12_08. Later focused work is attributed explicitly."
+      }
+    ]
+  },
+  {
+    "title": "2. Data sources, sample construction and protected games",
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "The underlying project source is the local MLB.sqlite database and linked official review records. The final analyses use preserved, previously authorized caches instead of re-querying a full-season database. The frozen split authorizes 603 original training games and 1,339 exploration games. A further 483 reserved games are used only as identifiers for exclusion assertions; their outcomes remain closed. The main final estimates use the 1,339 exploration games, not a new independent test sample."
+      },
+      {
+        "kind": "table",
+        "headers": [
+          "Eligibility stage",
+          "Batting branch",
+          "Defensive branch"
+        ],
+        "rows": [
+          [
+            "Permitted raw event rows",
+            "395,843",
+            "395,843"
+          ],
+          [
+            "Regulation innings1-9",
+            "390,457",
+            "390,457"
+          ],
+          [
+            "Delivered regulation pitches",
+            "389,569",
+            "389,569"
+          ],
+          [
+            "Original adverse called pitches",
+            "62,944",
+            "140,100"
+          ],
+          [
+            "Ordinary called description",
+            "62,944",
+            "140,100"
+          ],
+          [
+            "Exclude pitchouts",
+            "62,944",
+            "140,100"
+          ],
+          [
+            "Exclude position-player proxy",
+            "62,832",
+            "139,804"
+          ],
+          [
+            "Valid geometry",
+            "62,803",
+            "139,730"
+          ],
+          [
+            "One or two challenges remaining",
+            "58,503",
+            "129,786"
+          ]
+        ],
+        "widths": [
+          0.56,
+          0.22,
+          0.22
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "The initial event stream is shared by both branches and must not be added across roles. Event rows are not all physically delivered pitches: automatic events and extra innings are removed before the ordinary regulation opportunity population is formed. Batting opportunities are original called strikes; defensive opportunities are original called balls. Swinging pitches cannot enter the request denominator. We require usable location and zone bounds and one or two challenges available to the eligible side."
+      },
+      {
+        "kind": "paragraph",
+        "text": "The final opportunity cohort contains 188,289 distinct pitches: 58,503 batting and 129,786 defensive opportunities. A conservative position-player-pitching proxy and ordinary-call checks are applied. However, per-pitch ABS outages and every exceptional legal restriction are not independently certified. Accordingly, we call this an eligible-opportunity proxy, rather than claiming complete official legal eligibility."
+      },
+      {
+        "kind": "source",
+        "text": "Sources: ABS_METHODS_AUDIT_2026_12_08/results/sample_construction.csv; raw_counts.csv; results/exploratory_directions/game_split.csv. Earlier tables with a different ordering of filters can have different intermediate counts while ending at the same pitch keys."
+      }
+    ]
+  },
+  {
+    "title": "3. Linking reviews and reconstructing information available before a pitch",
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "The canonical pitch key is (game_pk, at_bat_number, pitch_number). Review records are joined to pitch records on this key, with uniqueness checks to prevent duplicated reviews or expanded denominators. Reviewed pitches require special handling because the saved Statcast description can reflect the corrected call. We restore the original umpire call using the review record's original_call field before deciding which role had an adverse-call opportunity."
+      },
+      {
+        "kind": "subheading",
+        "text": "Pre-review inventory"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Each team begins regulation with two challenges shared between offense and defense. Inventory is measured immediately before the current review decision. A failed challenge decreases the team's bank by one; a successful review preserves it. Therefore, a failed current review is counted under the bank it had before failing. Applying the failure first would introduce outcome-dependent exposure misclassification. The earlier audit independently replayed 566,002 permitted regulation event rows and 8,246 completed reviews without an inventory discrepancy."
+      },
+      {
+        "kind": "equation",
+        "text": "k_i = 2 - F_i,     Z_i = 1{k_i = 1}"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Here F_i is the number of prior unsuccessful team reviews in regulation. Every primary opportunity with one remaining has one previous failure; every opportunity with two remaining has none. Prior successful reviews can occur at either bank. This structural relationship is why adding a prior-failure control cannot isolate a separate causal effect of inventory."
+      },
+      {
+        "kind": "subheading",
+        "text": "Lagged histories and missing data"
+      },
+      {
+        "kind": "paragraph",
+        "text": "In later history-adjusted analyses, own/opponent successful reviews and opportunity histories use strictly earlier pitch keys. The current review is excluded from its own predictors. The focused protocol removed own and opposing total-review counts when code review showed that review totals together with successes mechanically determine bank state. Retaining them would eliminate the very exposure variation under study."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Missing current location or zone bounds leads to exclusion, not location imputation. One official batting overturn lacked valid geometry and is excluded consistently from all three primary outcomes: 2,605 regulation batting reviews become 2,604 included reviews. All 3,103 defensive reviews remain. Missing speed uses a fixed 90-mph fill plus an indicator in the original availability model; later model families have their own documented median/indicator rules. A known within-plate-appearance count anomaly is disclosed rather than silently repaired."
+      },
+      {
+        "kind": "source",
+        "text": "Sources: original_call_restoration.csv; inventory_replay_by_game.csv; data_model_audit.json in the methods audit; ABS_FIVE_FOCUSED_2026_12_08/audit.py and Protocol_addendum.txt."
+      }
+    ]
+  },
+  {
+    "title": "4. Outcomes, denominators and compatible accounting",
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "Let A_i indicate an actual review request and Y_i indicate an official successful correction on an opportunity. Y_i is one only when a review was requested and officially overturned. An unreviewed call has Y_i=0 realized corrections; that coding does not say that ABS would have upheld the call. Its hypothetical verdict remains missing. Among requested reviews, success is observed as S_i."
+      },
+      {
+        "kind": "equation",
+        "text": "R_k = requests / opportunities;  Q_k = corrections / requests;  C_k = corrections / opportunities"
+      },
+      {
+        "kind": "equation",
+        "text": "C_k = R_k Q_k"
+      },
+      {
+        "kind": "table",
+        "headers": [
+          "Role",
+          "Bank",
+          "Calls",
+          "Requests",
+          "Corrections",
+          "R /1000",
+          "Q (%)",
+          "C /1000"
+        ],
+        "rows": [
+          [
+            "Batter",
+            "1",
+            "16,567",
+            "755",
+            "352",
+            "45.57",
+            "46.62",
+            "21.25"
+          ],
+          [
+            "Batter",
+            "2",
+            "41,936",
+            "1,849",
+            "942",
+            "44.09",
+            "50.95",
+            "22.46"
+          ],
+          [
+            "Defense",
+            "1",
+            "37,321",
+            "746",
+            "435",
+            "19.99",
+            "58.31",
+            "11.66"
+          ],
+          [
+            "Defense",
+            "2",
+            "92,465",
+            "2,357",
+            "1,364",
+            "25.49",
+            "57.87",
+            "14.75"
+          ]
+        ],
+        "widths": [
+          0.13,
+          0.07,
+          0.12,
+          0.12,
+          0.13,
+          0.11,
+          0.11,
+          0.11
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "R describes how often a team requests review when it can. Q describes accuracy among the pitches selected for review. C describes realized corrections per offered adverse call. None is the fraction of all truly incorrect calls corrected, because unreviewed rulings are not observed. Success among requests is a selected outcome; it cannot directly measure how well all opportunities were judged."
+      },
+      {
+        "kind": "subheading",
+        "text": "Why the same weights matter"
+      },
+      {
+        "kind": "paragraph",
+        "text": "For weighted analyses, we use the same opportunity weights for requests and realized corrections, then obtain selected success as their ratio. Thus R_k=(sum w_i A_i)/(sum w_i), C_k=(sum w_i Y_i)/(sum w_i), and Q_k=(sum w_i Y_i)/(sum w_i A_i). The identity holds exactly. Multiplying estimates from separate regressions with different target populations would generally break this accounting."
+      },
+      {
+        "kind": "paragraph",
+        "text": "For example, the raw defensive one-remaining group has 746 requests and 435 official corrections in 37,321 opportunities. Its request rate is 19.99 per 1,000, selected success is 58.31%, and correction yield is 11.66 per 1,000. A higher Q can coexist with a lower C if requests are sufficiently less frequent."
+      },
+      {
+        "kind": "source",
+        "text": "Sources: raw_counts.csv and primary_results.csv in ABS_METHODS_AUDIT_2026_12_08; abs_inventory_paper/scripts/methods.py."
+      }
+    ]
+  },
+  {
+    "title": "5. Reconstructing pitch geometry",
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "Pitch geometry is computed from recorded pitch-center coordinates in feet, each batter's reported lower and upper zone bounds, a 17-inch plate-width reference rectangle, and a modeled ball radius of 1.45 inches. We use the distance to the rectangle expanded by the ball radius, with rounded corners. This allows a ball's edge to touch the zone even when its center is outside the unexpanded rectangle."
+      },
+      {
+        "kind": "equation",
+        "text": "u = 12|plate_x| - 8.5;     v = 12 max(sz_bot - plate_z, plate_z - sz_top)"
+      },
+      {
+        "kind": "equation",
+        "text": "D = sqrt[max(u,0)^2 + max(v,0)^2] + min[max(u,v),0] - 1.45"
+      },
+      {
+        "kind": "equation",
+        "text": "M = D for batting;     M = -D for defense"
+      },
+      {
+        "kind": "paragraph",
+        "text": "D is positive outside the expanded zone. The challenger-oriented margin M reverses the sign for defense so that positive M favors an overturn for either role in the reconstruction. Distances are computed in physical inches before coordinate normalization. At corners, Euclidean distance is essential: using only a side distance would create a different boundary."
+      },
+      {
+        "kind": "equation",
+        "text": "X = plate_x / (17/24) x stance_sign;    Z_height = (plate_z - sz_bot)/(sz_top - sz_bot)"
+      },
+      {
+        "kind": "paragraph",
+        "text": "For spatial displays, stance_sign is -1 for a right-handed batter and +1 for a left-handed batter, so positive normalized horizontal position denotes the batter's inside side. Normalized height is zero at the reported bottom and one at the top. Physical margin, normalized position and edge sector are derived jointly from the same pitch and remain mutually consistent in model predictions."
+      },
+      {
+        "kind": "table",
+        "headers": [
+          "Geometry region",
+          "Rule in inches",
+          "Interpretation"
+        ],
+        "rows": [
+          [
+            "Call-favoring far",
+            "M < -3",
+            "Far toward agreement with the initial call"
+          ],
+          [
+            "Call-favoring near",
+            "-3 <= M < -1",
+            "Closer to the reconstructed boundary"
+          ],
+          [
+            "Borderline",
+            "-1 <= M <= 1",
+            "Near the reconstructed boundary"
+          ],
+          [
+            "Overturn-favoring",
+            "M > 1",
+            "More clearly favors reversal in the reconstruction"
+          ]
+        ],
+        "widths": [
+          0.25,
+          0.25,
+          0.5
+        ]
+      },
+      {
+        "kind": "note",
+        "text": "These are reconstructed geometry classifications, not official ABS outcomes on unreviewed calls. Reported bounds, coordinate measurement planes and actual ABS parameters can differ. Radius/buffer sensitivities probe particular assumptions; a fixed-fit reclassification is not a full refit under a new measurement model."
+      },
+      {
+        "kind": "source",
+        "text": "Sources: abs_spatial_challenge_extension/scripts/common.py and prepare.py; final audit baseline.py; spatial review report."
+      }
+    ]
+  },
+  {
+    "title": "6. Estimands: defining what each comparison averages over",
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "An estimand is the quantity a statistical procedure is trying to estimate. Merely applying several estimators to the same file does not make their estimands identical. In this project, both the outcome and the opportunity population must be named. Unless stated otherwise, a contrast is one remaining minus two remaining, calculated separately by role."
+      },
+      {
+        "kind": "table",
+        "headers": [
+          "Comparison",
+          "Target and interpretation"
+        ],
+        "rows": [
+          [
+            "Raw rates",
+            "Observed opportunities in each actual bank, with their different covariate distributions"
+          ],
+          [
+            "Pooled regression standardization",
+            "Both bank predictions averaged over the same empirical opportunities within a role or declared region"
+          ],
+          [
+            "Original overlap weighting",
+            "Observed outcomes weighted toward measured covariate overlap; each bank's weights are normalized separately"
+          ],
+          [
+            "Pooled h standardization",
+            "Both model predictions averaged with saved h=e(1-e) weights; a bridge toward an overlap target, not the identical finite-sample estimator"
+          ],
+          [
+            "Strict common cells",
+            "Only qualifying contexts, often with harmonic cell weights; the excluded calls are outside the estimand"
+          ],
+          [
+            "Favorable defensive value",
+            "M>1 defensive opportunities, sometimes further restricted to supported broad count/inning cells"
+          ],
+          [
+            "Dynamic replay",
+            "Model-based sequential reward on recorded opportunity paths in 1,338 completion-proxy games"
+          ]
+        ],
+        "widths": [
+          0.3,
+          0.7
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "The pooled standardization estimand is theta_z(T)=sum_i w_i(T) m(z,X_i), with weights normalized over target T. The risk difference is theta_1-theta_0. If T is a geometry region, both inventories are averaged over the same observed covariates inside that region. If T changes, so can the answer even when the fitted function does not."
+      },
+      {
+        "kind": "paragraph",
+        "text": "The original overlap target is different from the full empirical population. New h-target intervals condition on the saved availability scores, whereas the original weighting intervals include first-order estimation of those scores. Those uncertainty scopes must remain visible. Likewise, a favorable-pitch contrast per 100 such pitches cannot be compared numerically with a full-cohort contrast per 1,000 all opportunities."
+      },
+      {
+        "kind": "note",
+        "text": "Setting inventory to one and two in a fitted equation creates a standardized model contrast. It is not automatically an intervention: current geometry and game history may respond to earlier inventory, and one remaining necessarily follows an earlier failure. We use associative language throughout."
+      },
+      {
+        "kind": "source",
+        "text": "Sources: final audit protocol.txt and model_estimates.csv; original weighting methods; defensive value and EV methods reports."
+      }
+    ]
+  },
+  {
+    "title": "7. The simplified request models and their specifications",
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "The final audit fits four nested logistic request models to each role, using A_i as the response. Logistic regression keeps fitted request probabilities between zero and one. Its conditional linear predictor is transformed by expit(eta)=1/(1+exp(-eta)). The models are deliberately simpler than the original participant-rich propensity model."
+      },
+      {
+        "kind": "equation",
+        "text": "M0: logit Pr(A_i=1) = alpha + tau Z_i"
+      },
+      {
+        "kind": "equation",
+        "text": "M1: logit Pr(A_i=1) = alpha + tau Z_i + X_context,i beta"
+      },
+      {
+        "kind": "equation",
+        "text": "M2: logit Pr(A_i=1) = alpha + tau Z_i + X_context,i beta + G_i gamma"
+      },
+      {
+        "kind": "equation",
+        "text": "M3: logit Pr(A_i=1) = M2 linear predictor + Z_i L_i delta"
+      },
+      {
+        "kind": "table",
+        "headers": [
+          "Model",
+          "What is added",
+          "Full-fit columns per role"
+        ],
+        "rows": [
+          [
+            "M0",
+            "Inventory indicator only; exact raw proportions are also reported",
+            "2"
+          ],
+          [
+            "M1",
+            "Essential game context",
+            "70"
+          ],
+          [
+            "M2",
+            "Continuous physical/normalized geometry and edge main effects",
+            "95"
+          ],
+          [
+            "M3",
+            "Inventory by margin-basis and edge interactions",
+            "107"
+          ]
+        ],
+        "widths": [
+          0.13,
+          0.7,
+          0.17
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "M1 includes categorical ball-strike count, inning, outs, base occupancy, team, month, batting stance, pitcher hand and opposing inventory. Own-score differential clipped at +/-5 and a home-team indicator are numeric terms. The model has no individual player indicators or detailed review histories. Thus it provides a simple measured-context baseline rather than an attempt to absorb every available feature."
+      },
+      {
+        "kind": "paragraph",
+        "text": "M2 adds a cubic B-spline in margin clipped to [-12,12] inches with knots -3,-1,0,1,3; cubic bases in mirrored horizontal position clipped to [-2.5,2.5] with knots -1,0,1; and normalized height clipped to [-0.75,1.75] with knots 0,0.5,1. It also includes a clipped horizontal-by-height product and four edge indicators. M3 interacts inventory with the eight margin-basis columns and four edge indicators. Main effects remain present."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Spline columns allow smooth nonlinear associations without fitting independent effects in many tiny cells. Knots and clipping bounds are fixed in the declared protocol. Clipping limits leverage from distant tails but also imposes a model approximation there. Categorical reference levels and numeric scales are learned from the fitting sample; they are relearned using training folds only during validation."
+      },
+      {
+        "kind": "source",
+        "text": "Source: ABS_FINAL_SCIENTIFIC_AUDIT_2026_12_08/scripts/baseline.py, Design and geometry; model_fits.csv and model_coefficients.csv."
+      }
+    ]
+  },
+  {
+    "title": "8. Ridge fitting, numerical checks and why complexity was limited",
+    "blocks": [
+      {
+        "kind": "equation",
+        "text": "beta_hat = argmin_beta {sum_i [log(1+exp(x_i beta)) - A_i x_i beta] + 0.5 sum_(j>0) beta_j^2}"
+      },
+      {
+        "kind": "paragraph",
+        "text": "The objective is summed Bernoulli negative log likelihood plus a fixed ridge penalty. In the simple models every coefficient except the intercept is penalized, including inventory and interaction terms. All non-intercept design columns, including dummy indicators and interaction columns, are centered and scaled by their fitting-sample standard deviation; constant columns use a scale of one. C_ridge=1 refers to this sum-loss penalty convention, not to a per-observation mean loss. No penalty search was performed."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Ridge discourages extreme coefficients and stabilizes correlated spline and sparse categorical columns. It does not remove misspecification or guarantee unbiased estimates. The regularization strength is part of the chosen model and is held fixed in uncertainty calculations. The later focused models use a different penalty pattern: focal exposure terms are unpenalized and participant indicators receive stronger penalties. Those specifications are described separately rather than called the same model."
+      },
+      {
+        "kind": "subheading",
+        "text": "Optimization and verification"
+      },
+      {
+        "kind": "paragraph",
+        "text": "The simple models begin with L-BFGS-B optimization and then use Newton steps to polish the score equations. The penalized Hessian is X'WX+P, with W_i=p_i(1-p_i) and P the diagonal penalty matrix. Fits must have maximum absolute gradient below 10^-4. All eight full models and forty five-fold request fits meet that threshold. This checks numerical convergence, not scientific validity."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Saved artifacts retain coefficient names, centering/scaling constants, full-fit losses, parameter counts and gradient diagnostics. The independent final verification reconstructs full-fit likelihoods, standardized estimates and out-of-fold losses from saved artifacts, and compares analytic standardization derivatives with finite differences. Checking equations rather than only an optimizer success flag helps distinguish numerical errors from an unfavorable scientific result."
+      },
+      {
+        "kind": "subheading",
+        "text": "What earns added complexity"
+      },
+      {
+        "kind": "paragraph",
+        "text": "M1 is justified because game-context composition materially changes the batting association. M2 earns its added complexity through a large improvement in grouped request prediction and the scientific importance of pitch location. M3 does not improve average grouped scores, so it is retained as a selectivity check rather than the primary behavior model. Good prediction does not prove that a contrast is causally identified; it provides a separate check on the fitted conditional mean."
+      },
+      {
+        "kind": "source",
+        "text": "Sources: final audit baseline.py, verification_checks.csv and results/verification.json. No new fit was run to write this report."
+      }
+    ]
+  },
+  {
+    "title": "9. Standardized predictions and effect-size interpretation",
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "After fitting a request model, we make two predictions for every target opportunity: one using one remaining and the other using two. All other observed covariates, including mutually consistent coordinates and physical margin, remain fixed. We then average each set of predictions over the same target weights. This places the inventory groups on a common measured opportunity distribution."
+      },
+      {
+        "kind": "equation",
+        "text": "theta_1 = sum_i w_i expit(x_i(1) beta_hat);  theta_0 = sum_i w_i expit(x_i(0) beta_hat)"
+      },
+      {
+        "kind": "equation",
+        "text": "RD = theta_1 - theta_0;    PR = theta_1/theta_0;    relative decline = 1 - PR"
+      },
+      {
+        "kind": "table",
+        "headers": [
+          "Role",
+          "Model",
+          "One (%)",
+          "Two (%)",
+          "RD /1000 [game 95% CI]"
+        ],
+        "rows": [
+          [
+            "Batter",
+            "M1",
+            "3.63",
+            "4.89",
+            "-12.64 [-16.11, -9.17]"
+          ],
+          [
+            "Batter",
+            "M2",
+            "3.67",
+            "4.85",
+            "-11.81 [-15.14, -8.49]"
+          ],
+          [
+            "Batter",
+            "M3",
+            "3.66",
+            "4.85",
+            "-11.90 [-15.23, -8.58]"
+          ],
+          [
+            "Defense",
+            "M1",
+            "1.66",
+            "2.77",
+            "-11.11 [-12.81, -9.42]"
+          ],
+          [
+            "Defense",
+            "M2",
+            "1.62",
+            "2.77",
+            "-11.56 [-13.10, -10.01]"
+          ],
+          [
+            "Defense",
+            "M3",
+            "1.61",
+            "2.77",
+            "-11.66 [-13.19, -10.12]"
+          ]
+        ],
+        "widths": [
+          0.14,
+          0.1,
+          0.14,
+          0.14,
+          0.48
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "The conditional odds ratio is a different quantity from the standardized probability ratio. With no interactions, it is exp(tau) on the raw indicator scale; because design columns were standardized, the saved inventory coefficient must be divided by the inventory column's scale before exponentiating. With interactions, the odds shift depends on the location/context values and must include the interaction columns. We do not interpret a standardized coefficient as a one-unit raw exposure effect without this conversion."
+      },
+      {
+        "kind": "paragraph",
+        "text": "In M2 the pooled request probability ratios are about 0.756 for batting and 0.584 for defense. These are relative differences on each role's own opportunity distribution. They do not constitute a formal role-interaction test. That test is provided by the later pooled-role model. Raw batting requests are slightly more frequent with one remaining; the negative adjusted contrast therefore depends materially on measured composition adjustment."
+      },
+      {
+        "kind": "note",
+        "text": "A larger absolute risk difference in a high-request region does not itself prove a different response to location. Even a constant odds ratio can create different risk differences because the logistic link is nonlinear. Standardization clarifies the target, but cannot supply unobserved player confidence or otherwise remove confounding."
+      },
+      {
+        "kind": "source",
+        "text": "Sources: final audit model_estimates.csv; raw_request_estimates.csv. Intervals in this table use game clustering; separate two-way team intervals are in the saved estimates."
+      }
+    ]
+  },
+  {
+    "title": "10. The original availability model and overlap weights",
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "The original rich logistic model has a different response: Z_i, the indicator of one remaining. It estimates e(X_i)=Pr(Z_i=1|X_i), an availability propensity, not a request or overturn probability. Separate role fits have 1,813 batting and 1,829 defensive columns. Calling every model in the project a logistic model without naming its response would conceal this distinction."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Its context includes inning, outs, bases, score categories clipped to +/-5, month with March pooled into April, eligible team, hands, count-by-stance, opposing inventory, starter status and zone height/missingness. Workload is prior delivered pitcher-game count divided by 100 and squared; plate-appearance pitch index is capped at 12, divided by 10 and squared. The horizontal cubic basis uses physical x clipped to +/-2.5 feet with knots -1,-0.5,0,0.5,1; the normalized-height basis uses bounds -0.75,1.75 and knots 0,0.25,0.5,0.75,1. Main bases and tensor products are included. Margin is clipped to +/-12 inches and divided by 12, with a positive-side indicator and hinges at -6,-3,-1,-0.5,0,0.5,1,3,6 inches. Sector, pitch type and speed terms are added. Context/basis columns are standardized; full unscaled indicator blocks for batter, pitcher, catcher, team and home team are appended. Some team representations are redundant, so ridge stabilizes the fit."
+      },
+      {
+        "kind": "equation",
+        "text": "e_i = expit(X_i beta_e);     w_i = 1-e_i if Z_i=1;     w_i = e_i if Z_i=0"
+      },
+      {
+        "kind": "equation",
+        "text": "R_k = sum_(i:k_i=k) w_i A_i / sum_(i:k_i=k) w_i"
+      },
+      {
+        "kind": "paragraph",
+        "text": "The same normalized weights produce correction means and their ratio-based selected success. Weights are bounded by one and emphasize covariate profiles that are plausible under both inventories. Under an ideal correctly specified propensity model, the intended common density is proportional to e(X){1-e(X)}f(X), the overlap population. This is not the complete pitch population or a randomized comparison."
+      },
+      {
+        "kind": "paragraph",
+        "text": "For a real illustrated defensive pitch, the saved propensity is 0.459569 and the one-remaining weight is 0.540431. With one-remaining total defensive weight 19,774.28, that pitch's normalized contribution is about 0.00002733, or 0.02733 corrections per 1,000 if it is a successful review. The pitch can receive nonzero smooth overlap weight while failing the exact-cell rule; weighting does not manufacture an observed same-cell counterpart."
+      },
+      {
+        "kind": "paragraph",
+        "text": "We retain original overlap estimates for compatible three-outcome accounting and sensitivity. They should not be treated as a more credible behavior baseline solely because they use more variables. The same confounding and geometry-measurement limits remain. Ridge weighting also does not automatically inherit every exact-balance property proved for unpenalized logistic weighting."
+      },
+      {
+        "kind": "source",
+        "text": "Sources: abs_inventory_paper/scripts/methods.py, overlap; full_model_specification.csv and worked_pitch_weight.json in the methods audit. Methodological background: Li, Morgan and Zaslavsky (2018)."
+      }
+    ]
+  },
+  {
+    "title": "11. Balance, effective sample size and propensity overfitting",
+    "blocks": [
+      {
+        "kind": "equation",
+        "text": "SMD_j = (weighted mean_1,j - weighted mean_0,j) / pooled unweighted within-bank SD_j"
+      },
+      {
+        "kind": "equation",
+        "text": "ESS = (sum_i w_i)^2 / sum_i w_i^2"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Balance is assessed over the full saved feature set, using one fixed pooled within-bank standard deviation for each feature before and after weighting. The largest absolute original standardized differences fall from about 0.659 to 0.025 for batting and from 0.664 to 0.016 for defense. The familiar 0.10 reference is a diagnostic convention, not a hypothesis test or a certificate that unmeasured variables are balanced."
+      },
+      {
+        "kind": "table",
+        "headers": [
+          "Defense bank",
+          "Target",
+          "Weight restricted to",
+          "ESS"
+        ],
+        "rows": [
+          [
+            "1",
+            "full",
+            "opportunity",
+            "32082"
+          ],
+          [
+            "1",
+            "full",
+            "correction",
+            "369"
+          ],
+          [
+            "1",
+            "strict",
+            "opportunity",
+            "29247"
+          ],
+          [
+            "1",
+            "strict",
+            "correction",
+            "50"
+          ],
+          [
+            "2",
+            "full",
+            "opportunity",
+            "52721"
+          ],
+          [
+            "2",
+            "full",
+            "correction",
+            "808"
+          ],
+          [
+            "2",
+            "strict",
+            "opportunity",
+            "47193"
+          ],
+          [
+            "2",
+            "strict",
+            "correction",
+            "100"
+          ]
+        ],
+        "widths": [
+          0.18,
+          0.2,
+          0.38,
+          0.24
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Opportunity ESS describes concentration of weights. Replacing weights by wA or wY describes concentration among requests or observed corrections. The success-weight ESS after strict restriction is only about 50 and 100 on defense, despite much larger opportunity ESS. ESS is neither an independent-game count nor new observations created by weighting."
+      },
+      {
+        "kind": "subheading",
+        "text": "Grouped validation of the original propensity"
+      },
+      {
+        "kind": "paragraph",
+        "text": "The final audit exactly recovered the saved original coefficients and scores, then refit the unchanged propensity specification within the same five game folds used by the simple request models. Encoders and scales were fit within training folds. In-sample availability AUCs of 0.825/0.817 fall to 0.691/0.681 out of fold, with calibration slopes 0.458/0.411. This reveals substantial apparent-fit optimism and overconfident availability scores."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Nevertheless, fold-fitted weights retain reasonable measured balance: maximum absolute SMD is 0.069 batting and 0.083 defense, with no measured design feature above 0.10. The diagnostic fold-weighted request contrasts are -13.38/-12.77 per 1,000; correction contrasts are -6.59/-5.72. These preserve the main directions but have fold-specific fitted targets. They are point sensitivities without newly estimated intervals, not replacements for the original inference."
+      },
+      {
+        "kind": "note",
+        "text": "Propensity prediction, covariate balance, event coverage and validity of an outcome comparison are distinct checks. High propensity AUC can mean the two inventories are easy to distinguish, rather than that their comparison is good. Propensity loss cannot be ranked numerically against request-model loss because the responses differ."
+      },
+      {
+        "kind": "source",
+        "text": "Sources: effective_sample_sizes.csv and balance_all_features.csv in the methods audit; final audit overlap_cv_*.csv and overlap_oof_balance.csv."
+      }
+    ]
+  },
+  {
+    "title": "12. Fine common support and the fixed-fit target bridge",
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "The original support rule forms cells by exact inning, the 12 ball-strike counts, actual batting stance, THREE score bands (<-2, -2 through +2, >+2), and EIGHT oriented-margin bands with cut points -3,-1,-0.5,0,0.5,1,3 inches. The combinatorial total is 9 x 12 x 2 x 3 x 8 = 5,184 cells per role. Score was not matched at every exact differential. A cell qualifies only with at least five opportunities from three distinct games at each inventory."
+      },
+      {
+        "kind": "paragraph",
+        "text": "This is a coarsened common-cell restriction, not nearest-neighbor propensity matching. No request or correction count enters qualification. However, outcome-free selection can still delete most events because events are concentrated in rare geometry/count contexts. The five-pitch/three-game floors are exploratory heuristics, not a power calculation, an exchangeability argument or a uniquely defensible support rule. In the reference cohort, the three-game requirement adds no exclusion beyond the five-pitch floor."
+      },
+      {
+        "kind": "paragraph",
+        "text": "There are 661 qualifying batting cells and 916 defensive cells. Defense retains 114,908/129,786 opportunities, 797/3,103 requests and 198/1,799 official corrections. Excluded calls have 107.61 corrections per 1,000 versus 1.72 retained. Of retained defensive cells, 95.96% have zero corrections at either bank. Nearly all retained corrections are at 0-0 because the event composition changed, not because a new first-pitch strategy was identified."
+      },
+      {
+        "kind": "table",
+        "headers": [
+          "Defense correction-yield comparison",
+          "One minus two /1000",
+          "Original working 95% CI"
+        ],
+        "rows": [
+          [
+            "full_overlap",
+            "-5.410",
+            "[-6.785, -4.035]"
+          ],
+          [
+            "full_fit_matched_target",
+            "-0.440",
+            "[-1.072, 0.193]"
+          ],
+          [
+            "matched_refit_overlap",
+            "-0.632",
+            "[-1.182, -0.082]"
+          ],
+          [
+            "strict_cell_weighting",
+            "-0.688",
+            "[-1.243, -0.133]"
+          ]
+        ],
+        "widths": [
+          0.48,
+          0.22,
+          0.3
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "The bridge first holds the full fitted availability function fixed, applies the strict mask, and renormalizes weights. It next refits the same rich model on retained rows, then compares the harmonic cell estimator. The fixed-fit restriction alone shifts the contrast by +4.970 per 1,000, with paired CI [3.662,6.278]. Most attenuation occurs before refitting. The path is an order-dependent accounting of targets and weights, not a decomposition of causal bias."
+      },
+      {
+        "kind": "paragraph",
+        "text": "For the strict cell estimator, cell h gets harmonic mass n_1h n_0h/(n_1h+n_0h), normalized across retained cells. Each inventory's cell mean is averaged using those common masses. This differs both from original overlap weighting and from pooled empirical cell weights used in later focused checks. Dropping distance cells retains 98.05% of defensive corrections; a much coarser rule retains 95.89%. These are diagnostics, not proof that a particular alternative mask is correct."
+      },
+      {
+        "kind": "source",
+        "text": "Sources: support_ladder.csv, support_composition.csv and target_bridge.csv in the final audit; abs_poster_final/tables/bridge_results.csv; original matched method."
+      }
+    ]
+  },
+  {
+    "title": "13. Uncertainty: clustered influence functions and paired contrasts",
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "Pitches in the same game share teams, players, umpires and history, so independent Bernoulli standard errors would be inappropriate. The analyses use first-order score/influence calculations, aggregate those contributions by dependence units, and apply cluster-based uncertainty conventions. The interval family must be identified because the original and simplified analyses do not use identical conventions."
+      },
+      {
+        "kind": "equation",
+        "text": "H = X' W X + P;    s_i = x_i (A_i - p_i);    g = derivative of theta with respect to beta"
+      },
+      {
+        "kind": "equation",
+        "text": "u_i(theta) = g' H^(-1) s_i + w_i [m_i - theta]"
+      },
+      {
+        "kind": "paragraph",
+        "text": "For pooled regression standardization, the first term propagates coefficient-estimation uncertainty through the predicted mean. The second accounts for averaging over an estimated empirical target distribution. For a difference, we subtract the two inventories' influence vectors. For ratios we use the delta method. The code centers influences before clustering. The expression above is schematic for a normalized target; the implementation evaluates its exact weighted gradient. For original overlap means the direct part is w_i(Y_i-theta)/sum(w), within bank; the fitted-weight part differentiates the weighted ratio through e_i. The weight derivative is -e_i(1-e_i)x_i for one remaining and +e_i(1-e_i)x_i for two, and the propensity score residual is Z_i-e_i."
+      },
+      {
+        "kind": "equation",
+        "text": "U_g = sum_(i in game g) u_i;    V_game = G/(G-1) sum_g U_g U_g'"
+      },
+      {
+        "kind": "equation",
+        "text": "V_game,team = V_game + V_team - V_game-by-team"
+      },
+      {
+        "kind": "paragraph",
+        "text": "The simple final models report game-clustered intervals using t(G-1), where G is 1,339 games. Separate two-way game/team intervals use t(29). The original overlap analysis considers game, actor, pitcher, batter, team and selected multiway inclusion-exclusion candidates; each scalar interval uses the largest candidate marginal variance and t(29). The later focused work uses an envelope of game and repeated-team/catcher/pitcher candidates. Choosing a maximum is a working sensitivity convention, not a proof of conservative coverage or one coherent covariance matrix for every displayed parameter."
+      },
+      {
+        "kind": "subheading",
+        "text": "Pairing is essential"
+      },
+      {
+        "kind": "paragraph",
+        "text": "A target change or model comparison is evaluated using the difference of row/game contributions from the same data. We do not subtract two CI endpoints or pretend estimates from shared pitches are independent. With subscripts denoting banks one and two, the compatible yield decomposition uses Delta C = Delta R (Q_1+Q_2)/2 + (R_1+R_2) Delta Q/2. Its components share covariance and are descriptive accounting, not causal pathways. In the original defensive overlap target they are about -7.84 and +2.43 corrections per 1,000, summing to -5.41."
+      },
+      {
+        "kind": "note",
+        "text": "These intervals condition on the chosen design, preprocessing, support mask and ridge penalty. They do not include shrinkage bias, the complete historical model/question search, all cross-game dependence, or unmeasured confounding. Some old ratios use log-scale intervals; newer probability ratios use direct delta intervals. Original weighting uncertainty includes score estimation; saved-h target sensitivity does not."
+      },
+      {
+        "kind": "source",
+        "text": "Sources: final audit baseline.py, influence/intervals; original methods.py, summarize/jacobian/overlap; focused analyze.py, variance/ci."
+      }
+    ]
+  },
+  {
+    "title": "14. Grouped validation, calibration and predictive comparisons",
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "The simple-model audit uses five shuffled folds of game IDs, seed 2201208. Both roles and every candidate model use the same game assignment. All pitches from a game stay in one fold; scalers and category encoders are learned from the other four folds. Each opportunity receives an out-of-fold prediction from a model that did not fit its game. Participants can still appear in both training and validation games, so this evaluates new games in the same player environment, not entirely unseen players."
+      },
+      {
+        "kind": "equation",
+        "text": "Log loss = -(1/n) sum_i [A_i log p_i + (1-A_i) log(1-p_i)]"
+      },
+      {
+        "kind": "equation",
+        "text": "Brier score = (1/n) sum_i (A_i-p_i)^2"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Lower log loss and Brier are better. Log loss particularly penalizes confident wrong predictions. AUC measures ranking, but can be high when easy far-away calls dominate; it does not assess probability accuracy or identify a causal effect. Calibration is checked using observed versus predicted means in fixed bins and region-by-inventory groups. A diagnostic logistic regression of A on logit(p) estimates a calibration intercept and slope; ideal values are zero and one. This diagnostic does not recalibrate the scored predictions."
+      },
+      {
+        "kind": "table",
+        "headers": [
+          "Role",
+          "Model",
+          "Log loss",
+          "Brier",
+          "AUC",
+          "Cal. int.",
+          "Cal. slope"
+        ],
+        "rows": [
+          [
+            "Batter",
+            "M0",
+            "0.182061",
+            "0.042533",
+            "0.488",
+            "-7.481",
+            "-1.439"
+          ],
+          [
+            "Batter",
+            "M1",
+            "0.158921",
+            "0.039685",
+            "0.771",
+            "-0.089",
+            "0.967"
+          ],
+          [
+            "Batter",
+            "M2",
+            "0.120365",
+            "0.033815",
+            "0.914",
+            "-0.064",
+            "0.969"
+          ],
+          [
+            "Batter",
+            "M3",
+            "0.120423",
+            "0.033821",
+            "0.914",
+            "-0.068",
+            "0.966"
+          ],
+          [
+            "Defense",
+            "M0",
+            "0.112762",
+            "0.023332",
+            "0.516",
+            "-0.252",
+            "0.932"
+          ],
+          [
+            "Defense",
+            "M1",
+            "0.109765",
+            "0.023152",
+            "0.638",
+            "-0.341",
+            "0.905"
+          ],
+          [
+            "Defense",
+            "M2",
+            "0.055842",
+            "0.016141",
+            "0.970",
+            "-0.039",
+            "0.977"
+          ],
+          [
+            "Defense",
+            "M3",
+            "0.056125",
+            "0.016150",
+            "0.970",
+            "-0.049",
+            "0.971"
+          ]
+        ],
+        "widths": [
+          0.14,
+          0.09,
+          0.16,
+          0.16,
+          0.13,
+          0.16,
+          0.16
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Geometry contributes much more predictive information than inventory-location interactions. The M3-minus-M2 loss differences are +0.0000589 batting and +0.000283 defense; positive means M3 is worse. One thousand paired bootstrap samples of whole validation games supply conditional intervals. Games are resampled with their loss sums and opportunity counts, preserving opportunity-weighted scores rather than giving every game an equal pitch weight. The fitted fold models remain fixed, so retraining uncertainty and overlap between training folds are not fully represented."
+      },
+      {
+        "kind": "note",
+        "text": "All these games had already been used for related exploration. Grouped validation reduces same-game fitting optimism, but is not independent confirmation. The weak M0 batting predictions have an unstable calibration slope; do not interpret that slope as a meaningful negative response curve."
+      },
+      {
+        "kind": "source",
+        "text": "Sources: final audit cv_metrics.csv, cv_folds.csv, cv_calibration.csv, cv_region_inventory.csv and interaction_assessment.csv."
+      }
+    ]
+  },
+  {
+    "title": "15. Spatial selectivity and the hierarchy sensitivity",
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "The selectivity question asks whether inventory changes which locations are challenged beyond an overall change in frequency. The older rich spatial request model uses continuous two-dimensional geometry, margin hinges, measured context/history, and penalized batter, pitcher and catcher intercepts. Its additive comparator already allows inventory associations to vary with count and inning, but omits inventory-by-location terms. Its primary model adds inventory-by-margin and inventory-by-edge terms; fuller spatial and game-intercept models are sensitivities."
+      },
+      {
+        "kind": "equation",
+        "text": "Location-specific odds shift: d(X) = logit m(1,X) - logit m(0,X)"
+      },
+      {
+        "kind": "equation",
+        "text": "Specificity contrast = mean[d(X) | M>1] - mean[d(X) | |M|<=1]"
+      },
+      {
+        "kind": "paragraph",
+        "text": "This log-odds contrast directly addresses whether the inventory association changes from borderline to more favorable geometry. A favorable-minus-borderline difference in risk differences can be large even without location interaction. In the simple M3 audit, specificity estimates are -0.094 [-0.410,0.223] batting and -0.164 [-0.410,0.081] defense. The targeted contrast remains uncertain, and added interactions do not improve average grouped prediction."
+      },
+      {
+        "kind": "subheading",
+        "text": "A code/protocol discrepancy was found and checked"
+      },
+      {
+        "kind": "paragraph",
+        "text": "The original rich spatial code retained inventory-by-edge terms but omitted the four edge main effects described in its protocol. The later spatial review added those same four main effects to both the additive and interaction models in four separate sensitivity fits. The original models and validation results were preserved. Targeted contrasts remained imprecise; broader joint working location-block diagnostics could still be nonzero. Thus it would be wrong either to assert a confirmed private-confidence threshold or to claim all conditional spatial heterogeneity is absent. The simple final M2/M3 family already includes edge main effects."
+      },
+      {
+        "kind": "subheading",
+        "text": "Display support is separate from model fitting"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Maps use stance-normalized coordinates with 0.25 horizontal and 0.125 vertical grid steps. A displayed cell needs at least 20 opportunities from five games at EACH bank; request outcomes do not define support. Gray or hatched cells mark unavailable/sparse comparisons. All cohort rows still enter the continuous models. Supported defensive maps retain only about half of defensive calls and 74.9% of official corrections; model borrowing does not create local observations. Edge-sector risk differences also have different margin distributions, so they are not independent tests of a horizontal versus vertical preference."
+      },
+      {
+        "kind": "source",
+        "text": "Sources: abs_spatial_challenge_extension/protocol.json and scripts/model.py; ABS_SPATIAL_REVIEW_2026_12_08/scripts/hierarchy_check.py and Concise_Report.txt; final audit interaction_assessment.csv."
+      }
+    ]
+  },
+  {
+    "title": "16. Potential unrequested correction value",
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "The project asks whether reduced review frequency concerns pitches with meaningful baseball stakes. This introduces a new quantity: B_i, the historical expected-run difference between a ball ruling and a strike ruling at the current count/base/out state. It is the benefit conditional on a correction, not proof that the original ruling was wrong."
+      },
+      {
+        "kind": "equation",
+        "text": "B_i = immediate ball runs + RE(state after ball) - RE(state after strike)"
+      },
+      {
+        "kind": "paragraph",
+        "text": "The inherited RE288 ruler has 8 base-occupancy states x 3 out states x 4 ball counts x 3 strike counts. It was estimated from 2021-2024 regular-season data with 100 pseudo-observations of shrinkage toward base-out means. A walk advances forced runners; a bases-loaded walk adds a run. A strikeout adds an out, with zero future half-inning runs after the third out. All 288 ball/strike transitions were independently checked. Two negative raw stake cells in the inherited ruler were disclosed and projected to zero. Its estimation uncertainty is held fixed in the reported value analyses."
+      },
+      {
+        "kind": "subheading",
+        "text": "Two related value estimands must not be conflated"
+      },
+      {
+        "kind": "paragraph",
+        "text": "The broad audit summarizes p_i B_i on unchallenged M>1 pitches per 1,000 ALL opportunities, using a training-fitted probability p_i and the fixed run ruler. This combines the prevalence of favorable pitches, request behavior and assigned value. Its one-minus-two difference is imprecise. The later defensive check instead compares (1-A_i)B_i per 100 comparable M>1 defensive opportunities. That conditional stakes estimand does not multiply by an overturn probability and has a different denominator."
+      },
+      {
+        "kind": "paragraph",
+        "text": "The defensive check uses the existing 2,098 favorable defensive calls. Broad count-by-early/late groups standardize both inventories to the same pooled empirical cell proportions; 98.6% of favorable calls remain. Unlike the original harmonic cells, these weights represent observed pooled cell frequency. The resulting challenge probabilities are 36.64% with one and 48.88% with two, a -12.24-point difference. Unrequested potential stakes are 7.84 versus 6.04 per 100 favorable calls, an excess of 1.81 [0.67,2.95]. These are conditional opportunity stakes, not realized lost runs."
+      },
+      {
+        "kind": "paragraph",
+        "text": "A favorable-only request model uses count, early/late inning, outs, bases, edge, continuous margin pieces, score and B_i; only inventory-by-value and inventory-by-late terms are added. The value interaction is uncertain: odds multiplier 1.04 [0.88,1.24] per 0.10-run increase. A higher unrequested total can result mainly from fewer requests without evidence that the individual pitches passed up are systematically more valuable. Early/late and high-value subgroup intervals are too wide for stronger conclusions."
+      },
+      {
+        "kind": "source",
+        "text": "Sources: ABS_DEFENSIVE_VALUE_CHECK_2026_12_08/scripts/analyze.py and Short_Report.txt; final audit support_value.py; EV detailed methods and all_288_run_transitions.csv."
+      }
+    ]
+  },
+  {
+    "title": "17. Expected-value probabilities, future costs and sequential replay",
+    "blocks": [
+      {
+        "kind": "equation",
+        "text": "Local EV_i(k) = p_i B_i - (1-p_i) C(s_i,k)"
+      },
+      {
+        "kind": "equation",
+        "text": "C(s,k) = V_k(s) - V_(k-1)(s);    review if p_i > C/(B_i+C)"
+      },
+      {
+        "kind": "paragraph",
+        "text": "A success earns correction benefit B and preserves inventory; failure earns no correction reward and loses one challenge. C is the marginal future value lost after failure, not a penalty for every review. The threshold formula requires B+C>0 and benefit/cost in the same units; when both are zero, the implementation passes on the tie. For B=0.10 run equivalents, future costs 0.05,0.20,0.40 imply break-even success probabilities 0.333,0.667,0.800. C_ridge in logistic fitting is unrelated to this continuation cost."
+      },
+      {
+        "kind": "subheading",
+        "text": "Official success labels and information assumptions"
+      },
+      {
+        "kind": "paragraph",
+        "text": "The EV extension fits role-specific success models to ACTUAL reviewed outcomes in the 603 training games. Three training folds group games by game_pk modulo three. Reviewed-label counts through inning 11 are 1,123 batting and 1,460 defense in training, versus 2,660/3,157 in the already explored review evaluation. These are not the regulation-only opportunity denominators. Raw margin-logistic models are followed by monotone isotonic success-versus-margin calibration after poor middle-bin calibration was diagnosed. Both versions remain visible; this revision was not untouched preregistration. Good prediction among reviewed calls cannot validate transport to unreviewed calls when private confidence and selection information are missing."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Tracking-centered predictions use information players do not directly possess. One- and two-inch scenarios integrate the monotone curve over a Gaussian distribution centered on recorded margin. These are assumed information distributions, not estimated sensory errors. A separate selective-label envelope discounts overturn odds for logged unrequested calls; it is retrospective sensitivity, not a deployable decision predictor."
+      },
+      {
+        "kind": "subheading",
+        "text": "Future opportunities and policy replay"
+      },
+      {
+        "kind": "paragraph",
+        "text": "The training-only future process pools opportunities by half-inning, home/away status, score sign, role and outs, retaining zero-opportunity played halves and zero-inventory adverse calls. A marked-Poisson arrival approximation values future correction opportunities. Its differential update is dV_k/du=E[max{pB-(1-p)(V_k-V_(k-1)),0}], integrated with midpoint steps and numerical sensitivity checks. It does not optimize backward over the known future pitches of an evaluation game."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Sequential replay carries probabilities of banks zero, one and two along the recorded opportunity path. When bank k requests, mass pi_k(1-p) moves to k-1 and expected reward pi_k pB is accumulated; successful mass stays at k. Five fixed policies are compared, including a fixed 50% rule and the EV rule. The logged request schedule is applied whenever replay inventory permits. This is fixed-path model-based replay, not identified off-policy evaluation or a counterfactual baseball simulator."
+      },
+      {
+        "kind": "note",
+        "text": "One incompletely certified game is excluded only from this extension, leaving 1,338 games and 2,676 team-games. The original 1,339-game cohort is unchanged. An inherited win-probability model failed local call-transition checks and was rejected; primary rewards use run equivalents, not wins."
+      },
+      {
+        "kind": "source",
+        "text": "Sources: ABS_EXPECTED_VALUE_EXTENSION_2026_12_08/02_Detailed_Statistical_Methods.txt; scripts/03_future.py, 04_decisions.py, 08_calibration_sensitivity.py and 09_calibrated_joint_uncertainty.py."
+      }
+    ]
+  },
+  {
+    "title": "18. Focused extensions: role differences and opponent inventory",
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "Five later investigations share a frozen bounded protocol and the same previously explored opportunity cohort. They are an extension of the final project, not independent confirmation of the earlier audit. Their nuisance design is related to the simple geometry model but is not identical: prior own/opponent successful reviews and opportunity histories are added, constant columns are removed, and focal exposure coefficients are unpenalized. This matters when comparing their estimates with M2."
+      },
+      {
+        "kind": "subheading",
+        "text": "A direct role-by-inventory test"
+      },
+      {
+        "kind": "equation",
+        "text": "logit Pr(A_i=1) = alpha_role + f_role(X_i) + tau Z_i + delta Z_i I(role=Defense)"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Geometry and essential context are fully role-specific. The baseline has a common inventory coefficient; the extension adds the defensive interaction. exp(delta) is the ratio of defensive to batting conditional inventory odds ratios. A value below one means a stronger negative conditional odds association for defense. This directly tests a role difference rather than comparing the significance of two separate role coefficients."
+      },
+      {
+        "kind": "table",
+        "headers": [
+          "Role",
+          "One (%)",
+          "Two (%)",
+          "RD in pp [95% CI]",
+          "Probability ratio"
+        ],
+        "rows": [
+          [
+            "Batter",
+            "3.77",
+            "4.79",
+            "-1.02 [-1.42, -0.63]",
+            "0.786"
+          ],
+          [
+            "Defense",
+            "1.64",
+            "2.76",
+            "-1.11 [-1.31, -0.92]",
+            "0.596"
+          ]
+        ],
+        "widths": [
+          0.15,
+          0.14,
+          0.14,
+          0.38,
+          0.19
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "The conditional odds-ratio ratio is 0.644 [0.523,0.793], with Holm-adjusted p=0.000807 across the five primary tests. The prespecified practical reference was outside [0.8,1.25]. The standardized relative-probability result also differs by role, while the between-role absolute decline difference is near zero and imprecise. Conditional odds, relative probability and absolute probability therefore answer different scale-dependent questions. Later log-loss improvement from this interaction is small and uncertain."
+      },
+      {
+        "kind": "subheading",
+        "text": "Opponent exhaustion"
+      },
+      {
+        "kind": "paragraph",
+        "text": "A separate defensive request model compares opponent zero inventory with an explicitly defined available-inventory mixture, while adjusting for own inventory, geometry, context and strictly prior histories. The zero-versus-two coefficient and the zero-versus-available standardized mean are different contrasts. Exhausted opponents contribute 8,169 opportunities but only 246 in innings 1-3, so later-inning and history restrictions examine extrapolation. The adjusted probability contrast is approximately zero, with secondary equivalence met only at the declared +/-0.5-percentage-point margin."
+      },
+      {
+        "kind": "note",
+        "text": "No causal interpretation follows from the relative role result or the opponent check. The roles face different calls, information and selection; each bank records endogenous earlier outcomes. Coarse support for the pooled role comparison retains all 188,289 opportunities, avoiding the old fine-cell restriction."
+      },
+      {
+        "kind": "source",
+        "text": "Sources: ABS_FIVE_FOCUSED_2026_12_08/Protocol.txt, Protocol_addendum.txt, analyze.py, estimates.csv and primary_tests.csv."
+      }
+    ]
+  },
+  {
+    "title": "19. Focused extensions: repeatability, failure origin and pitch information",
+    "blocks": [
+      {
+        "kind": "subheading",
+        "text": "Catcher repeatability"
+      },
+      {
+        "kind": "paragraph",
+        "text": "The outcome is catcher-initiated request, not every defensive request. The 97 pitcher requests are zero catcher requests in the primary all-opportunity denominator and are omitted in a fixed-fit sensitivity. Models trained before August 1 compare common context with common context plus shrunk catcher intercepts on the same later games. Added identity columns have penalty 10, whereas ordinary nuisance coefficients have penalty 1. Earlier catcher identity exists for 95.4% of test opportunities. No useful later predictive improvement is established."
+      },
+      {
+        "kind": "paragraph",
+        "text": "A separate descriptive rank check constructs offset-logistic residual effects as sum(A-p)/(sum p(1-p)+10) in two periods, requiring at least 30 opportunities and five games in each period. Spearman correlation among 63 catchers is about 0.280. Game and catcher resampling yield a wider working interval than a game-only check. Rank stability and prospective prediction are different outcomes; the correlation cannot establish perception skill, optimal decisions or a reliable ranking."
+      },
+      {
+        "kind": "subheading",
+        "text": "Origin of the first failed review"
+      },
+      {
+        "kind": "paragraph",
+        "text": "A support audit links each one-remaining opportunity to whether the first team failure came from batting or defense. Opposite-role failure cannot occur in the current half-inning, so same-half follow-up must be excluded for comparability. Earlier broad supported comparisons and the later fixed-window regression have different targets. The focused regression uses only the first 20 eligible defensive opportunities AFTER the failed review's half-inning ends, stops at second failure or regulation end, and adjusts for elapsed opportunity/pitch time and failure inning."
+      },
+      {
+        "kind": "paragraph",
+        "text": "The focused origin contrast is +0.39 [-0.02,0.79] percentage points for batting-origin versus defensive-origin failure and is inconclusive. A stricter distinct-reviewer audit reveals only 11 versus 77 supported requests after excluding the failed initiator from current eligible actors; no teammate-effect model is justified. Role-origin association, same-player persistence and cross-teammate spillover cannot be substituted for one another."
+      },
+      {
+        "kind": "subheading",
+        "text": "Incremental defensive pitch information"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Four chronological models use the identical 41,145 August-September defensive opportunities in 427 games. A uses geometry; B adds context, histories and inventory; C adds speed, pitch type, spin, movement, release position/extension and approach angles; D adds shrunk player intercepts. Training ends before August 1. Numeric medians and missingness indicators retain incomplete rows; arm angle is omitted because 94.7% is missing. A July check is secondary."
+      },
+      {
+        "kind": "paragraph",
+        "text": "The B-to-C log-loss improvement is -0.000534 [-0.001705,0.000530]: no reliable gain is established, but equivalence is also unresolved at +/-0.0005. Brier has its own +/-0.0001 reference. All later models underpredict request prevalence; unseen categorical months map to the training reference, so temporal drift limits interpretation. This tests the declared feature/model classes, not whether physical pitch characteristics can ever influence perception."
+      },
+      {
+        "kind": "source",
+        "text": "Sources: ABS_FIVE_FOCUSED_2026_12_08/analyze.py and results; ABS_FAILURE_ORIGIN_CHECK_2026_12_08/Short_Report.txt and verification.json."
+      }
+    ]
+  },
+  {
+    "title": "20. Multiplicity, equivalence and the limits of inference",
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "The project has a substantial research history: an approach-direction proposal, alternative project screens, a 148-test inventory analysis, other physical-behavior screens, causal feasibility studies and multiple later extensions. Some questions and narrative choices were developed after related results were known. A 100-idea feasibility registry does not mean 100 separate hypotheses were statistically tested, but the overall selection history still prevents an untouched-confirmation interpretation."
+      },
+      {
+        "kind": "subheading",
+        "text": "What the frozen protocols accomplish"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Local protocols fix outcomes, model classes, support requirements, targets, cutoffs and stopping rules before the specified new fits. This prevents further discretionary drift within that analysis. It does not erase previously inspected results. The focused protocol's structural addendum was recorded before its new outputs were inspected; it explains removal of deterministic review-history controls. No protocol is described as retrospective proof of preregistration."
+      },
+      {
+        "kind": "equation",
+        "text": "Holm: order p_(1)<=...<=p_(m); adjusted p_(j)=max_(l<=j) min{1,(m-l+1)p_(l)}"
+      },
+      {
+        "kind": "paragraph",
+        "text": "The five focused primary tests are corrected as one Holm family at alpha=0.05. Earlier local six-contrast or other family corrections apply to their own declared families only. They do not correct the entire historical research search. Most displayed 95% confidence intervals are pointwise, not simultaneous multiplicity-adjusted bands. A joint working interaction-block test and one targeted contrast also address different hypotheses."
+      },
+      {
+        "kind": "subheading",
+        "text": "Equivalence is stronger than nonsignificance"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Two one-sided tests assess whether a parameter lies within a declared practical margin. At alpha=0.05, the usual corresponding diagnostic is whether the appropriate 90% interval lies fully inside the equivalence bounds. The opponent-inventory check meets its secondary +/-0.5-point probability margin; the pitch-feature predictive check does not meet the declared loss/Brier margins. An interval containing zero alone neither establishes equality nor rules out a useful effect. Margins refer to specific quantities and populations, not universal baseball importance."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Focused predictive intervals combine 2,000 paired game-bootstrap draws with repeated-unit working variances, taking the broader envelope. Training models are held fixed. The EV extension uses 500 evaluation-only draws conditional on nuisance fits and 100 joint draws that resample training games, refit calibration/future processes, and independently resample evaluation games. The historical run ruler and information/path assumptions remain fixed. Isotonic fitting is nonregular, so its bootstrap intervals are working approximations. These different uncertainty procedures are not interchangeable."
+      },
+      {
+        "kind": "note",
+        "text": "Causal exchangeability, correct unreviewed-outcome transport, player confidence, official geometry, full legal eligibility, shrinkage bias and full selection uncertainty remain unresolved. The 483 reserved games stay closed. Independent confirmation would require explicit authorization and a single frozen evaluation protocol before reading them."
+      },
+      {
+        "kind": "source",
+        "text": "Sources: original discovery decisions; final audit protocol; focused Protocol.txt/Protocol_addendum.txt and primary_tests.csv; EV joint_uncertainty_scope.json and detailed methods."
+      }
+    ]
+  },
+  {
+    "title": "21. Reproducibility, source map and what has been verified",
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "The report is generated from existing scripts, protocols and saved tables. No statistical model is refit for this document. A source manifest records SHA-256 hashes before and after report generation; unchanged hashes establish that the report used stable source files during this build. This is a report-specific preservation check, separate from the older analyses' verification ledgers."
+      },
+      {
+        "kind": "table",
+        "headers": [
+          "What to reproduce",
+          "Authoritative implementation or artifact"
+        ],
+        "rows": [
+          [
+            "Eligibility and original-call/inventory audit",
+            "ABS_METHODS_AUDIT_2026_12_08/scripts/01_reproduce.py; results/sample_construction.csv and inventory_replay_by_game.csv"
+          ],
+          [
+            "Compatible outcome estimates and original weighting",
+            "abs_inventory_paper/scripts/methods.py; ABS_METHODS_AUDIT_2026_12_08/results/primary_results.csv"
+          ],
+          [
+            "Simple request models and common folds",
+            "ABS_FINAL_SCIENTIFIC_AUDIT_2026_12_08/scripts/baseline.py; results/model_estimates.csv and cv_metrics.csv"
+          ],
+          [
+            "Strict support and value summaries",
+            "Final audit scripts/support_value.py; abs_poster_final/tables/bridge_results.csv"
+          ],
+          [
+            "Original propensity game folds",
+            "Final audit scripts/overlap_cv.py; results/overlap_cv_metrics.csv"
+          ],
+          [
+            "Rich spatial and hierarchy sensitivity",
+            "abs_spatial_challenge_extension/scripts/model.py; ABS_SPATIAL_REVIEW_2026_12_08/scripts/hierarchy_check.py"
+          ],
+          [
+            "Favorable defensive value",
+            "ABS_DEFENSIVE_VALUE_CHECK_2026_12_08/scripts/analyze.py"
+          ],
+          [
+            "Five focused investigations",
+            "ABS_FIVE_FOCUSED_2026_12_08/audit.py, analyze.py; Protocol.txt and Protocol_addendum.txt"
+          ],
+          [
+            "Dynamic expected value",
+            "ABS_EXPECTED_VALUE_EXTENSION_2026_12_08/scripts/01_prepare.py through 10_final_figures.py, in its documented order"
+          ]
+        ],
+        "widths": [
+          0.3,
+          0.7
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "The core final audit records 68 passed checks, including common folds, likelihood/score recovery, analytic derivative checks, original mask/contrast reproduction, source eligibility gates and output inspection. Later packages have separate checks for source hashes, chronological disjointness, origin timing, initiator attribution and hierarchy sensitivity. A numerical PASS verifies those calculations and declarations; it does not establish causal identification or independent confirmation."
+      },
+      {
+        "kind": "paragraph",
+        "text": "All report claims are tied to their specific package. We do not silently replace an older sample or interval with a newer one. In the earlier shared-workspace audit, preview/log metadata changed outside the audit while scientific inputs, code and result tables retained initial metadata; that limitation was recorded. This report makes only its own hash-preservation claim."
+      },
+      {
+        "kind": "source",
+        "text": "Run this report builder with analysis/.venv/bin/python. Consult each analysis package's own README/protocol before rerunning it; do not rerun freeze scripts, raw/full-season pipelines or protected-game analyses."
+      }
+    ]
+  },
+  {
+    "title": "22. Glossary, interpretation and references",
+    "blocks": [
+      {
+        "kind": "table",
+        "headers": [
+          "Term",
+          "Meaning in this project"
+        ],
+        "rows": [
+          [
+            "Opportunity",
+            "Tracked adverse called pitch with positive own inventory in the stated cohort"
+          ],
+          [
+            "Inventory / bank",
+            "Shared number of team challenges available immediately before the decision"
+          ],
+          [
+            "Request model",
+            "Predicts actual review initiation among all opportunities"
+          ],
+          [
+            "Success model",
+            "Predicts official overturn among selected requested reviews"
+          ],
+          [
+            "Availability propensity",
+            "Predicts one versus two remaining; supplies overlap weights"
+          ],
+          [
+            "Estimand / target",
+            "The outcome contrast and opportunity distribution over which it is averaged"
+          ],
+          [
+            "Standardization",
+            "Averaging both inventory predictions over common observed covariates"
+          ],
+          [
+            "Calibration",
+            "Agreement between predicted probabilities and observed event frequencies"
+          ],
+          [
+            "Overlap / support",
+            "Shared measured covariate representation; not absence of confounding"
+          ],
+          [
+            "Potential stakes / replay reward",
+            "Model-valued quantities; not official unreviewed errors or actual runs/wins lost"
+          ]
+        ],
+        "widths": [
+          0.3,
+          0.7
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "The central methodological lesson is to identify the decision denominator, compare the same target when possible, retain compatible outcome accounting, test interactions directly, and distinguish empirical associations from strategic judgments. Higher selected success can coexist with fewer corrections. Fine restriction can remove the decisions that matter. Those facts can improve an evaluation without identifying the optimal live decision."
+      },
+      {
+        "kind": "paragraph",
+        "text": "External methods and baseball context are credited below. The two arXiv studies are preprints. Our implementation and its local diagnostic detail do not establish a new decision theory or verified publication priority."
+      },
+      {
+        "kind": "reference",
+        "text": "Li, F., Morgan, K. L., and Zaslavsky, A. M. (2018). Balancing Covariates via Propensity Score Weighting. Journal of the American Statistical Association, 113, 390-400.",
+        "url": "https://doi.org/10.1080/01621459.2016.1260466"
+      },
+      {
+        "kind": "reference",
+        "text": "Crump, R. K., Hotz, V. J., Imbens, G. W., and Mitnik, O. A. (2009). Dealing with Limited Overlap in Estimation of Average Treatment Effects. Biometrika, 96, 187-199.",
+        "url": "https://doi.org/10.1093/biomet/asn055"
+      },
+      {
+        "kind": "reference",
+        "text": "Lee, K., Han, G., Lee, S., and Ko, J. (2026). When the Strike Zone Becomes Algorithmic: Umpire Judgment and Player Challenge Decisions under AI Review. Preprint, arXiv:2609.25525, especially Section 6.",
+        "url": "https://arxiv.org/html/2609.25525v1"
+      },
+      {
+        "kind": "reference",
+        "text": "Pipping-Gamon, J., Sissman, Z., Dodson, L., and Wyner, A. J. (2026). Challenge or Pass? A Dynamic Policy for MLB's Automated Ball-Strike System. Preprint, arXiv:2610.39452.",
+        "url": "https://arxiv.org/html/2610.39452v1"
+      },
+      {
+        "kind": "reference",
+        "text": "MLB Baseball Savant (2026). ABS Metrics Documentation and ABS Challenge Dashboard/Leaderboard documentation.",
+        "url": "https://baseballsavant.mlb.com/abs-metrics-documentation"
+      }
+    ]
+  },
+  {
+    "title": "23. Appendix: earlier estimation, timing and causal-design checks",
+    "blocks": [
+      {
+        "kind": "subheading",
+        "text": "Full standardization and augmented inverse weighting"
+      },
+      {
+        "kind": "paragraph",
+        "text": "The earlier methods extension fits separate rich ridge outcome models m_z(X) for requests and corrections within each inventory, then averages each fitted function across the full empirical opportunity cohort. This targets all measured opportunities rather than the overlap population. The models can extrapolate into configurations sparse at the other bank; their value as sensitivities does not remove that assumption."
+      },
+      {
+        "kind": "equation",
+        "text": "theta_z,OR = (1/n) sum_i m_z(X_i)"
+      },
+      {
+        "kind": "equation",
+        "text": "theta_z,AIPW = (1/n) sum_i [m_z(X_i) + I(Z_i=z){Y_i-m_z(X_i)}/e_z(X_i)]"
+      },
+      {
+        "kind": "paragraph",
+        "text": "In the augmented estimator, e_1=e and e_0=1-e. The response Y in this generic expression is replaced by actual request or realized correction. The augmentation adds an inverse-propensity-weighted residual to the outcome prediction. The saved implementation uses the original availability function, no propensity clipping, and first-order derivatives for both nuisance fits. It does not use cross-fitting. Large inverse weights, ridge bias and nuisance-model misspecification remain concerns."
+      },
+      {
+        "kind": "paragraph",
+        "text": "The term doubly robust refers to a consistency property under appropriate positivity and regularity when one of the two nuisance models is correctly specified. It does not mean immune to both being wrong, and it supplies no causal exchangeability. The full-population defensive correction differences are about -5.24 per 1,000 by regression and -5.01 by augmentation, compared with -5.41 on the original overlap target. Similar directions are useful sensitivity evidence; different targets and model assumptions prevent declaring an estimator correct by numerical agreement."
+      },
+      {
+        "kind": "subheading",
+        "text": "Waiting times with competing terminal events"
+      },
+      {
+        "kind": "paragraph",
+        "text": "A separate descriptive timing analysis constructs 11,946 role-specific post-request spells from the 1,942 permitted games, including zero-follow-up spells. Time is the number of eligible same-role opportunities, not elapsed minutes. A next request is the event of interest; regulation/game endings and inventory transitions are competing exits. Aalen-Johansen cumulative incidence retains those exits rather than treating them as independent censoring. A cause-specific discrete hazard model supplies an additional conditional description. Whole-game bootstrap intervals use 500 draws."
+      },
+      {
+        "kind": "paragraph",
+        "text": "The ten-opportunity cumulative incidence differences are about -7.3 points batting and -7.0 defense for one versus two remaining. These comparisons mix spell origins, available follow-up and terminal events, so they do not identify an isolated conservation mechanism. The spell cohort also does not require the tracked-geometry filter of the main 188,289-opportunity cohort. Hazard associations, cumulative incidence and request rates are distinct estimands."
+      },
+      {
+        "kind": "subheading",
+        "text": "Causal designs were assessed, not asserted"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Earlier feasibility work considered instruments, boundary-based discontinuity, extra-inning replenishment and sequential policies. No defensible instrument or assignment-valid boundary design established a causal scarcity effect. A narrow extra-inning access count is logically different from a behavioral request-rate comparison because the no-grant arm has no legal opportunity. Unknown unchosen verdicts, private information and changed future play also block identified sequential policy value. These rejected designs are part of the scientific record, not analyses to relabel as causal results."
+      },
+      {
+        "kind": "source",
+        "text": "Sources: abs_methods_extension/scripts/weighting.py, scripts/survival.py and decision_report.md; abs_causal_phase2/final_decision.md. These remain methods supplements and are not new independent confirmations."
+      }
+    ]
+  }
+]

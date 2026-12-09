@@ -1,0 +1,8 @@
+{
+  "output/pdf/Statistical_Methodology_Report.pdf": "05503be030f1efa72e797533e3b7abfa0abc9a958b3b988f6993be330968f445",
+  "Statistical_Methodology_Report.html": "f288d04fd621201b06bf9b64b5bfb32dba224c08102d1901072fa85af1870e67",
+  "Statistical_Methodology_Report.txt": "5ec8b3a1da9d76a795461987b38ddc70e1197e4cf33c7b11f81d2bd272f827f4",
+  "scripts/content.py": "d17dd2a09a1b5515514f0021229cbb0bd1dff33381c087d163c09e33d2f04771",
+  "scripts/build_report.py": "d27cd939e7e494dadeb0ac32c7a15a67d554614ec51a7c502fd3428b720888f9",
+  "scripts/verify_report.py": "e8641b9eebe304c17c97bd141ef562d7992145d6a60a7e7ca30ab7471e2c23a9"
+}

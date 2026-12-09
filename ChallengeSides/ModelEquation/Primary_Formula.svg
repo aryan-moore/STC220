@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="244.8pt" height="99.36pt" viewBox="0 0 244.8 99.36" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T01:11:02.850569</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 99.36 
+L 244.8 99.36 
+L 244.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 68.76 88.56 
+L 176.04 88.56 
+L 176.04 45.36 
+L 68.76 45.36 
+L 68.76 88.56 
+z
+" clip-path="url(#pef0ad9c77c)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <!-- $OR_{\mathrm{Batting}} = e^{\beta}\qquad OR_{\mathrm{Fielding}} = e^{\beta+\gamma}$ -->
+    <g style="fill: #1a1a1a" transform="translate(37.08 23.76)">
+     <text>
+      <tspan x="0" y="-0.345562" style="font-style: italic; font-size: 12px; font-family: 'STIXGeneral'; fill: #1a1a1a">O</tspan>
+      <tspan x="8.664062" y="-0.345562" style="font-style: italic; font-size: 12px; font-family: 'STIXGeneral'; fill: #1a1a1a">R</tspan>
+      <tspan x="54.294361" y="-0.345562" style="font-style: italic; font-size: 12px; font-family: 'STIXGeneral'; fill: #1a1a1a">e</tspan>
+      <tspan x="89.147164" y="-0.345562" style="font-style: italic; font-size: 12px; font-family: 'STIXGeneral'; fill: #1a1a1a">O</tspan>
+      <tspan x="97.811226" y="-0.345562" style="font-style: italic; font-size: 12px; font-family: 'STIXGeneral'; fill: #1a1a1a">R</tspan>
+      <tspan x="146.709146" y="-0.345562" style="font-style: italic; font-size: 12px; font-family: 'STIXGeneral'; fill: #1a1a1a">e</tspan>
+      <tspan x="15.996109" y="1.454438" style="font-size: 8.4px; font-family: 'STIXGeneral'; fill: #1a1a1a">B</tspan>
+      <tspan x="21.59895" y="1.454438" style="font-size: 8.4px; font-family: 'STIXGeneral'; fill: #1a1a1a">a</tspan>
+      <tspan x="25.328574" y="1.454438" style="font-size: 8.4px; font-family: 'STIXGeneral'; fill: #1a1a1a">t</tspan>
+      <tspan x="27.663794" y="1.454438" style="font-size: 8.4px; font-family: 'STIXGeneral'; fill: #1a1a1a">t</tspan>
+      <tspan x="29.999014" y="1.454438" style="font-size: 8.4px; font-family: 'STIXGeneral'; fill: #1a1a1a">i</tspan>
+      <tspan x="32.334235" y="1.454438" style="font-size: 8.4px; font-family: 'STIXGeneral'; fill: #1a1a1a">n</tspan>
+      <tspan x="36.534267" y="1.454438" style="font-size: 8.4px; font-family: 'STIXGeneral'; fill: #1a1a1a">g</tspan>
+      <tspan x="105.143273" y="1.454438" style="font-size: 8.4px; font-family: 'STIXGeneral'; fill: #1a1a1a">F</tspan>
+      <tspan x="109.813703" y="1.454438" style="font-size: 8.4px; font-family: 'STIXGeneral'; fill: #1a1a1a">i</tspan>
+      <tspan x="112.148923" y="1.454438" style="font-size: 8.4px; font-family: 'STIXGeneral'; fill: #1a1a1a">e</tspan>
+      <tspan x="115.878547" y="1.454438" style="font-size: 8.4px; font-family: 'STIXGeneral'; fill: #1a1a1a">l</tspan>
+      <tspan x="118.213767" y="1.454438" style="font-size: 8.4px; font-family: 'STIXGeneral'; fill: #1a1a1a">d</tspan>
+      <tspan x="122.413799" y="1.454438" style="font-size: 8.4px; font-family: 'STIXGeneral'; fill: #1a1a1a">i</tspan>
+      <tspan x="124.749019" y="1.454438" style="font-size: 8.4px; font-family: 'STIXGeneral'; fill: #1a1a1a">n</tspan>
+      <tspan x="128.949051" y="1.454438" style="font-size: 8.4px; font-family: 'STIXGeneral'; fill: #1a1a1a">g</tspan>
+      <tspan x="158.701949" y="-5.301563" style="font-size: 8.4px; font-family: 'STIXGeneral'; fill: #1a1a1a">+</tspan>
+      <tspan x="43.674299" y="-0.345562" style="font-size: 12px; font-family: 'STIXGeneral'; fill: #1a1a1a">=</tspan>
+      <tspan x="136.089083" y="-0.345562" style="font-size: 12px; font-family: 'STIXGeneral'; fill: #1a1a1a">=</tspan>
+      <tspan x="60.356738" y="-5.301563" style="font-style: italic; font-size: 8.4px; font-family: 'STIXGeneral'; fill: #1a1a1a">β</tspan>
+      <tspan x="152.771523" y="-5.301563" style="font-style: italic; font-size: 8.4px; font-family: 'STIXGeneral'; fill: #1a1a1a">β</tspan>
+      <tspan x="166.135992" y="-5.301563" style="font-style: italic; font-size: 8.4px; font-family: 'STIXGeneral'; fill: #1a1a1a">γ</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_2">
+    <!-- $R = \dfrac{OR_{\mathrm{Fielding}}}{OR_{\mathrm{Batting}}} = e^{\gamma}$ -->
+    <g style="fill: #1a1a1a" transform="translate(73.8 69.12)">
+     <text>
+      <tspan x="0" y="-0.304688" style="font-style: italic; font-size: 13px; font-family: 'STIXGeneral'; fill: #1a1a1a">R</tspan>
+      <tspan x="22.860522" y="-10.328125" style="font-style: italic; font-size: 13px; font-family: 'STIXGeneral'; fill: #1a1a1a">O</tspan>
+      <tspan x="24.860522" y="9.523313" style="font-style: italic; font-size: 13px; font-family: 'STIXGeneral'; fill: #1a1a1a">O</tspan>
+      <tspan x="32.246524" y="-10.328125" style="font-style: italic; font-size: 13px; font-family: 'STIXGeneral'; fill: #1a1a1a">R</tspan>
+      <tspan x="34.246524" y="9.523313" style="font-style: italic; font-size: 13px; font-family: 'STIXGeneral'; fill: #1a1a1a">R</tspan>
+      <tspan x="86.031454" y="-0.304688" style="font-style: italic; font-size: 13px; font-family: 'STIXGeneral'; fill: #1a1a1a">e</tspan>
+      <tspan x="10.543008" y="-0.304688" style="font-size: 13px; font-family: 'STIXGeneral'; fill: #1a1a1a">=</tspan>
+      <tspan x="74.52644" y="-0.304688" style="font-size: 13px; font-family: 'STIXGeneral'; fill: #1a1a1a">=</tspan>
+      <tspan x="40.189532" y="-8.378125" style="font-size: 9.1px; font-family: 'STIXGeneral'; fill: #1a1a1a">F</tspan>
+      <tspan x="42.189532" y="11.473313" style="font-size: 9.1px; font-family: 'STIXGeneral'; fill: #1a1a1a">B</tspan>
+      <tspan x="45.249141" y="-8.378125" style="font-size: 9.1px; font-family: 'STIXGeneral'; fill: #1a1a1a">i</tspan>
+      <tspan x="47.77894" y="-8.378125" style="font-size: 9.1px; font-family: 'STIXGeneral'; fill: #1a1a1a">e</tspan>
+      <tspan x="48.259236" y="11.473313" style="font-size: 9.1px; font-family: 'STIXGeneral'; fill: #1a1a1a">a</tspan>
+      <tspan x="51.819342" y="-8.378125" style="font-size: 9.1px; font-family: 'STIXGeneral'; fill: #1a1a1a">l</tspan>
+      <tspan x="52.299638" y="11.473313" style="font-size: 9.1px; font-family: 'STIXGeneral'; fill: #1a1a1a">t</tspan>
+      <tspan x="54.349141" y="-8.378125" style="font-size: 9.1px; font-family: 'STIXGeneral'; fill: #1a1a1a">d</tspan>
+      <tspan x="54.829437" y="11.473313" style="font-size: 9.1px; font-family: 'STIXGeneral'; fill: #1a1a1a">t</tspan>
+      <tspan x="57.359236" y="11.473313" style="font-size: 9.1px; font-family: 'STIXGeneral'; fill: #1a1a1a">i</tspan>
+      <tspan x="58.899141" y="-8.378125" style="font-size: 9.1px; font-family: 'STIXGeneral'; fill: #1a1a1a">i</tspan>
+      <tspan x="59.889035" y="11.473313" style="font-size: 9.1px; font-family: 'STIXGeneral'; fill: #1a1a1a">n</tspan>
+      <tspan x="61.42894" y="-8.378125" style="font-size: 9.1px; font-family: 'STIXGeneral'; fill: #1a1a1a">n</tspan>
+      <tspan x="64.439035" y="11.473313" style="font-size: 9.1px; font-family: 'STIXGeneral'; fill: #1a1a1a">g</tspan>
+      <tspan x="65.97894" y="-8.378125" style="font-size: 9.1px; font-family: 'STIXGeneral'; fill: #1a1a1a">g</tspan>
+      <tspan x="92.598176" y="-5.673687" style="font-style: italic; font-size: 9.1px; font-family: 'STIXGeneral'; fill: #1a1a1a">γ</tspan>
+     </text>
+     <rect x="22.860522" y="-4.148438" width="48.253417" height="0.8125"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pef0ad9c77c">
+   <rect x="0" y="0" width="244.8" height="99.36"/>
+  </clipPath>
+ </defs>
+</svg>

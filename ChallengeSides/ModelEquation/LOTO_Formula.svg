@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="235.04pt" height="26.71625pt" viewBox="0 0 235.04 26.71625" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T02:50:02.257510</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 26.71625 
+L 235.04 26.71625 
+L 235.04 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="text_1">
+   <!-- $R_{(-t)} = \exp\left(\hat{\gamma}_{(-t)}\right),\qquad t = 1, \ldots, 30$ -->
+   <g style="fill: #1a1a1a" transform="translate(4.32 16.47625)">
+    <text>
+     <tspan x="0" y="-0.375" style="font-style: italic; font-size: 16px; font-family: 'STIXGeneral'; fill: #1a1a1a">R</tspan>
+     <tspan x="78.511444" y="-0.375" style="font-style: italic; font-size: 16px; font-family: 'STIXGeneral'; fill: #1a1a1a">γ</tspan>
+     <tspan x="150.128108" y="-0.375" style="font-style: italic; font-size: 16px; font-family: 'STIXGeneral'; fill: #1a1a1a">t</tspan>
+     <tspan x="9.776016" y="2.025" style="font-size: 11.2px; font-family: 'STIXGeneral'; fill: #1a1a1a">(</tspan>
+     <tspan x="13.505629" y="2.025" style="font-size: 11.2px; font-family: 'STIXGeneral'; fill: #1a1a1a">−</tspan>
+     <tspan x="24.291254" y="2.025" style="font-size: 11.2px; font-family: 'STIXGeneral'; fill: #1a1a1a">)</tspan>
+     <tspan x="85.323457" y="3.481877" style="font-size: 11.2px; font-family: 'STIXGeneral'; fill: #1a1a1a">(</tspan>
+     <tspan x="89.053069" y="3.481877" style="font-size: 11.2px; font-family: 'STIXGeneral'; fill: #1a1a1a">−</tspan>
+     <tspan x="99.838694" y="3.481877" style="font-size: 11.2px; font-family: 'STIXGeneral'; fill: #1a1a1a">)</tspan>
+     <tspan x="21.177644" y="2.025" style="font-style: italic; font-size: 11.2px; font-family: 'STIXGeneral'; fill: #1a1a1a">t</tspan>
+     <tspan x="96.725085" y="3.481877" style="font-style: italic; font-size: 11.2px; font-family: 'STIXGeneral'; fill: #1a1a1a">t</tspan>
+     <tspan x="31.940866" y="-0.375" style="font-size: 16px; font-family: 'STIXGeneral'; fill: #1a1a1a">=</tspan>
+     <tspan x="46.100888" y="-0.375" style="font-size: 16px; font-family: 'STIXGeneral'; fill: #1a1a1a">e</tspan>
+     <tspan x="53.204908" y="-0.375" style="font-size: 16px; font-family: 'STIXGeneral'; fill: #1a1a1a">x</tspan>
+     <tspan x="61.204923" y="-0.375" style="font-size: 16px; font-family: 'STIXGeneral'; fill: #1a1a1a">p</tspan>
+     <tspan x="86.323322" y="-1.21875" style="font-size: 16px; font-family: 'STIXGeneral'; fill: #1a1a1a">̂</tspan>
+     <tspan x="110.928093" y="-0.375" style="font-size: 16px; font-family: 'STIXGeneral'; fill: #1a1a1a">,</tspan>
+     <tspan x="157.776121" y="-0.375" style="font-size: 16px; font-family: 'STIXGeneral'; fill: #1a1a1a">=</tspan>
+     <tspan x="171.936143" y="-0.375" style="font-size: 16px; font-family: 'STIXGeneral'; fill: #1a1a1a">1</tspan>
+     <tspan x="179.936158" y="-0.375" style="font-size: 16px; font-family: 'STIXGeneral'; fill: #1a1a1a">,</tspan>
+     <tspan x="187.136174" y="-0.375" style="font-size: 16px; font-family: 'STIXGeneral'; fill: #1a1a1a">…</tspan>
+     <tspan x="203.136204" y="-0.375" style="font-size: 16px; font-family: 'STIXGeneral'; fill: #1a1a1a">,</tspan>
+     <tspan x="210.336219" y="-0.375" style="font-size: 16px; font-family: 'STIXGeneral'; fill: #1a1a1a">3</tspan>
+     <tspan x="218.336235" y="-0.375" style="font-size: 16px; font-family: 'STIXGeneral'; fill: #1a1a1a">0</tspan>
+     <tspan x="71.871658" y="3.13344" style="font-size: 14.190986px; font-family: 'STIXSizeOneSym'; fill: #1a1a1a">(</tspan>
+     <tspan x="104.288307" y="3.13344" style="font-size: 14.190986px; font-family: 'STIXSizeOneSym'; fill: #1a1a1a">)</tspan>
+    </text>
+   </g>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,13 @@
+figure,quantity,value,low,high,shown_as,source
+A,development games / opportunities,1339,188289,,,summary_statistics.csv development_historical
+A,reserved games / opportunities,483,67743,,,summary_statistics.csv holdout_frozen
+C,Batting conditional inventory OR,0.7220577508299277,0.6349499822508582,0.8211156943187226,0.722,ResearchSummary/DATA/primary_results.csv scale_Batter
+C,Fielding conditional inventory OR,0.4646136501341546,0.40115383940480587,0.5381123715810971,0.465,ResearchSummary/DATA/primary_results.csv scale_Defense
+C,Conditional OR ratio R,0.6434577422652568,0.5227236424966238,0.7920779402737187,0.643,ResearchSummary/DATA/primary_results.csv Historical_adjusted_primary
+D,10 fixed specifications min/max,0.6369153313792579,0.6735091772973264,,,ResearchSummary/DATA/robustness_results.csv fixed_specification_* / delete_team_*
+D,30 team deletions min/max,0.6242744288643021,0.6657949868569186,,,ResearchSummary/DATA/robustness_results.csv fixed_specification_* / delete_team_*
+D,240-call eligibility exclusion,0.6396257038838902,0.5214157758175518,0.784634949772055,,ResearchSummary/DATA/robustness_results.csv identified_position_exclusion_*
+D,Bayesian team hierarchy (exp mean log contrast),0.6219276649402784,0.5124779514045272,0.7536411053202688,,ResearchSummary/DATA/robustness_results.csv bayesian_hierarchy_same_data
+D,Original smoother H1 RR ratio,0.8234795644583414,0.6319547419199061,1.0730492994171474,p = 0.144,ResearchSummary/DATA/robustness_results.csv historical_H1_original
+D,Reserved frozen OR ratio,0.6656983023267196,0.5016689361009956,0.8833599169302779,p = 0.0049,HoldoutValidation/tables/holdout_primary.csv
+D,Wild cluster sign test p,0.00025,,,,"ResearchSummary/STATISTICAL_METHODS_REPORT.md §11 (3,999 draws, 0 exceedances)"

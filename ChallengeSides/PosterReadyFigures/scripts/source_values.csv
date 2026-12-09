@@ -1,0 +1,39 @@
+figure,quantity,value,low,high,shown_as,source
+Fig2,development games,1339,,,,ResearchSummary/DATA/summary_statistics.csv
+Fig2,development opportunities (historical),188289,,,,ResearchSummary/DATA/summary_statistics.csv
+Fig2,"development opportunities (cleaned, frozen comparison)",188046,,,,ResearchSummary/DATA/summary_statistics.csv
+Fig2,reserved games,483,,,,ResearchSummary/DATA/summary_statistics.csv
+Fig2,reserved opportunities,67743,,,,ResearchSummary/DATA/summary_statistics.csv
+Fig3,"Batting raw request rate, two left (%)",4.409099580312858,4.070480493000949,4.747718667624767,4.41%,ResearchSummary/DATA/primary_results.csv Raw_observed_bat_two
+Fig3,"Batting raw request rate, one left (%)",4.557252369167623,4.14720598938715,4.967298748948096,4.56%,ResearchSummary/DATA/primary_results.csv Raw_observed_bat_one
+Fig3,Batting raw change 1 minus 2 (points),0.14815278885476485,-0.260797993484237,0.5571035711937667,"+0.15 [-0.26, +0.56]",ResearchSummary/DATA/primary_results.csv Raw_observed_bat_RD
+Fig3,"Fielding raw request rate, two left (%)",2.549072622073217,2.3750565805426804,2.723088663603754,2.55%,ResearchSummary/DATA/primary_results.csv Raw_observed_def_two
+Fig3,"Fielding raw request rate, one left (%)",1.9988746282253957,1.7523758428556142,2.2453734135951775,2.00%,ResearchSummary/DATA/primary_results.csv Raw_observed_def_one
+Fig3,Fielding raw change 1 minus 2 (points),-0.5501979938478212,-0.7494499035299267,-0.35094608416571577,"-0.55 [-0.75, -0.35]",ResearchSummary/DATA/primary_results.csv Raw_observed_def_RD
+Fig4,"Batting share of opportunities in inning 1, 2 left / 1 left (%)",17.3788630293781,1.3641576628236856,,17.4% / 1.4%,ChallengeSides/tables/raw_inning_distribution.csv
+Fig4,"Batting share of opportunities in inning 2, 2 left / 1 left (%)",15.583269744372377,4.617613327699644,,15.6% / 4.6%,ChallengeSides/tables/raw_inning_distribution.csv
+Fig4,"Batting share of opportunities in inning 3, 2 left / 1 left (%)",13.763830599008012,7.490794953823866,,13.8% / 7.5%,ChallengeSides/tables/raw_inning_distribution.csv
+Fig4,"Batting share of opportunities in inning 4, 2 left / 1 left (%)",12.182850057230064,9.645681173417033,,12.2% / 9.6%,ChallengeSides/tables/raw_inning_distribution.csv
+Fig4,"Batting share of opportunities in inning 5, 2 left / 1 left (%)",10.914250286150324,11.866964447395425,,10.9% / 11.9%,ChallengeSides/tables/raw_inning_distribution.csv
+Fig4,"Batting share of opportunities in inning 6, 2 left / 1 left (%)",9.621804654711942,14.8850123739965,,9.6% / 14.9%,ChallengeSides/tables/raw_inning_distribution.csv
+Fig4,"Batting share of opportunities in inning 7, 2 left / 1 left (%)",8.858737123235406,17.1364761272409,,8.9% / 17.1%,ChallengeSides/tables/raw_inning_distribution.csv
+Fig4,"Batting share of opportunities in inning 8, 2 left / 1 left (%)",7.251526135062953,18.422164543972958,,7.3% / 18.4%,ChallengeSides/tables/raw_inning_distribution.csv
+Fig4,"Batting share of opportunities in inning 9, 2 left / 1 left (%)",4.44486837085082,14.571135389629987,,4.4% / 14.6%,ChallengeSides/tables/raw_inning_distribution.csv
+Fig4,"Batting mean inning, 2 left",4.108975581838993,,,4.1,explanatory_details.csv history_composition
+Fig4,"Batting mean inning, 1 left",6.187722581034587,,,6.2,explanatory_details.csv history_composition
+Fig4,Batting opportunities 2 left / 1 left,41936,16567,,,ResearchSummary/DATA/summary_statistics.csv
+Fig5,Batting adjusted absolute change,-1.016965056863388,-1.4037225438703311,-0.6302075698564445,−1.02 points,ResearchSummary/DATA/primary_results.csv Adjusted_full_role_bat_RD
+Fig5,Fielding adjusted absolute change,-1.1116035926693326,-1.3010138032052736,-0.9221933821333915,−1.11 points,ResearchSummary/DATA/primary_results.csv Adjusted_full_role_def_RD
+Fig5,Batting adjusted relative change,-21.24557891141916,-28.376045502224855,-13.40524431403508,−21%,ResearchSummary/DATA/primary_results.csv Adjusted_full_role_bat_RR_relative_reduction
+Fig5,Fielding adjusted relative change,-40.3300411890962,-45.92424497091713,-34.15711010266882,−40%,ResearchSummary/DATA/primary_results.csv Adjusted_full_role_def_RR_relative_reduction
+Fig5,Fielding minus batting absolute change (points),-0.09463853580594477,-0.5430461476205846,0.35376907600869506,"-0.09 [-0.54, +0.35]",ResearchSummary/DATA/primary_results.csv Adjusted_full_role_RD_difference
+Fig6,Development odds-ratio ratio,0.6396257374818413,0.5376133110453267,0.7609950788861624,"0.640 [0.538, 0.761]",HoldoutValidation/tables/development_comparator.csv
+Fig6,483 reserved games odds-ratio ratio,0.6656983023267196,0.5016689361009956,0.8833599169302779,"0.666 [0.502, 0.883]",HoldoutValidation/tables/holdout_primary.csv
+Fig6,Reserved two-sided p,0.00490432446203654,,,p = 0.005,HoldoutValidation/tables/holdout_primary.csv p_two_sided
+Fig7,Main model (odds-ratio ratio),0.6434577422652568,0.5227236424966238,0.7920779402737187,"0.643 [0.523, 0.792]",ResearchSummary/DATA/primary_results.csv Historical_adjusted_primary
+Fig7,No context adjustment (odds-ratio ratio),0.7532366958947037,0.654398457806141,0.8670031435349845,"0.753 [0.654, 0.867]",ResearchSummary/DATA/robustness_results.csv ladder_OR_L0
+Fig7,Added game-progression terms (odds-ratio ratio),0.6735091772973264,0.5394265058953758,0.8409201382323288,"0.674 [0.539, 0.841]",ResearchSummary/DATA/robustness_results.csv fixed_specification_progression_context
+Fig7,Stricter eligibility screen (odds-ratio ratio),0.6396257038838902,0.5214157758175518,0.784634949772055,"0.640 [0.521, 0.785]",ResearchSummary/DATA/robustness_results.csv identified_position_exclusion_exclude_240_identified_position_player_calls
+Fig7,Frozen primary test (odds-ratio ratio),0.6656983023267196,0.5016689361009956,0.8833599169302779,"0.666 [0.502, 0.883]",HoldoutValidation/tables/holdout_primary.csv
+Fig7,Auditor's wider uncertainty (odds-ratio ratio),0.6656983023262233,0.4812434951671768,0.9208524045942079,"0.666 [0.481, 0.921]",ResearchSummary/DATA/robustness_results.csv holdout_auditor_multiway
+Fig7,Original empirical smoother H1 (risk-ratio ratio),0.8234795644583414,0.6319547419199061,1.0730492994171474,"0.823 [0.632, 1.073], p = 0.144",ResearchSummary/DATA/robustness_results.csv historical_H1_original

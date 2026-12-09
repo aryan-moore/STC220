@@ -1,0 +1,48 @@
+{
+  "cohort": "historical development (common.load; asserts no reserved games)",
+  "n": 188289,
+  "games": 1339,
+  "requests": 5707,
+  "design_columns": 190,
+  "design_matches_saved": true,
+  "coefficients": "tables/primary_coefficients.csv (no refit)",
+  "saved_fit_max_penalized_score": 5.083555262852535e-08,
+  "reproduced_full_role_probabilities": {
+    "bat_two": {
+      "reproduced": 0.04786713796331459,
+      "saved": 0.047867137963314585
+    },
+    "bat_one": {
+      "reproduced": 0.03769748739468069,
+      "saved": 0.037697487394680707
+    },
+    "def_two": {
+      "reproduced": 0.027562669412047873,
+      "saved": 0.02756266941204787
+    },
+    "def_one": {
+      "reproduced": 0.01644663348535454,
+      "saved": 0.016446633485354543
+    }
+  },
+  "reproduced_conditional_logOR_ratio_se": 0.10160396457872141,
+  "saved_conditional_logOR_ratio_se": 0.1016039645787216,
+  "kernel_sd_in": 0.35,
+  "grid": [
+    -8.0,
+    4.0,
+    0.1
+  ],
+  "support_rule": "within +-0.5 in: >= 300 opportunities, >= 30 requests, >= 75 at each inventory level",
+  "supported_range": {
+    "Batter": [
+      -4.6,
+      3.0
+    ],
+    "Defense": [
+      -3.9,
+      2.8
+    ]
+  },
+  "interval": "delta method; development envelope max(game, game+team, game+catcher, game+pitcher); t(29); kernel weights fixed"
+}
