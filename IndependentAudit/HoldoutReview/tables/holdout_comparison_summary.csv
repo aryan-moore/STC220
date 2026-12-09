@@ -1,0 +1,9 @@
+estimate,source,n,requests,games,OR_ratio,low95,high95,p_two_sided,inference,status
+Development historical primary,Codex corrected release (reproduced in first audit),188289,5707,1339,0.643458,0.522724,0.792078,,max multiway envelope t29,exploratory/re-tested
+Development matched frozen policy,Codex pre-unlock,188046,5707,1339,0.639626,0.537613,0.760995,5.14e-7,game sandwich G/(G-1) t1338,prespecified comparator
+Development matched frozen policy,Independent refit H02 (my optimizer+sandwich),188046,5707,1339,0.639626,0.537613,0.760995,5.14e-7,game sandwich G/(G-1) t1338,verified
+Holdout primary,Codex execute_once,67743,2099,483,0.665698,0.501669,0.883360,0.004904,game sandwich G/(G-1) t482,prespecified primary
+Holdout primary,Independent refit H02 (frozen design; my optimizer+sandwich),67743,2099,483,0.665698,0.501669,0.883360,0.004904,game sandwich G/(G-1) t482,verified
+Holdout separate-implementation check,Independent H02 (own patsy design; unpenalized GLM),67743,2099,483,0.649913,0.489757,0.862442,0.002908,game sandwich t482,implementation check only (not a new hypothesis)
+Holdout uncertainty sensitivity,Independent H02 (frozen fit; dev-style multiway envelope),67743,2099,483,0.665698,0.481243,0.920852,0.015757,max(game; game+team/catcher/pitcher) t29,non-prespecified sensitivity
+Holdout raw descriptive OR ratio,Independent counts,67743,2099,483,0.763894,0.627029,0.930633,,pitch-independent Wald (anti-conservative),descriptive only

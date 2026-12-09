@@ -1,0 +1,2 @@
+sample,n,requests,games,teams,features,gradient,log_OR_ratio,se_game,df,OR_ratio,low,high,p_two_sided,criterion_upper95_below1,inference
+Development_matched_frozen_policy,188046,5707,1339,30,190,1.3381448030203025e-07,-0.4468720588665882,0.08856617013839173,1338,0.6396257374818413,0.5376133110453267,0.7609950788861624,5.142037016502865e-07,True,"centered penalized-score game sandwich; G/(G-1), t(G-1)"

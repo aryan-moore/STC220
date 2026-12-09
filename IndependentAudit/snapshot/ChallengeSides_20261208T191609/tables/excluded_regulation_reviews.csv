@@ -1,0 +1,2 @@
+game_pk,at_bat_number,pitch_number,inning,description,human_call,challenging_player_type,is_overturned,plate_x,plate_z,sz_bot,sz_top,geometry_valid,eligible
+823597,45,1,6,ball,S,batter,1.0,,,,,False,False

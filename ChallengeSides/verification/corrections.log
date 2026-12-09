@@ -1,0 +1,15 @@
+Raw intercepts 0.7532366958947037
+Geometry + edge 0.7685473226653584
+Plus count 0.7549056471101362
+Plus inning 0.6824471605167584
+Plus game/team/time context 0.6581817484885625
+Plus opponent bank 0.6587347740607694
+Plus prior histories (full) 0.6434577422652568
+Traceback (most recent call last):
+  File "/Users/aryanmoore/Documents/Classes/STC220/ChallengeSides/code/corrections.py", line 72, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/Users/aryanmoore/Documents/Classes/STC220/ChallengeSides/code/corrections.py", line 67, in main
+    events=pd.read_pickle(ROOT/'results/abs_inventory_pitch_behavior_2026_12_01/authorized_events.pkl.gz');assert set(events.game_pk)<=set(q.game_pk)
+                                                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

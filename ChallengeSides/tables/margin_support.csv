@@ -1,0 +1,13 @@
+role,own_inventory,margin_region,n,requests,games
+Batter,1.0,Borderline,2935,331.0,953
+Batter,1.0,Call-favoring,12844,229.0,1140
+Batter,1.0,Favorable,788,195.0,499
+Batter,2.0,Borderline,7187,821.0,1311
+Batter,2.0,Call-favoring,32831,518.0,1338
+Batter,2.0,Favorable,1918,510.0,915
+Defense,1.0,Borderline,2733,374.0,918
+Defense,1.0,Call-favoring,34032,153.0,1170
+Defense,1.0,Favorable,556,219.0,388
+Defense,2.0,Borderline,7028,1187.0,1305
+Defense,2.0,Call-favoring,83895,427.0,1339
+Defense,2.0,Favorable,1542,743.0,894

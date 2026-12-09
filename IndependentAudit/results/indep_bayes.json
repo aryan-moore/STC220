@@ -1,0 +1,96 @@
+{
+  "stage1": {
+    "J": 30,
+    "b_mean": -0.48738078888807934,
+    "b_sd": 0.535210818825259,
+    "b_min": -1.7803108546728377,
+    "b_max": 0.32586181203362713,
+    "se_min": 0.2949249240479031,
+    "se_median": 0.415636285499031,
+    "se_max": 0.5463290451577453,
+    "S_min_eig": 0.08496020957558387,
+    "S_max_offdiag_corr": 0.15738175761765252,
+    "precision_weighted_mean_ignoring_corr": -0.4670444253409419,
+    "teams_with_b_above_0": 7,
+    "Q_heterogeneity_GLS": 41.767339496921736,
+    "GLS_fixed_effect_mean": -0.4764045514212307,
+    "GLS_fixed_effect_ratio": 0.621012200054471,
+    "Q_df": 29
+  },
+  "codex_draw_summary": {
+    "n_draws": 8000,
+    "median": 0.6219276649402784,
+    "low": 0.5124779514045272,
+    "high": 0.7536411053202688,
+    "mc_se_of_median_logscale": 0.0013796432051212354
+  },
+  "priors": [
+    {
+      "prior": "HalfNormal(0.5) [Codex primary]",
+      "ratio_median": 0.623748659021516,
+      "ratio_low": 0.5133429380515497,
+      "ratio_high": 0.7580946255403266,
+      "P_ratio_below_1": 0.9999903947653648,
+      "P_ratio_below_0_8": 0.9931743063990988,
+      "tau_median": 0.22473673377281592,
+      "tau_975": 0.4854921268247902,
+      "mass_tau_above_2": 1.5017797775111925e-16
+    },
+    {
+      "prior": "HalfNormal(0.25) [Codex tighter], mu_sd .5",
+      "ratio_median": 0.6314762401175726,
+      "ratio_low": 0.5250725093568772,
+      "ratio_high": 0.7606823509486998,
+      "P_ratio_below_1": 0.9999954766817561,
+      "P_ratio_below_0_8": 0.9931505376216202,
+      "tau_median": 0.18336833467817187,
+      "tau_975": 0.420425332818385,
+      "mass_tau_above_2": 3.591459485546205e-27
+    },
+    {
+      "prior": "HalfNormal(1) [Codex wider], mu_sd 2",
+      "ratio_median": 0.6215881938904667,
+      "ratio_low": 0.5097058831561008,
+      "ratio_high": 0.7576910260069567,
+      "P_ratio_below_1": 0.999987670229449,
+      "P_ratio_below_0_8": 0.9930743151767275,
+      "tau_median": 0.23787716477181797,
+      "tau_975": 0.5073560406816559,
+      "mass_tau_above_2": 8.07097972479241e-14
+    },
+    {
+      "prior": "HalfCauchy(0.5)",
+      "ratio_median": 0.6237355865592228,
+      "ratio_low": 0.5139602284481807,
+      "ratio_high": 0.7571538519976645,
+      "P_ratio_below_1": 0.9999910966439266,
+      "P_ratio_below_0_8": 0.9934586072463523,
+      "tau_median": 0.21601489866779916,
+      "tau_975": 0.47951764659320756,
+      "mass_tau_above_2": 4.452632485443983e-14
+    },
+    {
+      "prior": "Uniform(0,5)",
+      "ratio_median": 0.6237730565021048,
+      "ratio_low": 0.5116414843492743,
+      "ratio_high": 0.7606875995792212,
+      "P_ratio_below_1": 0.9999848222201608,
+      "P_ratio_below_0_8": 0.9922955049478258,
+      "tau_median": 0.24240535823584483,
+      "tau_975": 0.5151009782145122,
+      "mass_tau_above_2": 6.466758461462368e-13
+    },
+    {
+      "prior": "tau fixed ~0 (fixed effect)",
+      "ratio_median": 0.623215202379103,
+      "ratio_low": 0.5263217789135893,
+      "ratio_high": 0.737946250929217,
+      "P_ratio_below_1": 0.9999999792883744,
+      "P_ratio_below_0_8": 0.998113029078908,
+      "tau_median": 0.0,
+      "tau_975": 0.0,
+      "mass_tau_above_2": 0.0
+    }
+  ],
+  "note": "Not MCMC: grid-mixture posterior; R-hat/ESS not applicable. Draws are iid given grid weights."
+}

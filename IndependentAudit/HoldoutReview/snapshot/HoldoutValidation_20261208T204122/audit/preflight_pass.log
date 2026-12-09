@@ -1,0 +1,18 @@
+{
+  "sample": "Development_matched_frozen_policy",
+  "n": 188046,
+  "requests": 5707,
+  "games": 1339,
+  "teams": 30,
+  "features": 190,
+  "gradient": 1.3381448030203025e-07,
+  "log_OR_ratio": -0.4468720588665882,
+  "se_game": 0.08856617013839173,
+  "df": 1338,
+  "OR_ratio": 0.6396257374818413,
+  "low": 0.5376133110453267,
+  "high": 0.7609950788861624,
+  "p_two_sided": 5.142037016502865e-07,
+  "criterion_upper95_below1": true,
+  "inference": "centered penalized-score game sandwich; G/(G-1), t(G-1)"
+}

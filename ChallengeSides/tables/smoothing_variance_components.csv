@@ -1,0 +1,7 @@
+target,component,clusters,variance
+fixed_target,game,1339,0.00522810340361864
+fixed_target,team,30,0.006257076683279283
+fixed_target,intersection,2678,0.005400967287661818
+estimated_target,game,1339,0.0052528131374417674
+estimated_target,team,30,0.006310556113771123
+estimated_target,intersection,2678,0.005427069362727818

@@ -1,0 +1,3 @@
+         extension  df  estimate       low     high        p  holm_p
+     A progression   1  0.100426 -0.274267 0.475119 0.587772     1.0
+B distance regions   2       NaN       NaN      NaN 0.752099     1.0

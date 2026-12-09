@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "primary_model": "Corrected ChallengeSides continuous-day role-specific ridge logistic, 190 frozen features",
+  "historical_pipeline_reproduced": true,
+  "transform_fit_sample": "188046 cleaned development opportunities; no holdout data",
+  "policy_changes_before_access": [
+    "Original same-game fielder proxy retained",
+    "Development-verified30 position-player IDs excluded at any velocity (240 development calls)",
+    "Three exact known count anomaly keys excluded; no new continuity exclusions"
+  ],
+  "inference_change_requested_by_user": "Game-only sandwich with t(G-1), replacing old largest multiway/t29 envelope for this validation and matched comparator.",
+  "unpenalized_names": [
+    "Batter:intercept",
+    "Batter:exhausted",
+    "Defense:intercept",
+    "Defense:exhausted",
+    "last",
+    "role_last"
+  ],
+  "penalty_exception_disclosure": "Opponent-exhausted terms were unpenalized in existing executable implementation; exact frozen vector preserves this despite broad prose shorthand about nuisance penalties.",
+  "comparator_OR_ratio": 0.6396257374818413,
+  "existing_identified_exclusion_OR_ratio": 0.6396257038838902,
+  "difference_after_three_count_rows": 3.359795108792696e-08,
+  "reserved_outcomes_accessed": false,
+  "primary_fits": 0
+}

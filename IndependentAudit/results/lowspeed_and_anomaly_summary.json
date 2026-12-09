@@ -1,0 +1,119 @@
+{
+  "codex_flag_rows": 320,
+  "my_flag_rows": 320,
+  "agree": true,
+  "flagged_requests": 2,
+  "flagged_by_role_bank": [
+    {
+      "role": "Batter",
+      "own_inventory": 1.0,
+      "size": 36,
+      "sum": 0.0
+    },
+    {
+      "role": "Batter",
+      "own_inventory": 2.0,
+      "size": 53,
+      "sum": 0.0
+    },
+    {
+      "role": "Defense",
+      "own_inventory": 1.0,
+      "size": 103,
+      "sum": 0.0
+    },
+    {
+      "role": "Defense",
+      "own_inventory": 2.0,
+      "size": 128,
+      "sum": 2.0
+    }
+  ],
+  "flagged_games": 45,
+  "flagged_pitchers": 33,
+  "flagged_calls_by_likely_position_player": 240,
+  "flagged_calls_by_likely_pitcher": 80,
+  "flagged_team_distribution": {
+    "WSH": 53,
+    "CIN": 28,
+    "SEA": 26,
+    "NYY": 21,
+    "KC": 19,
+    "TOR": 18,
+    "LAA": 18,
+    "MIL": 17,
+    "TEX": 16,
+    "STL": 11,
+    "PHI": 11,
+    "DET": 11,
+    "LAD": 9,
+    "ATL": 8,
+    "NYM": 7,
+    "PIT": 7,
+    "SF": 7,
+    "AZ": 6,
+    "CHC": 6,
+    "HOU": 4,
+    "COL": 4,
+    "SD": 3,
+    "TB": 3,
+    "CWS": 2,
+    "CLE": 2,
+    "MIA": 2,
+    "BAL": 1
+  },
+  "flagged_inning_distribution": {
+    "1": 22,
+    "2": 16,
+    "3": 4,
+    "6": 3,
+    "7": 29,
+    "8": 138,
+    "9": 108
+  },
+  "appearances_median_speed_75_to_80": 100,
+  "count_anomaly_rows": [
+    {
+      "game_pk": 824212,
+      "at_bat_number": 43,
+      "pitch_number": 5,
+      "inning": 5,
+      "inning_topbot": "Bot",
+      "balls": 0,
+      "strikes": 2,
+      "role": "Defense",
+      "own_inventory": 1.0,
+      "other_inventory": 2.0,
+      "attempt": 0.0,
+      "team": "BOS"
+    },
+    {
+      "game_pk": 824212,
+      "at_bat_number": 43,
+      "pitch_number": 7,
+      "inning": 5,
+      "inning_topbot": "Bot",
+      "balls": 1,
+      "strikes": 2,
+      "role": "Defense",
+      "own_inventory": 1.0,
+      "other_inventory": 2.0,
+      "attempt": 0.0,
+      "team": "BOS"
+    },
+    {
+      "game_pk": 824212,
+      "at_bat_number": 43,
+      "pitch_number": 9,
+      "inning": 5,
+      "inning_topbot": "Bot",
+      "balls": 2,
+      "strikes": 2,
+      "role": "Defense",
+      "own_inventory": 1.0,
+      "other_inventory": 2.0,
+      "attempt": 0.0,
+      "team": "BOS"
+    }
+  ]
+}

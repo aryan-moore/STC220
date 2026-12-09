@@ -1,0 +1,10 @@
+{
+  "statistic": 24.793111167884213,
+  "MC_p": 0.00025,
+  "resolution": 0.00025,
+  "old_statistic": 24.793111167884238,
+  "old_p": 0.00025,
+  "null_gradient": 5.3435403296608897e-08,
+  "no_label_permutation": true,
+  "conditional_mean_assumption_required": true
+}

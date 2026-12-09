@@ -1,0 +1,223 @@
+# ChallengeSides — Mandatory Corrections After Independent Claude Audit
+
+An independent auditor has completed a substantive review of our ChallengeSides research. It independently reconstructed all 188,289 analytical records, reproduced the main regression estimates, and found no critical coding errors.
+
+However, it identified several HIGH-severity issues that must be addressed before our STC 220 research can be presented.
+
+Read the full audit files in:
+
+`~/Documents/Classes/STC220/IndependentAudit/`
+
+Especially:
+- `START_HERE.md`
+- `SCIENTIFIC_AUDIT.md`
+- `STATISTICAL_METHODS_AUDIT.md`
+- `FIGURE_AUDIT.md`
+- `ISSUES_AND_RECOMMENDATIONS.md`
+
+Do not rely solely on the summary below. Inspect the actual evidence, code, and mathematical arguments.
+
+Our research folder is:
+
+`~/Documents/Classes/STC220/ChallengeSides/`
+
+## Primary objective
+
+Correct the science, interpretation, reports, and figures without hiding unfavorable results.
+
+Do not run another hypothesis search.
+
+Do not create a poster.
+
+Do not access the 483 protected games.
+
+Preserve the original research outputs through versioned backups or a clearly identified corrected release.
+
+## Issue 1 — Raw-versus-adjusted batting sign reversal
+
+The audit reports:
+
+- Raw batting challenge probabilities: 4.41% with two remaining and 4.56% with one remaining.
+- Adjusted batting probabilities: 4.79% with two remaining and 3.77% with one remaining.
+
+This is a direction reversal.
+
+Independently verify the exact raw counts and rates.
+
+Explain quantitatively why adjustment changes the direction.
+
+In particular, inspect inning distributions, inventory histories, and relevant confounders.
+
+Use a transparent decomposition or prespecified model comparison to show which adjustments account for the reversal.
+
+Do not assume the adjusted result is causal or automatically more valid.
+
+Produce a prominent new figure comparing raw and adjusted batting and fielding associations, with clearly labeled uncertainty and denominators.
+
+This fact must appear in the main technical report, TA brief, results summary, and primary figure set.
+
+## Issue 2 — Original smoothing test and hypothesis selection
+
+Claude reports the original prespecified smoothing test H1 gave p = 0.144.
+
+Independently verify the source of that result and its status in the analysis history.
+
+Document the hypothesis-selection sequence accurately.
+
+The research question was selected after exploratory screening.
+
+Do not present Holm correction across five or seven later tests as accounting for the full earlier search.
+
+State the inferential limitations clearly.
+
+Update any claims implying multiple independent confirmations.
+
+## Issue 3 — Smoothing-bootstrap disagreement
+
+Claude argues the smoothing confidence interval is unnecessarily wide because the bootstrap counts variation twice.
+
+The reported standard errors are approximately 0.133 versus 0.076 under an alternative variance procedure.
+
+Independently audit this argument.
+
+Derive the estimand, the uncertainty target, and the variance components.
+
+Determine whether the alternative method correctly handles game/team dependence and whether the original bootstrap is actually invalid or merely more conservative.
+
+Do not accept the auditor's diagnosis automatically.
+
+Where justified, implement and compare both procedures.
+
+Document:
+- Exact formulas.
+- Assumptions.
+- Effective cluster units.
+- Sampling and conditioning structure.
+- Simulation or diagnostic checks.
+- Corrected estimates and intervals, if warranted.
+
+Do not select the narrower interval because it makes the finding significant.
+
+## Issue 4 — Feasible comparison populations
+
+Claude reports that 65% of two-challenge observations have no prior failed review, so corresponding one-challenge histories cannot simply be assumed.
+
+Verify the issue.
+
+Explain the distinction between model-based predictions under artificially assigned inventory labels and comparisons among observed, feasible histories.
+
+Evaluate the already defined common-support comparison without introducing arbitrary new restrictions.
+
+The auditor reports a feasible-support odds-ratio ratio around 0.766.
+
+Verify its definition, estimate, uncertainty, opportunity retention, and challenge-event retention.
+
+Show how it differs from the full adjusted model.
+
+Do not describe standardized model predictions as observed counterfactual behavior.
+
+## Issue 5 — Bayesian evidence and wild-score p-value
+
+Clearly explain that the Bayesian analysis reuses the same data and has substantial model overlap with the frequentist analysis.
+
+Do not count it as independent confirmation.
+
+Audit the wild-score bootstrap resolution and the claim that p = 0.00175 is an adjusted upper bound rather than a precise estimate.
+
+Use mathematically correct notation and report the number of bootstrap repetitions.
+
+Do not invent additional precision.
+
+## Issue 6 — Position-player pitching and count anomalies
+
+Inspect Claude's exact audit evidence.
+
+The low-speed proxy flagged 320 analytical calls, of which 80 appear to involve legitimate pitchers.
+
+Verify the classifications and exclusion logic.
+
+Reproduce the result after excluding only the 240 identified position-player calls, subject to adequate identification evidence.
+
+The auditor reports an odds-ratio ratio of approximately 0.640.
+
+Also document the three count-anomaly records and their negligible effect.
+
+Distinguish official ABS eligibility rules from Baseball Savant's analytical inclusion rules.
+
+## Issue 7 — Repair all research figures
+
+Review `IndependentAudit/FIGURE_AUDIT.md`.
+
+The auditor reports:
+- Figure 6: FAIL.
+- Figures 1–4: PASS WITH CHANGES.
+- Figures 5 and S1: PASS.
+
+Fix each documented problem.
+
+Remove or replace Figure 6's incorrect methodological explanation.
+
+Add the raw-versus-adjusted reversal to the MAIN figure collection, not just a supplement.
+
+Include the original nonsignificant smoother result where relevant.
+
+Keep separate effect scales explicitly labeled.
+
+Verify every figure against machine-readable numerical tables.
+
+Save PNG and SVG/PDF copies.
+
+Do not create a poster or slides.
+
+## Issue 8 — Literature and originality
+
+Verify the closest ABS papers directly.
+
+Explain that previous research already studies conservation and role-specific behavior.
+
+Our narrower contribution is an explicit role × inventory comparison and its sensitivity to effect scale, opportunity composition, and statistical method.
+
+Do not overstate novelty.
+
+Re-read primary sources for any claims previously obtained from summaries.
+
+## Final required deliverables
+
+Update the ChallengeSides research package with clearly labeled corrected versions of:
+
+- `TA_REVIEW.md`
+- `RESEARCH_REPORT.md`
+- `RESULTS_SUMMARY.md`
+- `METHODS_AND_ASSUMPTIONS.md`
+- `ROBUSTNESS_AUDIT.md`
+- `FIGURE_GUIDE.md`
+- `LITERATURE_REVIEW.md`
+
+Also create:
+
+- `AUDIT_RESPONSE.md`: respond to every Claude finding with accepted, partially accepted, or disputed, including evidence.
+- `CORRECTION_LOG.md`: exact changes and numerical consequences.
+- `UNRESOLVED_ISSUES.md`: any methodological disputes that remain.
+- A corrected main figure collection.
+
+Run reproducibility checks and report failures.
+
+Do not claim that an issue is resolved unless evidence supports that conclusion.
+
+## Final decision
+
+Assess whether the corrected research supports a narrowly framed poster about relative batting-versus-fielding inventory associations.
+
+Explicitly distinguish:
+
+1. What is directly observed.
+2. What is model-adjusted.
+3. What is statistically supported.
+4. What is sensitive to methodology.
+5. What cannot be concluded.
+
+Maintain the chosen research topic. Do not search for a replacement.
+
+**Our goal is not to force a significant answer. Our goal is to make the existing research scientifically honest and defensible before the graduate TA reviews it.**
+
+Complete the corrections and produce updated figures and reports. Do not create a poster.

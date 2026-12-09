@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "files": [
+    "figures/development_vs_holdout.png",
+    "figures/development_vs_holdout.svg"
+  ],
+  "inspection": "Rendered PNG inspected individually; SVG parsed by verifier.",
+  "verified": [
+    "Correct development/holdout point estimates and 95% endpoints",
+    "Same conditional OR-ratio scale and matched game-cluster convention",
+    "Null reference at1; full intervals visible",
+    "Sample/game labels and readable caption",
+    "One standalone figure, no poster or slide layout"
+  ]
+}

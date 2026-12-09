@@ -1,0 +1,9 @@
+{
+  "BFGS_probability_max_difference": 1.0598927513427725e-08,
+  "BFGS_gradient_max": 4.5706693351330735e-06,
+  "independent_cluster_se": 0.10160396457872144,
+  "finite_difference_gradient_max_error": 2.4543830579037973e-09,
+  "primary_gradient": 5.083555262852535e-08,
+  "fit_features": 190,
+  "all_checks_passed": true
+}

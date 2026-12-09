@@ -1,0 +1,9 @@
+                         method                 quantity  estimate      low     high
+           Regression_full_role        marginal_OR_ratio  0.757109 0.651711 0.879554
+    Regression_common_mask_role        marginal_OR_ratio  0.726671 0.615101 0.858478
+         Regression_shared_grid        marginal_OR_ratio  0.720576 0.609525 0.851859
+                         Batter conditional_inventory_OR  0.722058 0.634950 0.821116
+                        Defense conditional_inventory_OR  0.464614 0.401154 0.538112
+  Bayesian_completion_full_role        marginal_OR_ratio  0.740652 0.650734 0.843211
+Bayesian_completion_shared_grid        marginal_OR_ratio  0.704086 0.608739 0.813199
+         Empirical_shared_fixed        marginal_OR_ratio  0.818615 0.627074 1.068664

@@ -1,0 +1,4 @@
+game_pk,at_bat_number,pitch_number,inning,inning_topbot,balls,strikes,role,own_inventory,other_inventory,attempt,team
+824212,43,5,5,Bot,0,2,Defense,1.0,2.0,0.0,BOS
+824212,43,7,5,Bot,1,2,Defense,1.0,2.0,0.0,BOS
+824212,43,9,5,Bot,2,2,Defense,1.0,2.0,0.0,BOS

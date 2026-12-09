@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "main_figures_inspected": 6,
+  "supplementary_figures_inspected": 1,
+  "method": "Individual rendered PNG previews, including final corrected versions",
+  "corrections": [
+    "Figure 1 annotation spacing and adjusted-association title",
+    "Figure 6 legend spacing",
+    "S1 updated from corrected all-lower-order region model"
+  ]
+}

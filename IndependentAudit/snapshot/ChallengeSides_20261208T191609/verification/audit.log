@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "regulation_event_rows_replayed": 390457,
+  "games_replayed": 1339,
+  "review_successes": 3094,
+  "review_failures": 2614,
+  "inventory_errors": [],
+  "success_history_errors": [],
+  "opportunity_history_mismatches": 0,
+  "gap_history_mismatches": 0,
+  "geometry_max_abs_error": 1.4210854715202004e-14,
+  "all_keys_matched": true,
+  "all_original_roles_matched": true,
+  "request_ledger_matches": true,
+  "protected_games": 483,
+  "reserved_outcomes_read": false,
+  "raw_database_opened": false,
+  "source_regulation_only": true,
+  "extra_inning_games_in_parent": 121,
+  "position_pitching_proxy_flagged_in_analysis": 320,
+  "analytical_eligibility_field_false": 0,
+  "known_count_anomaly_rows": 3
+}

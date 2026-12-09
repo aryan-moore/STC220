@@ -1,0 +1,10 @@
+{
+  "primary_reproduced": true,
+  "verdict": "REPRODUCED under the frozen statistical criterion",
+  "magnitude_compatible_by_prespecified_interval_rule": true,
+  "holdout_OR_divided_by_development_OR": 1.0407622197123025,
+  "magnitude_rule": "Matched-development point within holdout two-sided 95% game-clustered interval; descriptive, not equivalence or formal heterogeneity test.",
+  "primary_holdout_fits": 1,
+  "alternative_models": 0,
+  "pooled_primary_analysis": false
+}

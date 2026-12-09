@@ -1,0 +1,2 @@
+sample,n,requests,games,teams,features,gradient,log_OR_ratio,se_game,df,OR_ratio,low,high,p_two_sided,criterion_upper95_below1,inference
+Reserved_holdout,67743,2099,483,30,190,1.0806779471295158e-08,-0.40691871058645285,0.1439749917029638,482,0.6656983023267196,0.5016689361009956,0.8833599169302779,0.00490432446203654,True,"centered penalized-score game sandwich; G/(G-1), t(G-1)"

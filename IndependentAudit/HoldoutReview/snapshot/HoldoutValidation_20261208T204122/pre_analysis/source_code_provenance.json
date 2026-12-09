@@ -1,0 +1,22 @@
+{
+  "model_core.py": {
+    "source": "ChallengeSides/code/core.py",
+    "source_sha256": "0bb94ea6fce5f185f15b87e13c3635e099f80e17334cc1c015732b275ca4abf2",
+    "changes": "Local snapshot import paths/output paths only; no mathematical changes."
+  },
+  "previous_common.py": {
+    "source": "abs_behavior_new_findings/scripts/common.py",
+    "source_sha256": "9e4ff3bef58b3fa2f37ae9fd2a33e1265e5deb66741de2a0cc44b94427ade046",
+    "changes": "Local snapshot import paths/output paths only; no mathematical changes."
+  },
+  "previous_geometry.py": {
+    "source": "ABS_FIVE_FOCUSED_2026_12_08/analyze.py",
+    "source_sha256": "99c8b9b9570c9481bf76f792bca5d022044dc9d9322faad25cb9940956fdeaa4",
+    "changes": "Local snapshot import paths/output paths only; no mathematical changes."
+  },
+  "inventory.py": {
+    "source": "analysis/abs_inventory.py",
+    "source_sha256": "0a8936932006a7207df6883573a449208494e2cdfebe03a6791896ea0d5df171",
+    "changes": "Local snapshot import paths/output paths only; no mathematical changes."
+  }
+}

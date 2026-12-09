@@ -1,0 +1,18 @@
+{
+  "sample": "Reserved_holdout",
+  "n": 67743,
+  "requests": 2099,
+  "games": 483,
+  "teams": 30,
+  "features": 190,
+  "gradient": 1.0806779471295158e-08,
+  "log_OR_ratio": -0.40691871058645285,
+  "se_game": 0.1439749917029638,
+  "df": 482,
+  "OR_ratio": 0.6656983023267196,
+  "low": 0.5016689361009956,
+  "high": 0.8833599169302779,
+  "p_two_sided": 0.00490432446203654,
+  "criterion_upper95_below1": true,
+  "inference": "centered penalized-score game sandwich; G/(G-1), t(G-1)"
+}

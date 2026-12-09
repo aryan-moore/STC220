@@ -1,0 +1,20 @@
+{
+  "raw_events": 142483,
+  "raw_games": 483,
+  "raw_reviews": 2142,
+  "regulation_reviews": 2100,
+  "historical_n": 67776,
+  "final_n": 67743,
+  "final_requests": 2099,
+  "known_position_rows_excluded": 33,
+  "known_count_rows_excluded": 0,
+  "missing_geometry_called": 63,
+  "independent_inventory_mismatches": 0,
+  "duplicate_keys": 0,
+  "requested_reserved_games": 483,
+  "contributing_games": 483,
+  "all_queries_reserved_only": true,
+  "holdout_analysis_sha256": "d1ab58ca1f47d7578fccc8f28e1e9c34fbf5bd4755b9b9af7531877ecd6a61b5",
+  "new_specifications": 0,
+  "unknown_category_policy": "Frozen handle_unknown=ignore; no new category fitting."
+}

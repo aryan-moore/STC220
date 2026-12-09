@@ -1,0 +1,10 @@
+stage,pitches,games,challenges
+all raw pitches (exploration games),395843,1339,5831
+regulation innings 1-9,390457,1339,5708
+  extra-inning pitches removed,5386,121,123
+initial human called ball/strike (non-automatic),203044,1339,5708
+not pitchout,203044,1339,5708
+valid plate/zone geometry,202937,1339,5707
+  called pitches lost to missing geometry,107,11,1
+own bank >= 1 (analytic opportunities),188617,1339,5707
+  zero-own-bank called pitches removed,14320,567,0

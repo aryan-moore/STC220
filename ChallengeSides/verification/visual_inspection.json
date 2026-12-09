@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "release": "audit-corrected 2026-12-08",
+  "main_figures_inspected": 6,
+  "supplementary_figures_inspected": 2,
+  "method": "Individual downscaled previews of delivered PNGs; SVG companions checked structurally",
+  "corrections": [
+    "Figure1 raw versus adjusted association and annotation spacing",
+    "Figure2 signed scales/direct contrasts and tick spacing",
+    "Figure3 two empirical intervals/H1 status and same-data Bayesian labels",
+    "Figure4 fixed adjustment ladder; geometry moved to S2",
+    "Figure5 identified240-call exclusion and genuine-pitcher screen distinction",
+    "Figure6 variance-estimator comparison replacing incorrect dependence explanation",
+    "S1 conditional-test versus marginal display; S2 corrected population/axes and historical-band caveat"
+  ]
+}

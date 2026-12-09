@@ -1,0 +1,44 @@
+Participant intercept sensitivity
+Boundary-distance extension
+leave team ATH 0.631206438000365
+leave team ATL 0.6591857547755495
+leave team AZ 0.6362141653039763
+leave team BAL 0.6544728698898744
+leave team BOS 0.6475644132176437
+leave team CHC 0.6435374435036769
+leave team CIN 0.6435983963413864
+leave team CLE 0.6505387975885571
+leave team COL 0.6305231816085382
+leave team CWS 0.6260275611576939
+leave team DET 0.6657949868569186
+leave team HOU 0.65373339356732
+leave team KC 0.6559034324663401
+leave team LAA 0.635833568805199
+leave team LAD 0.6644597484311355
+leave team MIA 0.6365701416829411
+leave team MIL 0.6413812319529844
+leave team MIN 0.6318143254703417
+leave team NYM 0.6653903422196074
+leave team NYY 0.6440139597499785
+leave team PHI 0.6331868431381574
+leave team PIT 0.6418505101497656
+leave team SD 0.6402338310166139
+leave team SEA 0.6242744288643021
+leave team SF 0.627092065193453
+leave team STL 0.643268694811289
+leave team TB 0.6469615174528108
+leave team TEX 0.634703297699494
+leave team TOR 0.6442702280033435
+leave team WSH 0.6503752814076806
+         extension  df  estimate       low     high        p  holm_p
+     A progression   1  0.100426 -0.274267 0.475119 0.587772     1.0
+B distance regions   2       NaN       NaN      NaN 0.860147     1.0
+e "/Users/aryanmoore/Documents/Classes/STC220/analysis/.venv/lib/python3.14/site-packages/scipy/sparse/_base.py", line 1010, in __matmul__
+    return self._matmul_dispatch(other)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/Users/aryanmoore/Documents/Classes/STC220/analysis/.venv/lib/python3.14/site-packages/scipy/sparse/_base.py", line 914, in _matmul_dispatch
+    return self._matmul_sparse(other)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/Users/aryanmoore/Documents/Classes/STC220/analysis/.venv/lib/python3.14/site-packages/scipy/sparse/_compressed.py", line 444, in _matmul_sparse
+    nnz = csr_matmat_maxnnz(M, N, s_indptr, s_indices, o_indptr, o_indices)
+KeyboardInterrupt

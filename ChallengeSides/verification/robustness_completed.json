@@ -1,0 +1,9 @@
+{
+  "specifications": 10,
+  "all_converged": true,
+  "team_refits": 30,
+  "influential_game_refits": 3,
+  "influential_catcher_refits": 2,
+  "primary_exclusions": 0,
+  "exploratory_extension_family": 2
+}

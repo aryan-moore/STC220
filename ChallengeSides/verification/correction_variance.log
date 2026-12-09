@@ -1,0 +1,25 @@
+game bootstrap completed
+team bootstrap completed
+intersection bootstrap completed
+crossed bootstrap completed
+          target                            method  estimate  log_estimate   se_log      low     high  working_p  post_audit
+    fixed_target                   game_linearized   0.82348     -0.194217 0.072306 0.710278 0.954722   0.011838        True
+    fixed_target                   team_linearized   0.82348     -0.194217 0.079102 0.700474 0.968085   0.020312        True
+    fixed_target           intersection_linearized   0.82348     -0.194217 0.073491 0.708558 0.957040   0.013122        True
+    fixed_target                two_way_linearized   0.82348     -0.194217 0.078001 0.702052 0.965909   0.018757        True
+    fixed_target product_weight_first_order_approx   0.82348     -0.194217 0.129947 0.631292 1.074176   0.145825        True
+estimated_target                   game_linearized   0.82348     -0.194217 0.072476 0.710031 0.955055   0.012018        True
+estimated_target                   team_linearized   0.82348     -0.194217 0.079439 0.699991 0.968753   0.020802        True
+estimated_target           intersection_linearized   0.82348     -0.194217 0.073669 0.708301 0.957387   0.013322        True
+estimated_target                two_way_linearized   0.82348     -0.194217 0.078335 0.701574 0.966567   0.019220        True
+estimated_target product_weight_first_order_approx   0.82348     -0.194217 0.130347 0.630774 1.075057   0.147023        True
+    fixed_target                    game_bootstrap   0.82348     -0.194217 0.071729 0.711116 0.953597   0.011243        True
+estimated_target                    game_bootstrap   0.82348     -0.194217 0.071932 0.710821 0.953993   0.011450        True
+    fixed_target                    team_bootstrap   0.82348     -0.194217 0.078640 0.701136 0.967172   0.019651        True
+estimated_target                    team_bootstrap   0.82348     -0.194217 0.078488 0.701354 0.966871   0.019436        True
+    fixed_target            intersection_bootstrap   0.82348     -0.194217 0.073480 0.708574 0.957018   0.013110        True
+estimated_target            intersection_bootstrap   0.82348     -0.194217 0.073716 0.708232 0.957481   0.013375        True
+    fixed_target                 crossed_bootstrap   0.82348     -0.194217 0.131613 0.629143 1.077844   0.150811        True
+estimated_target                 crossed_bootstrap   0.82348     -0.194217 0.132331 0.628220 1.079428   0.152961        True
+    fixed_target     two_way_bootstrap_combination   0.82348     -0.194217 0.077007 0.703482 0.963946   0.017412        True
+estimated_target     two_way_bootstrap_combination   0.82348     -0.194217 0.076815 0.703758 0.963568   0.017160        True

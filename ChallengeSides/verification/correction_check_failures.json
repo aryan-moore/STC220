@@ -1,0 +1,26 @@
+{
+  "resolved_implementation_or_check_failures": [
+    {
+      "check": "simulation coverage formatting",
+      "failure": "abs(list) TypeError",
+      "resolution": "Use numpy array; entire fixed variance analysis rerun"
+    },
+    {
+      "check": "authorized-cache membership",
+      "failure": "Parent cache includes permitted training games, not just exploration",
+      "resolution": "Gate reserved IDs then filter exploration before calculations; remaining models completed"
+    },
+    {
+      "check": "historical file preservation",
+      "failure": "Root .DS_Store differs from original release",
+      "resolution": "Current size/mtime match correction-start snapshot exactly; record prior Finder-only drift and retain all research-file checks"
+    },
+    {
+      "check": "figure6 textual explanation",
+      "failure": "Check expected title phrase in guide though it existed in figure code",
+      "resolution": "Check actual figure title, substantive guide caption, and numeric variance-source mapping"
+    }
+  ],
+  "unresolved_numerical_failures": [],
+  "scientific_limits_in": "../UNRESOLVED_ISSUES.md"
+}

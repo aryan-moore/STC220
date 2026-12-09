@@ -1,0 +1,12 @@
+{
+  "draws": 1200,
+  "conditional_target": true,
+  "completion": "Joint first-stage game-Gaussian approximation, flat orthogonal directions, existing contrast hierarchy",
+  "contrast_lift_max_error": 5.595524044110789e-14,
+  "stage1_logcontrast_max_reproduction_error": 8.881784197001252e-16,
+  "residual_covariance_min_eigenvalue": -6.852159765745423e-17,
+  "historical_ratio_median": 0.6219276649402783,
+  "historical_ratio_low": 0.5124779514045271,
+  "historical_ratio_high": 0.7536411053202686,
+  "not_exact_pitch_level_posterior": true
+}

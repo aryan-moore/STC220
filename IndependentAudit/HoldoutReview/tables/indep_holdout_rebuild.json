@@ -1,0 +1,70 @@
+{
+  "raw_pitches": 142483,
+  "games": 483,
+  "reviews": 2142,
+  "abs_games": 483,
+  "has_abs_all": true,
+  "review_totals_match": true,
+  "dup_pitch": 0,
+  "dup_review": 0,
+  "in_progress": 0,
+  "chronology_reversals": 0,
+  "unmatched_reviews": 0,
+  "inventory_issues": [],
+  "funnel": [
+    {
+      "stage": "regulation",
+      "n": 140775,
+      "requests": 2100
+    },
+    {
+      "stage": "ordinary original calls (pre fielder rule)",
+      "n": 72690,
+      "requests": 2099
+    },
+    {
+      "stage": "+geometry valid",
+      "n": 72627,
+      "requests": 2099
+    },
+    {
+      "stage": "+same-game fielder rule",
+      "n": 72515,
+      "requests": 2099
+    },
+    {
+      "stage": "+own bank>=1 (historical)",
+      "n": 67776,
+      "requests": 2099
+    },
+    {
+      "stage": "+30 frozen position IDs excluded (final)",
+      "n": 67743,
+      "requests": 2099
+    }
+  ],
+  "comparison": {
+    "mine": 67743,
+    "codex": 67743,
+    "only_mine": 0,
+    "only_codex": 0,
+    "mismatch_role_cx": 0,
+    "mismatch_team_cx": 0,
+    "mismatch_own_inventory": 0,
+    "mismatch_other_inventory": 0,
+    "mismatch_attempt": 0,
+    "mismatch_own_successes_cx": 0,
+    "mismatch_opp_successes_cx": 0,
+    "mismatch_opportunities_before_cx": 0,
+    "mismatch_since_review_opportunities_cx": 0
+  },
+  "team_games": 966,
+  "contributing_games": 483,
+  "excluded_by_30_ids": {
+    "n": 33,
+    "requests": 0
+  },
+  "samegame_fielder_rows": {
+    "n": 80
+  }
+}

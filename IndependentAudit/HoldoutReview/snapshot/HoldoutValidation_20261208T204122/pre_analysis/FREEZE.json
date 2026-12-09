@@ -1,0 +1,48 @@
+{
+  "status": "FROZEN_BEFORE_RESERVED_ACCESS",
+  "timestamp_utc": "2026-12-09T01:37:38.057540+00:00",
+  "executable_sha256": {
+    "code/model_core.py": "73f73cd94c8a6968a2fe535162cfeae0f152144c1ed97ea48c700c45797118d6",
+    "code/execute_once.py": "c41e5daaafab1eecd9941f34f3e2a7aa7437e1225d3696c6a30d3ef63a556458",
+    "code/report_once.py": "d380c1d630927d603bab0619651750a83c6d4e2a1d29f793ab5913cfef10f0f5",
+    "code/support.py": "213bbeca5598be18d86183e846892da1eb611591efddc89f00b430ceeec8e903",
+    "code/previous_common.py": "11df17fe84d08cd3293a2b21b3deffd5921959080a0bfe48e7bdb64f2bd6af71",
+    "code/verify_once.py": "fad4ddcc176ea79c22e800ebe7557770fdbdc37a951f0b67dd3d892951572601",
+    "code/pipeline.py": "bb8f0a4b7b03059019e479443cd30bc2217be9e0c9be5c73ebb8639728531f79",
+    "code/freeze.py": "a8ff0cf8c45f064e280622de24a1c470fe33af1582ff3db5fb1729792f038465",
+    "code/inference.py": "5e01ddd18bef52b77ed07087694401a5022b9a12d6e717435c98cf5994ae294f",
+    "code/previous_geometry.py": "b8e2d110c20c34e3766e9f6420ab3250e20364e1571f0e13e83742f829880f90",
+    "code/preflight.py": "e1937609f2c2172053c7c0a431834c0c4914f794f969383b119ac44665a0635e",
+    "code/inventory.py": "0a8936932006a7207df6883573a449208494e2cdfebe03a6791896ea0d5df171"
+  },
+  "pre_analysis_sha256": {
+    "pre_analysis/position_player_policy_ids.json": "270cac6509504f51551c0a793e10553731e2f50c4d45dc9fcb37a9f0db179ecb",
+    "pre_analysis/permitted_primary_after_unlock_game_ids.csv": "84ddae04604e1db414552d5bf40194cc79852079712d8f9a889b55c4955abefc",
+    "pre_analysis/excluded_count_anomaly_keys.csv": "8b56cb9aa09dd8fdf3a3a79eb3f74a9648ef904eadc7ee1006c3813cdd1480d6",
+    "pre_analysis/specification_consistency.json": "b38fa4d45b0db7dd0e1d5e76fc779954ed2a7d6282a835fc77e6786c94b7cb39",
+    "pre_analysis/frozen_design.pkl": "cd4108df3637700408e1ffea1a1db9387d445089842fe2f3ce96b770e370fa0f",
+    "pre_analysis/protected_before_unlock_game_ids.csv": "84ddae04604e1db414552d5bf40194cc79852079712d8f9a889b55c4955abefc",
+    "pre_analysis/all_game_ids_with_original_split.csv": "7f746f81b561b01f72cc0376e262485612f592390aa0ce7a7d72ef8d82d378a9",
+    "pre_analysis/frozen_features.csv": "cd056a3f019eac7aa9c72a360e53aad8e3ec153af9ecf025595f658b7cd22577",
+    "pre_analysis/permitted_before_unlock_game_ids.csv": "f5df62a3161f347d23354d2984ca1ffb5d9f4bc2355f3915b048167b7a45c94b",
+    "pre_analysis/source_code_provenance.json": "8968c2fd388fdcb42b505067c2f11b81f98d9e388a01d89e34cf28cb6da0d81f",
+    "pre_analysis/frozen_design.json": "ab6301524e30a572b1f5fd1b31af6a888a7463ecd4fa754161f723cc70f0d70b",
+    "pre_analysis/development_consistency.json": "167049957b6ff14f3ce65be2d01751908e8aa4b561b7d8c783aa10ee1982a6f2",
+    "pre_analysis/environment.json": "8e1662388607bbfb62455f169f6d6061b2a2a2346226422519cfc24b5b4f154a",
+    "pre_analysis/corrected_release_before.json": "bba656eefd85d69479d26b39da45f053abf2fb364d1b37c605b4299779f2034f",
+    "pre_analysis/prohibited_primary_fit_game_ids.csv": "f5df62a3161f347d23354d2984ca1ffb5d9f4bc2355f3915b048167b7a45c94b",
+    "pre_analysis/PROTOCOL.md": "ff91a71869637c16a92f19ffd68c5337ee429614e152b117e53dc33936c69b7d",
+    "tables/development_comparator.csv": "3e4b5692325d64efb940fd468a887409b643cea1321f2f539c6efdc0e99d4942",
+    "tables/development_role_inventory_counts.csv": "ee0ddf16551cb1ea6e8ba162a2a7be79def4d74b20c067c318e64722bda87494"
+  },
+  "source_database_stat": {
+    "path": "Data/MLB.sqlite",
+    "size": 4124635136,
+    "mtime_ns": 1793888904332896548
+  },
+  "reserved_games": 483,
+  "primary_estimand": "exp(role_last), conditional defensive/batting inventory OR ratio",
+  "criterion": "Upper endpoint of two-sided95% game-clustered t(G-1) interval <1",
+  "primary_fit_allowance": 1,
+  "development_outcomes_in_primary_fit": 0
+}

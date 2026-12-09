@@ -1,0 +1,5 @@
+role,bank,n,requests,retained_n,retained_requests,opportunity_retention,request_retention,reviewed_zero_success_rows
+Batter,1.0,16567,755.0,16567,755,1.0,1.0,8736
+Batter,2.0,41936,1849.0,14855,806,0.35423025562762306,0.43591130340724715,0
+Defense,1.0,37321,746.0,37321,746,1.0,1.0,20153
+Defense,2.0,92465,2357.0,32335,945,0.3496998864435192,0.40093338990241834,0

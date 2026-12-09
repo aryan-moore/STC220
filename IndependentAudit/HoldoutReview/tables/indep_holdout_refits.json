@@ -1,0 +1,69 @@
+{
+  "geometry_M_max_abs_error_vs_codex": 1.4210854715202004e-14,
+  "A_frozen_spec_holdout": {
+    "sample": "holdout (frozen spec, my optimizer + sandwich)",
+    "n": 67743,
+    "requests": 2099,
+    "games": 483.0,
+    "max_grad": 1.5270562592206716e-12,
+    "log_OR_ratio": -0.40691871058719825,
+    "OR_ratio": 0.6656983023262233,
+    "se_game": 0.14397499170429184,
+    "low": 0.5016689360993126,
+    "high": 0.8833599169319246,
+    "p_two_sided": 0.004904324462351151,
+    "OR_batting": 0.7231342059417236,
+    "OR_fielding": 0.48138921324942696,
+    "sensitivity_multiway_se": 0.15864389638011023,
+    "sensitivity_multiway_t29": [
+      0.4812434951671768,
+      0.9208524045942079
+    ],
+    "sensitivity_multiway_p_t29": 0.015756519990786925,
+    "se_components": {
+      "game": 0.14397499170429184,
+      "game+team": 0.15864389638011023,
+      "game+catcher": 0.13458874136381313,
+      "game+pitcher": 0.1446208185819006
+    }
+  },
+  "C_frozen_spec_development": {
+    "sample": "development matched (frozen spec, my optimizer + sandwich)",
+    "n": 188046,
+    "requests": 5707,
+    "games": 1339.0,
+    "max_grad": 6.364242466361247e-12,
+    "log_OR_ratio": -0.4468720588745934,
+    "OR_ratio": 0.6396257374767209,
+    "se_game": 0.0885661701396446,
+    "low": 0.5376133110397017,
+    "high": 0.7609950788819407,
+    "p_two_sided": 5.142037016001116e-07,
+    "OR_batting": 0.7205060400582732,
+    "OR_fielding": 0.46085420722870485,
+    "sensitivity_multiway_se": 0.09990828943056942,
+    "sensitivity_multiway_t29": [
+      0.5214158109491024,
+      0.7846349793228177
+    ],
+    "sensitivity_multiway_p_t29": 0.0001094517257371545,
+    "se_components": {
+      "game": 0.0885661701396446,
+      "game+team": 0.09240591739352627,
+      "game+catcher": 0.09990828943056942,
+      "game+pitcher": 0.08743780364851096
+    }
+  },
+  "B_separate_model_holdout": {
+    "n": 67743,
+    "columns": 178,
+    "max_raw_grad": 0.28437804799508726,
+    "OR_ratio": 0.6499131596213367,
+    "low": 0.4897568468486082,
+    "high": 0.8624424911400079,
+    "se_game": 0.14399207160327449,
+    "p_two_sided": 0.0029076591858636135,
+    "OR_batting": 0.737263661953896,
+    "OR_fielding": 0.4791573560144536
+  }
+}

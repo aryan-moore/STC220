@@ -1,0 +1,14 @@
+{
+  "gradient": 2.2342971917055365e-08,
+  "features": 198,
+  "lower_order_region_terms": [
+    "region_border",
+    "role_region_border",
+    "region_favorable",
+    "role_region_favorable"
+  ],
+  "joint_interaction_names": [
+    "role_last_border",
+    "role_last_favorable"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "analytical_rows": 188289,
+  "games": 1339,
+  "teams": 30,
+  "low_speed_rows": 320,
+  "identified_position_player_calls": 240,
+  "position_player_requests": 0,
+  "legitimate_pitcher_calls": 80,
+  "legitimate_pitcher_requests": 2,
+  "position_player_ids": 30,
+  "official_identity_records": 33,
+  "reserved_outcomes_read": false,
+  "raw_database_opened": false
+}

@@ -1,0 +1,37 @@
+{
+  "raw_pitch_rows": 395843,
+  "raw_games": 1339,
+  "raw_challenges": 5831,
+  "dup_pitch_keys": 0,
+  "dup_challenge_keys": 0,
+  "challenges_in_progress": 0,
+  "half_order_violations": 0,
+  "challenges_unmatched_to_pitch": 0,
+  "issues": [],
+  "team_games": 2678,
+  "games": 1339,
+  "date_min": "2026-03-26 00:00:00",
+  "date_max": "2026-09-27 00:00:00",
+  "regulation_challenges_total": 5708,
+  "regulation_overturned": 3094,
+  "regulation_failed": 2614,
+  "extra_inning_games": 121,
+  "extra_inning_challenges": 123,
+  "challenges_by_player_type": {
+    "Batter:batter": 2604,
+    "Defense:catcher": 3006,
+    "Defense:pitcher": 97
+  },
+  "comparison": {
+    "mine_rows": 188617,
+    "codex_rows": 188289,
+    "only_mine": 328,
+    "only_codex": 0,
+    "matched": 188289,
+    "role_mismatch": 0,
+    "team_mismatch": 0,
+    "own_bank_mismatch": 0,
+    "other_bank_mismatch": 0,
+    "request_mismatch": 0
+  }
+}

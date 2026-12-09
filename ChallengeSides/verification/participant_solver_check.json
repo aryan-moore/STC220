@@ -1,0 +1,8 @@
+{
+  "actual_games": 20,
+  "n": 2894,
+  "parameters": 317,
+  "hessian_solve_max_error": 5.082601006733967e-13,
+  "gradient": 2.7644847225283264e-07,
+  "same_logistic_objective": true
+}

@@ -1,0 +1,32 @@
+{
+  "game": {
+    "clusters": 1339,
+    "score_stat": 24.31560623958033,
+    "asymptotic_chi2_p": 8.177384391453059e-07,
+    "rademacher": {
+      "B": 99999,
+      "p_centered": 1e-05,
+      "p_uncentered": 1e-05
+    },
+    "webb6": {
+      "B": 99999,
+      "p_centered": 1e-05,
+      "p_uncentered": 1e-05
+    }
+  },
+  "team": {
+    "clusters": 30,
+    "score_stat": 22.585982267092085,
+    "asymptotic_chi2_p": 2.00945424810431e-06,
+    "rademacher": {
+      "B": 99999,
+      "p_centered": 1e-05,
+      "p_uncentered": 5e-05
+    },
+    "webb6": {
+      "B": 99999,
+      "p_centered": 1e-05,
+      "p_uncentered": 0.00014
+    }
+  }
+}

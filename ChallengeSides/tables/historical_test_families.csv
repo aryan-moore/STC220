@@ -1,0 +1,13 @@
+investigation,test,p,holm_p,family,hypothesis,direction,reject_at_05
+1.0,opponent exhaustion coefficient,0.9270839678067926,0.9270839678067926,original_five,,,
+2.0,catcher-history logloss improvement,0.21978041120273759,0.6593412336082127,original_five,,,
+3.0,role by inventory interaction,0.00016145746634850996,0.0008072873317425498,original_five,,,
+4.0,first failed review origin,0.06122477685044386,0.24489910740177545,original_five,,,
+5.0,pitch-characteristic logloss improvement,0.3132459507474724,0.6593412336082127,original_five,,,
+,,0.14429125464661208,0.8657475278796725,recent_seven,H1,A empirical shared-target risk-ratio contrast,False
+,,0.00025,0.00175,recent_seven,H2,A wild-score / repeated-unit role interaction,True
+,,0.48030731183379927,1.0,recent_seven,H3,A joint progression and late-close modification,False
+,,0.41247461942646074,1.0,recent_seven,H4,B empirical opponent exhaustion difference,False
+,,0.9225866097227386,1.0,recent_seven,H5,C Bayesian catcher predictive improvement,False
+,,0.20350176309183995,1.0,recent_seven,H6,D overlap-weighted failure-origin difference,False
+,,0.3135530270632468,1.0,recent_seven,H7,E training-selected class pitch-information gain,False

@@ -1,0 +1,819 @@
+# STC 220 — CHALLENGESIDES: Complete Our Final Research Project
+
+We have officially selected our final STC 220 independent research topic.
+
+**Research question: Do MLB teams conserve their remaining Automated Ball-Strike (ABS) challenges differently when batting versus fielding?**
+
+This is our FINAL research topic. We are not searching for alternatives.
+
+Our objectives are to:
+
+1. Finalize and validate the statistical analysis.
+2. Investigate a small number of meaningful extensions of our primary finding.
+3. Generate 5–6 excellent scientific figures suitable for a research poster.
+4. Produce a detailed technical research report explaining our methods, results, and limitations.
+5. Establish exactly how our research contributes to the existing baseball analytics literature.
+6. Prepare a concise package for review by our graduate teaching assistant.
+
+**ABSOLUTELY DO NOT CREATE A POSTER, POWERPOINT, SLIDE DECK, OR POSTER LAYOUT.**
+
+You are responsible for the science, data, calculations, statistical figures, and research documentation. I will assemble and write the final poster myself.
+
+## 0. Time constraint — work efficiently
+
+We have less than 24 hours, and I want a reviewable package ready for the graduate TA within approximately 10 hours.
+
+Prioritize completing the scientifically necessary work over optional analyses.
+
+Work in this order:
+
+**Priority 1 — Essential**
+- Verify all existing results and dataset definitions.
+- Resolve the disagreement among statistical methods.
+- Produce the primary quantitative figures.
+- Write a clear methods-and-results report.
+
+**Priority 2 — Important**
+- Finish targeted robustness and sensitivity checks.
+- Compare our results against existing literature.
+- Produce supporting figures and explanations.
+- Prepare the TA review package.
+
+**Priority 3 — Optional**
+- Investigate at most two narrowly defined tangential hypotheses.
+- Add supplementary figures only if they meaningfully strengthen the research.
+
+Do not spend hours exploring tangential questions while the primary analysis remains unfinished.
+
+If time or computational resources become constrained, finish a complete, reproducible Priority 1 package first.
+
+Do not sacrifice accuracy to meet the deadline.
+
+---
+
+# 1. Create our final research folder
+
+Create:
+
+`~/Documents/Classes/STC220/ChallengeSides/`
+
+Everything needed for our final research should be easy to find in this one folder.
+
+Use this structure:
+
+ChallengeSides/
+- START_HERE.md
+- TA_REVIEW.md
+- RESEARCH_REPORT.md
+- LITERATURE_REVIEW.md
+- METHODS_AND_ASSUMPTIONS.md
+- RESULTS_SUMMARY.md
+- ROBUSTNESS_AUDIT.md
+- FIGURE_GUIDE.md
+- FINAL_ASSESSMENT.md
+- figures/
+- figures/supplementary/
+- tables/
+- code/
+- verification/
+- sources/
+
+Create these as actual files.
+
+Avoid unnecessary nested folders, hundreds of intermediate files, or cryptic filenames.
+
+Make the top-level directory understandable to someone seeing this research for the first time.
+
+Read data from existing directories instead of duplicating large datasets.
+
+Do not overwrite any prior work.
+
+---
+
+# 2. Our established primary finding
+
+Previous exploratory analyses found that teams appear more conservative when only one ABS challenge remains, but that this relative association is substantially stronger on defense than batting.
+
+### Original adjusted regression
+
+With one versus two remaining:
+
+- Defensive challenge probability approximately 40% lower.
+- Batting challenge probability approximately 21% lower.
+- Absolute decreases approximately one percentage point for each role.
+- Defensive/batting inventory odds-ratio ratio: 0.64.
+- 95% confidence interval: 0.52–0.79.
+
+### Bayesian hierarchical model
+
+- Defensive/batting odds-ratio ratio: 0.622.
+- 95% credible interval: 0.512–0.754.
+
+### Wild-score test
+
+- Holm-adjusted p-value: 0.00175.
+
+### Empirical smoothing
+
+- Defensive/batting risk-ratio ratio: 0.823.
+- 95% interval: 0.632–1.073.
+
+Our strongest conclusion currently is that the defensive inventory association is greater on a RELATIVE scale.
+
+However, the empirical smoother is less conclusive.
+
+This creates an important methodological question:
+
+**Does the difference genuinely persist across statistical approaches, or does its estimated magnitude depend on effect scales, target populations, model assumptions, and opportunity composition?**
+
+We need a scientifically rigorous answer.
+
+---
+
+# 3. Audit existing data and analyses
+
+Before performing additional research, inspect:
+
+- `abs_behavior_new_findings/`
+- Previous Bayesian, regression, smoothing, and wild-score analyses.
+- Earlier ABS inventory analyses.
+- Earlier population-selection and robustness audits.
+- Existing datasets, scripts, outputs, and literature reviews.
+
+Do not rebuild complex pipelines unnecessarily.
+
+Verify every important underlying assumption.
+
+### Data audit
+
+Check:
+
+1. Exact number of games, teams, opportunities, and challenges.
+2. Definition of an eligible batting challenge opportunity.
+3. Definition of an eligible defensive challenge opportunity.
+4. Accuracy of pre-decision challenge inventory.
+5. Whether inventory reconstruction respects successful and unsuccessful reviews.
+6. Differences between called balls and called strikes.
+7. Handling of extra innings, exhausted inventory, and ambiguous records.
+8. Pitch-location and geometry fields.
+9. Missingness and exclusion criteria.
+10. Calendar-time handling.
+11. Player, catcher, team, and game dependence.
+12. Whether covariates use information available at the appropriate time.
+
+Independently verify the headline numerical results.
+
+Do not assume previously generated numbers are correct merely because reproduction tests passed.
+
+### Protected data
+
+All 483 previously protected games MUST remain excluded.
+
+Do not inspect, analyze, use, or unlock them.
+
+Previously explored games must not be presented as an independent confirmation sample.
+
+---
+
+# 4. Freeze the primary scientific analysis
+
+Create `METHODS_AND_ASSUMPTIONS.md`.
+
+Before running new robustness tests, explicitly document:
+
+- Our primary scientific question.
+- Primary outcome.
+- Comparison groups.
+- Target population.
+- Primary effect scale.
+- Primary statistical model.
+- Standardization procedure.
+- Statistical dependence assumptions.
+- Uncertainty estimation.
+- Planned robustness specifications.
+- Multiple-testing considerations.
+
+Do not retroactively call this preregistration. The primary finding was discovered through exploratory research.
+
+### Primary estimand
+
+Investigate the difference in inventory sensitivity between batting and defense.
+
+We want to understand:
+
+- The challenge probability with two remaining.
+- The challenge probability with one remaining.
+- The absolute probability change for batting.
+- The absolute probability change for defense.
+- The corresponding relative probability changes.
+- The between-role difference in these associations.
+
+Separate:
+
+- Odds ratios.
+- Risk ratios.
+- Percentage-point differences.
+- Conditional effects.
+- Standardized marginal effects.
+
+Use the exact same definitions wherever claiming that estimates are directly comparable.
+
+Never describe an odds-ratio ratio as a risk-ratio ratio.
+
+---
+
+# 5. Resolve the statistical disagreement
+
+**This is one of the most important tasks in the project.**
+
+The original adjusted model and Bayesian hierarchy suggest a strong relative asymmetry.
+
+The empirical smoother agrees directionally but has an interval that includes the null.
+
+We need to determine why.
+
+### Reconcile the methods
+
+Compare:
+
+1. Frequentist adjusted regression.
+2. Bayesian hierarchical model.
+3. Empirical probability grids and smoothing.
+4. Dependence-aware wild-score inference.
+
+Where possible, calculate standardized marginal challenge probabilities for each method using a comparable target population.
+
+Investigate:
+
+- Different effect scales.
+- Conditional versus marginal effects.
+- Odds-ratio noncollapsibility.
+- Covariate distributions.
+- Population restrictions.
+- Opportunity support.
+- Functional-form assumptions.
+- Smoothing parameters.
+- Partial pooling and Bayesian priors.
+- Uncertainty procedures.
+
+If models cannot be translated into the same target estimand, explain that clearly rather than forcing comparisons.
+
+Produce an exact numerical reconciliation table.
+
+Determine whether the apparent discrepancy is substantial or merely reflects different estimands and statistical uncertainty.
+
+A confidence interval including the null in one method and excluding it in another is not, by itself, proof the methods disagree.
+
+Do not select the most favorable estimate.
+
+---
+
+# 6. Robustness testing and overfitting prevention
+
+We previously encountered problems with restrictive population selection, dependence on modeling choices, and an extensive exploratory testing history.
+
+We must actively guard against repeating those problems.
+
+### A. Model robustness
+
+Evaluate a small, fixed set of reasonable alternative specifications.
+
+Determine whether the role-asymmetry conclusion changes materially when accounting for:
+
+- Pitch geometry.
+- Count.
+- Inning.
+- Score context.
+- Time progression.
+- Player and team variation.
+
+Do not add or remove variables based on which specification produces the smallest p-value.
+
+### B. Population and support
+
+Audit the distribution of opportunities under one and two remaining challenges.
+
+Check:
+
+- Support for batting and defensive opportunities.
+- Relative rarity of challenged outcomes.
+- Which pitch regions contribute most to the estimates.
+- Whether reasonable support restrictions disproportionately exclude challenges.
+- Whether the result depends on extrapolating into poorly supported situations.
+
+Report observation retention AND challenge-event retention.
+
+Explicitly distinguish different target populations.
+
+### C. Team and game influence
+
+Check whether the result is driven by a small number of:
+
+- Teams.
+- Games.
+- Catchers.
+- Particular pitch situations.
+
+Use appropriate influence diagnostics or leave-one-cluster-out calculations where feasible.
+
+Do not selectively discard influential observations.
+
+### D. Uncertainty
+
+Verify clustered or hierarchical uncertainty appropriately accounts for repeated observations.
+
+Audit the wild-score bootstrap assumptions and implementation.
+
+Report exact confidence or credible intervals.
+
+### E. Multiple comparisons and exploration history
+
+Document that the central finding emerged after substantial previous exploratory testing.
+
+Verify the Holm-adjusted p-value within the seven-test family and the original five-test family as applicable, without treating either correction as covering the entire historical search.
+
+Do not describe these reanalyses as independent confirmatory validation.
+
+### F. Predictive overfitting
+
+Where predictive models are involved, audit:
+
+- Train/test chronological boundaries.
+- Leakage.
+- Feature selection.
+- Hyperparameter tuning.
+- Unseen dates and categories.
+- Repeated-player dependence.
+- Performance uncertainty.
+
+Do not introduce additional machine-learning models unless they answer an actual question in our primary project.
+
+---
+
+# 7. Investigate at most two additional, closely related hypotheses
+
+We want a scientifically complete study, but not another unrestricted research screen.
+
+If the primary analysis is already stable, investigate two predefined extensions.
+
+## Extension A — Does the role difference depend on game progression?
+
+The possible explanation is that saving the final defensive challenge may matter differently early and late in a game.
+
+Since we do not have a validated leverage index, do NOT invent one.
+
+Use straightforward, accurately labeled inning comparisons or clearly defined late-and-close situations.
+
+Test a prespecified interaction involving:
+
+Inventory × Role × Game progression
+
+Determine whether the defensive–batting asymmetry varies meaningfully across game phases.
+
+Report absolute and relative effects and their uncertainty.
+
+If imprecise, report that rather than searching alternative inning cutoffs.
+
+## Extension B — Is the asymmetry concentrated near particular pitch boundaries?
+
+Batters and defenders challenge different kinds of called pitches.
+
+Investigate whether the relative role difference is concentrated in certain well-supported boundary-distance regions.
+
+Use:
+
+- Empirical probability grids.
+- Neighborhood smoothing.
+- Appropriate contextual adjustment.
+- Bootstrap uncertainty.
+
+Avoid interpreting unsupported or sparse cells.
+
+Do not construct new ABS ground-truth labels for unchallenged pitches.
+
+Do not introduce a large subgroup search.
+
+### Extension decision
+
+Treat these as exploratory secondary analyses.
+
+Report all prespecified tests and multiplicity-adjusted results where appropriate.
+
+If neither extension produces a credible additional finding, retain the primary result alone.
+
+Do not manufacture a secondary discovery.
+
+---
+
+# 8. Generate 5–6 excellent research figures
+
+**THIS IS A MAJOR DELIVERABLE.**
+
+Produce standalone, publication-quality statistical figures.
+
+I will later assemble them into the poster myself.
+
+Use professional scientific visualization standards.
+
+Do not create any poster layout.
+
+Generate at least four scientifically useful primary figures; aim for five or six if the evidence supports them.
+
+### Figure 1 — The central finding
+
+**Question: How much does challenge behavior differ between one and two remaining challenges on offense versus defense?**
+
+Show the four adjusted challenge probabilities:
+
+- Batting, two remaining.
+- Batting, one remaining.
+- Defense, two remaining.
+- Defense, one remaining.
+
+Include uncertainty.
+
+Show both relative and absolute changes.
+
+Make this visually intuitive to someone unfamiliar with advanced statistics.
+
+### Figure 2 — Absolute versus relative conservation
+
+Demonstrate why the approximately 40% defensive decline and 21% batting decline can coexist with roughly equal absolute percentage-point differences.
+
+Show the appropriate difference estimates and uncertainty.
+
+Make sure the two scales are clearly distinguished.
+
+Do not create a misleading visual impression by changing axes arbitrarily.
+
+### Figure 3 — Methodological comparison
+
+Compare the original regression, Bayesian hierarchy, and empirical smoothing.
+
+Place estimates on a common standardized probability scale when possible.
+
+Clearly label residual differences in estimands.
+
+This figure should show which conclusions survive methodological triangulation.
+
+### Figure 4 — Pitch-context visualization
+
+Create smoothed empirical challenge-probability maps or curves showing challenge behavior across pitch location or distance from the zone boundary.
+
+Compare offense versus defense and inventory levels.
+
+Indicate sample support and uncertainty.
+
+This should help explain what situations underlie the headline comparison.
+
+### Figure 5 — Robustness and influence
+
+Produce a forest plot or another clear comparison showing the primary estimate under all prespecified robustness specifications.
+
+Include unfavorable or weaker results.
+
+Clearly distinguish analyses with different target populations.
+
+Show whether the main conclusion depends on a handful of teams or games.
+
+### Figure 6 — Contextual extension
+
+If supported, show the inventory × role × inning or game-progression analysis.
+
+If that extension is inconclusive, instead use a scientifically useful diagnostic such as support, uncertainty, or Bayesian posterior variation.
+
+Do not invent another result just to have a sixth figure.
+
+### Figure production requirements
+
+Save each primary figure as:
+
+- High-resolution PNG.
+- Vector PDF or SVG.
+
+Use:
+- Consistent colors for batting and defense.
+- Legible text.
+- Clearly labeled units.
+- Correct denominators.
+- Confidence or credible intervals.
+- Plain-language titles.
+- Informative legends.
+- Sample sizes where relevant.
+
+Avoid clipping, overcrowding, truncated axes, and redundant figures.
+
+Use actual data and verified model outputs.
+
+Provide source scripts and associated numerical tables.
+
+Create `FIGURE_GUIDE.md` describing:
+- What each figure shows.
+- How it was calculated.
+- What conclusion is justified.
+- What it does NOT establish.
+- Any important statistical limitations.
+
+Inspect the rendered figures visually.
+
+**DO NOT PUT THE FIGURES INTO A POSTER.**
+
+---
+
+# 9. Literature research — establish our contribution
+
+This is essential.
+
+We must explain how our work fits into existing ABS research.
+
+Investigate closely related literature including:
+
+- Lee et al., *When the Strike Zone Becomes Algorithmic*.
+- Pipping-Gamón et al., *Challenge or Pass?*
+- Relevant Baseball Savant research.
+- Other directly relevant ABS decision-making studies.
+
+Verify the original sources.
+
+For each study, document:
+
+1. Exact research question.
+2. Data and seasons.
+3. Statistical methodologies.
+4. Major conclusions.
+5. Whether offense and defense are distinguished.
+6. Whether relative inventory sensitivity is compared.
+7. Whether opportunity distributions are standardized.
+8. Whether different effect scales or statistical models are compared.
+9. Limitations.
+10. How our research agrees, disagrees, replicates, or extends it.
+
+### Our contribution does NOT require a wholly new hypothesis
+
+We are allowed to contribute by:
+
+- Testing existing conclusions with substantially different methods.
+- Comparing offense and defense more directly.
+- Demonstrating robustness or sensitivity.
+- Identifying differences between conditional and marginal effects.
+- Finding meaningful context dependence.
+- Providing useful empirical evidence for a previously insufficiently tested comparison.
+
+However, merely fitting a Bayesian model after a regression is not automatically a novel contribution.
+
+Explain specifically what new information our analysis provides.
+
+Do not falsely claim that nobody has studied ABS challenge conservation.
+
+Finish with a concise, evidence-supported contribution statement.
+
+Create `LITERATURE_REVIEW.md`.
+
+Include working links and a reference list suitable for later manual citation.
+
+---
+
+# 10. Comprehensive research report
+
+Create:
+
+`RESEARCH_REPORT.md`
+
+This should be a self-contained technical research report for my review.
+
+It is NOT the final submitted prose for STC 220.
+
+Organize it into the following sections:
+
+### A. Research question and motivation
+
+Explain the ABS challenge system and why batting-versus-defensive challenge behavior matters.
+
+### B. Data
+
+Give:
+- Data sources.
+- Seasons.
+- Games.
+- Opportunity counts.
+- Challenge counts.
+- Exclusions.
+- Relevant variable definitions.
+
+### C. Methods
+
+Explain precisely how we conducted:
+
+- Original regression.
+- Bayesian hierarchical analysis.
+- Wild-score testing.
+- Empirical smoothing.
+- Standardization.
+- Robustness testing.
+- Any additional contextual analyses.
+
+Include relevant model equations and assumptions.
+
+### D. Main statistical results
+
+Provide exact numerical estimates:
+
+- Challenge probabilities.
+- Absolute differences.
+- Relative differences.
+- Role-asymmetry contrasts.
+- Confidence or credible intervals.
+- Appropriate p-values.
+
+Distinguish marginal from conditional quantities.
+
+### E. Methodological comparison
+
+Explain what alternative statistical methods agree and disagree about.
+
+### F. Additional analyses
+
+Present any credible contextual findings.
+
+### G. Robustness and limitations
+
+Address:
+- Confounding.
+- Noncausal interpretation.
+- Role-specific opportunity selection.
+- Common support.
+- Missing data.
+- Multiple testing.
+- Model dependence.
+- Previous exploratory hypothesis search.
+
+### H. Existing research
+
+Compare against relevant literature.
+
+### I. Scientific contribution
+
+Explain what is learned that previous research did not sufficiently establish.
+
+### J. Conclusions
+
+Provide the narrowest scientifically defensible central finding and its implications for baseball analytics.
+
+Avoid overstating strategic consequences.
+
+The report should explain every figure and connect it to the relevant results.
+
+Do not write final submitted poster prose on my behalf.
+
+---
+
+# 11. Prepare a TA review package
+
+We need graduate TA feedback soon.
+
+Create a particularly useful file:
+
+`TA_REVIEW.md`
+
+Keep it to approximately 1–2 pages.
+
+It should be understandable without reading every script.
+
+Include:
+
+**Research title and question**
+
+**Why we're studying it**
+
+**Dataset and sample size**
+
+**Primary methods**
+
+**Three to five most important numerical results**
+
+**Our main scientific claim**
+
+**What is different from existing research**
+
+**What remains uncertain**
+
+**The three biggest methodological vulnerabilities**
+
+**Specific questions for the TA**
+
+Prioritize questions such as:
+
+1. Is the batting-versus-defense comparison statistically meaningful given different challenge opportunity types?
+2. Is the methodology and uncertainty treatment appropriate?
+3. Does the methodological extension constitute a worthwhile contribution?
+4. Do the relative differences have enough practical significance?
+5. Are any figures or claims misleading?
+
+Also identify which 3–4 figures the TA should review first.
+
+This should allow the TA to evaluate the research quickly.
+
+---
+
+# 12. Verification requirements
+
+Before finishing, verify:
+
+- Every headline estimate matches actual model output.
+- Every chart matches its source table.
+- Data denominators are correct.
+- Relative and absolute effects are not confused.
+- Odds ratios and risk ratios are correctly distinguished.
+- Intervals have correct statistical interpretations.
+- Multiple-testing calculations are accurate.
+- Model code handles calendar variables correctly.
+- No prohibited data were accessed.
+- No previous outputs were overwritten.
+- No figures contain unsupported labels or invented estimates.
+- All important references exist and support the attributed claims.
+- All required deliverables are present.
+
+Where possible, create automated numerical checks and report their results.
+
+Document any unresolved issues clearly.
+
+Do not declare the research fully validated if important checks fail.
+
+---
+
+# 13. Final assessment
+
+Create:
+
+`FINAL_ASSESSMENT.md`
+
+Answer:
+
+1. What is our strongest finding?
+2. Does it survive different statistical methodologies?
+3. Why was the empirical smoothing result less conclusive?
+4. Is our conclusion robust or dependent on particular assumptions?
+5. Are the absolute differences meaningful?
+6. Do we have convincing evidence for the contextual extensions?
+7. What is the most scientifically interesting result?
+8. How does our research contribute beyond existing literature?
+9. What can we legitimately conclude?
+10. What can we NOT conclude?
+11. What should the TA examine most critically?
+12. Which 4–6 figures best support the final research?
+13. Is the research ready to be assembled into a poster?
+
+Give a recommendation of:
+
+- GO.
+- CONDITIONAL GO.
+- NO-GO.
+
+**Do not interpret GO as permission to create the poster.**
+
+Our research direction is fixed; this assessment determines the strength and wording of the conclusions, not whether to search for a new topic.
+
+---
+
+# 14. Non-negotiable instructions
+
+- DO NOT CREATE A POSTER.
+- DO NOT MODIFY ANY EXISTING POSTER.
+- DO NOT CREATE POWERPOINT SLIDES.
+- DO NOT CONDUCT ANOTHER BROAD RESEARCH SEARCH.
+- DO NOT REPLACE OUR SELECTED RESEARCH TOPIC.
+- DO NOT OPTIMIZE ANALYSIS FOR STATISTICAL SIGNIFICANCE.
+- DO NOT HIDE INCONCLUSIVE OR UNFAVORABLE RESULTS.
+- DO NOT MAKE CAUSAL CLAIMS WITHOUT IDENTIFICATION.
+- DO NOT USE THE 483 PROTECTED GAMES.
+- DO NOT PRESENT PREVIOUSLY EXPLORED DATA AS INDEPENDENT CONFIRMATION.
+- DO NOT WRITE FINAL SUBMITTED COURSE PROSE.
+- PRESERVE ALL PREVIOUS WORK.
+
+You should actually execute the statistical analysis, produce the scientific figures, audit the models, and create the research documentation.
+
+Our selected project is:
+
+**Defensive vs. Batting ABS Challenge Conservation.**
+
+The final work should be accessible in:
+
+`~/Documents/Classes/STC220/ChallengeSides/`
+
+## Final execution instruction
+
+Do not stop at writing a plan.
+
+Complete the essential audits and figures first. Create the TA review materials as soon as the primary estimates are verified, then finish robustness checks, the literature comparison, and supporting figures.
+
+At the end, provide a concise summary of:
+
+- Main findings.
+- Statistical confidence and limitations.
+- Any unresolved methodological issues.
+- Literature contribution.
+- Files created.
+- Best figures.
+- Whether we are ready for TA review.
+
+**We want a complete, statistically defensible research package that I can use to build the poster myself—without repeating the methodological problems from our previous project.**

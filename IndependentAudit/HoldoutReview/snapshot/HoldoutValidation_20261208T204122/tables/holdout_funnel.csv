@@ -1,0 +1,8 @@
+stage,events,requests,games
+all_events,142483,2142,483
+regulation,140775,2100,483
+ordinary_original_calls,72575,2099,483
+ordinary_geometry_valid,72515,2099,483
+positive_inventory_historical,67776,2099,483
+exclude_known_position_ids,67743,2099,483
+final_known_count_keys_removed,67743,2099,483
