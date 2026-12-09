@@ -1,0 +1,84 @@
+figure,quantity,value,low,high,source
+02A,Batting bank2 opportunities,41936,,,ResearchSummary/DATA/summary_statistics.csv (development_historical)
+02A,Batting bank1 opportunities,16567,,,ResearchSummary/DATA/summary_statistics.csv (development_historical)
+02A,Fielding bank2 opportunities,92465,,,ResearchSummary/DATA/summary_statistics.csv (development_historical)
+02A,Fielding bank1 opportunities,37321,,,ResearchSummary/DATA/summary_statistics.csv (development_historical)
+03A,funnel all_events dev/holdout,395843,142483,,HoldoutValidation/tables/*_funnel.csv
+03A,funnel regulation dev/holdout,390457,140775,,HoldoutValidation/tables/*_funnel.csv
+03A,funnel ordinary_original_calls dev/holdout,202636,72575,,HoldoutValidation/tables/*_funnel.csv
+03A,funnel ordinary_geometry_valid dev/holdout,202533,72515,,HoldoutValidation/tables/*_funnel.csv
+03A,funnel positive_inventory_historical dev/holdout,188289,67776,,HoldoutValidation/tables/*_funnel.csv
+03A,funnel final_known_count_keys_removed dev/holdout,188046,67743,,HoldoutValidation/tables/*_funnel.csv
+03B,Opportunities dev/holdout,188289,67743,,ResearchSummary/DATA/summary_statistics.csv
+03B,Requests dev/holdout,5707,2099,,ResearchSummary/DATA/summary_statistics.csv
+03C,Batting bank2 opportunities dev_matched/holdout,41911,14787,,summary_statistics.csv
+03C,Batting bank1 opportunities dev_matched/holdout,16532,5996,,summary_statistics.csv
+03C,Fielding bank2 opportunities dev_matched/holdout,92376,33173,,summary_statistics.csv
+03C,Fielding bank1 opportunities dev_matched/holdout,37227,13787,,summary_statistics.csv
+04A,Smoother H1 p,0.14429125464661208,,,robustness_results.csv historical_H1_original
+04C,Batting mean inning 2/1,4.108975581838993,6.187722581034587,,explanatory_details.csv history_composition; shares from ChallengeSides/tables/raw_inning_distribution.csv
+04C,Fielding mean inning 2/1,4.116909100740821,6.093888159481257,,explanatory_details.csv history_composition; shares from ChallengeSides/tables/raw_inning_distribution.csv
+05A,Batting 2 challenges left request probability (%),4.409099580312858,4.070480493000949,4.747718667624767,ResearchSummary/DATA/primary_results.csv Raw_observed_bat_two
+05A,Batting 1 challenge left request probability (%),4.557252369167623,4.14720598938715,4.967298748948096,ResearchSummary/DATA/primary_results.csv Raw_observed_bat_one
+05A,Fielding 2 challenges left request probability (%),2.549072622073217,2.3750565805426804,2.723088663603754,ResearchSummary/DATA/primary_results.csv Raw_observed_def_two
+05A,Fielding 1 challenge left request probability (%),1.9988746282253957,1.7523758428556142,2.2453734135951775,ResearchSummary/DATA/primary_results.csv Raw_observed_def_one
+05B,Batting 2 challenges left request probability (%),4.409099580312858,4.070480493000949,4.747718667624767,ResearchSummary/DATA/primary_results.csv Raw_observed_bat_two
+05B,Batting 1 challenge left request probability (%),4.557252369167623,4.14720598938715,4.967298748948096,ResearchSummary/DATA/primary_results.csv Raw_observed_bat_one
+05B,Fielding 2 challenges left request probability (%),2.549072622073217,2.3750565805426804,2.723088663603754,ResearchSummary/DATA/primary_results.csv Raw_observed_def_two
+05B,Fielding 1 challenge left request probability (%),1.9988746282253957,1.7523758428556142,2.2453734135951775,ResearchSummary/DATA/primary_results.csv Raw_observed_def_one
+05C,Batting raw RD (pp),0.14815278885476485,-0.260797993484237,0.5571035711937667,ResearchSummary/DATA/primary_results.csv Raw_observed_bat_RD
+05C,Fielding raw RD (pp),-0.5501979938478212,-0.7494499035299267,-0.35094608416571577,ResearchSummary/DATA/primary_results.csv Raw_observed_def_RD
+06A,Batting 2 challenges left request probability (%),4.786713796331458,4.53344397520849,5.0399836174544275,ResearchSummary/DATA/primary_results.csv Adjusted_full_role_bat_two
+06A,Batting 1 challenge left request probability (%),3.7697487394680707,3.4865466705385226,4.052950808397618,ResearchSummary/DATA/primary_results.csv Adjusted_full_role_bat_one
+06A,Fielding 2 challenges left request probability (%),2.756266941204787,2.64003861846509,2.872495263944484,ResearchSummary/DATA/primary_results.csv Adjusted_full_role_def_two
+06A,Fielding 1 challenge left request probability (%),1.6446633485354543,1.503321888936416,1.7860048081344928,ResearchSummary/DATA/primary_results.csv Adjusted_full_role_def_one
+06B,Batting adjusted Absolute change,-1.016965056863388,-1.4037225438703311,-0.6302075698564445,ResearchSummary/DATA/primary_results.csv Adjusted_full_role_bat_RD
+06B,Fielding adjusted Absolute change,-1.1116035926693326,-1.3010138032052736,-0.9221933821333915,ResearchSummary/DATA/primary_results.csv Adjusted_full_role_def_RD
+06B,Batting adjusted Relative change,-21.24557891141916,-28.376045502224855,-13.40524431403508,ResearchSummary/DATA/primary_results.csv Adjusted_full_role_bat_RR_relative_reduction
+06B,Fielding adjusted Relative change,-40.3300411890962,-45.92424497091713,-34.15711010266882,ResearchSummary/DATA/primary_results.csv Adjusted_full_role_def_RR_relative_reduction
+06C,Before adjustment OR ratio,0.753236695904071,0.6543984578137925,0.8670031435464117,ResearchSummary/DATA/primary_results.csv Raw_role_contrast
+06C,After context adjustment OR ratio,0.6434577422652568,0.5227236424966238,0.7920779402737187,ResearchSummary/DATA/primary_results.csv Historical_adjusted_primary
+07A,Development (matched) OR ratio,0.6396257374818413,0.5376133110453267,0.7609950788861624,HoldoutValidation/tables/development_comparator.csv
+07A,Reserved validation OR ratio,0.6656983023267196,0.5016689361009956,0.8833599169302779,HoldoutValidation/tables/holdout_primary.csv
+07B,Main specification,0.6434577422652568,0.5227236424966238,0.7920779402737187,ResearchSummary/DATA/robustness_results.csv fixed_specification_primary
+07B,Without prior-review histories,0.6587347740607694,0.5457324413690903,0.7951359854442225,ResearchSummary/DATA/robustness_results.csv fixed_specification_no_history
+07B,Player intercepts added,0.6369153313792579,0.5165351405074946,0.7853505164186677,ResearchSummary/DATA/robustness_results.csv fixed_specification_participant_intercepts
+07B,Extra game-progression terms,0.6735091772973264,0.5394265058953758,0.8409201382323288,ResearchSummary/DATA/robustness_results.csv fixed_specification_progression_context
+07B,Shared-support subset refit,0.6726219162194267,0.5289674332292557,0.8552894067915398,ResearchSummary/DATA/robustness_results.csv fixed_specification_common_mask_refit
+07B,No context adjustment,0.7532366958947037,0.654398457806141,0.8670031435349845,ResearchSummary/DATA/robustness_results.csv ladder_OR_L0
+07B,Frozen primary test,0.6656983023267196,0.5016689361009956,0.8833599169302779,HoldoutValidation/tables/holdout_primary.csv
+07B,Auditor: wider uncertainty method,0.6656983023262233,0.4812434951671768,0.9208524045942079,ResearchSummary/DATA/robustness_results.csv holdout_auditor_multiway
+07B,"Original smoother test, p = 0.144",0.8234795644583414,0.6319547419199061,1.0730492994171474,ResearchSummary/DATA/robustness_results.csv historical_H1_original
+07C,drop team SEA,0.6242744288643021,,,ResearchSummary/DATA/robustness_results.csv delete_team_SEA
+07C,drop team CWS,0.6260275611576939,,,ResearchSummary/DATA/robustness_results.csv delete_team_CWS
+07C,drop team SF,0.627092065193453,,,ResearchSummary/DATA/robustness_results.csv delete_team_SF
+07C,drop team COL,0.6305231816085382,,,ResearchSummary/DATA/robustness_results.csv delete_team_COL
+07C,drop team ATH,0.631206438000365,,,ResearchSummary/DATA/robustness_results.csv delete_team_ATH
+07C,drop team MIN,0.6318143254703417,,,ResearchSummary/DATA/robustness_results.csv delete_team_MIN
+07C,drop team PHI,0.6331868431381574,,,ResearchSummary/DATA/robustness_results.csv delete_team_PHI
+07C,drop team TEX,0.634703297699494,,,ResearchSummary/DATA/robustness_results.csv delete_team_TEX
+07C,drop team LAA,0.635833568805199,,,ResearchSummary/DATA/robustness_results.csv delete_team_LAA
+07C,drop team AZ,0.6362141653039763,,,ResearchSummary/DATA/robustness_results.csv delete_team_AZ
+07C,drop team MIA,0.6365701416829411,,,ResearchSummary/DATA/robustness_results.csv delete_team_MIA
+07C,drop team SD,0.6402338310166139,,,ResearchSummary/DATA/robustness_results.csv delete_team_SD
+07C,drop team MIL,0.6413812319529844,,,ResearchSummary/DATA/robustness_results.csv delete_team_MIL
+07C,drop team PIT,0.6418505101497656,,,ResearchSummary/DATA/robustness_results.csv delete_team_PIT
+07C,drop team STL,0.643268694811289,,,ResearchSummary/DATA/robustness_results.csv delete_team_STL
+07C,drop team CHC,0.6435374435036769,,,ResearchSummary/DATA/robustness_results.csv delete_team_CHC
+07C,drop team CIN,0.6435983963413864,,,ResearchSummary/DATA/robustness_results.csv delete_team_CIN
+07C,drop team NYY,0.6440139597499785,,,ResearchSummary/DATA/robustness_results.csv delete_team_NYY
+07C,drop team TOR,0.6442702280033435,,,ResearchSummary/DATA/robustness_results.csv delete_team_TOR
+07C,drop team TB,0.6469615174528108,,,ResearchSummary/DATA/robustness_results.csv delete_team_TB
+07C,drop team BOS,0.6475644132176437,,,ResearchSummary/DATA/robustness_results.csv delete_team_BOS
+07C,drop team WSH,0.6503752814076806,,,ResearchSummary/DATA/robustness_results.csv delete_team_WSH
+07C,drop team CLE,0.6505387975885571,,,ResearchSummary/DATA/robustness_results.csv delete_team_CLE
+07C,drop team HOU,0.65373339356732,,,ResearchSummary/DATA/robustness_results.csv delete_team_HOU
+07C,drop team BAL,0.6544728698898744,,,ResearchSummary/DATA/robustness_results.csv delete_team_BAL
+07C,drop team KC,0.6559034324663401,,,ResearchSummary/DATA/robustness_results.csv delete_team_KC
+07C,drop team ATL,0.6591857547755495,,,ResearchSummary/DATA/robustness_results.csv delete_team_ATL
+07C,drop team LAD,0.6644597484311355,,,ResearchSummary/DATA/robustness_results.csv delete_team_LAD
+07C,drop team NYM,0.6653903422196074,,,ResearchSummary/DATA/robustness_results.csv delete_team_NYM
+07C,drop team DET,0.6657949868569186,,,ResearchSummary/DATA/robustness_results.csv delete_team_DET
+07C,main OR ratio,0.6434577422652568,0.5227236424966238,0.7920779402737187,ResearchSummary/DATA/primary_results.csv Historical_adjusted_primary
+08A,Batting adjusted relative decline,-21.24557891141916,,,ResearchSummary/DATA/primary_results.csv
+08A,Fielding adjusted relative decline,-40.3300411890962,,,ResearchSummary/DATA/primary_results.csv

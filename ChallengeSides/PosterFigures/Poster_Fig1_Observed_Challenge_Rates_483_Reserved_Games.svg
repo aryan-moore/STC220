@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="450pt" viewBox="0 0 720 450" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-08T21:41:31.384684</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 450 
+L 720 450 
+L 720 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 79.2 373.5 
+L 352.8 373.5 
+L 352.8 130.5 
+L 79.2 130.5 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #191919" transform="translate(107.800682 397.5)">2 challenges</text>
+      <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #191919" transform="translate(142.425682 419.356)">left</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #191919" transform="translate(235.716818 397.5)">1 challenge</text>
+      <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #191919" transform="translate(266.789318 419.356)">left</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_3">
+      <path d="M 79.2 373.5 
+L 352.8 373.5 
+" clip-path="url(#p39b19ae08a)" style="fill: none; stroke: #e6e6e6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_3">
+      <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: end; fill: #666666" x="71.2" y="381.5" transform="rotate(-0 71.2 381.5)">0%</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_5">
+      <path d="M 79.2 333 
+L 352.8 333 
+" clip-path="url(#p39b19ae08a)" style="fill: none; stroke: #e6e6e6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_4">
+      <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: end; fill: #666666" x="71.2" y="341" transform="rotate(-0 71.2 341)">1%</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_7">
+      <path d="M 79.2 292.5 
+L 352.8 292.5 
+" clip-path="url(#p39b19ae08a)" style="fill: none; stroke: #e6e6e6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_5">
+      <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: end; fill: #666666" x="71.2" y="300.5" transform="rotate(-0 71.2 300.5)">2%</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_9">
+      <path d="M 79.2 252 
+L 352.8 252 
+" clip-path="url(#p39b19ae08a)" style="fill: none; stroke: #e6e6e6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_6">
+      <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: end; fill: #666666" x="71.2" y="260" transform="rotate(-0 71.2 260)">3%</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_11">
+      <path d="M 79.2 211.5 
+L 352.8 211.5 
+" clip-path="url(#p39b19ae08a)" style="fill: none; stroke: #e6e6e6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_7">
+      <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: end; fill: #666666" x="71.2" y="219.5" transform="rotate(-0 71.2 219.5)">4%</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_13">
+      <path d="M 79.2 171 
+L 352.8 171 
+" clip-path="url(#p39b19ae08a)" style="fill: none; stroke: #e6e6e6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14"/>
+     <g id="text_8">
+      <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: end; fill: #666666" x="71.2" y="179" transform="rotate(-0 71.2 179)">5%</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 115.265455 373.5 
+L 192.370909 373.5 
+L 192.370909 189.446439 
+L 115.265455 189.446439 
+z
+" clip-path="url(#p39b19ae08a)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 239.629091 373.5 
+L 316.734545 373.5 
+L 316.734545 186.400267 
+L 239.629091 186.400267 
+z
+" clip-path="url(#p39b19ae08a)" style="fill: #257de0"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 191.376 119.565 
+L 240.624 119.565 
+" style="fill: none; stroke: #257de0; stroke-width: 5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 79.2 373.5 
+L 352.8 373.5 
+" style="fill: none; stroke: #666666; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="216" y="105.438" transform="rotate(-0 216 105.438)">Batting</text>
+   </g>
+   <g id="text_10">
+    <g id="patch_6">
+     <path d="M 122.824432 183.116439 
+L 184.811932 183.116439 
+L 184.811932 148.412439 
+L 122.824432 148.412439 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-weight: 700; font-size: 24px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="153.818182" y="173.372439" transform="rotate(-0 153.818182 173.372439)">4.5%</text>
+   </g>
+   <g id="text_11">
+    <g id="patch_7">
+     <path d="M 247.188068 180.070267 
+L 309.175568 180.070267 
+L 309.175568 145.366267 
+L 247.188068 145.366267 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-weight: 700; font-size: 24px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="278.181818" y="170.326267" transform="rotate(-0 278.181818 170.326267)">4.6%</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_8">
+    <path d="M 403.2 373.5 
+L 676.8 373.5 
+L 676.8 130.5 
+L 403.2 130.5 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_3">
+     <g id="line2d_16"/>
+     <g id="text_12">
+      <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #191919" transform="translate(431.800682 397.5)">2 challenges</text>
+      <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #191919" transform="translate(466.425682 419.356)">left</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_17"/>
+     <g id="text_13">
+      <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #191919" transform="translate(559.716818 397.5)">1 challenge</text>
+      <text style="font-size: 16px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #191919" transform="translate(590.789318 419.356)">left</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_7">
+     <g id="line2d_18">
+      <path d="M 403.2 373.5 
+L 676.8 373.5 
+" clip-path="url(#pa9c506cdb0)" style="fill: none; stroke: #e6e6e6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_19"/>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_20">
+      <path d="M 403.2 333 
+L 676.8 333 
+" clip-path="url(#pa9c506cdb0)" style="fill: none; stroke: #e6e6e6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_21"/>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_22">
+      <path d="M 403.2 292.5 
+L 676.8 292.5 
+" clip-path="url(#pa9c506cdb0)" style="fill: none; stroke: #e6e6e6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_23"/>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_24">
+      <path d="M 403.2 252 
+L 676.8 252 
+" clip-path="url(#pa9c506cdb0)" style="fill: none; stroke: #e6e6e6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_25"/>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_26">
+      <path d="M 403.2 211.5 
+L 676.8 211.5 
+" clip-path="url(#pa9c506cdb0)" style="fill: none; stroke: #e6e6e6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_27"/>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_28">
+      <path d="M 403.2 171 
+L 676.8 171 
+" clip-path="url(#pa9c506cdb0)" style="fill: none; stroke: #e6e6e6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_29"/>
+    </g>
+   </g>
+   <g id="patch_9">
+    <path d="M 439.265455 373.5 
+L 516.370909 373.5 
+L 516.370909 267.528276 
+L 439.265455 267.528276 
+z
+" clip-path="url(#pa9c506cdb0)" style="fill: #f47230"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 563.629091 373.5 
+L 640.734545 373.5 
+L 640.734545 290.661094 
+L 563.629091 290.661094 
+z
+" clip-path="url(#pa9c506cdb0)" style="fill: #f47230"/>
+   </g>
+   <g id="line2d_30">
+    <path d="M 515.376 119.565 
+L 564.624 119.565 
+" style="fill: none; stroke: #f47230; stroke-width: 5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 403.2 373.5 
+L 676.8 373.5 
+" style="fill: none; stroke: #666666; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="540" y="105.438" transform="rotate(-0 540 105.438)">Fielding</text>
+   </g>
+   <g id="text_15">
+    <g id="patch_12">
+     <path d="M 446.824432 261.198276 
+L 508.811932 261.198276 
+L 508.811932 226.494276 
+L 446.824432 226.494276 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-weight: 700; font-size: 24px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="477.818182" y="251.454276" transform="rotate(-0 477.818182 251.454276)">2.6%</text>
+   </g>
+   <g id="text_16">
+    <g id="patch_13">
+     <path d="M 571.188068 284.331094 
+L 633.175568 284.331094 
+L 633.175568 249.627094 
+L 571.188068 249.627094 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-weight: 700; font-size: 24px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="602.181818" y="274.587094" transform="rotate(-0 602.181818 274.587094)">2.0%</text>
+   </g>
+  </g>
+  <g id="text_17">
+   <text style="font-weight: 700; font-size: 25px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="32.4" y="37.175" transform="rotate(-0 32.4 37.175)">How often did players challenge?</text>
+  </g>
+  <g id="text_18">
+   <text style="font-size: 17px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #666666" x="32.4" y="66.139" transform="rotate(-0 32.4 66.139)">Observed requests in 483 reserved MLB games</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p39b19ae08a">
+   <rect x="79.2" y="130.5" width="273.6" height="243"/>
+  </clipPath>
+  <clipPath id="pa9c506cdb0">
+   <rect x="403.2" y="130.5" width="273.6" height="243"/>
+  </clipPath>
+ </defs>
+</svg>

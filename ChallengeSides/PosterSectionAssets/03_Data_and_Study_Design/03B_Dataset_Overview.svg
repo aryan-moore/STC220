@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="450pt" viewBox="0 0 720 450" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-08T21:59:44.051664</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 450 
+L 720 450 
+L 720 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 33.480742 180 
+L 393.097732 180 
+L 393.097732 130.5 
+L 33.480742 130.5 
+z
+" clip-path="url(#p8163c4fb1b)" style="fill: #333333; stroke: #333333; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 395.259216 180 
+L 556.019629 180 
+L 556.019629 130.5 
+L 395.259216 130.5 
+z
+" clip-path="url(#p8163c4fb1b)" style="fill: #d9d9d9; stroke: #333333; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 558.181113 180 
+L 686.519258 180 
+L 686.519258 130.5 
+L 558.181113 130.5 
+z
+" clip-path="url(#p8163c4fb1b)" style="fill: url(#h8282d27843); stroke: #333333; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="213.289237" y="159.688" transform="rotate(-0 213.289237 159.688)">1,339 development</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="475.639423" y="159.688" transform="rotate(-0 475.639423 159.688)">603 not used here</text>
+   </g>
+   <g id="text_3">
+    <g id="patch_5">
+     <path d="M 575.684248 166.352 
+L 669.016123 166.352 
+L 669.016123 144.148 
+L 575.684248 144.148 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="622.350186" y="159.688" transform="rotate(-0 622.350186 159.688)">483 reserved</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_6">
+    <path d="M 216 267.903409 
+L 576 267.903409 
+L 576 241.823864 
+L 216 241.823864 
+z
+" clip-path="url(#pc7cda2af65)" style="fill: #333333"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 216 302.676136 
+L 345.521533 302.676136 
+L 345.521533 276.596591 
+L 216 276.596591 
+z
+" clip-path="url(#pc7cda2af65)" style="fill: url(#h8282d27843); stroke: #333333; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="583.2" y="260.252636" transform="rotate(-0 583.2 260.252636)">188,289</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 17px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="352.721533" y="295.025364" transform="rotate(-0 352.721533 295.025364)">67,743</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_8">
+    <path d="M 216 375.903409 
+L 576 375.903409 
+L 576 349.823864 
+L 216 349.823864 
+z
+" clip-path="url(#p72cabc23fb)" style="fill: #333333"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 216 410.676136 
+L 348.405817 410.676136 
+L 348.405817 384.596591 
+L 216 384.596591 
+z
+" clip-path="url(#p72cabc23fb)" style="fill: url(#h8282d27843); stroke: #333333; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="583.2" y="368.252636" transform="rotate(-0 583.2 368.252636)">5,707</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 17px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="355.605817" y="403.025364" transform="rotate(-0 355.605817 403.025364)">2,099</text>
+   </g>
+  </g>
+  <g id="text_8">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #8a8a8a" x="32.4" y="22.704" transform="rotate(-0 32.4 22.704)">DATASET OVERVIEW · 2026 REGULAR SEASON</text>
+  </g>
+  <g id="text_9">
+   <text style="font-weight: 700; font-size: 23px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="32.4" y="51.391" transform="rotate(-0 32.4 51.391)">Two samples from one season</text>
+  </g>
+  <g id="text_10">
+   <text style="font-size: 15.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #5c5c5c" x="32.4" y="76.0135" transform="rotate(-0 32.4 76.0135)">Development games built the model; reserved games tested it once</text>
+  </g>
+  <g id="text_11">
+   <text style="font-weight: 700; font-size: 14px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #5c5c5c" x="32.4" y="114.75" transform="rotate(-0 32.4 114.75)">Games (2,425 total)</text>
+  </g>
+  <g id="text_12">
+   <text style="font-weight: 700; font-size: 17px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="32.4" y="268.639" transform="rotate(-0 32.4 268.639)">Opportunities</text>
+  </g>
+  <g id="text_13">
+   <text style="font-size: 13px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #5c5c5c" x="32.4" y="289.871" transform="rotate(-0 32.4 289.871)">adverse called pitches</text>
+  </g>
+  <g id="text_14">
+   <text style="font-weight: 700; font-size: 17px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="32.4" y="376.639" transform="rotate(-0 32.4 376.639)">Requests</text>
+  </g>
+  <g id="text_15">
+   <text style="font-size: 13px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #5c5c5c" x="32.4" y="397.871" transform="rotate(-0 32.4 397.871)">challenges sought</text>
+  </g>
+  <g id="text_16">
+   <text style="font-size: 13px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #5c5c5c" x="216" y="434.25" transform="rotate(-0 216 434.25)">■ Development    ▨ Reserved validation</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8163c4fb1b">
+   <rect x="32.4" y="130.5" width="655.2" height="49.5"/>
+  </clipPath>
+  <clipPath id="pc7cda2af65">
+   <rect x="216" y="234" width="360" height="76.5"/>
+  </clipPath>
+  <clipPath id="p72cabc23fb">
+   <rect x="216" y="342" width="360" height="76.5"/>
+  </clipPath>
+ </defs>
+ <defs>
+  <pattern id="h8282d27843" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
+   <rect x="0" y="0" width="73" height="73" fill="#ffffff"/>
+   <path d="M -36 36 
+L 36 -36 
+M -32 40 
+L 40 -32 
+M -28 44 
+L 44 -28 
+M -24 48 
+L 48 -24 
+M -20 52 
+L 52 -20 
+M -16 56 
+L 56 -16 
+M -12 60 
+L 60 -12 
+M -8 64 
+L 64 -8 
+M -4 68 
+L 68 -4 
+M 0 72 
+L 72 0 
+M 4 76 
+L 76 4 
+M 8 80 
+L 80 8 
+M 12 84 
+L 84 12 
+M 16 88 
+L 88 16 
+M 20 92 
+L 92 20 
+M 24 96 
+L 96 24 
+M 28 100 
+L 100 28 
+M 32 104 
+L 104 32 
+M 36 108 
+L 108 36 
+" style="fill: #333333; stroke: #333333; stroke-width: 1.2; stroke-linecap: butt; stroke-linejoin: miter"/>
+  </pattern>
+ </defs>
+</svg>

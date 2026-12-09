@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="450pt" viewBox="0 0 720 450" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-08T21:59:42.885558</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 450 
+L 720 450 
+L 720 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 139.3875 300.375 
+L 235.0125 300.375 
+L 235.0125 165.375 
+L 139.3875 165.375 
+z
+" clip-path="url(#pcf46b099f5)" style="fill: #fafafa; stroke: #333333; stroke-width: 2.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 171.2625 300.375 
+L 171.2625 165.375 
+" clip-path="url(#pcf46b099f5)" style="fill: none; stroke: #e7e7e7; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 203.1375 300.375 
+L 203.1375 165.375 
+" clip-path="url(#pcf46b099f5)" style="fill: none; stroke: #e7e7e7; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 139.3875 255.375 
+L 235.0125 255.375 
+" clip-path="url(#pcf46b099f5)" style="fill: none; stroke: #e7e7e7; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 139.3875 210.375 
+L 235.0125 210.375 
+" clip-path="url(#pcf46b099f5)" style="fill: none; stroke: #e7e7e7; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 139.3875 351 
+L 235.0125 351 
+L 235.0125 358.875 
+L 187.2 366.75 
+L 139.3875 358.875 
+z
+" clip-path="url(#pcf46b099f5)" style="fill: #ffffff; stroke: #5c5c5c; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 260.8875 220.5 
+L 274.95 205.875 
+" clip-path="url(#pcf46b099f5)" style="fill: none; stroke: #5c5c5c; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 13px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #8a8a8a" transform="translate(102.105469 184)">strike</text>
+    <text style="font-size: 13px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #8a8a8a" transform="translate(105.085312 201.758)">zone</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 13px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #8a8a8a" x="246.2625" y="362.996" transform="rotate(-0 246.2625 362.996)">plate</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="271.575" y="204.514" transform="rotate(-0 271.575 204.514)">Called STRIKE</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 255.825 235.40625 
+C 257.988063 235.40625 260.062823 234.546856 261.59234 233.01734 
+C 263.121856 231.487823 263.98125 229.413063 263.98125 227.25 
+C 263.98125 225.086937 263.121856 223.012177 261.59234 221.48266 
+C 260.062823 219.953144 257.988063 219.09375 255.825 219.09375 
+C 253.661937 219.09375 251.587177 219.953144 250.05766 221.48266 
+C 248.528144 223.012177 247.66875 225.086937 247.66875 227.25 
+C 247.66875 229.413063 248.528144 231.487823 250.05766 233.01734 
+C 251.587177 234.546856 253.661937 235.40625 255.825 235.40625 
+z
+" clip-path="url(#pcf46b099f5)" style="fill: #ffffff; stroke: #1a1a1a; stroke-width: 2.2; stroke-linejoin: miter"/>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_5">
+    <path d="M 484.9875 300.375 
+L 580.6125 300.375 
+L 580.6125 165.375 
+L 484.9875 165.375 
+z
+" clip-path="url(#p1e2ea8bf03)" style="fill: #fafafa; stroke: #333333; stroke-width: 2.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 516.8625 300.375 
+L 516.8625 165.375 
+" clip-path="url(#p1e2ea8bf03)" style="fill: none; stroke: #e7e7e7; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 548.7375 300.375 
+L 548.7375 165.375 
+" clip-path="url(#p1e2ea8bf03)" style="fill: none; stroke: #e7e7e7; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 484.9875 255.375 
+L 580.6125 255.375 
+" clip-path="url(#p1e2ea8bf03)" style="fill: none; stroke: #e7e7e7; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 484.9875 210.375 
+L 580.6125 210.375 
+" clip-path="url(#p1e2ea8bf03)" style="fill: none; stroke: #e7e7e7; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 484.9875 351 
+L 580.6125 351 
+L 580.6125 358.875 
+L 532.8 366.75 
+L 484.9875 358.875 
+z
+" clip-path="url(#p1e2ea8bf03)" style="fill: #ffffff; stroke: #5c5c5c; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 565.9875 287.4375 
+L 599.175 304.3125 
+" clip-path="url(#p1e2ea8bf03)" style="fill: none; stroke: #5c5c5c; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 13px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #8a8a8a" transform="translate(447.705469 184)">strike</text>
+    <text style="font-size: 13px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #8a8a8a" transform="translate(450.685312 201.758)">zone</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 13px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #8a8a8a" x="591.8625" y="362.996" transform="rotate(-0 591.8625 362.996)">plate</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="593.55" y="317.014" transform="rotate(-0 593.55 317.014)">Called BALL</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 560.925 288.84375 
+C 563.088063 288.84375 565.162823 287.984356 566.69234 286.45484 
+C 568.221856 284.925323 569.08125 282.850563 569.08125 280.6875 
+C 569.08125 278.524437 568.221856 276.449677 566.69234 274.92016 
+C 565.162823 273.390644 563.088063 272.53125 560.925 272.53125 
+C 558.761937 272.53125 556.687177 273.390644 555.15766 274.92016 
+C 553.628144 276.449677 552.76875 278.524437 552.76875 280.6875 
+C 552.76875 282.850563 553.628144 284.925323 555.15766 286.45484 
+C 556.687177 287.984356 558.761937 288.84375 560.925 288.84375 
+z
+" clip-path="url(#p1e2ea8bf03)" style="fill: #ffffff; stroke: #1a1a1a; stroke-width: 2.2; stroke-linejoin: miter"/>
+   </g>
+  </g>
+  <g id="line2d_11">
+   <path d="M 151.2 135 
+L 223.2 135 
+" style="fill: none; stroke: #2f6db5; stroke-width: 5; stroke-linecap: round"/>
+  </g>
+  <g id="line2d_12">
+   <path d="M 496.8 135 
+L 568.8 135 
+" style="fill: none; stroke: #e77500; stroke-width: 5; stroke-linecap: round"/>
+  </g>
+  <g id="text_7">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #8a8a8a" x="32.4" y="22.704" transform="rotate(-0 32.4 22.704)">CONCEPTUAL DIAGRAM · WHO CHALLENGES WHICH CALLS</text>
+  </g>
+  <g id="text_8">
+   <text style="font-weight: 700; font-size: 23px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="32.4" y="51.391" transform="rotate(-0 32.4 51.391)">Batters challenge strikes; fielders challenge balls</text>
+  </g>
+  <g id="text_9">
+   <text style="font-size: 15.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #5c5c5c" x="32.4" y="76.0135" transform="rotate(-0 32.4 76.0135)">Schematic catcher's-eye view of two adverse calls</text>
+  </g>
+  <g id="text_10">
+   <text style="font-weight: 700; font-size: 20px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="187.2" y="125.59" transform="rotate(-0 187.2 125.59)">Batting</text>
+  </g>
+  <g id="text_11">
+   <text style="font-size: 14px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #5c5c5c" x="187.2" y="402.688" transform="rotate(-0 187.2 402.688)">Pitch outside the zone</text>
+  </g>
+  <g id="text_12">
+   <text style="font-weight: 700; font-size: 15px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="187.2" y="427.755" transform="rotate(-0 187.2 427.755)">Batter may challenge</text>
+  </g>
+  <g id="text_13">
+   <text style="font-weight: 700; font-size: 20px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="532.8" y="125.59" transform="rotate(-0 532.8 125.59)">Fielding</text>
+  </g>
+  <g id="text_14">
+   <text style="font-size: 14px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #5c5c5c" x="532.8" y="402.688" transform="rotate(-0 532.8 402.688)">Pitch inside the zone</text>
+  </g>
+  <g id="text_15">
+   <text style="font-weight: 700; font-size: 15px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="532.8" y="427.755" transform="rotate(-0 532.8 427.755)">Catcher or pitcher may challenge</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pcf46b099f5">
+   <rect x="52.2" y="148.5" width="270" height="225"/>
+  </clipPath>
+  <clipPath id="p1e2ea8bf03">
+   <rect x="397.8" y="148.5" width="270" height="225"/>
+  </clipPath>
+ </defs>
+</svg>
