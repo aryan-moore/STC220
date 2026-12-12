@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="254.88pt" viewBox="0 0 720 254.88" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T16:18:26.674167</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 254.88 
+L 720 254.88 
+L 720 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="line2d_1">
+   <path d="M 8.64 95.04 
+L 711.36 95.04 
+" style="fill: none; stroke: #000000; stroke-width: 1.6; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_2">
+   <path d="M 8.64 128.16 
+L 711.36 128.16 
+" style="fill: none; stroke: #000000; stroke-width: 0.9; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_3">
+   <path d="M 8.64 243.36 
+L 711.36 243.36 
+" style="fill: none; stroke: #000000; stroke-width: 1.6; stroke-linecap: square"/>
+  </g>
+  <g id="text_1">
+   <text style="font-weight: 700; font-size: 19.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="8.64" y="27.7815" transform="rotate(-0 8.64 27.7815)">Pitch Location Drives Most of the Improvement in Model Fit</text>
+  </g>
+  <g id="text_2">
+   <text style="font-size: 14px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="8.64" y="57.718" transform="rotate(-0 8.64 57.718)">Pitch location accounted for 82% of the total improvement in cross-validated log loss.</text>
+  </g>
+  <g id="text_3">
+   <text style="font-size: 12.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="8.64" y="80.2825" transform="rotate(-0 8.64 80.2825)">5-fold cross-validation · Development games</text>
+  </g>
+  <g id="text_4">
+   <text style="font-weight: 700; font-size: 15.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle" x="235.08" y="116.5135" transform="rotate(-0 235.08 116.5135)">Base</text>
+  </g>
+  <g id="text_5">
+   <text style="font-weight: 700; font-size: 15.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle" x="371.16" y="116.5135" transform="rotate(-0 371.16 116.5135)">+ Location</text>
+  </g>
+  <g id="text_6">
+   <text style="font-weight: 700; font-size: 15.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle" x="507.24" y="116.5135" transform="rotate(-0 507.24 116.5135)">+ Game state</text>
+  </g>
+  <g id="text_7">
+   <text style="font-weight: 700; font-size: 15.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle" x="643.32" y="116.5135" transform="rotate(-0 643.32 116.5135)">+ Other context</text>
+  </g>
+  <g id="text_8">
+   <text style="font-size: 14.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="8.64" y="147.1565" transform="rotate(-0 8.64 147.1565)">Terms</text>
+  </g>
+  <g id="text_9">
+   <text style="font-size: 14.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle" x="235.08" y="147.1565" transform="rotate(-0 235.08 147.1565)">4</text>
+  </g>
+  <g id="text_10">
+   <text style="font-size: 14.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle" x="371.16" y="147.1565" transform="rotate(-0 371.16 147.1565)">54</text>
+  </g>
+  <g id="text_11">
+   <text style="font-size: 14.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle" x="507.24" y="147.1565" transform="rotate(-0 507.24 147.1565)">112</text>
+  </g>
+  <g id="text_12">
+   <text style="font-size: 14.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle" x="643.32" y="147.1565" transform="rotate(-0 643.32 147.1565)">190</text>
+  </g>
+  <g id="text_13">
+   <text style="font-weight: 700; font-size: 14.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="8.64" y="175.9565" transform="rotate(-0 8.64 175.9565)">Out-of-fold log loss</text>
+  </g>
+  <g id="text_14">
+   <text style="font-weight: 700; font-size: 15.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle" x="235.08" y="176.2735" transform="rotate(-0 235.08 176.2735)">0.1343</text>
+  </g>
+  <g id="text_15">
+   <text style="font-weight: 700; font-size: 15.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle" x="371.16" y="176.2735" transform="rotate(-0 371.16 176.2735)">0.0862</text>
+  </g>
+  <g id="text_16">
+   <text style="font-weight: 700; font-size: 15.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle" x="507.24" y="176.2735" transform="rotate(-0 507.24 176.2735)">0.0765</text>
+  </g>
+  <g id="text_17">
+   <text style="font-weight: 700; font-size: 15.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle" x="643.32" y="176.2735" transform="rotate(-0 643.32 176.2735)">0.0759</text>
+  </g>
+  <g id="text_18">
+   <text style="font-size: 14.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="8.64" y="204.7565" transform="rotate(-0 8.64 204.7565)">Change from previous</text>
+  </g>
+  <g id="text_19">
+   <text style="font-size: 14.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle" x="235.08" y="204.7565" transform="rotate(-0 235.08 204.7565)">—</text>
+  </g>
+  <g id="text_20">
+   <text style="font-size: 14.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle" x="371.16" y="204.7565" transform="rotate(-0 371.16 204.7565)">−0.048</text>
+  </g>
+  <g id="text_21">
+   <text style="font-size: 14.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle" x="507.24" y="204.7565" transform="rotate(-0 507.24 204.7565)">−0.0097</text>
+  </g>
+  <g id="text_22">
+   <text style="font-size: 14.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle" x="643.32" y="204.7565" transform="rotate(-0 643.32 204.7565)">−0.0006</text>
+  </g>
+  <g id="text_23">
+   <text style="font-size: 14.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="8.64" y="233.5565" transform="rotate(-0 8.64 233.5565)">95% CI for change</text>
+  </g>
+  <g id="text_24">
+   <text style="font-size: 13.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle" x="235.08" y="233.2395" transform="rotate(-0 235.08 233.2395)">—</text>
+  </g>
+  <g id="text_25">
+   <text style="font-size: 13.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle" x="371.16" y="233.2395" transform="rotate(-0 371.16 233.2395)">[−0.050, −0.047]</text>
+  </g>
+  <g id="text_26">
+   <text style="font-size: 13.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle" x="507.24" y="233.2395" transform="rotate(-0 507.24 233.2395)">[−0.0104, −0.0090]</text>
+  </g>
+  <g id="text_27">
+   <text style="font-size: 13.5px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle" x="643.32" y="233.2395" transform="rotate(-0 643.32 233.2395)">[−0.0008, −0.0004]</text>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,10 @@
+{
+  "holdout_values_match_saved_results": true,
+  "probabilities_match_saved_results": true,
+  "29_pages": true,
+  "7_distinct_external_sources": true,
+  "section_pagination_matches_reading_map": true,
+  "no_replacement_or_black_square_glyphs": true,
+  "all_pages_visually_reviewed": true,
+  "no_statistical_models_refitted": true
+}

@@ -1,0 +1,9 @@
+{
+  "10_pages": true,
+  "full_script_pages_2_to_6": true,
+  "short_script_page_7": true,
+  "qa_pages_8_and_9": true,
+  "no_missing_glyphs": true,
+  "primary_interval_present": true,
+  "page_10_cue_card": true
+}

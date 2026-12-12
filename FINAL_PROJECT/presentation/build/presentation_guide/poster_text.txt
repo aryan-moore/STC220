@@ -1,0 +1,75 @@
+          How ABS Inventory Relates to MLB Challenge Decisions
+                                                                               Aryan Moore
+                                                                      STC 220 - Baseball Analytics
+                                                                           December 9th, 2026
+
+
+                    Context                                                  Methods cont.                                                                         Results cont.
+In 2026 MLB introduced the Automated Ball-Strike (ABS)          The predictors (Xi) include the pitch location, ball strike count,                  Challenge inventory had a stronger relative association with
+                                                                inning, baserunners, and more.
+Challenge System. If a player disagrees with the Umpire’s                                                                                           defensive behavior, although similar absolute declines show that the
+                                                                The model controls for the game situation, integrating the
+call, they can challenge it. A system of cameras will look at   remaining challenge inventory, looking at the batting or fielding
+                                                                                                                                                    diﬀerence also depends on how it is measured:
+the Strike Zone for that batter to determine if the Umpire’s    role, and an interaction term. I allowed the contextual relationships
+call was right [1].                                             to diﬀer by role and used nonlinear spline terms to model pitch
+                                                                location.
+Each team gets 2 challenges. If their challenge is
+unsuccessful, that team loses a challenge. If the call is
+overturned, that team retains their challenge. If a team
+uses both challenges, they can no longer contest the
+umpire’s decisions [1].
+                                                                                                                                                             The reserved analysis meets the validation criterion:
+
+
+
+
+               Objectives
+Determine if teams are more selective about using their
+
+                                                                                                                                                                       Conclusions
+final challenge depending on whether they’re batting or         The shaded region around the lines are the 95% Confidence
+fielding, controlling for the game situation and                Intervals.
+diﬀerences in pitches.                                          Strategy:
+                                                                                                                                                     Remaining ABS challenge inventory was relatively more strongly
+Test whether or not these results are reliable using            Introduce a primary comparison statistic, the ratio                                  associated with defensive challenge decisions than batting
+                                                                of odds ratios (R), to measure the diﬀerence in
+Bayesian models, statistical significance tests, and                                                                                                 decisions. This relationship persisted after adjusting for game
+                                                                inventory associations across roles. Then, use
+sensitivity analyses. Then, verify that the results are         cluster-robust 95% confidence intervals to assess                                    context and was supported by reserved-sample validation.
+consistent in a held out test sample of separate MLB            whether the diﬀerence is statistically supported.
+                                                                                                                                                     However, the similar absolute declines make it diﬃcult to draw
+games.                                                          To test whether my findings relied on specific modeling assumptions, I evaluated     conclusions about strategy. The results are also limited by
+
+                    Methods                                     10 alternative regression specifications, changed eligibility criteria, and then
+                                                                refitted the model while individually excluding each of the 30 MLB teams.
+                                                                                                                                                     approximate eligibility rules and validation using games from the
+                                                                                                                                                     same season.
+
+                                                                                                                                                                     Applications
+I looked at pitching data from the 2026 MLB season [2, 3]. I    I also used Bayesian hierarchical modeling and an alternative empirical smoothing
+                                                                method to evaluate the relationship through diﬀerent statistical approaches.
+classified strikes as batter challenge opportunities, and
+balls as fielding challenge opportunities. I reconstructed
+each team’s remaining challenges before each pitch, and                                   Results                                                    These findings could help MLB teams understand how challenge
+                                                                                                                                                     inventory relates to their decision-making and identify
+then examined whether or not a challenge was requested.         The batting relationship reversed after accounting for game
+                                                                                                                                                     opportunities to improve challenge management.
+The sample contained 188,046 challenge opportunities            context, suggesting unadjusted challenge rates might obscure
+across 1,339 games when we only examined regulation             important diﬀerences in challenge behavior:                                          Future research could develop models that estimate the expected
+innings and qualified pitches.                                                                                                                       value of challenging a call based on overturn probability, game
+                                                                                                                                                     situation, and remaining inventory. Testing these relationships
+I estimated the probability of using an ABS challenge                                                                                                during future ABS assisted MLB seasons would also help determine
+according to the ridge-penalized logistic regression:                                                                                                whether they hold and generalize.
+
+                                                                                                                                                                          References
+                                                                                                                                                      [1] Major League Baseball. (2025). MLB announces ABS Challenge System for 2026.
+                                                                                                                                                      https://www.mlb.com/press-release/press-release-mlb-announces-abs-challenge-system-coming-
+                                                                                                                                                      to-the-major-leagues-beginning-in-the-2026-season
+                                                                                                                                                      [2] Major League Baseball. (2026). Baseball Savant: ABS Challenge Dashboard.
+                                                                                                                                                      https://baseballsavant.mlb.com/abs
+                                                                                                                                                      [3] Major League Baseball. (2026). Baseball Savant: Statcast Search.
+                                                                                                                                                      https://baseballsavant.mlb.com/statcast_search
+                                                                                                                                                      [4] Major League Baseball. (n.d.). Statcast CSV Documentation.
+                                                                                                                                                      https://baseballsavant.mlb.com/csv-docs
+

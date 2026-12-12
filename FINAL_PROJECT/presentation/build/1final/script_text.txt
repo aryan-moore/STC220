@@ -1,0 +1,291 @@
+Final poster: presentation script
+
+A spoken walkthrough of “How ABS Inventory Relates to MLB Challenge Decisions”
+
+This report gives you a presentation you can rehearse aloud. The main script follows the poster from context and methods through results, validation, conclusions and applications. It is written in the first person, with transitions that explain why each step matters.
+
+How to read the pages
+
+Regular black text on pages 2-7 is the main spoken script. Gray italic lines are delivery instructions; do not read those aloud. Small source and rehearsal notes are for preparation. This version includes the cross-validation table added to the final poster.
+
+Part / Use
+
+Pages 2-7: full presentation / Roughly 10-12 minutes with pauses; estimate at normal speaking pace.
+
+Page 8: short version / About two minutes for a brief poster conversation.
+
+Pages 9-11: follow-up answers / Statistical methods, study design and the new cross-validation table.
+
+Page 12: cue card and sources / Pointing order, key numbers and exact evidence.
+
+The thread to carry through the whole talk
+
+“The inventory association was relatively more negative in fielding than batting after adjustment, and that conditional comparison reproduced in the reserved games. But the absolute declines were similar, and the study does not establish a causal or optimal-strategy explanation.”
+
+How to rehearse
+
+Read pages 2-7 once while pointing at the final poster. Then use only the route on page 12 and tell the story in your own words. Slow down for the meaning of the 82% predictive improvement, the batting reversal and the absolute-versus-relative distinction.
+
+The exact sample-version distinction is explained on page 10. The spoken script uses “about 188,000” so it does not silently assign historical figure values to the cleaned validation comparator.
+
+Prepared for Aryan Moore, December 10, 2026. Based on the final poster and completed analyses listed on page 12.
+
+1. Opening, context and research question
+
+Start beside the poster. Indicate the title, then the Motivation section in the left column. Make eye contact before pointing.
+
+Hi, I’m Aryan Moore. My project looks at how a team’s remaining ABS challenges relate to its decision to challenge a ball or strike call, and whether that relationship differs when the team is batting versus fielding.
+
+Under the challenge system, the umpire makes the original call. An eligible player can request an automated review. Each team starts with two challenges. If a challenge succeeds, the team keeps it. If it fails, the team loses one. The same bank is shared between batting and fielding.
+
+That creates an interesting decision: do you challenge a questionable call now, or save your last challenge for a potentially more important situation later? My question was whether the one-versus-two inventory association looks different for batting and fielding.
+
+Move down to Methods. When saying “opportunity,” point to the description of called strikes and called balls.
+
+I studied 2026 MLB pitch and review data. An opportunity was an original called strike for the batting side, or an original called ball for the fielding side. Fielding includes both catcher and pitcher requests. I kept nonrequests in the denominator, because I wanted the probability of requesting a challenge per opportunity, rather than just a count of challenges.
+
+The development analysis covered 1,339 games and about 188,000 qualifying opportunities in regulation innings. I reconstructed each team’s remaining challenges before the current decision. That timing matters: a review that spends a challenge must be classified using the bank the team had when it chose to challenge.
+
+The next step was to account for the fact that one-left and two-left opportunities occur in different situations.
+
+Evidence: poster [S1]; study purpose, denominator and inventory reconstruction [S2, §§1-3].
+
+2. Model and predictive performance
+
+Point to the equation at the bottom left. Explain what it estimates before discussing its symbols.
+
+I used logistic regression because the outcome is binary: a challenge was requested or it wasn’t. The model predicts that probability using inventory, role and their interaction, alongside pitch geometry and game context.
+
+The interaction asks whether the one-versus-two inventory association differs between batting and fielding. Other contextual relationships also differ by role. The model includes count, inning, outs, baserunners, score, team, handedness, season time and prior histories. Splines let location have a curved relationship, and ridge stabilizes the adjustment coefficients.
+
+Point to the model-fit table at the bottom left. Trace Base, + Location, + Game state, then + Other context.
+
+This table asks a predictive question: how much do those adjustment blocks improve predictions on other development games? I used five-fold cross-validation grouped by game, so a game’s pitches are withheld together. For each fold, the models and preprocessing are fitted using the other four folds and then scored on the withheld games.
+
+Lower log loss means better probability predictions. The base score is about 0.1343. Adding location lowers it to 0.0862, game state lowers it to 0.0765, and the full model reaches 0.0759. Location therefore accounts for about 82% of the total improvement in this order of adding predictors.
+
+That is not 82% accuracy or 82% of behavior explained. It shows that location supplies most of the measured predictive gain in this comparison. The other blocks add smaller gains. This check uses development games; it is separate from the reserved association test I’ll show later.
+
+Evidence: logistic design and penalty [S2, §4]; final-poster model-complexity check [S6]. Prediction scores are historical-development results, separate from the reserved R test.
+
+3. Location curves and the role comparison
+
+Move to the location panels at the top of the middle column. Explain the axes before tracing the curves.
+
+These curves show fitted challenge probabilities near different pitch locations. Zero marks the reconstructed strike-zone boundary. Moving right makes the geometry more favorable for overturning the original call: outside the zone after a called strike, but inside the zone after a called ball.
+
+The solid line is two challenges left and the dashed line is one. Each pair averages predictions over the same real pitches near that location, changing only inventory. The one-left curve is lower in both panels. The shaded bands show pointwise 95% uncertainty under the development analysis.
+
+Point to the odds-ratio definitions and boxed ratio immediately below the curves.
+
+To compare roles formally, I used the ratio of odds ratios. First I compare one-versus-two challenge-request odds within each role. Then I divide the fielding odds ratio by the batting odds ratio. A value of one means those two inventory odds associations are the same. A value below one means the association is more downward for fielding.
+
+This ratio is the primary statistical comparison. It is different from a difference in probability, or from the proportional probability declines shown in the results. That distinction matters when we interpret the next two figures.
+
+Algebra if asked: OR_batting = exp(beta); OR_fielding = exp(beta + gamma); R = exp(gamma). Curves use local averaging with fixed kernel weights; their bands are pointwise rather than simultaneous.
+
+Evidence: exact location display [S3]; role interaction [S2, §§4-5,7]. These are predictions from the saved historical-development model.
+
+4. Walk through the two main result figures
+
+Point to the raw-versus-adjusted graph at the bottom of the middle column. Keep the batting panel as the focus first.
+
+The first result shows why adjustment matters. In the raw batting data, the challenge rate rises slightly from 4.41% with two left to 4.56% with one left. That small increase is uncertain. After adjustment, the predicted batting rate instead falls from 4.79% to 3.77%.
+
+A major reason for the reversal is inning composition. Batting opportunities with one left occur at an average inning of about 6.2, compared with 4.1 for two left. The raw comparison mixes inventory with when the opportunities happened. Accounting for inning and the other measured variables changes the comparison.
+
+The adjusted rates are made by predicting each opportunity twice, once under each inventory state, and averaging over the same context mix within that role. They are model-based summaries, not two additional observed groups.
+
+Now point to the absolute-versus-relative figure at the upper right. Pause briefly after the next sentence.
+
+For fielding, the adjusted probability falls from 2.76% to 1.64%. That brings us to an important distinction: the fielding decline is larger proportionally, while the two absolute declines are quite similar.
+
+Batting falls about 1.02 percentage points, which is about 21% of its starting rate. Fielding falls about 1.11 points, which is about 40% of its smaller starting rate. So both declines are around 10 or 11 requests per 1,000 opportunities, even though their proportional reductions look different.
+
+The direct confidence interval for the difference between those absolute declines includes zero. I therefore do not establish a larger absolute defensive decline. The supported role difference is on the conditional relative odds scale, which is the comparison tested in the validation.
+
+Evidence: historical raw/adjusted values, inning composition and effect scales [S2, §§3,5-6]; exact plotted values [S5].
+
+5. Robustness and reserved-game validation
+
+Briefly indicate the robustness paragraph in Methods cont. Then move to the reserved-validation figure in the right column.
+
+I checked whether the relative comparison depended on a particular modeling choice. The analysis varied specifications and eligibility rules, and refitted the model after removing each of the 30 teams in turn. The team-deletion point estimates all remained below one, so no single team drove the direction of the result.
+
+A Bayesian hierarchical analysis also supported the direction while partially pooling noisy team contrasts. However, these are checks on the same development outcomes. They are not independent replications, and the original empirical smoothing test was less conclusive. I don’t treat every alternative method as a successful confirmation.
+
+Point first to Development, then Reserved games, then the vertical no-difference line at one.
+
+The stronger check was a separate analysis of 483 reserved games. Before accessing them for this test, I fixed the model specification, eligibility, preprocessing, uncertainty method and success criterion. The criterion was that the entire two-sided 95% confidence interval for the odds-ratio ratio had to fall below one.
+
+The matched development estimate was about 0.64. In the reserved games, it was about 0.67, with a 95% interval from 0.50 to 0.88 and a two-sided p-value of about 0.005. Because the whole interval is below one, the analysis met the declared reproduction criterion.
+
+This supports the conditional role-by-inventory association. It does not independently validate the exact 21% and 40% probability declines or every earlier figure. The model’s coefficients were fitted on the reserved games alone, so this was an association replication under a fixed design, rather than a forecast test using unchanged development coefficients.
+
+Evidence: alternative methods and sensitivities [S2, §§9-12]; frozen criterion and exact comparison [S2, §13; S4].
+
+6. Conclusions, limitations and applications
+
+Move to Conclusions and Applications in the right column. Look back at your audience for the final takeaway.
+
+The main finding is that, after adjusting for recorded context and geometry, having one rather than two challenges is associated with a relatively more negative change in fielding challenge odds than in batting challenge odds. That conditional comparison reproduced under the fixed criterion in the reserved games.
+
+There are two important limits. First, this is observational. Having one left necessarily follows a failed review, so I cannot separate the bank itself from confidence, feedback or other consequences of that earlier failure. Second, eligibility is approximate and validation comes from the same season, with recurring teams and players. The reserved games were held out from the targeted fits but had appeared in earlier aggregate summaries.
+
+The similar absolute declines also limit the strategic interpretation. A larger proportional decline does not by itself mean fielders are making better or worse decisions. To judge strategy, we would need to estimate overturn probability, the value of correcting the current call, and the future value of keeping a challenge.
+
+A useful next step would be to test a fixed model in a new season and connect request behavior to those decision values. My study describes a relative pattern in observed behavior; it does not prove that conserving the last challenge is optimal.
+
+Pause. Finish with the sentence below, then invite questions without immediately adding more detail.
+
+The takeaway is that inventory, game context and the scale of comparison all matter when interpreting challenge decisions. Thank you - I’m happy to take questions.
+
+Evidence: identification and scope [S2, §§8,13-14]; conclusions and applications [S1].
+
+Two-minute version
+
+Use this for a brief poster conversation. Indicate the model-fit table, then the raw/adjusted, absolute/relative and reserved-validation results as you mention each.
+
+Hi, I’m Aryan Moore. I studied whether having one rather than two ABS challenges remaining relates differently to review requests when a team is batting versus fielding.
+
+I analyzed about 188,000 qualifying adverse-call opportunities across 1,339 development games. Called strikes were batting opportunities and called balls were fielding opportunities. I reconstructed inventory before each decision and modeled whether a review was requested, adjusting for pitch geometry and game context.
+
+Five-fold cross-validation grouped by game showed that adding location accounted for about 82% of the base-to-full improvement in log loss. That is a predictive improvement in this model sequence, not 82% of behavior explained.
+
+The batting comparison reverses after adjustment. Raw request rates rise slightly from 4.41% to 4.56%, but adjusted probabilities fall from 4.79% to 3.77%. Opportunities with one left occur later in games, so inning composition matters.
+
+Adjusted fielding probabilities fall from 2.76% to 1.64%. That is about a 40% proportional decline versus 21% for batting. But both absolute changes are around one percentage point. I do not establish a larger absolute defensive decline.
+
+The formal role comparison is a ratio of inventory odds ratios. Under a fixed test in 483 reserved games, it was about 0.67, with a 95% interval of 0.50 to 0.88. The entire interval is below one, meeting the validation criterion.
+
+So the evidence supports a relatively more negative conditional inventory association in fielding. It remains observational, and the validation is from the same season. It does not establish why players behave differently or whether either role is using an optimal strategy.
+
+Pause after “inning composition matters” and “around one percentage point.” For a longer conversation, use the full script or follow-up answers on pages 9-11.
+
+Evidence: poster [S1]; raw/adjusted and scale results [S2, §§3-6]; frozen validation [S4].
+
+If asked about the statistical methods
+
+“What does a ratio of odds ratios actually mean?”
+
+“Within each role, I compare the odds of requesting a review with one left versus two. Then I divide the fielding odds ratio by the batting odds ratio. A result below one means the inventory odds multiplier is smaller for fielding. It does not mean a corresponding percentage decline in probability.”
+
+“Why logistic regression, splines and ridge?”
+
+“The outcome is request or no request, so logistic regression gives valid probabilities. Splines allow location to relate nonlinearly to requesting. Ridge stabilizes the nuisance adjustment coefficients; it is not a correction for unmeasured confounding. The focal inventory and role-by-inventory terms are unpenalized.”
+
+“How did you get the adjusted percentages?”
+
+“For each observed opportunity, I predicted once with one left and once with two, keeping its other covariates fixed. I averaged both sets over the same opportunities within the role. That compares predictions under a common measured context mix, rather than the different raw group mixtures.”
+
+“Why cluster the confidence intervals?”
+
+“Pitches within a game are dependent, and teams and players recur. Development intervals use the largest of the recorded game and selected two-way cluster variance candidates, with a t reference based on 30 teams. The frozen validation uses game clustering. A robust interval handles specified dependence; it does not remove model bias or confounding.”
+
+“Did Bayesian modeling and smoothing agree?”
+
+“The Bayesian team hierarchy gave a conditional odds-ratio summary around 0.62, with a credible interval below one. The empirical smoother estimated a different, shared-target risk-ratio ratio around 0.82; its original designated test was not significant. They support a similar direction with different assumptions, targets and precision, not universal agreement.”
+
+“What about the p-values and multiple testing?”
+
+“The later development wild-score test had a Monte Carlo p-value of 0.00025 and seven-test Holm value 0.00175. That correction covers its named family, not all earlier exploration. The reserved result is a separately fixed primary test with p about 0.005; those two p-values should not be conflated.”
+
+Evidence: model and standardization [S2, §§4-5]; inference [S2, §7]; Bayesian/smoothing/wild checks [S2, §§9-11].
+
+If asked about interpretation or study design
+
+“Which sample size should I use?”
+
+“The cleaned development comparator has 188,046 opportunities. The probability figures, location curves and new CV table use the earlier 188,289-row sample. Cleanup removed 240 identified position-player calls and three count-anomaly rows, all nonrequests. Both use 1,339 games. Reserved validation has 67,743 opportunities in 483 games.”
+
+“Why does the raw batting rate rise if the adjusted rate falls?”
+
+“The groups contain different situations. One-left batting opportunities occur at a mean inning of about 6.2 versus 4.1. Inning adjustment produces the largest change in the recorded adjustment ladder. The adjusted decline is model-based; it is not a decline directly visible in the raw overall batting rates.”
+
+“Does the 40% decline mean defense has a bigger strategic response?”
+
+“It is a bigger proportional probability decline from a smaller baseline. The absolute declines are about 1.02 and 1.11 percentage points, and their direct difference is uncertain. Strategic response would also require information about beliefs and decision value. These percentages alone don’t establish that.”
+
+“Was the holdout completely independent?”
+
+“It was excluded from the targeted development fits after splitting, and the test was fixed before access for this analysis. But the games had appeared in earlier aggregate summaries, both samples come from 2026, and teams recur. So I describe it as a reserved same-season test, not a historically never-seen external replication.”
+
+“Did you keep the development coefficients fixed?”
+
+“No. Preprocessing and the model specification were fixed, then coefficients were fitted on reserved outcomes alone. Development observations were not pooled into the primary fit. The test asks whether the association reproduces, rather than scoring unchanged predictions.”
+
+“Why can’t you conclude that scarcity caused the change?”
+
+“One left necessarily follows a failed review. Inventory is tied to prior experience, and some histories cannot occur under both banks. Recorded adjustment cannot isolate scarcity from confidence, feedback or other unobserved differences. A future causal claim would need a more credible identification design.”
+
+Evidence: sample versions and history support [S2, §§1,8]; sensitivity and validation [S2, §§12-14; S4-S5].
+
+If asked about cross-validation
+
+“What does the 82% actually measure?”
+
+“It is the location-step decrease in out-of-fold log loss divided by the full base-to-final decrease. The exact gains are about 0.04813 and 0.05843, so the share is 82.37%. It depends on entering location first. It is not explained variance, classification accuracy or a causal contribution.”
+
+“What does out-of-fold mean?”
+
+“Each game is assigned to one of five folds. Its probability predictions come from a model fitted on the other four folds. A game does not contribute fitting pitches to the model used to score that game. Encoders, medians and scales are also fitted within training folds.”
+
+“Why not report accuracy?”
+
+“Requests are rare, so predicting no challenge almost everywhere could look accurate while saying little. Log loss evaluates the actual probabilities and penalizes confident mistakes. Lower is better.”
+
+“How were the confidence intervals for improvements obtained?”
+
+“Each model is scored on the same withheld calls. I take the paired new-minus-old loss difference, aggregate it by game, and use the recorded game-cluster linearization with a normal reference. The intervals do not repeat every model fit to capture all training uncertainty.”
+
+“Does good prediction establish that the inventory result is valid?”
+
+“It supports the usefulness of the measured predictors, but does not eliminate confounding or impossible matched histories. That is why I keep predictive performance separate from the interaction test and causal interpretation.”
+
+“Is this the same as the 483-game validation?”
+
+“No. The CV table compares prediction models within the historical 1,339 development games. The reserved analysis fits the frozen design on 483 different games and tests whether the entire interval for the role-by-inventory odds-ratio ratio falls below one.”
+
+Evidence: final poster [S1]; exact game-fold design, paired losses, 20 saved fits and reported table [S6].
+
+Rehearsal cue card and evidence
+
+Where to point / What to say
+
+Title and Motivation / Limited bank; successful review retains it; failed review spends one.
+
+Question and Methods / Role-by-inventory question; request per adverse original call; bank before decision.
+
+Model equation / Binary response; role-specific context; splines; inventory interaction.
+
+Cross-validation table / Game-grouped folds; lower log loss better; location supplies 82% of gain in this block order.
+
+Location curves / Right favors reversal; two-left versus one-left predictions; pointwise bands.
+
+Raw/adjusted graph / Batting raw 4.41 to 4.56; adjusted 4.79 to 3.77; inning mixture matters.
+
+Absolute/relative graph / Batting -1.02 points / -21%; fielding -1.11 points / -40%.
+
+Validation graph / 483 games; R about 0.67; CI 0.50-0.88; p about 0.005; upper CI below one.
+
+Conclusions and Applications / Relative association; similar absolute changes; no causal or optimal-policy claim.
+
+Pronunciation and pacing
+
+Say ABS as “A-B-S,” ridge as “rij,” and spline to rhyme with “line.” Read 1.02 percentage points as “one point zero two percentage points.” Say “the ratio” for R, and pause after giving paired numbers.
+
+Evidence used for the script
+
+[S1] Aryan Moore STC220 Final Poster - Google Slides.pdf, December 9 final export. Includes the added cross-validation table and revised explanations.
+
+[S2] ChallengeSides/ResearchSummary/STATISTICAL_METHODS_REPORT.md, §§1-14, and FINDINGS_AND_TAKEAWAYS.md. Completed model, probabilities, uncertainty, alternative methods and limits. The companion report in this folder explains these in detail.
+
+[S3] ChallengeSides/ActualRegressionCurves/METHODOLOGY_NOTE.md and scripts/compute_curves.py. Saved-fit local standardization, location orientation and curve bands.
+
+[S4] ChallengeSides/HoldoutValidation/pre_analysis/PROTOCOL.md and tables/development_holdout_comparison.csv. Frozen design and criterion; development R=0.639626; holdout R=0.665698, CI [0.501669,0.883360], p=0.004904.
+
+[S5] ChallengeSides/PosterReadyFigures/scripts/source_values.csv. Historical raw rates, adjusted changes, sample labels and exact poster-figure source values.
+
+[S6] ChallengeSides/PosterReadyFigures/scripts/model_complexity_cv.py, model_complexity_cv.csv and model_complexity_cv_fits.csv. Exact nested specifications, five game folds, 20 fits, pooled log losses and paired change intervals.
+
+Sources are relative to /Users/aryanmoore/Documents/Classes/STC220. This script introduces no new fits, tests or research findings.

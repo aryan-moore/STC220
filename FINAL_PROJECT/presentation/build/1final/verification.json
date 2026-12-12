@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "only_two_requested_reports": true,
+    "methods_30_pages": true,
+    "script_12_pages": true,
+    "methods_page_map": true,
+    "script_full_talk_pages_2_to_7": true,
+    "short_script_page_8": true,
+    "cv_counts_and_convergence": true,
+    "cv_arithmetic": true,
+    "reserved_values": true,
+    "final_poster_source_in_both": true,
+    "no_draft_source_or_missing_glyphs": true,
+    "all_42_pages_visually_reviewed": true,
+    "no_models_refitted_to_write_reports": true
+  },
+  "files": {
+    "01_Exact_Statistical_Methods.pdf": {
+      "bytes": 1556136,
+      "sha256": "0274cb632317b457104672ef21752a2e64f3ff4d6a0fe412ec1544c5281c49e1"
+    },
+    "02_Presentation_Script.pdf": {
+      "bytes": 27097,
+      "sha256": "0e5125cbdedd0692d4327ad5f08a8c3e5f74c2d6d5c5813592621b68e0c7015e"
+    }
+  }
+}

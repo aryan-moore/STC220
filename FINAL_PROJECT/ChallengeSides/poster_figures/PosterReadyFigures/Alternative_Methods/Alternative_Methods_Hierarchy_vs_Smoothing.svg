@@ -1,0 +1,718 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="216pt" viewBox="0 0 720 216" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T16:49:22.768890</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 216 
+L 720 216 
+L 720 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 223.2 168.48 
+L 223.2 77.76 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke-dasharray: 5.2,3.9; stroke-dashoffset: 0; stroke: #000000; stroke-width: 1.3"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 392.4 158.4 
+L 493.2 158.4 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 392.4 149.6 
+L 493.2 149.6 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 392.4 140.8 
+L 493.2 140.8 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 392.4 132 
+L 493.2 132 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 392.4 123.2 
+L 493.2 123.2 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 392.4 114.4 
+L 493.2 114.4 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 392.4 105.6 
+L 493.2 105.6 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 392.4 96.8 
+L 493.2 96.8 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 392.4 88 
+L 493.2 88 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 392.4 79.2 
+L 493.2 79.2 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 392.4 158.4 
+L 392.4 79.2 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 398 158.4 
+L 398 79.2 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 403.6 158.4 
+L 403.6 79.2 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 409.2 158.4 
+L 409.2 79.2 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 414.8 158.4 
+L 414.8 79.2 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 420.4 158.4 
+L 420.4 79.2 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 426 158.4 
+L 426 79.2 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_19">
+    <path d="M 431.6 158.4 
+L 431.6 79.2 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_20">
+    <path d="M 437.2 158.4 
+L 437.2 79.2 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_21">
+    <path d="M 442.8 158.4 
+L 442.8 79.2 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_22">
+    <path d="M 448.4 158.4 
+L 448.4 79.2 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_23">
+    <path d="M 454 158.4 
+L 454 79.2 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_24">
+    <path d="M 459.6 158.4 
+L 459.6 79.2 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_25">
+    <path d="M 465.2 158.4 
+L 465.2 79.2 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_26">
+    <path d="M 470.8 158.4 
+L 470.8 79.2 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_27">
+    <path d="M 476.4 158.4 
+L 476.4 79.2 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_28">
+    <path d="M 482 158.4 
+L 482 79.2 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_29">
+    <path d="M 487.6 158.4 
+L 487.6 79.2 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_30">
+    <path d="M 493.2 158.4 
+L 493.2 79.2 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_31">
+    <path d="M 98.3115 99.36 
+L 134.2485 99.36 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #333333; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_32">
+    <path d="M 98.3115 103.68 
+L 98.3115 95.04 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #333333; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_33">
+    <path d="M 134.2485 103.68 
+L 134.2485 95.04 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #333333; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_34">
+    <path d="M 169.146 99.36 
+L 182.214 99.36 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #333333; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_35">
+    <path d="M 169.146 103.68 
+L 169.146 95.04 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #333333; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_36">
+    <path d="M 182.214 103.68 
+L 182.214 95.04 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #333333; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_37">
+    <path d="M 224.685 99.36 
+L 257.355 99.36 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #333333; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_38">
+    <path d="M 224.685 103.68 
+L 224.685 95.04 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #333333; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_39">
+    <path d="M 257.355 103.68 
+L 257.355 95.04 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #333333; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_40">
+    <path d="M 276.066 99.36 
+L 289.134 99.36 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #333333; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_41">
+    <path d="M 276.066 103.68 
+L 276.066 95.04 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #333333; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_42">
+    <path d="M 289.134 103.68 
+L 289.134 95.04 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #333333; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_43">
+    <path d="M 313.785 99.36 
+L 346.455 99.36 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #333333; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_44">
+    <path d="M 313.785 103.68 
+L 313.785 95.04 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #333333; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_45">
+    <path d="M 346.455 103.68 
+L 346.455 95.04 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #333333; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 392.4 158.4 
+L 493.2 158.4 
+L 493.2 79.2 
+L 392.4 79.2 
+L 392.4 158.4 
+z
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #333333; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 451.2 158.4 
+C 455.655412 158.4 459.928942 154.227494 463.079394 146.801429 
+C 466.229846 139.375363 468 129.302043 468 118.8 
+C 468 108.297957 466.229846 98.224637 463.079394 90.798571 
+C 459.928942 83.372506 455.655412 79.2 451.2 79.2 
+C 446.744588 79.2 442.471058 83.372506 439.320606 90.798571 
+C 436.170154 98.224637 434.4 108.297957 434.4 118.8 
+C 434.4 129.302043 436.170154 139.375363 439.320606 146.801429 
+C 442.471058 154.227494 446.744588 158.4 451.2 158.4 
+z
+" clip-path="url(#p90e90373c4)" style="fill: #333333; opacity: 0.14"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 451.2 145.2 
+C 454.170275 145.2 457.019295 142.418329 459.119596 137.467619 
+C 461.219897 132.516909 462.4 125.801362 462.4 118.8 
+C 462.4 111.798638 461.219897 105.083091 459.119596 100.132381 
+C 457.019295 95.181671 454.170275 92.4 451.2 92.4 
+C 448.229725 92.4 445.380705 95.181671 443.280404 100.132381 
+C 441.180103 105.083091 440 111.798638 440 118.8 
+C 440 125.801362 441.180103 132.516909 443.280404 137.467619 
+C 445.380705 142.418329 448.229725 145.2 451.2 145.2 
+z
+" clip-path="url(#p90e90373c4)" style="fill: #333333; opacity: 0.3"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 451.2 132 
+C 452.685137 132 454.109647 130.609165 455.159798 128.13381 
+C 456.209949 125.658454 456.8 122.300681 456.8 118.8 
+C 456.8 115.299319 456.209949 111.941546 455.159798 109.46619 
+C 454.109647 106.990835 452.685137 105.6 451.2 105.6 
+C 449.714863 105.6 448.290353 106.990835 447.240202 109.46619 
+C 446.190051 111.941546 445.6 115.299319 445.6 118.8 
+C 445.6 122.300681 446.190051 125.658454 447.240202 128.13381 
+C 448.290353 130.609165 449.714863 132 451.2 132 
+z
+" clip-path="url(#p90e90373c4)" style="fill: #333333; opacity: 0.65"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="10.8" y="22.986" transform="rotate(-0 10.8 22.986)">Alternative Statistical Methods</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="10.8" y="50.518" transform="rotate(-0 10.8 50.518)">A. Bayesian partial pooling</text>
+   </g>
+   <g id="text_3">
+    <text style="font-style: italic; font-size: 12px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #333333" x="203.04" y="49.884" transform="rotate(-0 203.04 49.884)">(schematic)</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 12px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(10.8 95.002012)">30 team</text>
+    <text style="font-size: 12px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(10.8 112.069237)">estimates</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 12px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(10.8 148.569825)">Partially</text>
+    <text style="font-size: 12px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(10.8 165.781425)">pooled</text>
+   </g>
+   <g id="text_6">
+    <!-- MLB-wide estimate $\mu$ -->
+    <g transform="translate(166.14 72.924)">
+     <text>
+      <tspan x="0" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'">M</tspan>
+      <tspan x="10.63208" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'">L</tspan>
+      <tspan x="16.752121" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'">B</tspan>
+      <tspan x="24.384171" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'">-</tspan>
+      <tspan x="28.224197" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'">w</tspan>
+      <tspan x="37.176254" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'">i</tspan>
+      <tspan x="40.17627" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'">d</tspan>
+      <tspan x="47.820328" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'">e</tspan>
+      <tspan x="54.684372" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'"> </tspan>
+      <tspan x="57.684387" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'">e</tspan>
+      <tspan x="64.548431" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'">s</tspan>
+      <tspan x="69.876465" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'">t</tspan>
+      <tspan x="73.680496" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'">i</tspan>
+      <tspan x="76.680511" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'">m</tspan>
+      <tspan x="87.276581" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'">a</tspan>
+      <tspan x="93.684631" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'">t</tspan>
+      <tspan x="97.488663" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'">e</tspan>
+      <tspan x="104.352707" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'"> </tspan>
+      <tspan x="107.352722" y="-0.921875" style="font-style: italic; font-size: 12px; font-family: 'STIXNonUnicode'"></tspan>
+     </text>
+    </g>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="mba99350670" d="M 0 3.162278 
+C 0.838646 3.162278 1.643056 2.82908 2.236068 2.236068 
+C 2.82908 1.643056 3.162278 0.838646 3.162278 0 
+C 3.162278 -0.838646 2.82908 -1.643056 2.236068 -2.236068 
+C 1.643056 -2.82908 0.838646 -3.162278 0 -3.162278 
+C -0.838646 -3.162278 -1.643056 -2.82908 -2.236068 -2.236068 
+C -2.82908 -1.643056 -3.162278 -0.838646 -3.162278 0 
+C -3.162278 0.838646 -2.82908 1.643056 -2.236068 2.236068 
+C -1.643056 2.82908 -0.838646 3.162278 0 3.162278 
+z
+" style="stroke: #333333; stroke-width: 1.4"/>
+    </defs>
+    <g clip-path="url(#p90e90373c4)">
+     <use xlink:href="#mba99350670" x="116.28" y="99.36" style="fill: #ffffff; stroke: #333333; stroke-width: 1.4"/>
+    </g>
+   </g>
+   <g id="PathCollection_2">
+    <defs>
+     <path id="m88de6934aa" d="M 0 3.162278 
+C 0.838646 3.162278 1.643056 2.82908 2.236068 2.236068 
+C 2.82908 1.643056 3.162278 0.838646 3.162278 0 
+C 3.162278 -0.838646 2.82908 -1.643056 2.236068 -2.236068 
+C 1.643056 -2.82908 0.838646 -3.162278 0 -3.162278 
+C -0.838646 -3.162278 -1.643056 -2.82908 -2.236068 -2.236068 
+C -2.82908 -1.643056 -3.162278 -0.838646 -3.162278 0 
+C -3.162278 0.838646 -2.82908 1.643056 -2.236068 2.236068 
+C -1.643056 2.82908 -0.838646 3.162278 0 3.162278 
+z
+" style="stroke: #333333"/>
+    </defs>
+    <g clip-path="url(#p90e90373c4)">
+     <use xlink:href="#m88de6934aa" x="157.091735" y="154.08" style="fill: #333333; stroke: #333333"/>
+    </g>
+   </g>
+   <g id="PathCollection_3">
+    <g clip-path="url(#p90e90373c4)">
+     <use xlink:href="#mba99350670" x="175.68" y="99.36" style="fill: #ffffff; stroke: #333333; stroke-width: 1.4"/>
+    </g>
+   </g>
+   <g id="PathCollection_4">
+    <g clip-path="url(#p90e90373c4)">
+     <use xlink:href="#m88de6934aa" x="179.266415" y="154.08" style="fill: #333333; stroke: #333333"/>
+    </g>
+   </g>
+   <g id="PathCollection_5">
+    <g clip-path="url(#p90e90373c4)">
+     <use xlink:href="#mba99350670" x="241.02" y="99.36" style="fill: #ffffff; stroke: #333333; stroke-width: 1.4"/>
+    </g>
+   </g>
+   <g id="PathCollection_6">
+    <g clip-path="url(#p90e90373c4)">
+     <use xlink:href="#m88de6934aa" x="234.99973" y="154.08" style="fill: #333333; stroke: #333333"/>
+    </g>
+   </g>
+   <g id="PathCollection_7">
+    <g clip-path="url(#p90e90373c4)">
+     <use xlink:href="#mba99350670" x="282.6" y="99.36" style="fill: #ffffff; stroke: #333333; stroke-width: 1.4"/>
+    </g>
+   </g>
+   <g id="PathCollection_8">
+    <g clip-path="url(#p90e90373c4)">
+     <use xlink:href="#m88de6934aa" x="278.116981" y="154.08" style="fill: #333333; stroke: #333333"/>
+    </g>
+   </g>
+   <g id="PathCollection_9">
+    <g clip-path="url(#p90e90373c4)">
+     <use xlink:href="#mba99350670" x="330.12" y="99.36" style="fill: #ffffff; stroke: #333333; stroke-width: 1.4"/>
+    </g>
+   </g>
+   <g id="PathCollection_10">
+    <g clip-path="url(#p90e90373c4)">
+     <use xlink:href="#m88de6934aa" x="293.998378" y="154.08" style="fill: #333333; stroke: #333333"/>
+    </g>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 12px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #333333" x="202.41" y="101.724" transform="rotate(-0 202.41 101.724)">…</text>
+   </g>
+   <g id="text_8">
+    <!-- Less certain teams (wider bars) move further toward $\mu$ -->
+    <g style="fill: #333333" transform="translate(10.8 195.324)">
+     <text>
+      <tspan x="0" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">L</tspan>
+      <tspan x="6.120041" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">e</tspan>
+      <tspan x="12.984085" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">s</tspan>
+      <tspan x="18.312119" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">s</tspan>
+      <tspan x="23.640152" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333"> </tspan>
+      <tspan x="26.640167" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">c</tspan>
+      <tspan x="32.640213" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">e</tspan>
+      <tspan x="39.504257" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">r</tspan>
+      <tspan x="43.824295" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">t</tspan>
+      <tspan x="47.628326" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">a</tspan>
+      <tspan x="54.036377" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">i</tspan>
+      <tspan x="57.036392" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">n</tspan>
+      <tspan x="64.008438" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333"> </tspan>
+      <tspan x="67.008453" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">t</tspan>
+      <tspan x="70.812485" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">e</tspan>
+      <tspan x="77.676529" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">a</tspan>
+      <tspan x="84.084579" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">m</tspan>
+      <tspan x="94.680649" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">s</tspan>
+      <tspan x="100.008682" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333"> </tspan>
+      <tspan x="103.008698" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">(</tspan>
+      <tspan x="106.608719" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">w</tspan>
+      <tspan x="115.560776" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">i</tspan>
+      <tspan x="118.560791" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">d</tspan>
+      <tspan x="126.204849" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">e</tspan>
+      <tspan x="133.068893" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">r</tspan>
+      <tspan x="137.388931" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333"> </tspan>
+      <tspan x="140.388947" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">b</tspan>
+      <tspan x="148.033005" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">a</tspan>
+      <tspan x="154.441055" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">r</tspan>
+      <tspan x="158.761093" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">s</tspan>
+      <tspan x="164.089127" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">)</tspan>
+      <tspan x="167.689148" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333"> </tspan>
+      <tspan x="170.689163" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">m</tspan>
+      <tspan x="181.285233" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">o</tspan>
+      <tspan x="188.617279" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">v</tspan>
+      <tspan x="194.473328" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">e</tspan>
+      <tspan x="201.337372" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333"> </tspan>
+      <tspan x="204.337387" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">f</tspan>
+      <tspan x="207.877411" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">u</tspan>
+      <tspan x="214.849457" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">r</tspan>
+      <tspan x="219.169495" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">t</tspan>
+      <tspan x="222.973526" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">h</tspan>
+      <tspan x="229.969574" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">e</tspan>
+      <tspan x="236.833618" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">r</tspan>
+      <tspan x="241.153656" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333"> </tspan>
+      <tspan x="244.153671" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">t</tspan>
+      <tspan x="247.957703" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">o</tspan>
+      <tspan x="255.289749" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">w</tspan>
+      <tspan x="264.241806" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">a</tspan>
+      <tspan x="270.649857" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">r</tspan>
+      <tspan x="274.969894" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">d</tspan>
+      <tspan x="282.613953" y="-0.78125" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333"> </tspan>
+      <tspan x="285.613968" y="-0.78125" style="font-style: italic; font-size: 12px; font-family: 'STIXNonUnicode'; fill: #333333"></tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_9">
+    <!-- Estimates $e^{\mu}$, a pooled odds-ratio ratio -->
+    <g style="fill: #333333" transform="translate(10.8 212.604)">
+     <text>
+      <tspan x="0" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">E</tspan>
+      <tspan x="7.10405" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">s</tspan>
+      <tspan x="12.432083" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">t</tspan>
+      <tspan x="16.236115" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">i</tspan>
+      <tspan x="19.23613" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">m</tspan>
+      <tspan x="29.832199" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">a</tspan>
+      <tspan x="36.24025" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">t</tspan>
+      <tspan x="40.044281" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">e</tspan>
+      <tspan x="46.908325" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">s</tspan>
+      <tspan x="52.236359" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333"> </tspan>
+      <tspan x="66.749086" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">,</tspan>
+      <tspan x="69.869111" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333"> </tspan>
+      <tspan x="72.869127" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">a</tspan>
+      <tspan x="79.277177" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333"> </tspan>
+      <tspan x="82.277192" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">p</tspan>
+      <tspan x="89.897248" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">o</tspan>
+      <tspan x="97.229295" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">o</tspan>
+      <tspan x="104.561341" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">l</tspan>
+      <tspan x="107.585359" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">e</tspan>
+      <tspan x="114.449403" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">d</tspan>
+      <tspan x="122.093461" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333"> </tspan>
+      <tspan x="125.093477" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">o</tspan>
+      <tspan x="132.425523" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">d</tspan>
+      <tspan x="140.069581" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">d</tspan>
+      <tspan x="147.713639" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">s</tspan>
+      <tspan x="153.041673" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">-</tspan>
+      <tspan x="156.8817" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">r</tspan>
+      <tspan x="161.201738" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">a</tspan>
+      <tspan x="167.609788" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">t</tspan>
+      <tspan x="171.41382" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">i</tspan>
+      <tspan x="174.413835" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">o</tspan>
+      <tspan x="181.745881" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333"> </tspan>
+      <tspan x="184.745897" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">r</tspan>
+      <tspan x="189.065934" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">a</tspan>
+      <tspan x="195.473985" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">t</tspan>
+      <tspan x="199.278016" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">i</tspan>
+      <tspan x="202.278032" y="-0.921875" style="font-size: 12px; font-family: 'Avenir Next'; fill: #333333">o</tspan>
+      <tspan x="55.236374" y="-0.921875" style="font-style: italic; font-size: 12px; font-family: 'STIXGeneral'; fill: #333333">𝘦</tspan>
+      <tspan x="61.766657" y="-5.877875" style="font-style: italic; font-size: 8.4px; font-family: 'STIXNonUnicode'; fill: #333333"></tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="370.8" y="50.518" transform="rotate(-0 370.8 50.518)">B. Empirical smoothing</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 448.4 123.2 
+L 454 123.2 
+L 454 114.4 
+L 448.4 114.4 
+z
+" clip-path="url(#p90e90373c4)"/>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 12px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #333333" x="442.8" y="172.284" transform="rotate(-0 442.8 172.284)">pitch location</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 12px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #333333" transform="translate(382.248 136.049062) rotate(-90)">inning</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 12px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="370.8" y="195.324" transform="rotate(-0 370.8 195.324)">Nearby pitches get more weight,</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 12px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #333333" x="370.8" y="212.604" transform="rotate(-0 370.8 212.604)">within count × score groups</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 12px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle" x="596.88" y="74.364" transform="rotate(-0 596.88 74.364)">Smoothed rates</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 11px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #333333" x="581.76" y="95.647" transform="rotate(-0 581.76 95.647)">2 left</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 11px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #333333" x="612" y="95.647" transform="rotate(-0 612 95.647)">1 left</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 12px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: end" x="565.2" y="117.564" transform="rotate(-0 565.2 117.564)">Batting</text>
+   </g>
+   <g id="text_19">
+    <!-- $r_{\mathrm{B2}}$ -->
+    <g transform="translate(573.78 118.198)">
+     <text>
+      <tspan x="0" y="-0.5" style="font-style: italic; font-size: 14px; font-family: 'STIXGeneral'">𝘳</tspan>
+      <tspan x="4.703979" y="1.6" style="font-size: 9.8px; font-family: 'STIXGeneral'">𝖡</tspan>
+      <tspan x="10.623154" y="1.6" style="font-size: 9.8px; font-family: 'STIXGeneral'">𝟤</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_20">
+    <!-- $r_{\mathrm{B1}}$ -->
+    <g transform="translate(604.02 118.198)">
+     <text>
+      <tspan x="0" y="-0.5" style="font-style: italic; font-size: 14px; font-family: 'STIXGeneral'">𝘳</tspan>
+      <tspan x="4.703979" y="1.6" style="font-size: 9.8px; font-family: 'STIXGeneral'">𝖡</tspan>
+      <tspan x="10.623154" y="1.6" style="font-size: 9.8px; font-family: 'STIXGeneral'">𝟣</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 12px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: end" x="565.2" y="142.044" transform="rotate(-0 565.2 142.044)">Fielding</text>
+   </g>
+   <g id="text_22">
+    <!-- $r_{\mathrm{D2}}$ -->
+    <g transform="translate(573.36 142.678)">
+     <text>
+      <tspan x="0" y="-0.5" style="font-style: italic; font-size: 14px; font-family: 'STIXGeneral'">𝘳</tspan>
+      <tspan x="4.703979" y="1.6" style="font-size: 9.8px; font-family: 'STIXGeneral'">𝖣</tspan>
+      <tspan x="11.48555" y="1.6" style="font-size: 9.8px; font-family: 'STIXGeneral'">𝟤</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_23">
+    <!-- $r_{\mathrm{D1}}$ -->
+    <g transform="translate(603.6 142.678)">
+     <text>
+      <tspan x="0" y="-0.5" style="font-style: italic; font-size: 14px; font-family: 'STIXGeneral'">𝘳</tspan>
+      <tspan x="4.703979" y="1.6" style="font-size: 9.8px; font-family: 'STIXGeneral'">𝖣</tspan>
+      <tspan x="11.48555" y="1.6" style="font-size: 9.8px; font-family: 'STIXGeneral'">𝟣</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_24">
+    <!-- $Q=\dfrac{r_{\mathrm{D1}}/r_{\mathrm{D2}}}{r_{\mathrm{B1}}/r_{\mathrm{B2}}}$ -->
+    <g transform="translate(649.53 120.74)">
+     <text>
+      <tspan x="0" y="-0.50775" style="font-style: italic; font-size: 13px; font-family: 'STIXGeneral'">𝘘</tspan>
+      <tspan x="24.225528" y="-10.21875" style="font-style: italic; font-size: 13px; font-family: 'STIXGeneral'">𝘳</tspan>
+      <tspan x="25.225528" y="9.32025" style="font-style: italic; font-size: 13px; font-family: 'STIXGeneral'">𝘳</tspan>
+      <tspan x="43.347239" y="-10.21875" style="font-style: italic; font-size: 13px; font-family: 'STIXGeneral'">𝘳</tspan>
+      <tspan x="43.546441" y="9.32025" style="font-style: italic; font-size: 13px; font-family: 'STIXGeneral'">𝘳</tspan>
+      <tspan x="11.908014" y="-0.50775" style="font-size: 13px; font-family: 'STIXGeneral'">=</tspan>
+      <tspan x="39.733241" y="-10.21875" style="font-size: 13px; font-family: 'STIXGeneral'">/</tspan>
+      <tspan x="39.932443" y="9.32025" style="font-size: 13px; font-family: 'STIXGeneral'">/</tspan>
+      <tspan x="28.593539" y="-8.26875" style="font-size: 9.1px; font-family: 'STIXGeneral'">𝖣</tspan>
+      <tspan x="29.593539" y="11.27025" style="font-size: 9.1px; font-family: 'STIXGeneral'">𝖡</tspan>
+      <tspan x="34.890741" y="-8.26875" style="font-size: 9.1px; font-family: 'STIXGeneral'">𝟣</tspan>
+      <tspan x="35.089943" y="11.27025" style="font-size: 9.1px; font-family: 'STIXGeneral'">𝟣</tspan>
+      <tspan x="47.715251" y="-8.26875" style="font-size: 9.1px; font-family: 'STIXGeneral'">𝖣</tspan>
+      <tspan x="47.914453" y="11.27025" style="font-size: 9.1px; font-family: 'STIXGeneral'">𝖡</tspan>
+      <tspan x="53.410856" y="11.27025" style="font-size: 9.1px; font-family: 'STIXGeneral'">𝟤</tspan>
+      <tspan x="54.012452" y="-8.26875" style="font-size: 9.1px; font-family: 'STIXGeneral'">𝟤</tspan>
+     </text>
+     <rect x="24.225528" y="-4.3515" width="34.629424" height="0.8125"/>
+    </g>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 12px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: end" x="709.2" y="195.324" transform="rotate(-0 709.2 195.324)">Ratio of probability ratios,</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 12px; font-family: 'Avenir Next', 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: end; fill: #333333" x="709.2" y="212.604" transform="rotate(-0 709.2 212.604)">not odds ratios</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 116.28 106.56 
+Q 136.685868 126.72 156.375923 146.172813 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #8a8a8a; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 155.367992 143.209019 
+L 156.375923 146.172813 
+L 153.400129 145.200881 
+z
+" clip-path="url(#p90e90373c4)" style="fill: #8a8a8a; stroke: #8a8a8a; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 175.68 106.56 
+Q 177.473208 126.72 179.177264 145.877727 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #8a8a8a; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 180.323681 142.964699 
+L 179.177264 145.877727 
+L 177.534693 143.212776 
+z
+" clip-path="url(#p90e90373c4)" style="fill: #8a8a8a; stroke: #8a8a8a; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 241.02 106.56 
+Q 238.009865 126.72 235.148325 145.884802 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #8a8a8a; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 236.946466 143.322247 
+L 235.148325 145.884802 
+L 234.177165 142.908756 
+z
+" clip-path="url(#p90e90373c4)" style="fill: #8a8a8a; stroke: #8a8a8a; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 282.6 106.56 
+Q 280.358491 126.72 278.228175 145.879932 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #8a8a8a; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 279.929015 143.251787 
+L 278.228175 145.879932 
+L 277.146163 142.942373 
+z
+" clip-path="url(#p90e90373c4)" style="fill: #8a8a8a; stroke: #8a8a8a; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 330.12 106.56 
+Q 312.059189 126.72 294.669801 146.130539 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #8a8a8a; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 297.580891 144.979213 
+L 294.669801 146.130539 
+L 295.495394 143.110871 
+z
+" clip-path="url(#p90e90373c4)" style="fill: #8a8a8a; stroke: #8a8a8a; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 498.96 118.8 
+Q 507.96 118.8 515.618359 118.8 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #333333; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 511.618359 116.8 
+L 515.618359 118.8 
+L 511.618359 120.8 
+z
+" clip-path="url(#p90e90373c4)" style="fill: #333333; stroke: #333333; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 626.4 118.8 
+Q 633.6 118.8 639.458359 118.8 
+" clip-path="url(#p90e90373c4)" style="fill: none; stroke: #333333; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 635.458359 116.8 
+L 639.458359 118.8 
+L 635.458359 120.8 
+z
+" clip-path="url(#p90e90373c4)" style="fill: #333333; stroke: #333333; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p90e90373c4">
+   <rect x="0" y="0" width="720" height="216"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,48 +1,53 @@
-# STC 220 — baseball analytics
+# STC 220 — Baseball Analytics (Aryan Moore, Fall 2026)
 
-Course assignments, SEC player-value tools, and ABS research. Start with the
-[research index](Research/README.md) for study locations or the
-[report index](reports/README.md) for finished PDFs and proposals.
+The final project is a research poster on MLB's 2026 ABS (Automated Ball-Strike)
+challenge system:
 
-## Recent feasibility reports
+> **How ABS Inventory Relates to MLB Challenge Decisions**:
+> are teams more selective with their last challenge when **fielding** than when **batting**?
 
-| Study | Report | Code and detailed results |
-| --- | --- | --- |
-| ABS availability and two-strike swing decisions — November 28 | [PDF](reports/pdf/abs_swing_insurance_feasibility_2026_11_28.pdf) | [Run instructions](results/abs_swing_insurance_2026_11_28/RUN.txt) |
-| Early failed ABS challenges and subsequent team coordination — November 28 | [PDF](reports/pdf/early_abs_coordination_feasibility_2026_11_28.pdf) | [Run instructions](results/early_abs_coordination_2026_11_28/RUN.txt) |
-| Four Statcast project candidates — November 28 | [PDF](reports/pdf/project_selection_2026_11_28.pdf) | [Code](analysis/project_selection_2026_11_28/) · [Results](results/project_selection_2026_11_28/) |
+Everything is split into **the final project** and **the exploratory research that led to it**.
 
-Each report retains its own recommendation and limitations. Older proposals and
-decision packages are historical work, rather than a single current paper draft.
+```
+STC220/
+├── FINAL_PROJECT/           ← the submitted poster, presentation docs, and the analysis behind them
+│   ├── poster/                 final poster PDF (Dec 9) + draft
+│   ├── presentation/           methods study guide + presentation script (+ earlier versions, build scripts)
+│   ├── ChallengeSides/         analysis code, tables, poster figures, frozen holdout validation
+│   └── IndependentAudit/       independent re-check of the ChallengeSides results
+│
+├── EXPLORATORY_RESEARCH/    ← everything tried before the final project, in chronological order
+│   ├── 1_early_exploration_nov17-dec1/          first ABS studies, feasibility reports, shared analysis code
+│   ├── 2_topic_screening_dec1-4/                100-idea screens, finalist checks, rejected alternative topics
+│   ├── 3_last_challenge_inventory_poster_dec2-7/ the earlier poster topic ("The Last Challenge") and its revisions
+│   └── 4_challenge_role_followups_dec7-8/       batting-vs-fielding follow-ups that became the final project
+│
+├── Assignments/             course prompts 1–3 and the team proposal
+├── Data/                    local databases (MLB.sqlite, TM.sqlite, ...); git-ignored, ~24 GB
+└── .venv/                   Python environment (git-ignored)
+```
 
-## Repository layout
+## Where to start
 
-| Location | Contents |
+| Want to… | Open |
 | --- | --- |
-| [Assignments/](Assignments/) | Course submissions and assignment scripts, grouped by prompt |
-| `Data/` | Local source databases and workbook; kept at their original paths |
-| [Research/abs/](Research/abs/README.md) | Self-contained ABS exploration, score/role study, and November 17 decision package |
-| [Research/player_value/](Research/player_value/README.md) | SEC player/team analysis, tests, workbooks, and exported rosters |
-| [analysis/](analysis/README.md) | Shared ABS methods, study scripts, and the existing local Python environment |
-| [results/](results/README.md) | Saved research tables, audit records, designs, and study-specific artifacts |
-| [figures/](figures/README.md) | Earlier shared figures; newer study figures also live beside their results |
-| [reports/](reports/README.md) | Feasibility PDFs and proposal submissions |
-| [docs/](docs/REPOSITORY.md) | Layout conventions and the reorganization audit |
-| `STC221/` | Separate nested Git checkout; left in place and unchanged |
-| `.local/` | Ignored scratch directories and preserved Finder metadata |
+| See the final poster | [FINAL_PROJECT/poster/](FINAL_PROJECT/poster/) |
+| Understand the final methods | [FINAL_PROJECT/presentation/01_Exact_Statistical_Methods.pdf](FINAL_PROJECT/presentation/01_Exact_Statistical_Methods.pdf) |
+| Read the final results in detail | [FINAL_PROJECT/ChallengeSides/ResearchSummary/START_HERE.md](FINAL_PROJECT/ChallengeSides/ResearchSummary/START_HERE.md) |
+| See how the topic was chosen | [EXPLORATORY_RESEARCH/README.md](EXPLORATORY_RESEARCH/README.md) |
 
-## Working here
+## Running code
 
-Run commands from this repository root. The existing interpreter remains at
-`analysis/.venv/bin/python`; shared `analysis/`, `results/`, and `figures/` paths
-have been retained. Use the relevant study's README or `RUN.txt` rather than
-rerunning every historical pipeline.
+Run from this folder with the project environment, e.g.
 
-For ABS work, only the original **603 training and 1,339 exploration games** are
-authorized. The **483 protected games remain excluded**. The frozen split is
-`results/exploratory_directions/game_split.csv`. Some early full-season audit
-scripts predate that restriction; their presence is not authorization to run them.
+```sh
+.venv/bin/python FINAL_PROJECT/ChallengeSides/poster_figures/PosterReadyFigures/scripts/build_fig5_clean.py
+```
 
-The November 28 cleanup moved files and updated path references without rerunning
-research models or opening databases. See the [layout notes](docs/REPOSITORY.md)
-and [relocation manifest](docs/reorganization_2026_11_28/manifest.json).
+* **Final project scripts** have been repointed to the new layout. The exception is the frozen
+  holdout code in `FINAL_PROJECT/ChallengeSides/HoldoutValidation/code/`, which is
+  intentionally read-only and was designed to run once (Dec 8). It still refers to the old layout.
+* **Exploratory scripts** are kept as a historical record. Many of them build paths relative to the
+  old top-level layout, so expect to fix paths before rerunning one.
+* **Data rule:** the 483 reserved games (`results/exploratory_directions/game_split.csv`, now under
+  `EXPLORATORY_RESEARCH/1_early_exploration_nov17-dec1/`) were used only once, for the final holdout validation.

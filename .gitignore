@@ -12,3 +12,10 @@ __pycache__/
 *.sqlite-shm
 *.sqlite-wal
 *.sqlite-journal
+
+# matplotlib caches written next to scripts
+.mplconfig/
+
+# Over GitHub's 100 MB file limit; kept locally only
+EXPLORATORY_RESEARCH/3_last_challenge_inventory_poster_dec2-7/08_research_handoff.zip
+EXPLORATORY_RESEARCH/4_challenge_role_followups_dec7-8/03_expected_value_extension/results/decision_results.csv.gz

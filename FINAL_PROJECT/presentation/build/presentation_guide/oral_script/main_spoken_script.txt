@@ -1,0 +1,55 @@
+Hi, I’m Aryan Moore. My project looks at how a team’s remaining ABS challenges relate to its decision to challenge a ball or strike call, and whether that relationship differs when the team is batting versus fielding.
+
+Under the challenge system, the umpire makes the original call. An eligible player can request an automated review. Each team starts with two challenges. If a challenge succeeds, the team keeps it. If it fails, the team loses one. The same bank is shared between batting and fielding.
+
+That creates an interesting decision: do you challenge a questionable call now, or save your last challenge for a potentially more important situation later? My question was whether the one-versus-two inventory association looks different for batting and fielding.
+
+I studied 2026 MLB pitch and review data. An opportunity was an original called strike for the batting side, or an original called ball for the fielding side. Fielding includes both catcher and pitcher requests. I kept nonrequests in the denominator, because I wanted the probability of requesting a challenge per opportunity, rather than just a count of challenges.
+
+The development analysis covered 1,339 games and about 188,000 qualifying opportunities in regulation innings. I reconstructed each team’s remaining challenges before the current decision. That timing matters: a review that spends a challenge must be classified using the bank the team had when it chose to challenge.
+
+The next step was to account for the fact that one-left and two-left opportunities occur in different situations.
+
+I used logistic regression because the outcome is binary: a challenge was requested or it wasn’t. Logistic regression produces a probability between zero and one. The model includes inventory, role, and an interaction between them, along with recorded pitch geometry and game context.
+
+The interaction is the key term. It asks whether the one-versus-two inventory relationship differs between batting and fielding. I also allowed the other contextual relationships to differ by role, rather than assuming a count or pitch location matters identically to both.
+
+The adjustment includes count, inning, outs, baserunners, score, team, season time and earlier review histories. For pitch location, I used splines, which let the relationship curve smoothly instead of forcing a straight line. Ridge penalization stabilizes the adjustment coefficients when predictors are correlated or sparse.
+
+These curves show the model’s predicted challenge probability near different pitch locations. Zero is the reconstructed strike-zone boundary. Moving right means the location is more favorable for an overturn in either panel: outside the zone after a called strike, but inside the zone after a called ball.
+
+The solid curve is two challenges left, and the dashed curve is one. Each pair averages predictions over the same real pitches near that location, changing only the inventory term. The one-left curve is lower in both panels. The shaded bands show pointwise 95% uncertainty under the development analysis.
+
+To compare roles formally, I used a ratio of odds ratios: the fielding one-versus-two odds ratio divided by the batting one-versus-two odds ratio. A value of one means the two odds associations are the same. A value below one means the relationship is more downward for fielding.
+
+The first result shows why adjustment matters. In the raw batting data, the challenge rate rises slightly from 4.41% with two left to 4.56% with one left. That small increase is uncertain. After adjustment, the predicted batting rate instead falls from 4.79% to 3.77%.
+
+A major reason for the reversal is inning composition. Batting opportunities with one left occur at an average inning of about 6.2, compared with 4.1 for two left. The raw comparison mixes inventory with when the opportunities happened. Accounting for inning and the other measured variables changes the comparison.
+
+The adjusted rates are made by predicting each opportunity twice, once under each inventory state, and averaging over the same context mix within that role. They are model-based summaries, not two additional observed groups.
+
+For fielding, the adjusted probability falls from 2.76% to 1.64%. That brings us to an important distinction: the fielding decline is larger proportionally, while the two absolute declines are quite similar.
+
+Batting falls about 1.02 percentage points, which is about 21% of its starting rate. Fielding falls about 1.11 points, which is about 40% of its smaller starting rate. So both declines are around 10 or 11 requests per 1,000 opportunities, even though their proportional reductions look different.
+
+The direct confidence interval for the difference between those absolute declines includes zero. I therefore do not establish a larger absolute defensive decline. The supported role difference is on the conditional relative odds scale, which is the comparison tested in the validation.
+
+I checked whether the relative comparison depended on a particular modeling choice. The analysis varied specifications and eligibility rules, and refitted the model after removing each of the 30 teams in turn. The team-deletion point estimates all remained below one, so no single team drove the direction of the result.
+
+A Bayesian hierarchical analysis also supported the direction while partially pooling noisy team contrasts. However, these are checks on the same development outcomes. They are not independent replications, and the original empirical smoothing test was less conclusive. I don’t treat every alternative method as a successful confirmation.
+
+The stronger check was a separate analysis of 483 reserved games. Before accessing them for this test, I fixed the model specification, eligibility, preprocessing, uncertainty method and success criterion. The criterion was that the entire two-sided 95% confidence interval for the odds-ratio ratio had to fall below one.
+
+The matched development estimate was about 0.64. In the reserved games, it was about 0.67, with a 95% interval from 0.50 to 0.88 and a two-sided p-value of about 0.005. Because the whole interval is below one, the analysis met the declared reproduction criterion.
+
+This supports the conditional role-by-inventory association. It does not independently validate the exact 21% and 40% probability declines or every earlier figure. The model’s coefficients were fitted on the reserved games alone, so this was an association replication under a fixed design, rather than a forecast test using unchanged development coefficients.
+
+The main finding is that, after adjusting for recorded context and geometry, having one rather than two challenges is associated with a relatively more negative change in fielding challenge odds than in batting challenge odds. That conditional comparison reproduced under the fixed criterion in the reserved games.
+
+There are two important limits. First, this is observational. Having one left necessarily follows a failed review, so I cannot separate the bank itself from confidence, feedback or other consequences of that earlier failure. Second, eligibility is approximate and validation comes from the same season, with recurring teams and players. The reserved games were held out from the targeted fits but had appeared in earlier aggregate summaries.
+
+The similar absolute declines also limit the strategic interpretation. A larger proportional decline does not by itself mean fielders are making better or worse decisions. To judge strategy, we would need to estimate overturn probability, the value of correcting the current call, and the future value of keeping a challenge.
+
+A useful next step would be to test a fixed model in a new season and connect request behavior to those decision values. My study describes a relative pattern in observed behavior; it does not prove that conserving the last challenge is optimal.
+
+The takeaway is that inventory, game context and the scale of comparison all matter when interpreting challenge decisions. Thank you - I’m happy to take questions.
